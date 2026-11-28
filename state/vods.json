@@ -563,7 +563,13 @@
   "twitchvod:v2943647831": {
     "url": "https://www.twitch.tv/videos/2943647831",
     "title": "Playing DANDYS WORLD 1.0 for the first time.. 2026-11-28 21:57",
-    "scanned_until": 2829.0,
-    "last_scan": "2026-11-28T21:57:29+00:00"
+    "scanned_until": 5543.0,
+    "last_scan": "2026-11-28T22:50:53+00:00"
+  },
+  "twitchvod:v2943696225": {
+    "url": "https://www.twitch.tv/videos/2943696225",
+    "title": "GRINDING FOR PIRATE TOKEN day 154/365 NEW WEBSITE OUT NOW : https://jefflessons.com/ 2026-11-28 22:50",
+    "scanned_until": 2741.0,
+    "last_scan": "2026-11-28T22:50:45+00:00"
   }
 }
