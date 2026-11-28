@@ -281,13 +281,10 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 2.0,
-    "budget_left_usd": 127,
+    "budget_left_usd": 79,
     "platforms": [
       "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "tiktok"
     ],
     "apply_first": false,
     "streamer": "Dasgasd3m",
@@ -296,7 +293,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-28T18:58:39+00:00"
+    "last_seen": "2026-11-28T21:51:45+00:00"
   },
   "kreekcraft-gta-6-clipping": {
     "name": "KreekCraft GTA 6 Clipping",
@@ -480,10 +477,8 @@
     "cpm": 1.2,
     "budget_left_usd": 4892,
     "platforms": [
-      "instagram",
-      "tiktok",
-      "x",
-      "youtube"
+      "youtube",
+      "tiktok"
     ],
     "apply_first": false,
     "streamer": "Dylan Page",
@@ -492,7 +487,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-27T02:42:16+00:00"
+    "last_seen": "2026-11-28T21:51:45+00:00"
   },
   "lucky-latvian-x-gta6": {
     "name": "Lucky Latvian X GTA6",
@@ -1967,7 +1962,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 120,
+    "budget_left_usd": 115,
     "platforms": [
       "youtube",
       "tiktok"
@@ -1979,7 +1974,7 @@
     "first_seen": "2026-11-22T07:12:27+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-28T18:58:39+00:00"
+    "last_seen": "2026-11-28T21:51:45+00:00"
   },
   "gta-vi-clipup-logo-campaign": {
     "name": "GTA VI Clipup Logo Campaign",
@@ -2186,7 +2181,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.7,
-    "budget_left_usd": 960,
+    "budget_left_usd": 957,
     "platforms": [
       "youtube",
       "tiktok"
@@ -2198,7 +2193,7 @@
     "first_seen": "2026-11-22T20:49:54+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-28T15:53:07+00:00"
+    "last_seen": "2026-11-28T21:51:45+00:00"
   },
   "gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "GTA VI Lucia vs Fanvue AI Lucia",
@@ -3423,15 +3418,15 @@
     "last_seen": "2026-11-26T01:59:31+00:00"
   },
   "clipping-hall-of-fame-gta-6-x-foltyn": {
-    "name": "Clipping Hall of Fame - GTA 6 x Foltyn",
+    "name": "Clipping Hall of Fame GTA 6 x Foltyn",
     "host": null,
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 4700,
+    "budget_left_usd": 4710,
     "platforms": [
-      "tiktok",
-      "youtube"
+      "youtube",
+      "tiktok"
     ],
     "apply_first": false,
     "streamer": "Foltyn",
@@ -3440,7 +3435,7 @@
     "first_seen": "2026-11-26T01:59:41+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-28T18:55:22+00:00"
+    "last_seen": "2026-11-28T21:51:45+00:00"
   },
   "reach-gta-6-clipping-campaign-lauren-hamden-gta-6": {
     "name": "Reach GTA 6 Clipping Campaign - Lauren Hamden GTA 6",
@@ -3578,7 +3573,7 @@
     "first_seen": "2026-11-26T19:42:52+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-28T10:30:47+00:00"
+    "last_seen": "2026-11-28T21:51:45+00:00"
   },
   "gta-clips-arthurtv": {
     "name": "GTA Clips (ArthurTV)",
