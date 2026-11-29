@@ -20,6 +20,7 @@ SCAN_CHUNK_SEC = 3600           # analyse at most 1 h of new VOD per VOD per run
 FIRST_LOOK_SEC = 6 * 3600       # on first sight of a long marathon VOD, start 6 h from the end
 MAX_LAG_SEC = 3 * 3600          # if we fall more than 3 h behind a live VOD, jump to the newest hour
 LIVE_EDGE_SEC = 90              # don't analyse the last 90 s of a live VOD (still being written)
+BACKFILL_WINDOW_SEC = 12 * 3600 # backfill skipped parts of the last 12 h of each recent VOD
 
 
 def _posted_today(posted: list[dict]) -> list[dict]:
@@ -46,8 +47,62 @@ def _gta_ranges(v: dict) -> list[tuple[float, float]] | None:
     return [(a, b or end_default) for a, b, title in chapters if GTA_RE.search(title or "")]
 
 
+def _merge(iv: list) -> list:
+    out = []
+    for a, b in sorted([float(a), float(b)] for a, b in iv):
+        if out and a <= out[-1][1] + 1:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([a, b])
+    return out
+
+
+def _scan(c: dict, v: dict, st: dict, start: float, end: float, candidates: list[dict], clip_cfg: dict,
+          backfill: bool = False) -> None:
+    """Find candidate moments in [start, end] of one VOD and remember that range as scanned."""
+    gta = _gta_ranges(v)
+    if gta == []:   # the VOD says which games were played and none of them is GTA
+        log.info("discover: %s has no GTA segment (%s) - skipping", v["url"],
+                 ", ".join(sorted({ch[2] for ch in v.get("chapters") or []}))[:120])
+        peaks = []
+    else:
+        peaks = highlights.find_peaks(v["url"], start, end, v["id"], k=clip_cfg["highlights_per_vod"])
+        if gta is not None:
+            kept = [p for p in peaks if any(a <= p["t"] <= b for a, b in gta)]
+            if len(kept) < len(peaks):
+                log.info("discover: dropped %d moment(s) outside GTA segments of %s", len(peaks) - len(kept), v["id"])
+            peaks = kept
+    known = [x["t"] for x in candidates if x.get("vod_id") == v["id"]]
+    for p in peaks:
+        if any(abs(p["t"] - t) < 90 for t in known):   # backfill can overlap earlier scans: no duplicate moments
+            continue
+        candidates.append({"campaign_id": c["id"], "vod_id": v["id"], "vod_url": v["url"],
+                           "vod_title": v["title"], **p, "found_at": iso(), "status": "new",
+                           **({"backfill": True} if backfill else {})})
+    st["scanned"] = _merge((st.get("scanned") or []) + [[start, end]])
+    st["last_scan"] = iso()
+
+
+def _backfill_gap(st: dict, edge: float) -> tuple[float, float] | None:
+    """Newest unscanned stretch inside the last BACKFILL_WINDOW_SEC of the VOD (the live scanner jumps ahead when it
+    falls behind and only looks at the last hour of a VOD it first sees after the stream, so most of long streams
+    used to be skipped). Returns at most SCAN_CHUNK_SEC, newest part first."""
+    lo = max(0.0, edge - BACKFILL_WINDOW_SEC)
+    cur = edge
+    for a, b in reversed(_merge(st.get("scanned") or [])):
+        if b < cur - 60 and b >= lo:
+            return max(b, cur - SCAN_CHUNK_SEC, lo), cur
+        cur = min(cur, a)
+        if cur <= lo:
+            return None
+    if cur - lo > 60:
+        return max(lo, cur - SCAN_CHUNK_SEC), cur
+    return None
+
+
 def discover_moments(cfg: dict, vod_state: dict, candidates: list[dict], deadline: float) -> None:
     clip_cfg = cfg["clipping"]
+    seen = []   # (campaign, vod) pairs for the backfill pass
     for c in sorted(campaigns(), key=_campaign_priority, reverse=True):
         for src in c.get("sources") or []:
             if time.time() > deadline:
@@ -59,38 +114,45 @@ def discover_moments(cfg: dict, vod_state: dict, candidates: list[dict], deadlin
                 continue
             for v in vods:
                 st = vod_state.setdefault(v["id"], {"url": v["url"], "title": v["title"], "scanned_until": None})
+                if st.get("scanned_until") is not None and not st.get("scanned"):   # state from before 29 Nov
+                    st["scanned"] = [[max(0.0, st["scanned_until"] - SCAN_CHUNK_SEC), st["scanned_until"]]]
                 dur = v["duration"] or 0
                 if dur < 120:
                     log.info("discover: skipping %s (duration %.0fs unknown/too short)", v["url"], dur)
                     continue
                 edge = dur - (LIVE_EDGE_SEC if v["is_live"] else 0)
+                seen.append((c, v, st, edge))
                 start = st["scanned_until"] if st["scanned_until"] is not None else max(0.0, edge - FIRST_LOOK_SEC)
-                if edge - start > MAX_LAG_SEC:   # fresh moments earn far more than old ones: skip stale backlog
+                if edge - start > MAX_LAG_SEC:   # fresh moments earn far more than old ones: newest hour first
                     start = edge - SCAN_CHUNK_SEC
                 new = edge - start
                 if new < 60 or (v["is_live"] and new < 600):
                     continue  # wait for at least 10 new minutes on live VODs
                 end = min(edge, start + SCAN_CHUNK_SEC)
-                gta = _gta_ranges(v)
-                if gta == []:   # the VOD says which games were played and none of them is GTA
-                    log.info("discover: %s has no GTA segment (%s) - skipping", v["url"],
-                             ", ".join(sorted({ch[2] for ch in v.get("chapters") or []}))[:120])
-                    st["scanned_until"], st["last_scan"] = end, iso()
-                    save_state("vods.json", vod_state)
-                    continue
-                peaks = highlights.find_peaks(v["url"], start, end, v["id"], k=clip_cfg["highlights_per_vod"])
-                if gta is not None:
-                    kept = [p for p in peaks if any(a <= p["t"] <= b for a, b in gta)]
-                    if len(kept) < len(peaks):
-                        log.info("discover: dropped %d moment(s) outside GTA segments of %s", len(peaks) - len(kept), v["id"])
-                    peaks = kept
-                for p in peaks:
-                    candidates.append({"campaign_id": c["id"], "vod_id": v["id"], "vod_url": v["url"],
-                                       "vod_title": v["title"], **p, "found_at": iso(), "status": "new"})
+                _scan(c, v, st, start, end, candidates, clip_cfg)
                 st["scanned_until"] = end
-                st["last_scan"] = iso()
                 save_state("vods.json", vod_state)
                 save_state("candidates.json", candidates)
+
+    # Backfill: with time left, scan one skipped hour per VOD (newest first) from the last BACKFILL_WINDOW_SEC.
+    # Moments from the last 1-2 days are still fine for the campaigns and keep the channel posting.
+    if not clip_cfg.get("backfill", True):
+        return
+    for c, v, st, edge in seen:
+        if time.time() > deadline:
+            return
+        top = st.get("scanned_until")   # only behind the live scanner, which handles the newest minutes
+        gap = _backfill_gap(st, min(edge, top) if top is not None else edge)
+        if not gap:
+            continue
+        log.info("backfill: %s %.0f-%.0fs", v["id"], gap[0], gap[1])
+        try:
+            _scan(c, v, st, gap[0], gap[1], candidates, clip_cfg, backfill=True)
+        except Exception as e:  # noqa: BLE001
+            log.warning("backfill: %s failed: %s", v["id"], e)
+            st["scanned"] = _merge((st.get("scanned") or []) + [list(gap)])   # don't retry a broken stretch forever
+        save_state("vods.json", vod_state)
+        save_state("candidates.json", candidates)
 
 
 def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: float) -> int:
@@ -327,6 +389,13 @@ def main() -> None:
             status.update({"last_rerun": iso(), "rerun_made": made})
             save_state("status.json", status)
         return
+    if not status.get("requeued_dark_v1"):   # 29 Nov: night gameplay was wrongly rejected as black/loading
+        for x in candidates:
+            if (x.get("reason") or "").startswith("gameplay is black/loading") and \
+                    parse_iso(x["found_at"]) > now() - dt.timedelta(hours=48):
+                x["status"], x["found_at"], x["requeued"] = "new", iso(), "dark_fix"
+                x.pop("reason", None)
+        status["requeued_dark_v1"] = iso()
     made = produce(cfg, candidates, posted, min(deadline - 25 * 60, t0 + 15 * 60))   # render queued moments first, max 15 min
     discover_moments(cfg, vod_state, candidates, deadline - 20 * 60)
     made += produce(cfg, candidates, posted, deadline)
