@@ -12,7 +12,7 @@ import datetime as dt
 import time
 import traceback
 
-from . import curate, drive, highlights, llm, publish, render, review, safety, scout, screen, sources, submit
+from . import curate, drive, highlights, llm, prefilter, publish, render, review, safety, scout, screen, sources, submit
 from .common import OUT, campaigns, iso, load_state, log, now, parse_iso, save_state, settings, slug
 
 RUN_BUDGET_SEC = 50 * 60
@@ -205,6 +205,17 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             if not ok:
                 cand["status"], cand["reason"] = "rejected", why
                 log.info("rejected %s before curate: %s", name, why)
+                continue
+            text = " ".join(w["w"] for w in words)
+            slurs = prefilter.slur_count(text)   # free: campaigns ban hate speech, the judge rejected every such window
+            if slurs >= clip_cfg.get("max_slurs", 3):
+                cand["status"], cand["reason"] = "rejected", f"prefilter: {slurs} slurs in the window"
+                log.info("rejected %s before curate: %d slurs", name, slurs)
+                continue
+            maybe, why = prefilter.quick_check(text, curate.streamer_name(c), clip_cfg)   # small model, own quota
+            if not maybe:
+                cand["status"], cand["reason"] = "rejected", f"prefilter: {why or 'nothing happens'}"
+                log.info("rejected %s by quick check: %s", name, why)
                 continue
             ocr = screen.screen_text(src, 0, win_len) if clip_cfg.get("ocr", True) else []
             meta = curate.curate(c, words, win_len, cand["t"] - cand["win_start"], clip_cfg,
