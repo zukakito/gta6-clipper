@@ -279,7 +279,7 @@
     "name": "Dasgasd3m x RUCKUS | GTA 6",
     "host": "Ruckus",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 2,
     "budget_left_usd": 1000,
     "platforms": [
@@ -289,11 +289,11 @@
     "apply_first": false,
     "streamer": "Dasgasd3m",
     "url": "https://whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/985dc674-c75e-44fc-ac87-1b1506324389",
-    "status": "open",
+    "status": "unknown",
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:49+00:00"
+    "last_seen": "2026-11-29T18:56:54+00:00"
   },
   "kreekcraft-gta-6-clipping": {
     "name": "KreekCraft GTA 6 Clipping",
@@ -343,7 +343,7 @@
     "name": "GTA 6 Clipping Campaign - Tokyo Girl",
     "host": "Placements",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 0.7,
     "budget_left_usd": 2000,
     "platforms": [
@@ -355,11 +355,11 @@
     "apply_first": false,
     "streamer": "Tokyo Girl",
     "url": "whop.com/experiences/exp_KZckYGtrnbujDg/campaigns/9dedcdfc-7e4d-4e56-8036-846bfdbdc676",
-    "status": "open",
+    "status": "unknown",
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:49+00:00"
+    "last_seen": "2026-11-29T18:56:54+00:00"
   },
   "fr-4-000-bichou-miami-gta-6": {
     "name": "FR $4,000 BICHOU MIAMI GTA 6",
@@ -537,7 +537,7 @@
     "name": "BenDaDonnn x Puffco GTA 6",
     "host": "Launch Clipping",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 1,
     "budget_left_usd": 6800,
     "platforms": [
@@ -550,11 +550,11 @@
     "apply_first": false,
     "streamer": "BenDaDonnn",
     "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/ea0fc271-d32e-49fb-adff-d08ef7f3cc23",
-    "status": "open",
+    "status": "unknown",
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:49+00:00"
+    "last_seen": "2026-11-29T18:56:54+00:00"
   },
   "gattouz-gta-vi-1win": {
     "name": "GATTOUZ × GTA VI × 1WIN",
@@ -1807,7 +1807,7 @@
     "first_seen": "2026-11-22T05:38:49+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "ritmo-salsa": {
     "name": "RITMO SALSA",
@@ -2464,7 +2464,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "arthurtv": {
     "name": "ArthurTV",
@@ -2483,7 +2483,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty – GTA VI Lucia vs Fanvue AI Lucia",
@@ -2657,7 +2657,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "newsdaddy": {
     "name": "NewsDaddy",
@@ -2698,7 +2698,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "rexxlife-raj-handful-of-diamond-rings-gta-6": {
     "name": "RexxLife Raj \"Handful of Diamond Rings\" GTA 6",
@@ -3138,7 +3138,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "the-clip-ship": {
     "name": "The Clip Ship",
@@ -3157,7 +3157,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "phonknight": {
     "name": "Phonknight",
@@ -3197,7 +3197,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "ishowspeed-spotted-with-rayhaan": {
     "name": "Ishowspeed spotted with Rayhaan",
@@ -3532,7 +3532,7 @@
     "name": "GTA 6 x Foltyn",
     "host": null,
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 1.5,
     "budget_left_usd": 4700,
     "platforms": [
@@ -3542,11 +3542,11 @@
     "apply_first": false,
     "streamer": null,
     "url": null,
-    "status": "open",
+    "status": "unknown",
     "first_seen": "2026-11-26T14:26:12+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-29T16:12:12+00:00"
+    "last_seen": "2026-11-29T18:56:54+00:00"
   },
   "whop-com-experiences-exp-qgkfydnx5owf8u-campaigns-ec9a0d02-4ff0-4d0d-a85f-9b5bcf": {
     "name": "whop.com/experiences/exp_qgkfydNX5oWf8u/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
@@ -3770,7 +3770,7 @@
     "first_seen": "2026-11-27T14:00:14+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "droma": {
     "name": "DROMA",
@@ -4179,7 +4179,7 @@
     "first_seen": "2026-11-27T15:00:45+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "7-500-expedia-x-ishowspeed-campaign": {
     "name": "$7,500 Expedia x IShowSpeed Campaign",
@@ -4378,7 +4378,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "rayhaan-perfumes": {
     "name": "Rayhaan Perfumes",
@@ -4398,7 +4398,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "lxnder": {
     "name": "LXNDER",
@@ -4436,7 +4436,7 @@
     "first_seen": "2026-11-28T17:50:37+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "clippedin-8lanco-every-little-thing-sound-campaign": {
     "name": "ClippedIn - 8lanco 'Every Little Thing' Sound Campaign",
@@ -4975,7 +4975,7 @@
     "first_seen": "2026-11-29T09:31:09+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "whop-com-experiences-exp-6z7xkoy9esnz2i-campaigns-7b7d6465-ff3e-4562-9ee7-8eee9c": {
     "name": "whop.com/experiences/exp_6z7XkoY9ESnz2i/campaigns/7b7d6465-ff3e-4562-9ee7-8eee9c935f32",
@@ -5064,7 +5064,7 @@
     "first_seen": "2026-11-29T13:45:05+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-11-29T17:51:28+00:00"
+    "last_seen": "2026-11-29T18:56:37+00:00"
   },
   "get-away-slowed": {
     "name": "get away (Slowed)",
@@ -5103,5 +5103,22 @@
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
     "last_seen": "2026-11-29T17:51:28+00:00"
+  },
+  "burst-clipping-fr-10-000-bichou-miami-gta-6": {
+    "name": "Burst Clipping FR $10,000 BICHOU MIAMI GTA 6",
+    "host": null,
+    "board": "content_rewards",
+    "type": "unknown",
+    "cpm": 1,
+    "budget_left_usd": null,
+    "platforms": [],
+    "apply_first": null,
+    "streamer": null,
+    "url": null,
+    "status": "unknown",
+    "first_seen": "2026-11-29T18:56:54+00:00",
+    "source_board": "https://contentrewards.com/c/discover/clipping",
+    "needs_review": false,
+    "last_seen": "2026-11-29T18:56:54+00:00"
   }
 }
