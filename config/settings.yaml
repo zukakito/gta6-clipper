@@ -57,6 +57,9 @@ clipping:
   caption_fallback: medium
   judge_effort: medium             # reasoning effort for the clip judge (gpt-oss on Groq)
   min_score: 7                     # judge's 1-10 score a moment needs to be rendered
+  quick_judge: true                # cheap first pass (small model, own quota) before the judge; fails open
+  quick_models: [openai/gpt-oss-20b]
+  max_slurs: 3                     # windows with this many hard slurs are dropped before the judge
   layout: auto                     # auto = facecam on top + gameplay below when a webcam is found, else zoomed gameplay
 
 review:
