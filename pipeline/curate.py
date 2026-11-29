@@ -204,16 +204,35 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
     must = campaign.get("must_include") or []
     minlen, maxlen = cfg["short_min_sec"], cfg["short_max_sec"]
 
+    # Which judge(s) to ask, in order. Calibration passes one explicit provider/model. Normal runs use the ordered
+    # `judges` list from settings (29 Nov calibration: DeepSeek V4.1 Flash looking at the frames was the only model
+    # that got every clear-cut moment right), then the old provider chain as a last resort.
+    if providers:
+        attempts = [{"name": f"{providers[0]}:{(models or ['default'])[0]}", "providers": providers, "models": models,
+                     "images": sees_images}]
+    else:
+        attempts = [{"name": j.get("name") or j["model"], "providers": [j["provider"]], "models": [j["model"]],
+                     "images": bool(j.get("images"))} for j in (cfg.get("judges") or [])]
+        attempts.append({"name": "fallback-chain", "providers": None, "models": None, "images": None})
+
     res = None
-    if llm.available():
+    for att in attempts:
+        if not llm.available():
+            break
+        sees = att["images"] if att["images"] is not None else llm.first_provider() == "gemini"
         res = llm.ask(CURATE_PROMPT.format(
             name=campaign["name"], streamer=streamer, must=", ".join(must) or "none",
             rules=(campaign.get("rules") or "none").strip(), dur=window_len, peak=peak_rel,
             transcript=_transcript_text(words), minlen=minlen, maxlen=maxlen,
             screen=screen_lines or "(not available)",
-            vision=VISION_NOTE if images and (sees_images if sees_images is not None else llm.first_provider() == "gemini")
-            else SEEN_NOTE.format(scene=scene_text) if scene_text else BLIND_NOTE), want_json=True, temperature=0.4,
-            images=images, system=SYSTEM_EDITOR, effort=cfg.get("judge_effort", "medium"), providers=providers, models=models)
+            vision=VISION_NOTE if images and sees else SEEN_NOTE.format(scene=scene_text) if scene_text else BLIND_NOTE),
+            want_json=True, temperature=0.4, images=images if (sees or att["images"] is None) else None,
+            system=SYSTEM_EDITOR, effort=cfg.get("judge_effort", "medium"), providers=att["providers"],
+            models=att["models"], retries=1 if att["providers"] and not providers else 2)
+        if isinstance(res, dict) and "keep" in res:
+            res["judged_by"] = att["name"]
+            break
+        log.info("curate: judge %s gave no answer - trying the next one", att["name"])
     if require_llm and (not isinstance(res, dict) or "keep" not in res):
         return {"defer": True, "reason": "no LLM available for cut/title - retry next run"}
 
