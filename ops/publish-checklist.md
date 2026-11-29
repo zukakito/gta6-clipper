@@ -85,6 +85,13 @@ _Re-reviewed against each campaign's own brief on 22 Nov 2026; publishing rules 
 6. Report back: what was published and submitted, and what was skipped and why.
 7. Never delete and re-post a Short to get another submission window: YouTube treats that as spam.
 
+## D. Every check: audit the rejections (owner request, 29 Nov)
+The owner doesn't trust the pipeline yet, so a check is never just "no clips". Every check also:
+1. Counts what happened since the last check: moments found, rejected (by reason: prefilter, judge, vision, gameplay, download errors), rendered, still queued. Says why the queue isn't moving if it isn't (quota, outage, errors).
+2. Spot-checks up to 5 rejected moments, mixing reasons and favouring the highest highlight scores: reads `heard` (transcript) and `judge.what_happens`, and looks at frames from the stream at that time (Twitch player in the browser).
+3. Calls out any wrong rejection (a real moment that was thrown away) and fixes the cause in the pipeline the same day.
+Known gap (29 Nov): the judge and the quick check run on Groq text models, so they only read the transcript and OCR and never see the picture. Moments that are mostly visual (crashes, chases, shootouts) with little talking can be under-rated.
+
 ## Owner actions that unblock campaigns
 - Done 24 Nov: joined the Clipping Nation, ClipLaunch, Ruckus and Content Rewards Discords. Still optional: Reach Discord.
 - **Discord safety:** campaign links and briefs only come from the official campaign page or the server's own announcement channels. Ignore and report DMs/message requests offering "other campaigns", paid courses, Whop checkout links or staff jobs.
