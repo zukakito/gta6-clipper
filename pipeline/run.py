@@ -375,11 +375,63 @@ def rerun(spec: str, candidates: list[dict], posted: list[dict]) -> int:
     return n
 
 
+def calibrate(spec: str, cfg: dict) -> None:
+    """Run the same moments through several judge models and save what each decided, to pick the best judge.
+
+    spec: "<campaign_id>:<twitch VOD id or URL>@<window start s>,<window start s>,..." (75 s windows, as discovered).
+    Judges come from settings `calibrate.judges`: [{name, provider, model, images}]. Writes state/calibration.json."""
+    camp = {c["id"]: c for c in campaigns(enabled_only=False)}
+    cid, rest = spec.split(":", 1)
+    vod, starts = rest.rsplit("@", 1)
+    url = vod if vod.startswith("http") else f"https://www.twitch.tv/videos/{vod}"
+    c = camp[cid]
+    clip_cfg = cfg["clipping"]
+    judges = (cfg.get("calibrate") or {}).get("judges") or []
+    out = load_state("calibration.json", [])
+    for ws in [float(x) for x in starts.split(",") if x.strip()]:
+        win = (ws, ws + 75)
+        rec = {"campaign_id": cid, "vod_url": url, "win_start": ws, "at": iso(), "results": []}
+        try:
+            name = f"cal_{cid}_{int(ws)}"
+            src = render.download_section(url, win[0], win[1], name)
+            words = render.transcribe(src, clip_cfg["whisper_model"], fallback=clip_cfg.get("whisper_fallback", "small"))
+            win_len = render.probe_duration(src)
+            rec["heard"] = " ".join(w["w"] for w in words)[:900]
+            ocr = screen.screen_text(src, 0, win_len) if clip_cfg.get("ocr", True) else []
+            seen = scene.describe(src, 0, win_len, curate.streamer_name(c), cfg)
+            rec["seen"] = {k: seen.get(k) for k in ("summary", "events", "action", "gameplay", "model")}
+            imgs = curate.frames(src, 0, win_len, n=4)
+            for j in judges:
+                t0 = time.time()
+                try:
+                    meta = curate.curate(c, words, win_len, win_len * 0.6, clip_cfg, images=imgs if j.get("images") else None,
+                                         require_llm=True, screen_lines=screen.as_prompt(ocr),
+                                         scene_text=seen["text"] if j.get("scene", True) else "",
+                                         providers=[j["provider"]], models=[j["model"]], sees_images=bool(j.get("images")))
+                except Exception as e:  # noqa: BLE001
+                    meta = {"defer": True, "reason": f"error: {e}"[:200]}
+                r = {"judge": j["name"], "secs": round(time.time() - t0, 1)}
+                if meta.get("defer"):
+                    r["error"] = meta.get("reason")
+                else:
+                    r.update({k: meta.get(k) for k in ("keep", "score", "what_happens", "hook", "title", "reason",
+                                                       "start", "end")})
+                rec["results"].append(r)
+                log.info("calibrate %s@%d %-24s keep=%s score=%s %s", cid, ws, j["name"], r.get("keep"), r.get("score"),
+                         (r.get("hook") or r.get("error") or "")[:80])
+        except Exception as e:  # noqa: BLE001
+            rec["error"] = str(e)[:300]
+            log.error("calibrate %s@%d failed: %s", cid, ws, e)
+        out.append(rec)
+        save_state("calibration.json", out)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--scout-only", action="store_true")
     ap.add_argument("--no-scout", action="store_true")
     ap.add_argument("--rerun", default="", help='clip file names (comma-separated) or "since:<ISO time>"')
+    ap.add_argument("--calibrate", default="", help='"<campaign_id>:<vod id>@<window starts>" - compare judge models')
     args = ap.parse_args()
 
     t0 = time.time()
@@ -399,6 +451,9 @@ def main() -> None:
         save_state("status.json", status)
         return
 
+    if args.calibrate:
+        calibrate(args.calibrate, cfg)
+        return
     vod_state = load_state("vods.json", {})
     candidates = load_state("candidates.json", [])
     posted = load_state("posted.json", [])
