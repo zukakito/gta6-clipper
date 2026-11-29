@@ -124,20 +124,26 @@ def _retry_after(r) -> float | None:
 
 
 def ask(prompt: str, want_json: bool = False, temperature: float = 0.4, images: list[bytes] | None = None,
-        retries: int = 2, system: str | None = None, effort: str | None = None) -> str | dict | list | None:
+        retries: int = 2, system: str | None = None, effort: str | None = None,
+        models: list[str] | None = None, providers: list[str] | None = None) -> str | dict | list | None:
     """Try each available provider/model in turn. Returns None if all fail.
-    system: standing role/rules sent as the system message; effort: reasoning effort for gpt-oss models."""
+    system: standing role/rules sent as the system message; effort: reasoning effort for gpt-oss models.
+    models/providers: restrict this call to these Groq models / providers (cheap side checks). Failures of a
+    restricted call never mark a provider as down for the main calls."""
     if len(prompt) > MAX_PROMPT_CHARS:   # Groq free tier rejects big requests with 413 (tokens-per-minute cap)
         prompt = prompt[:MAX_PROMPT_CHARS] + "\n...(truncated)"
     for prov in _providers():
+        if providers and prov not in providers:
+            continue
         hard_fail = False
         key = env("GROQ_API_KEY" if prov == "groq" else "GEMINI_API_KEY")
         if prov not in _models:
             _models[prov] = (_list_groq if prov == "groq" else _list_gemini)(key)
             log.info("%s: model order %s", prov, _models[prov])
         call = _call_groq if prov == "groq" else _call_gemini
-        for attempt in range(retries * len(_models[prov])):
-            model = _models[prov][attempt % len(_models[prov])]
+        mlist = list(models) if (models and prov == "groq") else _models[prov]
+        for attempt in range(retries * len(mlist)):
+            model = mlist[attempt % len(mlist)]
             if model in _spent:
                 continue
             try:
@@ -181,7 +187,7 @@ def ask(prompt: str, want_json: bool = False, temperature: float = 0.4, images: 
             log.warning("%s: every model's daily quota is used up - skipped for the rest of this run", prov)
             _fail[prov] = 2
             continue
-        if not hard_fail:
+        if not hard_fail or models or providers:
             continue
         _fail[prov] += 1
         if _fail[prov] >= 2:
