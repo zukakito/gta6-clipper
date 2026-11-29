@@ -279,7 +279,7 @@
     "name": "Dasgasd3m x RUCKUS | GTA 6",
     "host": "Ruckus",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 2,
     "budget_left_usd": 1000,
     "platforms": [
@@ -293,7 +293,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T06:03:50+00:00"
+    "last_seen": "2026-11-29T11:29:46+00:00"
   },
   "kreekcraft-gta-6-clipping": {
     "name": "KreekCraft GTA 6 Clipping",
@@ -343,7 +343,7 @@
     "name": "GTA 6 Clipping Campaign - Tokyo Girl",
     "host": "Placements",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 0.7,
     "budget_left_usd": 2000,
     "platforms": [
@@ -359,7 +359,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T06:03:50+00:00"
+    "last_seen": "2026-11-29T11:29:46+00:00"
   },
   "fr-4-000-bichou-miami-gta-6": {
     "name": "FR $4,000 BICHOU MIAMI GTA 6",
@@ -394,14 +394,14 @@
       "youtube",
       "tiktok"
     ],
-    "apply_first": false,
+    "apply_first": true,
     "streamer": "Lysium",
     "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/15078d54-8a1d-4805-84ec-e25d4cc0e4dc",
     "status": "open",
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-28T22:49:24+00:00"
+    "last_seen": "2026-11-29T11:29:23+00:00"
   },
   "diegoloveless-gta-6-clipping": {
     "name": "DiegoLoveless GTA 6 Clipping",
@@ -535,9 +535,9 @@
   },
   "bendadonnn-x-puffco-gta-6": {
     "name": "BenDaDonnn x Puffco GTA 6",
-    "host": "BenDaDonnn",
+    "host": "Launch Clipping",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 1,
     "budget_left_usd": 10000,
     "platforms": [
@@ -551,7 +551,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T06:03:50+00:00"
+    "last_seen": "2026-11-29T11:29:46+00:00"
   },
   "gattouz-gta-vi-1win": {
     "name": "GATTOUZ × GTA VI × 1WIN",
@@ -2193,7 +2193,7 @@
     "first_seen": "2026-11-22T20:49:54+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-29T06:03:25+00:00"
+    "last_seen": "2026-11-29T11:29:23+00:00"
   },
   "gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "GTA VI Lucia vs Fanvue AI Lucia",
@@ -3739,7 +3739,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.18,
-    "budget_left_usd": 1000,
+    "budget_left_usd": 972,
     "platforms": [],
     "apply_first": false,
     "streamer": null,
@@ -3748,7 +3748,7 @@
     "first_seen": "2026-11-27T08:03:51+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-27T08:03:51+00:00"
+    "last_seen": "2026-11-29T11:29:23+00:00"
   },
   "500-2": {
     "name": "500 2",
@@ -4836,9 +4836,9 @@
   },
   "fr-10-000-bichou-miami-gta-6": {
     "name": "FR $10,000 BICHOU MIAMI GTA 6",
-    "host": null,
+    "host": "Burst Clipping",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 1,
     "budget_left_usd": 10000,
     "platforms": [],
@@ -4849,7 +4849,7 @@
     "first_seen": "2026-11-28T22:49:24+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T06:03:50+00:00"
+    "last_seen": "2026-11-29T11:29:46+00:00"
   },
   "whop-com-experiences-exp-6n20gxkjadve2m-campaigns-bd9632e3-c2f9-4277-bd18-ce4042": {
     "name": "whop.com/experiences/exp_6N20gxKJAdve2m/campaigns/bd9632e3-c2f9-4277-bd18-ce4042734181",
@@ -4930,7 +4930,7 @@
     "last_seen": "2026-11-29T06:03:25+00:00"
   },
   "reach-9-000-jason-pool-campaign": {
-    "name": "Reach – $9,000 Jason Pool Campaign",
+    "name": "Reach $9,000 Jason Pool Campaign",
     "host": null,
     "board": "content_rewards",
     "type": "pool",
@@ -4950,7 +4950,7 @@
     "first_seen": "2026-11-29T06:03:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-29T06:03:25+00:00"
+    "last_seen": "2026-11-29T11:29:23+00:00"
   },
   "patch": {
     "name": "Patch",
@@ -4981,5 +4981,22 @@
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
     "last_seen": "2026-11-29T10:33:50+00:00"
+  },
+  "ruckus": {
+    "name": "Ruckus",
+    "host": null,
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 2.0,
+    "budget_left_usd": 149,
+    "platforms": [],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-11-29T11:29:23+00:00",
+    "source_board": "https://gtaclipper.com/campaigns",
+    "needs_review": false,
+    "last_seen": "2026-11-29T11:29:23+00:00"
   }
 }

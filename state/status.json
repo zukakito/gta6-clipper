@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-11-29T10:33:51+00:00",
+    "checked_at": "2026-11-29T11:29:46+00:00",
     "new": 1,
-    "known": 283,
+    "known": 284,
     "youtube_open": 104,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -64,12 +64,12 @@
       "Clipping Hall of Fame",
       "$7,500 Expedia x IShowSpeed Campaign",
       "Ruckus – Dasgasd3m x RUCKUS | GTA 6",
-      "Reach – $9,000 Jason Pool Campaign"
+      "Reach $9,000 Jason Pool Campaign"
     ]
   },
-  "last_scout": "2026-11-29T10:33:51+00:00",
-  "last_run": "2026-11-29T10:35:06+00:00",
-  "run_seconds": 189,
+  "last_scout": "2026-11-29T11:29:46+00:00",
+  "last_run": "2026-11-29T11:33:57+00:00",
+  "run_seconds": 276,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
@@ -85,7 +85,7 @@
   ],
   "posted_24h": 0,
   "posted_total": 0,
-  "queued_candidates": 75,
+  "queued_candidates": 70,
   "pending_submissions": 0,
   "rendered_files": [],
   "last_rerun": "2026-11-26T15:06:06+00:00",
