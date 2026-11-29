@@ -235,7 +235,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             if not meta.get("keep", True):
                 cand["status"] = "rejected"
                 cand["reason"] = meta.get("reason")
-                cand["judge"] = {k: meta.get(k) for k in ("score", "what_happens", "start", "end") if meta.get(k) is not None}
+                cand["judge"] = {k: meta.get(k) for k in ("score", "what_happens", "start", "end", "judged_by")
+                                 if meta.get(k) is not None}
                 continue
             cut_said = " ".join(w["w"] for w in words if meta["start"] <= w["s"] <= meta["end"])
             cut_ocr = " | ".join(t for ts, t in ocr if meta["start"] - 2 <= ts <= meta["end"] + 2)
