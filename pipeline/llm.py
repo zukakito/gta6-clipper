@@ -1,6 +1,7 @@
 """LLM access with automatic fallback between free providers.
 
-Order: Groq (GROQ_API_KEY, fast free tier, text only) -> Gemini (GEMINI_API_KEY, can see images).
+Order: Groq (GROQ_API_KEY, fast free tier, text only) -> Gemini (GEMINI_API_KEY, can see images)
+-> OpenRouter (OPENROUTER_API_KEY, optional; its free models: 50 requests/day, 1,000/day after a one-time $10 top-up).
 Model names change over time, so each provider's usable models are listed on first use.
 A provider that is rate-limited/down on two calls in a row is skipped for the rest of the run
 (oversized prompts and bad JSON don't count as outages).
@@ -18,8 +19,9 @@ from .common import env, log
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta"
 GROQ = "https://api.groq.com/openai/v1"
+OPENROUTER = "https://openrouter.ai/api/v1"
 _models: dict[str, list[str]] = {}
-_fail: dict[str, int] = {"groq": 0, "gemini": 0}
+_fail: dict[str, int] = {"groq": 0, "gemini": 0, "openrouter": 0}
 _spent: set[str] = set()   # models whose daily quota is used up (skipped for the rest of the run)
 MAX_PROMPT_CHARS = 18000   # ~5k tokens: fits Groq's free-tier per-minute token cap with room for the reply
 
@@ -30,6 +32,8 @@ def _providers() -> list[str]:
         out.append("groq")
     if env("GEMINI_API_KEY") and _fail["gemini"] < 2:
         out.append("gemini")
+    if env("OPENROUTER_API_KEY") and _fail["openrouter"] < 2:
+        out.append("openrouter")
     return out
 
 
@@ -73,6 +77,20 @@ def _list_groq(key: str) -> list[str]:
     except Exception as e:  # noqa: BLE001
         log.warning("groq: cannot list models: %s", e)
         return preferred[:2]
+
+
+def _list_openrouter(key: str) -> list[str]:
+    # "openrouter/free" routes to whichever free model is up (free models rotate); override with OPENROUTER_MODELS.
+    return [m.strip() for m in (env("OPENROUTER_MODELS") or "openrouter/free").split(",") if m.strip()]
+
+
+def _call_openrouter(model: str, prompt: str, want_json: bool, temperature: float, images, system=None, effort=None):
+    msg = prompt + ("\n\nRespond with JSON only." if want_json else "")
+    messages = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": msg}]
+    r = requests.post(OPENROUTER + "/chat/completions", timeout=60, json={"model": model, "temperature": temperature,
+                      "messages": messages}, headers={"Authorization": f"Bearer {env('OPENROUTER_API_KEY')}",
+                      "X-Title": "gta6-clipper"})
+    return r, (lambda: r.json()["choices"][0]["message"]["content"])
 
 
 def _json(text: str):
@@ -136,11 +154,11 @@ def ask(prompt: str, want_json: bool = False, temperature: float = 0.4, images: 
         if providers and prov not in providers:
             continue
         hard_fail = False
-        key = env("GROQ_API_KEY" if prov == "groq" else "GEMINI_API_KEY")
+        key = env({"groq": "GROQ_API_KEY", "gemini": "GEMINI_API_KEY", "openrouter": "OPENROUTER_API_KEY"}[prov])
         if prov not in _models:
-            _models[prov] = (_list_groq if prov == "groq" else _list_gemini)(key)
+            _models[prov] = {"groq": _list_groq, "gemini": _list_gemini, "openrouter": _list_openrouter}[prov](key)
             log.info("%s: model order %s", prov, _models[prov])
-        call = _call_groq if prov == "groq" else _call_gemini
+        call = {"groq": _call_groq, "gemini": _call_gemini, "openrouter": _call_openrouter}[prov]
         mlist = list(models) if (models and prov == "groq") else _models[prov]
         for attempt in range(retries * len(mlist)):
             model = mlist[attempt % len(mlist)]
