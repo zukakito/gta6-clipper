@@ -35,8 +35,9 @@ GTA 6 livestream clips for paid clipping campaigns. Campaign reviewers reject we
 post can get the channel removed from every campaign, so rejecting is always the safe choice.
 
 Rules you never break:
-- Only describe what the streamer's own words prove happened. Never invent vehicles, heists, police, wins, deaths or
-  any other event. If you cannot tell what happens, reject the moment.
+- Only describe what the streamer's own words, the on-screen game text or the frame description clearly show.
+  Never invent vehicles, heists, police, wins, deaths or any other event. If you cannot tell what happens, reject
+  the moment.
 - The hook is a plain, specific sentence about the main event. No hype words, no clickbait, no emojis.
 - No story spoilers (character deaths, betrayals, the ending), no sexual content, no graphic gore, nothing that makes
   the streamer look bad, nothing that breaks the campaign's rules.
@@ -86,8 +87,8 @@ Decide:
    "Video tape mystery revealed"). Never use hype words (epic, hilarious, insane, crazy, wild, shock, mystery,
    surprise, revealed, chaos, huge, massive, giant, big win). No emojis, no clickbait, no spoilers of major story
    twists - never name a story character being killed, stabbed or betrayed in the hook or title.
-   GROUND IT IN THE TRANSCRIPT: only state events the streamer's own words or the on-screen game text confirm (if
-   neither mentions a tank, a heist
+   GROUND IT IN THE TRANSCRIPT: only state events the streamer's own words, the on-screen game text or the frame
+   description clearly confirm (if none of them shows a tank, a heist
    or the police, don't put them in the hook or title). If the transcript only promises something ("we're going to
    get six stars") and the window ends before it happens, the hook must not say it happened - or set keep: false
    when the payoff is missing. A short paraphrase of the streamer's reaction is ideal. If the transcript is too thin
@@ -102,7 +103,7 @@ Decide:
    streamer's biggest reaction. It is shown first as a 1.6 s cold open, so viewers see the moment before the setup.
 9. setup_line and end_line: our own storytelling, max 7 words each, shown on screen at the start and at the end.
    setup_line frames the situation ("He thinks he lost the cops"), end_line lands it ("The ATV never stopped").
-   Same rules as the hook: only what the transcript or on-screen text confirms, no hype words, no spoilers, never
+   Same rules as the hook: only what the transcript, on-screen text or frame description confirms, no hype words, no spoilers, never
    mock the streamer. Use "" if you can't write one that is both true and interesting.
 Return JSON: {{"what_happens": str, "evidence": [str], "score": number, "keep": bool, "reason": str, "start": number, "end": number, "teaser": number, "hook": str, "setup_line": str, "end_line": str, "title": str, "description": str, "tags": [str]}}
 """
@@ -116,6 +117,13 @@ BLIND_NOTE = ("You cannot see the video, only the transcript. A local check alre
               "they are not playing (BRB, eating, sleeping, a long unrelated real-life story for the whole window). "
               "Keep moments where the streamer clearly reacts to something happening (shock, laughter, panic, a chase, "
               "a crash, a fail, a funny exchange).")
+SEEN_NOTE = ("You cannot see the video, but a vision model looked at stills from this window:\n{scene}\n"
+             "Use it together with the transcript. An event the stills clearly show (a crash, a chase, a shootout, police) "
+             "counts as evidence even if the streamer doesn't name it, and the streamer reacting at the same time makes "
+             "it a moment. Don't add details the stills can't show (motion, sound, who caused what). If the stills say "
+             "this is not GTA 6 gameplay (menu, map, loading, cutscene, another game), treat the window that way. "
+             "Otherwise do NOT reject just because the transcript doesn't describe gameplay - streamers talk to chat "
+             "while they play.")
 
 # Hard filters on what the model wrote (it sometimes ignores the prompt).
 BANNED_TOPIC = re.compile(r"strip[\s-]?club|stripper|lap[\s-]?dance|pole[\s-]?danc|twerk|\bnud(?:e|ity)\b|naked|porn|onlyfans|\bsex(?:y|ual)?\b|brothel|escort|\bghb\b|roofie|date[\s-]?rape", re.I)
@@ -187,7 +195,8 @@ def streamer_name(campaign: dict) -> str:
 
 
 def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float, cfg: dict,
-           images: list[bytes] | None = None, require_llm: bool = True, screen_lines: str | None = None) -> dict:
+           images: list[bytes] | None = None, require_llm: bool = True, screen_lines: str | None = None,
+           scene_text: str = "") -> dict:
     """One LLM call that picks the cut and writes metadata (and, with Gemini, also looks at the frames).
     Returns {"defer": True} when no LLM answered and require_llm is set - generic titles hurt reach."""
     streamer = streamer_name(campaign)
@@ -201,7 +210,8 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
             rules=(campaign.get("rules") or "none").strip(), dur=window_len, peak=peak_rel,
             transcript=_transcript_text(words), minlen=minlen, maxlen=maxlen,
             screen=screen_lines or "(not available)",
-            vision=VISION_NOTE if images and llm.first_provider() == "gemini" else BLIND_NOTE), want_json=True, temperature=0.4,
+            vision=VISION_NOTE if images and llm.first_provider() == "gemini"
+            else SEEN_NOTE.format(scene=scene_text) if scene_text else BLIND_NOTE), want_json=True, temperature=0.4,
             images=images, system=SYSTEM_EDITOR, effort=cfg.get("judge_effort", "medium"))
     if require_llm and (not isinstance(res, dict) or "keep" not in res):
         return {"defer": True, "reason": "no LLM available for cut/title - retry next run"}
