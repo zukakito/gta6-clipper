@@ -62,6 +62,12 @@ clipping:
   max_slurs: 3                     # windows with this many hard slurs are dropped before the judge
   layout: auto                     # auto = facecam on top + gameplay below when a webcam is found, else zoomed gameplay
 
+scene:                             # one vision call per moment so the text-only judges know what is on screen
+  enabled: true
+  frames: 6                        # tiled into one image
+  models: [qwen/qwen3.8-27b]       # Groq vision; then Gemini; then transcript-only
+  gemini_fallback: true
+
 review:
   # Vision check on the finished Short: does the picture back up the hook? (Groq vision model, same key)
   enabled: true
