@@ -1328,5 +1328,18 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "bobby-vanriper-gta6",
+    "file": "bobby-vanriper-gta6_twitchvod-v294278545_7535.mp4",
+    "title": "Bobby Vanriper shoots man off ladder, mission fails #shorts",
+    "posted_at": "2026-11-29T14:57:03+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2942785451",
+    "vod_offset": 7520.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/19owP4_V5bF3290EYDiIrVHoEA3cWmSBp",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

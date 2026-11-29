@@ -1,7 +1,7 @@
 {
   "scout": {
-    "checked_at": "2026-11-29T13:45:06+00:00",
-    "new": 2,
+    "checked_at": "2026-11-29T14:54:32+00:00",
+    "new": 0,
     "known": 288,
     "youtube_open": 103,
     "needs_review": [
@@ -68,10 +68,10 @@
       "Burst Clipping"
     ]
   },
-  "last_scout": "2026-11-29T13:45:06+00:00",
-  "last_run": "2026-11-29T13:53:06+00:00",
-  "run_seconds": 486,
-  "made_this_run": 0,
+  "last_scout": "2026-11-29T14:54:32+00:00",
+  "last_run": "2026-11-29T15:02:38+00:00",
+  "run_seconds": 487,
+  "made_this_run": 1,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "lacy-gta6-pool",
@@ -86,11 +86,10 @@
   ],
   "posted_24h": 0,
   "posted_total": 0,
-  "queued_candidates": 25,
+  "queued_candidates": 0,
   "pending_submissions": 0,
   "rendered_files": [
-    "bobby-vanriper-gta6_twitchvod-v294278545_6535.mp4",
-    "dasgasd3m-ruckus_kickvod-01a1f251-0b4_35706.mp4"
+    "bobby-vanriper-gta6_twitchvod-v294278545_7535.mp4"
   ],
   "last_rerun": "2026-11-26T15:06:06+00:00",
   "rerun_made": 5,

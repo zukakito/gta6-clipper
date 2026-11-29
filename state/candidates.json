@@ -1,340 +1,6 @@
 [
   {
     "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2938684415",
-    "vod_url": "https://www.twitch.tv/videos/2938684415",
-    "vod_title": "🔴GTA 6 🔴 60FPS 🔴  BEATING THE GAME TODAY??🔴 2026-11-24 00:29",
-    "t": 12416.0,
-    "score": 1.391165784286545,
-    "win_start": 12371.0,
-    "win_end": 12446.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "Low interest, no major gameplay moment, only a single line of violence."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2938684415",
-    "vod_url": "https://www.twitch.tv/videos/2938684415",
-    "vod_title": "🔴GTA 6 🔴 60FPS 🔴  BEATING THE GAME TODAY??🔴 2026-11-24 00:29",
-    "t": 12836.0,
-    "score": 1.3425405097682375,
-    "win_start": 12791.0,
-    "win_end": 12866.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rendered",
-    "rerun": true
-  },
-  {
-    "campaign_id": "kreekcraft-gta6",
-    "vod_id": "twitchvod:v2938831767",
-    "vod_url": "https://www.twitch.tv/videos/2938831767",
-    "vod_title": "STREAM ENDS WHEN I'M BANNED (GTA 6) 2026-11-24 00:32",
-    "t": 3410.0,
-    "score": 1.9744799213996602,
-    "win_start": 3365.0,
-    "win_end": 3440.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "vision review: The hook and title promise a tank and getting shot, but the provided frames show the streamer flying a jet and looking at a map. The tank is not visible in the frames, and the 'getting shot' moment is not depicted, making the clip misleading. [failed: hook_matches] [score 3 < 6]"
-  },
-  {
-    "campaign_id": "kreekcraft-gta6",
-    "vod_id": "twitchvod:v2938831767",
-    "vod_url": "https://www.twitch.tv/videos/2938831767",
-    "vod_title": "STREAM ENDS WHEN I'M BANNED (GTA 6) 2026-11-24 00:32",
-    "t": 2960.0,
-    "score": 1.6688984740481252,
-    "win_start": 2915.0,
-    "win_end": 2990.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "Transcript shows only chat commentary with no evidence of a gameplay moment such as a chase, crash, or reaction to in‑game action."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2938684415",
-    "vod_url": "https://www.twitch.tv/videos/2938684415",
-    "vod_title": "🔴GTA 6 🔴 60FPS 🔴  BEATING THE GAME TODAY??🔴 2026-11-24 02:58",
-    "t": 16201.0,
-    "score": 1.6504945609028756,
-    "win_start": 16156.0,
-    "win_end": 16231.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "deferrals": 1,
-    "reason": "vision review: The hook and title claim a 'car floats after failed jump,' but the provided frames show the streamer riding a motorcycle. While the transcript mentions floating, the visual evidence in the frames does not support the specific claim of a car floating, making the clip misleading. [failed: hook_matches"
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2938684415",
-    "vod_url": "https://www.twitch.tv/videos/2938684415",
-    "vod_title": "🔴GTA 6 🔴 60FPS 🔴  BEATING THE GAME TODAY??🔴",
-    "t": 22596.0,
-    "score": 1.641040862173695,
-    "win_start": 22551.0,
-    "win_end": 22626.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "vision review: The clip fails the hook check because the tiger is never visible in the provided frames; the viewer only sees the streamer's face and a 'Wasted' screen. Additionally, the clip is not brand-safe due to heavy profanity in the captions ('F*****G NIGHTMARE') and the streamer's audio. [failed: hook_match"
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2938684415",
-    "vod_url": "https://www.twitch.tv/videos/2938684415",
-    "vod_title": "🔴GTA 6 🔴 60FPS 🔴  BEATING THE GAME TODAY??🔴",
-    "t": 21911.0,
-    "score": 1.587115443227882,
-    "win_start": 21866.0,
-    "win_end": 21941.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "The transcript shows only chat commentary with no clear in-game action or reaction, so it does not meet the campaign’s requirement for a self‑contained gameplay moment."
-  },
-  {
-    "campaign_id": "asianjeff-gta6",
-    "vod_id": "twitchvod:v2938845822",
-    "vod_url": "https://www.twitch.tv/videos/2938845822",
-    "vod_title": "BACK TO FORTNITE 🌴UNDERDOG SPONSER !Rips #UDpartner  148/365🌴!clipping !gg !newvid",
-    "t": 24086.0,
-    "score": 1.5796337410994843,
-    "win_start": 24041.0,
-    "win_end": 24116.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "Stream contains only chat and no clear gameplay moment; no setup, payoff, or reaction to an in‑game event."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2939185858",
-    "vod_url": "https://www.twitch.tv/videos/2939185858",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-24 10:33",
-    "t": 5435.0,
-    "score": 2.185851667747076,
-    "win_start": 5390.0,
-    "win_end": 5465.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "vision review: The clip fails multiple checks. The final frame (22s) is completely black, which is a major technical failure. The second frame (15s) is extremely dark and blue-tinted, making the gameplay nearly impossible to see on a phone screen. The first frame shows the player on a motorcycle, but there is no v"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2939185858",
-    "vod_url": "https://www.twitch.tv/videos/2939185858",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-24 10:33",
-    "t": 6445.0,
-    "score": 1.8834296371112331,
-    "win_start": 6400.0,
-    "win_end": 6475.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "vision review: The hook and title promise that the streamer ignites a gas can, but the provided frames do not show this event. The frames show the character standing near an ambulance and holding a red gas can, but there is no fire, explosion, or ignition visible. This makes the clip misleading as the promised act"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2939185858",
-    "vod_url": "https://www.twitch.tv/videos/2939185858",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-24 11:31",
-    "t": 10410.0,
-    "score": 3.7075950627737577,
-    "win_start": 10365.0,
-    "win_end": 10440.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "The transcript does not describe a clear gameplay event such as a chase, crash, or funny reaction. It is mostly filler dialogue with no observable in‑game action, so it lacks a self‑contained setup and payoff for a Shorts clip."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2939679008",
-    "vod_url": "https://www.twitch.tv/videos/2939679008",
-    "vod_title": "🔴GTA 6 🔴 60FPS 🔴  BEATING THE GAME TODAY??🔴 2026-11-24 22:02",
-    "t": 1420.0,
-    "score": 2.08819784169379,
-    "win_start": 1375.0,
-    "win_end": 1450.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rendered",
-    "rerun": true
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2939679008",
-    "vod_url": "https://www.twitch.tv/videos/2939679008",
-    "vod_title": "🔴GTA 6 🔴 60FPS 🔴  BEATING THE GAME TODAY??🔴 2026-11-24 22:02",
-    "t": 3340.0,
-    "score": 1.6792509006372345,
-    "win_start": 3295.0,
-    "win_end": 3370.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "deferrals": 1,
-    "reason": "The moment lacks a clear payoff or significant gameplay action; the reaction is brief and unlikely to engage viewers, scoring below the required threshold."
-  },
-  {
-    "campaign_id": "kai-cenat-gta6-pool",
-    "vod_id": "twitchvod:v2939504732",
-    "vod_url": "https://www.twitch.tv/videos/2939504732",
-    "vod_title": "KAI VS SPEED: FIRST TO MAKE A MILLION DOLLARS IN GTA 6",
-    "t": 17153.0,
-    "score": 2.3233268539192395,
-    "win_start": 17108.0,
-    "win_end": 17183.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "vision review: The hook claims the streamer sells $500,000 of goods, but the frames show him simply walking into a shop and then a static map screen. There is no visual evidence of a transaction, a sale, or the money being earned. Additionally, the final frame is a map, which fails the requirement for active gamep"
-  },
-  {
-    "campaign_id": "kai-cenat-gta6-pool",
-    "vod_id": "twitchvod:v2939504732",
-    "vod_url": "https://www.twitch.tv/videos/2939504732",
-    "vod_title": "KAI VS SPEED: FIRST TO MAKE A MILLION DOLLARS IN GTA 6",
-    "t": 15593.0,
-    "score": 1.5906021538216313,
-    "win_start": 15548.0,
-    "win_end": 15623.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "Transcript lacks a clear gameplay payoff or reaction; the dialogue is incoherent and does not demonstrate a specific in‑game event, so the clip does not meet the campaign’s criteria."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2939679008",
-    "vod_url": "https://www.twitch.tv/videos/2939679008",
-    "vod_title": "🔴GTA 6 🔴 60FPS 🔴  BEATING THE GAME TODAY??🔴 2026-11-24 23:01",
-    "t": 5165.0,
-    "score": 1.5580161212591688,
-    "win_start": 5120.0,
-    "win_end": 5195.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "vision review: The hook and title promise a reaction to 'veins,' but the provided frames show the streamer's face and gameplay of driving a car. The specific visual of 'massive forearm veins' is not visible in the sampled frames, making the clip misleading to a viewer expecting to see that specific detail. [failed"
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2939679008",
-    "vod_url": "https://www.twitch.tv/videos/2939679008",
-    "vod_title": "🔴GTA 6 🔴 60FPS 🔴  BEATING THE GAME TODAY??🔴 2026-11-24 23:56",
-    "t": 11510.0,
-    "score": 1.7334508579454526,
-    "win_start": 11465.0,
-    "win_end": 11538.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "deferrals": 1,
-    "reason": "vision review: The hook and title claim the streamer drives through a car, but the provided frames show him driving on a beach and hitting pedestrians (NPCs). The specific action of driving through a car is not visible in the sampled frames, making the hook misleading for the visual content shown. [failed: hook_ma"
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴 2026-11-26 00:32",
-    "t": 10075.0,
-    "score": 1.6656538587852452,
-    "win_start": 10030.0,
-    "win_end": 10105.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rendered",
-    "rerun": true
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴 2026-11-26 02:00",
-    "t": 14130.0,
-    "score": 2.0977611543525128,
-    "win_start": 14085.0,
-    "win_end": 14160.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "vision review: The visual content does not support the hook or title. The frames show the character walking around with the duffel bag still intact; the money is never seen falling on the floor. Additionally, the streamer's dialogue contains strong profanity ('fucking'), which makes the clip unsafe for advertisers"
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴 2026-11-26 02:00",
-    "t": 11665.0,
-    "score": 1.7129882148455082,
-    "win_start": 11620.0,
-    "win_end": 11695.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rendered",
-    "rerun": true
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴",
-    "t": 25875.0,
-    "score": 1.756278880314587,
-    "win_start": 25830.0,
-    "win_end": 25905.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "vision review: The hook and title promise a tank encounter, but the provided frames do not show a tank. Frame 1 shows a burning car, Frame 2 shows a street view, and Frame 3 shows a dark, unidentifiable object (possibly a crate or vehicle interior). Without the tank visible, the clip is misleading and fails the pr"
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴",
-    "t": 29900.0,
-    "score": 1.7311238143939622,
-    "win_start": 29855.0,
-    "win_end": 29930.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "Insufficient evidence of a clear gameplay moment; transcript too thin to confirm setup and payoff."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-26 10:37",
-    "t": 10410.0,
-    "score": 2.327753904014655,
-    "win_start": 10365.0,
-    "win_end": 10440.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rendered",
-    "rerun": true
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-26 10:37",
-    "t": 9905.0,
-    "score": 2.014534320035851,
-    "win_start": 9860.0,
-    "win_end": 9935.0,
-    "found_at": "2026-11-26T14:37:57+00:00",
-    "status": "rejected",
-    "rerun": true,
-    "reason": "The transcript does not describe a concrete GTA 6 gameplay moment such as a chase, crash, or funny reaction. It is vague chatter without a clear setup and payoff, so it would not engage viewers."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
     "vod_id": "twitchvod:v2941649729",
     "vod_url": "https://www.twitch.tv/videos/2941649729",
     "vod_title": "🔴GTA 6 STORY COMPLETE 🔴 EASTER EGGS 🔴 MYTHBUSTING🔴REQUESTS 2026-11-26 22:00",
@@ -1470,7 +1136,8 @@
     "win_start": 18850.6,
     "win_end": 18925.6,
     "found_at": "2026-11-29T07:15:32+00:00",
-    "status": "new"
+    "status": "error",
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*18850.60-18925.60', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a224bd-df6_18895.mp4', 'https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1534,7 +1201,21 @@
     "win_start": 4650.0,
     "win_end": 4725.0,
     "found_at": "2026-11-29T07:15:48+00:00",
-    "status": "new"
+    "status": "rejected",
+    "heard": "Oh fuck. How much did I get? 17,000? How much was the fucking job? Holy fuck. Alright, let's save the game. Let's save the game. What are we at? Still Still 73%? Holy shit, man. I don't understand. goes from like 73 and then I'll complete more thing and then it's gonna go to 80. 73% is good. It's pretty damn good. W. Yeah. Alright, what do I have to... Jason, another flight here.",
+    "seen": {
+      "summary": "The streamer runs through a dark outdoor area, opens the game save menu, and views the map.",
+      "events": [
+        "Player character runs on a road",
+        "Game save menu is opened",
+        "Map screen is displayed",
+        "Player character stands near a car"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just talking, no in-game action"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1546,7 +1227,20 @@
     "win_start": 4375.0,
     "win_end": 4450.0,
     "found_at": "2026-11-29T07:15:48+00:00",
-    "status": "new"
+    "status": "rejected",
+    "heard": "We're delivering so much illegal stuff man, this is terrible. Dude, not really. I'll I'll have to end streaming like a bit. gonna go live later. I'm going to like a Christmas. For real. Ah, it's valid bro. 65 stream streak, oh my god. Dude, you could get to a hundred. You're gonna be the first person to get to a hundred. I think. PG always said it was gonna be him bro. He hasn't even been streamed the last like five streams. Cause I'm playing GTA, you better fuck with that shit. Where's Where's mom, we'll let him watch it, or dad. Why is this when I get 100? I I don't know. should probably do something.",
+    "seen": {
+      "summary": "A glider flies low over a body of water at dusk while the streamer watches and chat discusses monitor specs.",
+      "events": [
+        "Glider flies low over water and vegetation",
+        "Streamer touches face in webcam",
+        "Chat overlay discusses monitor technology"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: No game action, just calm glider flight"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -1628,8 +1322,9 @@
     "win_start": 20982.834,
     "win_end": 21057.834,
     "found_at": "2026-11-29T07:16:50+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1670,8 +1365,21 @@
     "win_start": 11620.0,
     "win_end": 11695.0,
     "found_at": "2026-11-29T07:17:50+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "And who's that promoter guy? He was me. Oh shit! You think that's how he motherfuckers say it sounds up? This whole time I've been seeing that shit with the promoter sound it changed. We should turn this music off, it's terrible. He's here. Gonna try and catch up. Alright check him down. I might get cut off here. Oh no. Stay on top of him! I'll try to catch up down below! Oh shitting Yo who did that man? The pilot was shit You say it was a tragedy how the helicopter destroyed it. Oh, this is so much more cool Y'all making this shit too far. Oh, some shit y'all ain't got no business being involved in. Slow it down. Don't hit the river. However y'all feel, we don't give a fuck. We coming just ",
+    "seen": {
+      "summary": "The player is seen flying a red helicopter over a city at dusk and later riding a motorcycle on a street.",
+      "events": [
+        "Player flies a red helicopter over the city",
+        "Player rides a motorcycle on the street",
+        "On-screen text 'Chase after Dre Quan's car' appears"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "too dark (mean luminance 17) - idle/sleeping/camera off"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1683,8 +1391,10 @@
     "win_start": 8460.0,
     "win_end": 8535.0,
     "found_at": "2026-11-29T07:17:50+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Space, kid, penetrate, entrance. Hey, Hey, I don't see you behind us. a quick detour. Special request. Okay. Just make sure he gets to the party. His wife will be once impressed with loser's shit if he doesn't show. I've sent the address. Yeah, I'm not trying behind those fucking idiots, man. I'm cooking, I'm cooking, I'm whipping, I'm whipping into a rock club. Hello Hello Andres. What's up Sarah? Damn! looking gorgeous, baby. Thank you. That's his wife? All good? All right, I I didn't know he was- Mister, I didn't know he was dipping in the Oh, chocolate- that's not him. him. what is this? What is this? Whoops. Oh, it's part of the secret menu. It's It's matcha! I'm a matcha! Horse radish,",
+    "reason": "gameplay is black/loading for 42% of the clip"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1696,8 +1406,21 @@
     "win_start": 10015.0,
     "win_end": 10090.0,
     "found_at": "2026-11-29T07:17:50+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Oh fuck ah what do I do when she wants and I logged in okay you're gonna go to dashboard I think it is and so you're gonna create chat profile somewhere here Alright Good aim, okay, hold on. Let me go to my stream out soon. Let me and let you know killing me kid Okay, stream elements and then You're on dashboard or whatever and then you're gonna go to Overlays it's on under streaming tools. So you go to streaming tools click it and overlays and then you're gonna make a new overlay and call it chat and And then watch a YouTube video after that. Like Like you don't have to watch a YouTube video. Cause I forget what, I kinda forget what I did. Cause you only need to do it once. Think I got all ",
+    "seen": {
+      "summary": "The player character is shot and falls in a purple-lit room, leading to a pause menu with mission options.",
+      "events": [
+        "Player character is shot and falls to the ground",
+        "Gameplay screen transitions to a pause menu",
+        "Pause menu displays 'Restart Mission' and 'Quit Mission' options"
+      ],
+      "action": 2,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: talking to chat, setting up overlays"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1709,8 +1432,21 @@
     "win_start": 8725.0,
     "win_end": 8800.0,
     "found_at": "2026-11-29T07:17:50+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Love your streams man. Hey Crowbreath. Appreciate you man. Thanks for the first time chat. Okay let's get moving. Why is Lucia's geek getting her guns taken? They're definitely going to re-rip him back. I'm calling it. Yep, Yep, I called it. knew it from day one. Yep, I knew it. Damn, bro, look at this guy. I knew this guy was racked out of his mind. Uh-huh. Yeah, so they just called and asked me to bring you down to the party now. Petro wants you. There's some big speech happening there. No, no, fuck, fuck that shit. Yeah, sorry, you know, hard pass. We're on a roll here, you know? Frontal cortex is an overdrive, I mean...",
+    "seen": {
+      "summary": "The player character navigates from an elevator into a casino lounge area, standing near a table with other characters.",
+      "events": [
+        "Character enters an elevator",
+        "Character walks through a dark hallway",
+        "Character stands in a casino lounge with other NPCs"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat, no game action"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -1935,10 +1671,22 @@
     "win_start": 7490.0,
     "win_end": 7565.0,
     "found_at": "2026-11-29T07:19:56+00:00",
-    "status": "new",
+    "status": "rendered",
     "backfill": true,
     "heard": "You think they think you ready? Like when you go back to the rest, they're gonna thank you for all this? You think they're gonna crown your bitch ass? Now why don't y'all chill the fuck out, get back in your cars, and we can forget this shit ever happened. Oh my god, that kid fucking sucked. Pick up the gun, Lucia. Oh! Oh my god, oh! It's our turn. Oh, fuck. Did we kill that guy? Good aim. I kind of want this guy's gun. Thank you. My god the guy on the roof is shooting. What the fuck?",
-    "deferrals": 1
+    "deferrals": 1,
+    "seen": {
+      "summary": "The player character engages in a gunfight in a backyard, shooting a man off a ladder before the mission fails.",
+      "events": [
+        "Player character shoots at a man on a ladder",
+        "Man falls from ladder to the ground",
+        "Player character runs through bushes",
+        "Mission failed menu appears"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    }
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2034,8 +1782,10 @@
     "win_start": 38566.484,
     "win_end": 38641.484,
     "found_at": "2026-11-29T07:20:46+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "forever on what what you waiting on yeah I got a boy of mine he got to connect with some some of that over-the-road truckers supposed to be giving me some materials for the for the low waiting on lumber for the most part but dudes got shingles drywall OSB subfloor decking boards homemade bricks those slabs if I need them the hell you trying to build my very own crack house what the need that cash flow baby I'm a charge for admission put that bitch up with a hot tub and like hors d'oeuvres and shit how you gonna do that what you mean like permits and shit I don't give a damn about no paperwork appreciate it out of this bitch appreciate it ain't have to catch a body nigga I caught a homie thou",
+    "reason": "prefilter: 4 slurs in the window"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2370,8 +2120,10 @@
     "win_start": 360.0,
     "win_end": 435.0,
     "found_at": "2026-11-29T07:22:14+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I think we have to drive six- like, dude, I'm driving across that- can I crack Lucia? I don't know, can you? Can you handle all that though? I don't think you can handle her. I've been driving for six minutes and I'm not even there. That's insane. Oh no. It's gonna sound sick. Oh no. Aha! So I get the streak. Now I have a 67 streak. I don't think that's how it works. I think that's how it works. Try it. Try it.",
+    "reason": "gameplay is black/loading for 58% of the clip"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2383,8 +2135,20 @@
     "win_start": 640.0,
     "win_end": 715.0,
     "found_at": "2026-11-29T07:22:14+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Oh yeah, it's really good. Should I talk about Jason? Oh yeah, it's really good. After... I wish I could skip it. Oh yeah. Oh, I don't know. I don't know. Thanks for the package. There we go now. Oh my god, we're about to deliver during a storm. Jason, it's like that- Oh my god, I thought I just jumped out the plane. I thought I jumped out the plane. I haven't been over here yet. You're gonna need to work on your jungle operations. Oh, Oh, yeah? Yeah, you're making friends with the Colombianos, which you know I recommend on balance. Those are some long flights. You catch your head wind? You run out of people. What is this area? Here, you're not selling it to me, Pete. it ain't something.",
+    "seen": {
+      "summary": "A seaplane flies over a stormy ocean while the streamer briefly opens the map menu.",
+      "events": [
+        "Seaplane flies through heavy rain and fog",
+        "Player opens and closes the map menu"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Only calm seaplane, no action or reaction"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2424,8 +2188,9 @@
     "win_start": 30146.483999999997,
     "win_end": 30221.483999999997,
     "found_at": "2026-11-29T07:22:39+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*30146.48-30221.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_30191.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2437,8 +2202,9 @@
     "win_start": 31586.483999999997,
     "win_end": 31661.483999999997,
     "found_at": "2026-11-29T07:22:39+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*31586.48-31661.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_31631.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2450,8 +2216,25 @@
     "win_start": 29926.483999999997,
     "win_end": 30001.483999999997,
     "found_at": "2026-11-29T07:22:39+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "No! They're not gonna see him this weekend! Yo! The door! Get those guys! Use the same gun! You got your order! This is so fucked! Holy fuck! Holy fucking shit! What is going on? Come here, you dead monkey, bitch! Take it off, whore! What the fuck? Fuck the bag, bitch. We gotta go. Fuck it. Nice. Way to fucking go. Motherfucker. Wanna kill my fucking boyfriend? Fuck no. Motherfucker. Holy shit. Holy shit. You got this. You good? Yeah, I'm good. The fuck? Get up, nigga! You're my shiny knight in armor! Motherfucker! Let's do this. Protect him at all costs.",
+    "seen": {
+      "summary": "A character in a yellow shirt is shown attacking a man on the floor while another person points a gun, followed by a shot of a knife and blood.",
+      "events": [
+        "Character in yellow shirt attacks a man on the floor",
+        "Another character points a gun at the scene",
+        "Character holds a knife near a pool of blood"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Graphic gore present in stills",
+    "judge": {
+      "score": 0,
+      "what_happens": ""
+    }
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2463,8 +2246,10 @@
     "win_start": 31441.483999999997,
     "win_end": 31516.483999999997,
     "found_at": "2026-11-29T07:22:39+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "bag the fuck is this nigga where do you think you're going yeah nigga died in the v-bit nigga nigga died in the v-bit know right what the hell were you doing like, what do you mean, what was I doing, yo, who wrote this script, kill yourself, genuinely die, genuinely fucking commit, like, suicide, and then murder your whole fucking family, nigga, this script is pissing me off, I, like, what do you mean, what the fuck was I doing, you dumbass bitch, nigga, niggas came, niggas was following us this whole time, and you talking about some fucking what was I doing? Fuck else was I doing? Defending myself. This feminine-ass game, gang. Adrenaline?",
+    "reason": "prefilter: 8 slurs in the window"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2546,8 +2331,9 @@
     "win_start": 2390.0,
     "win_end": 2465.0,
     "found_at": "2026-11-29T07:22:51+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*2390.00-2465.00', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1fa65-962_2435.mp4', 'https://kick.com/dasgasd3m/videos/01a1fa65-9620-775a-8dc0-b3e82aa77f6c#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2615,8 +2401,21 @@
     "win_start": 26826.483999999997,
     "win_end": 26901.483999999997,
     "found_at": "2026-11-29T07:23:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Ah, fuck. Get a massage from the Asians? Facts, though. Eat that. Yeah, I did strain my shit. What the fuck? Yo. Drizzleicious peppermint bites? What? Nigga, what? Drizzalicious peppermint bites. Get a checkup ASAP? I should be good. Just a backstring. Oh Oh yeah, free money on me! Free fucking money on me, nigga. Give me that shit. Loading music makes me want to kill myself? What are you talking about? Somebody's in here. And Donnie's gone. No, Donnie's not. Wait, Donnie is gone. What the fuck am I talking about?",
+    "seen": {
+      "summary": "The stream displays a mission failed menu, followed by brief clips of a jeep driving and a wall keypad.",
+      "events": [
+        "Mission failed menu appears with 'BON GONE' text",
+        "View switches to a jeep driving on a road",
+        "View switches to a close-up of a keypad on a wall"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Only idle chat, no in-game action"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2628,8 +2427,21 @@
     "win_start": 27511.483999999997,
     "win_end": 27586.483999999997,
     "found_at": "2026-11-29T07:23:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "yeah okay so when you coming home okay okay niggas acting up fucking cow cows like Ned from spider-man I'm clipping you bro. Thanks. I'm not really doing anything interesting. But I appreciate it. You clipping a bunch of dog shit right now. Should have been clipping me yesterday. Catch it nigga wearing Viva. We gonna knock off it. I gotta put on some clothes. Drivers in the game have IQ shit? Bro, shitty ass IQ That's literally Florida for you Fuck is up with Cal, y'all",
+    "seen": {
+      "summary": "A red pickup truck drives along a highway and turns onto a residential street while a mission objective is displayed.",
+      "events": [
+        "Red pickup truck drives on a highway",
+        "Mission objective 'Talk to Lucia' appears",
+        "Truck turns off highway onto a side road"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Calm driving, no game event or reaction"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2784,8 +2596,10 @@
     "win_start": 20246.483999999997,
     "win_end": 20321.483999999997,
     "found_at": "2026-11-29T07:23:38+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I guess that's me where am I at oh shit where they going wait where the hell is going we got hoes going whoa this is cool he's actually cool as fuck okay all Alright, can I leave? Oh, whoa. What the fuck? What the fuck, bitch? Don't get too close, Shorty. Hey, where you at? What's going on? I don't even know where the fuck I'm at. What the fuck is that, nigga? Where the fuck? Where the fuck am I at? Not again. Where the fuck am I at? Where the fuck am I at? Yo, I'm losing it. I'm losing it. I don't know where the fuck I'm going. I'm losing my mind. I keep going in... Whoa. Nigga, Nigga, this is worse than a ditty party. you are. There we go. Hey, before I join your screenshot, are you in a s",
+    "reason": "prefilter: 3 slurs in the window"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2797,8 +2611,10 @@
     "win_start": 19786.483999999997,
     "win_end": 19861.483999999997,
     "found_at": "2026-11-29T07:23:38+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Nigga got that tootsie. Mia drive better. Nigga said Mia. Mina. Oh, fuck. Nigga, I don't have money to pay for the drinks. Fuck. I better win this. I better win this. Top shelf? What does that mean? Bet. I'm about to lock in. You got to see me for speed. Get him! Yup! Out of there! There's a left up here! Bye! Bye! Bye! Out Out of there! Out of there! That's it! Keep the pace right here! Yup! Out of there! Nigga I have to pay for that drink! Nigga I have to pay for that drink! Fuck wrong with him! him! killed that nigga! Back door the shit out that nigga cuz! Okay guys, andiamo. See he's good. You ready for this loo? Jay, you have no freaking idea. We at 9-9. Wait! Wait! wait, wait. I just w",
+    "reason": "prefilter: 7 slurs in the window"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2868,8 +2684,9 @@
     "win_start": 16541.483999999997,
     "win_end": 16616.483999999997,
     "found_at": "2026-11-29T07:24:07+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*16541.48-16616.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_16586.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2881,8 +2698,9 @@
     "win_start": 17681.483999999997,
     "win_end": 17756.483999999997,
     "found_at": "2026-11-29T07:24:07+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*17681.48-17756.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_17726.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2993,8 +2811,10 @@
     "win_start": 8196.483999999997,
     "win_end": 8271.483999999997,
     "found_at": "2026-11-29T07:25:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I know, you're a jerk I know, you're a jerk You're You're a jerk You're a jerk know, you're a jerk One more sec. Hey, boy. What's What's that shit? boy. Oh, boy. Oh, boy. boy. Oh, Oh, boy. boy. boy. Oh, boy. Oh, boy. Oh, Two Two niggas in the front, two niggas in the back. Hey, bro. I I just fucked niggas fighting strapping grandpa's cat. are you doing? The The voice in my head say fuck all these niggas. And I start thinking I should probably all these niggas. my homies, they won't.",
+    "reason": "prefilter: 5 slurs in the window"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -3006,8 +2826,9 @@
     "win_start": 9786.483999999997,
     "win_end": 9861.483999999997,
     "found_at": "2026-11-29T07:25:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*9786.48-9861.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_9831.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
