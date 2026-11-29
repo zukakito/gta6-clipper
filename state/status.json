@@ -1,6 +1,6 @@
 {
   "scout": {
-    "checked_at": "2026-11-29T07:07:11+00:00",
+    "checked_at": "2026-11-29T08:34:58+00:00",
     "new": 0,
     "known": 281,
     "youtube_open": 104,
@@ -67,10 +67,10 @@
       "Reach – $9,000 Jason Pool Campaign"
     ]
   },
-  "last_scout": "2026-11-29T07:07:11+00:00",
-  "last_run": "2026-11-29T07:57:14+00:00",
-  "run_seconds": 3005,
-  "made_this_run": 1,
+  "last_scout": "2026-11-29T08:34:58+00:00",
+  "last_run": "2026-11-29T08:41:02+00:00",
+  "run_seconds": 367,
+  "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "lacy-gta6-pool",
@@ -85,15 +85,9 @@
   ],
   "posted_24h": 0,
   "posted_total": 0,
-  "queued_candidates": 72,
+  "queued_candidates": 75,
   "pending_submissions": 0,
-  "rendered_files": [
-    "bobby-vanriper-gta6_twitchvod-v294278545_1990.mp4",
-    "bobby-vanriper-gta6_twitchvod-v294384059_65.mp4",
-    "boeshi-gta6_twitchvod-v294308340_3734.mp4",
-    "boeshi-gta6_twitchvod-v294308340_5847.mp4",
-    "dasgasd3m-ruckus_kickvod-01a1fa65-962_17842.mp4"
-  ],
+  "rendered_files": [],
   "last_rerun": "2026-11-26T15:06:06+00:00",
   "rerun_made": 5,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00"
