@@ -66,7 +66,9 @@ def check(src: Path, start: float, end: float) -> tuple[bool, str]:
     if len(frames) < 3:
         return False, "could not read frames"
     lum = [float(f.mean()) for f in frames]
-    if sum(x < 35 for x in lum) >= len(lum) / 2:
+    # Whole frame near-black (camera off / sleeping). 35 used to reject GTA night scenes too (28 Nov: Boeshi night
+    # driving measured 15-25 mean luminance with plenty of detail); the motion check below still catches idle screens.
+    if sum(x < 15 for x in lum) >= len(lum) / 2:
         return False, f"too dark (mean luminance {np.mean(lum):.0f}) - idle/sleeping/camera off"
     motion = [float(np.abs(frames[i].astype(np.int16) - frames[i - 1].astype(np.int16)).mean()) for i in range(1, len(frames))]
     if np.median(motion) < 2.0:
@@ -95,7 +97,9 @@ def gameplay_ok(src: Path, start: float, end: float, max_dead: float = 0.25) -> 
         g = f[:, max(0, (w - cw) // 2): (w + cw) // 2].astype(np.int16)
         lum = g.mean()
         detail = g.std()
-        if lum < 22 or detail < 14:
+        # Black / fade = almost no light; loading screen = flat picture. GTA night gameplay is dark (mean 15-25) but
+        # detailed (std 18-40), so judge darkness and flatness with lower bars than before (22 / 14 rejected night driving).
+        if lum < 10 or detail < 12:
             dead += 1
     ratio = dead / len(frames)
     if ratio > max_dead:
