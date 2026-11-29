@@ -196,6 +196,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
         try:
             src = render.download_section(cand["vod_url"], cand["win_start"], cand["win_end"], name)
             words = render.transcribe(src, clip_cfg["whisper_model"], fallback=clip_cfg.get("whisper_fallback", "small"))
+            cand["heard"] = " ".join(w["w"] for w in words)[:700]   # audit trail: lets each check verify rejections
             if len(words) < curate.MIN_WORDS:   # cheap check first: idle/sleeping moments have no speech
                 cand["status"], cand["reason"] = "rejected", f"too little speech ({len(words)} words)"
                 log.info("rejected %s: no speech", name)
@@ -230,6 +231,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             if not meta.get("keep", True):
                 cand["status"] = "rejected"
                 cand["reason"] = meta.get("reason")
+                cand["judge"] = {k: meta.get(k) for k in ("score", "what_happens", "start", "end") if meta.get(k) is not None}
                 continue
             cut_said = " ".join(w["w"] for w in words if meta["start"] <= w["s"] <= meta["end"])
             cut_ocr = " | ".join(t for ts, t in ocr if meta["start"] - 2 <= ts <= meta["end"] + 2)
