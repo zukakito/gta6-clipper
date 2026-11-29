@@ -57,6 +57,10 @@ clipping:
   caption_fallback: medium
   judge_effort: medium             # reasoning effort for the clip judge (gpt-oss on Groq)
   min_score: 7                     # judge's 1-10 score a moment needs to be rendered
+  judges:                          # tried in order (29 Nov calibration on 8 Bobby moments; see state/calibration.json)
+    - {name: deepseek-v4.1-flash, provider: openrouter, model: deepseek/deepseek-v4.1-flash, images: true}   # 7/7, ~$0.0015/moment
+    - {name: nemotron-vl-free, provider: openrouter, model: "nvidia/nemotron-3.5-super-vl:free", images: true}  # 6/7, free, slow
+    - {name: groq-gpt-oss-120b, provider: groq, model: openai/gpt-oss-120b, images: false}  # reads the frame description
   quick_judge: true                # cheap first pass (small model, own quota) before the judge; fails open
   quick_models: [openai/gpt-oss-20b]
   max_slurs: 3                     # windows with this many hard slurs are dropped before the judge
