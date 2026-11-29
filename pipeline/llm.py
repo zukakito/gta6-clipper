@@ -86,7 +86,10 @@ def _list_openrouter(key: str) -> list[str]:
 
 def _call_openrouter(model: str, prompt: str, want_json: bool, temperature: float, images, system=None, effort=None):
     msg = prompt + ("\n\nRespond with JSON only." if want_json else "")
-    messages = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": msg}]
+    content = msg if not images else [{"type": "text", "text": msg}] + [
+        {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(im).decode()}}
+        for im in images]
+    messages = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": content}]
     r = requests.post(OPENROUTER + "/chat/completions", timeout=60, json={"model": model, "temperature": temperature,
                       "messages": messages}, headers={"Authorization": f"Bearer {env('OPENROUTER_API_KEY')}",
                       "X-Title": "gta6-clipper"})
@@ -159,7 +162,7 @@ def ask(prompt: str, want_json: bool = False, temperature: float = 0.4, images: 
             _models[prov] = {"groq": _list_groq, "gemini": _list_gemini, "openrouter": _list_openrouter}[prov](key)
             log.info("%s: model order %s", prov, _models[prov])
         call = {"groq": _call_groq, "gemini": _call_gemini, "openrouter": _call_openrouter}[prov]
-        mlist = list(models) if (models and prov == "groq") else _models[prov]
+        mlist = list(models) if (models and (prov == "groq" or providers)) else _models[prov]
         for attempt in range(retries * len(mlist)):
             model = mlist[attempt % len(mlist)]
             if model in _spent:
