@@ -196,7 +196,8 @@ def streamer_name(campaign: dict) -> str:
 
 def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float, cfg: dict,
            images: list[bytes] | None = None, require_llm: bool = True, screen_lines: str | None = None,
-           scene_text: str = "") -> dict:
+           scene_text: str = "", providers: list[str] | None = None, models: list[str] | None = None,
+           sees_images: bool | None = None) -> dict:
     """One LLM call that picks the cut and writes metadata (and, with Gemini, also looks at the frames).
     Returns {"defer": True} when no LLM answered and require_llm is set - generic titles hurt reach."""
     streamer = streamer_name(campaign)
@@ -210,9 +211,9 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
             rules=(campaign.get("rules") or "none").strip(), dur=window_len, peak=peak_rel,
             transcript=_transcript_text(words), minlen=minlen, maxlen=maxlen,
             screen=screen_lines or "(not available)",
-            vision=VISION_NOTE if images and llm.first_provider() == "gemini"
+            vision=VISION_NOTE if images and (sees_images if sees_images is not None else llm.first_provider() == "gemini")
             else SEEN_NOTE.format(scene=scene_text) if scene_text else BLIND_NOTE), want_json=True, temperature=0.4,
-            images=images, system=SYSTEM_EDITOR, effort=cfg.get("judge_effort", "medium"))
+            images=images, system=SYSTEM_EDITOR, effort=cfg.get("judge_effort", "medium"), providers=providers, models=models)
     if require_llm and (not isinstance(res, dict) or "keep" not in res):
         return {"defer": True, "reason": "no LLM available for cut/title - retry next run"}
 
