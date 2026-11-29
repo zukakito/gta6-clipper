@@ -68,6 +68,17 @@ scene:                             # one vision call per moment so the text-only
   models: [qwen/qwen3.8-27b]       # Groq vision; then Gemini; then transcript-only
   gemini_fallback: true
 
+calibrate:                         # judges compared by `--calibrate` (workflow input "calibrate"); not used in normal runs
+  judges:
+    - {name: groq-gpt-oss-120b, provider: groq, model: openai/gpt-oss-120b, images: false}
+    - {name: gemini-flash, provider: gemini, model: gemini-flash-latest, images: true}
+    - {name: or-nemotron-vl-free, provider: openrouter, model: "nvidia/nemotron-3.5-super-vl:free", images: true}
+    - {name: or-gemma4-31b-free, provider: openrouter, model: "google/gemma-4-31b-it:free", images: true}
+    - {name: or-claude-haiku-5.5, provider: openrouter, model: anthropic/claude-haiku-5.5, images: true}
+    - {name: or-gpt-6-luna, provider: openrouter, model: openai/gpt-6-luna, images: true}
+    - {name: or-deepseek-v4.1-flash, provider: openrouter, model: deepseek/deepseek-v4.1-flash, images: true}
+    - {name: or-qwen3.8-flash, provider: openrouter, model: qwen/qwen3.8-flash, images: true}
+
 review:
   # Vision check on the finished Short: does the picture back up the hook? (Groq vision model, same key)
   enabled: true
