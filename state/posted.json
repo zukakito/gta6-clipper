@@ -1315,5 +1315,18 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294308340_5847.mp4",
+    "title": "Boeshi's car crashes while delivering #shorts",
+    "posted_at": "2026-11-29T07:11:55+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2943083400",
+    "vod_offset": 5831.8,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1tL8A3l5bg8vwWFWlthmdUIDhres-8wrn",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
