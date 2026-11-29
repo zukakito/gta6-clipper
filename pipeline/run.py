@@ -20,7 +20,7 @@ SCAN_CHUNK_SEC = 3600           # analyse at most 1 h of new VOD per VOD per run
 FIRST_LOOK_SEC = 6 * 3600       # on first sight of a long marathon VOD, start 6 h from the end
 MAX_LAG_SEC = 3 * 3600          # if we fall more than 3 h behind a live VOD, jump to the newest hour
 LIVE_EDGE_SEC = 90              # don't analyse the last 90 s of a live VOD (still being written)
-BACKFILL_WINDOW_SEC = 12 * 3600 # backfill skipped parts of the last 12 h of each recent VOD
+BACKFILL_WINDOW_SEC = 24 * 3600 # backfill skipped parts of the last 24 h of each recent VOD (2-day lookback)
 
 
 def _posted_today(posted: list[dict]) -> list[dict]:
@@ -134,25 +134,30 @@ def discover_moments(cfg: dict, vod_state: dict, candidates: list[dict], deadlin
                 save_state("vods.json", vod_state)
                 save_state("candidates.json", candidates)
 
-    # Backfill: with time left, scan one skipped hour per VOD (newest first) from the last BACKFILL_WINDOW_SEC.
-    # Moments from the last 1-2 days are still fine for the campaigns and keep the channel posting.
+    # Backfill: with time left, scan skipped hours of recent VODs (newest first, one hour per VOD per round,
+    # round-robin until the deadline) from the last BACKFILL_WINDOW_SEC. Moments from the last 1-2 days are
+    # still fine for the campaigns and keep the channel posting.
     if not clip_cfg.get("backfill", True):
         return
-    for c, v, st, edge in seen:
-        if time.time() > deadline:
-            return
-        top = st.get("scanned_until")   # only behind the live scanner, which handles the newest minutes
-        gap = _backfill_gap(st, min(edge, top) if top is not None else edge)
-        if not gap:
-            continue
-        log.info("backfill: %s %.0f-%.0fs", v["id"], gap[0], gap[1])
-        try:
-            _scan(c, v, st, gap[0], gap[1], candidates, clip_cfg, backfill=True)
-        except Exception as e:  # noqa: BLE001
-            log.warning("backfill: %s failed: %s", v["id"], e)
-            st["scanned"] = _merge((st.get("scanned") or []) + [list(gap)])   # don't retry a broken stretch forever
-        save_state("vods.json", vod_state)
-        save_state("candidates.json", candidates)
+    progress = True
+    while progress:
+        progress = False
+        for c, v, st, edge in seen:
+            if time.time() > deadline:
+                return
+            top = st.get("scanned_until")   # only behind the live scanner, which handles the newest minutes
+            gap = _backfill_gap(st, min(edge, top) if top is not None else edge)
+            if not gap:
+                continue
+            progress = True
+            log.info("backfill: %s %.0f-%.0fs", v["id"], gap[0], gap[1])
+            try:
+                _scan(c, v, st, gap[0], gap[1], candidates, clip_cfg, backfill=True)
+            except Exception as e:  # noqa: BLE001
+                log.warning("backfill: %s failed: %s", v["id"], e)
+                st["scanned"] = _merge((st.get("scanned") or []) + [list(gap)])   # don't retry a broken stretch forever
+            save_state("vods.json", vod_state)
+            save_state("candidates.json", candidates)
 
 
 def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: float) -> int:
