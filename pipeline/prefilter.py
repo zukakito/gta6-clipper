@@ -26,7 +26,7 @@ def slur_count(text: str) -> int:
     return len(SLUR.findall(text or ""))
 
 
-def quick_check(text: str, streamer: str, cfg: dict) -> tuple[bool, str]:
+def quick_check(text: str, streamer: str, cfg: dict, scene_text: str = "") -> tuple[bool, str]:
     """(maybe_clip, why). Fails open: returns True when the quick model is off, unavailable or unsure."""
     if not cfg.get("quick_judge", True):
         return True, "quick check off"
@@ -34,10 +34,12 @@ def quick_check(text: str, streamer: str, cfg: dict) -> tuple[bool, str]:
         return True, "too short to judge quickly"
     prompt = f"""Transcript of a ~75 s window from {streamer}'s GTA 6 livestream (speech-to-text, may have errors):
 \"\"\"{text[:3500]}\"\"\"
+{scene_text or "(no picture description available - judge from the transcript)"}
 
 Could this window contain a clip-worthy moment? That means something happening in the game (crash, chase, fail,
 fight, death, police, funny NPC, surprise, mission twist, big win) with {streamer} reacting to it, or a genuinely
 funny or quotable line about the game.
+A visible event in the picture description (crash, chase, shootout, police, fall) counts as something happening.
 Answer "maybe": false ONLY if it is clearly just talking to chat, reading donations/subs/raids, stream setup,
 food or other off-topic talk, browsing menus, loading, or calm driving where nothing happens.
 JSON: {{"maybe": true or false, "why": "max 12 words"}}"""
