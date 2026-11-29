@@ -12,7 +12,7 @@ import datetime as dt
 import time
 import traceback
 
-from . import curate, drive, highlights, llm, prefilter, publish, render, review, safety, scout, screen, sources, submit
+from . import curate, drive, highlights, llm, prefilter, publish, render, review, safety, scene, scout, screen, sources, submit
 from .common import OUT, campaigns, iso, load_state, log, now, parse_iso, save_state, settings, slug
 
 RUN_BUDGET_SEC = 50 * 60
@@ -213,7 +213,10 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                 cand["status"], cand["reason"] = "rejected", f"prefilter: {slurs} slurs in the window"
                 log.info("rejected %s before curate: %d slurs", name, slurs)
                 continue
-            maybe, why = prefilter.quick_check(text, curate.streamer_name(c), clip_cfg)   # small model, own quota
+            seen = scene.describe(src, 0, win_len, curate.streamer_name(c), cfg)   # one vision call: what's on screen
+            if seen.get("summary"):
+                cand["seen"] = {k: seen.get(k) for k in ("summary", "events", "action", "gameplay", "model")}
+            maybe, why = prefilter.quick_check(text, curate.streamer_name(c), clip_cfg, seen["text"])   # small model
             if not maybe:
                 cand["status"], cand["reason"] = "rejected", f"prefilter: {why or 'nothing happens'}"
                 log.info("rejected %s by quick check: %s", name, why)
@@ -221,7 +224,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             ocr = screen.screen_text(src, 0, win_len) if clip_cfg.get("ocr", True) else []
             meta = curate.curate(c, words, win_len, cand["t"] - cand["win_start"], clip_cfg,
                                  images=curate.frames(src, 0, win_len, n=4),
-                                 require_llm=p_cfg.get("require_llm", True), screen_lines=screen.as_prompt(ocr))
+                                 require_llm=p_cfg.get("require_llm", True), screen_lines=screen.as_prompt(ocr),
+                                 scene_text=seen["text"])
             if meta.get("defer"):
                 cand["deferrals"] = cand.get("deferrals", 0) + 1
                 if cand["deferrals"] >= 6:
