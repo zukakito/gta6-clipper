@@ -310,161 +310,6 @@
     "campaign_id": "boeshi-gta6",
     "vod_id": "twitchvod:v2941120302",
     "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-26 09:11",
-    "t": 7065.0,
-    "score": 2.8117496917372584,
-    "win_start": 7020.0,
-    "win_end": 7095.0,
-    "found_at": "2026-11-26T09:11:34+00:00",
-    "status": "rendered"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-26 09:11",
-    "t": 4130.0,
-    "score": 2.6840516564400274,
-    "win_start": 4085.0,
-    "win_end": 4160.0,
-    "found_at": "2026-11-26T09:11:34+00:00",
-    "status": "rejected",
-    "reason": "Transcript does not describe a concrete in‑game action or reaction; there is no clear setup, moment, or payoff for a Shorts clip."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-26 09:11",
-    "t": 3655.0,
-    "score": 2.6383016578637566,
-    "win_start": 3610.0,
-    "win_end": 3685.0,
-    "found_at": "2026-11-26T09:11:34+00:00",
-    "status": "rejected",
-    "reason": "Transcript provides no identifiable gameplay moment, chase, crash, or reaction; cannot determine a clear event for a Shorts clip."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-26 09:11",
-    "t": 3840.0,
-    "score": 2.1868358290545027,
-    "win_start": 3795.0,
-    "win_end": 3870.0,
-    "found_at": "2026-11-26T09:11:34+00:00",
-    "status": "rejected",
-    "reason": "No clear GTA 6 gameplay moment, setup, or reaction is evident; the transcript is vague and does not show a self‑contained event suitable for a Shorts clip."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-26 09:11",
-    "t": 4305.0,
-    "score": 2.0149976228244286,
-    "win_start": 4260.0,
-    "win_end": 4335.0,
-    "found_at": "2026-11-26T09:11:34+00:00",
-    "status": "rejected",
-    "reason": "gameplay is black/loading for 58% of the clip"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right) 2026-11-26 09:11",
-    "t": 4915.0,
-    "score": 1.6798920000477646,
-    "win_start": 4870.0,
-    "win_end": 4945.0,
-    "found_at": "2026-11-26T09:11:34+00:00",
-    "status": "rejected",
-    "reason": "gameplay is black/loading for 92% of the clip"
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴",
-    "t": 35130.0,
-    "score": 1.301364542423054,
-    "win_start": 35085.0,
-    "win_end": 35147.0,
-    "found_at": "2026-11-26T09:12:48+00:00",
-    "status": "rejected",
-    "reason": "No clear gameplay event or reaction is present; the transcript only contains generic commentary, lacking a setup and payoff suitable for a Shorts clip."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴",
-    "t": 34230.0,
-    "score": 1.2568929332443293,
-    "win_start": 34185.0,
-    "win_end": 34260.0,
-    "found_at": "2026-11-26T09:12:48+00:00",
-    "status": "rejected",
-    "reason": "No clear setup and payoff can be identified from the transcript; the moment is ambiguous and unlikely to engage viewers."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴",
-    "t": 33420.0,
-    "score": 1.1725818330312285,
-    "win_start": 33375.0,
-    "win_end": 33450.0,
-    "found_at": "2026-11-26T09:12:48+00:00",
-    "status": "rejected",
-    "reason": "Transcript does not clearly show a specific gameplay event; the moment is vague and likely uninteresting to Shorts viewers."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴",
-    "t": 32465.0,
-    "score": 1.0811424309867512,
-    "win_start": 32420.0,
-    "win_end": 32495.0,
-    "found_at": "2026-11-26T09:12:48+00:00",
-    "status": "rejected",
-    "reason": "The transcript does not describe a specific gameplay moment or clear reaction; it only contains motivational chatter without a visible payoff, making it unsuitable for a Shorts clip."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴",
-    "t": 34955.0,
-    "score": 1.050460539273956,
-    "win_start": 34910.0,
-    "win_end": 34985.0,
-    "found_at": "2026-11-26T09:12:48+00:00",
-    "status": "rejected",
-    "reason": "No clear GTA 6 gameplay event or reaction; just generic commentary, lacking a distinct setup and payoff for a Shorts clip."
-  },
-  {
-    "campaign_id": "parkerr-gta6",
-    "vod_id": "twitchvod:v2940662518",
-    "vod_url": "https://www.twitch.tv/videos/2940662518",
-    "vod_title": "🔴(91%) GTA 6 🔴 60FPS 🔴  END OF GAME🔴",
-    "t": 33100.0,
-    "score": 1.0072633816384826,
-    "win_start": 33055.0,
-    "win_end": 33130.0,
-    "found_at": "2026-11-26T09:12:48+00:00",
-    "status": "rejected",
-    "reason": "Transcript does not describe a clear in‑game action, reaction, or payoff; it is just vague commentary without visible gameplay, so it fails the campaign criteria."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
     "vod_title": "Streaming GTA 6 (gone right) 2026-11-26 10:37",
     "t": 9690.0,
     "score": 2.523391171031114,
@@ -3313,7 +3158,8 @@
     "win_start": 23350.6,
     "win_end": 23425.6,
     "found_at": "2026-11-29T08:40:18+00:00",
-    "status": "new"
+    "status": "error",
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*23350.60-23425.60', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a224bd-df6_23395.mp4', 'https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -3325,7 +3171,8 @@
     "win_start": 22965.6,
     "win_end": 23040.6,
     "found_at": "2026-11-29T08:40:18+00:00",
-    "status": "new"
+    "status": "error",
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*22965.60-23040.60', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a224bd-df6_23010.mp4', 'https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -3337,7 +3184,8 @@
     "win_start": 22400.6,
     "win_end": 22475.6,
     "found_at": "2026-11-29T08:40:18+00:00",
-    "status": "new"
+    "status": "error",
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*22400.60-22475.60', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a224bd-df6_22445.mp4', 'https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -3349,7 +3197,8 @@
     "win_start": 21255.6,
     "win_end": 21330.6,
     "found_at": "2026-11-29T08:40:18+00:00",
-    "status": "new"
+    "status": "new",
+    "deferrals": 1
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -3373,6 +3222,54 @@
     "win_start": 20915.6,
     "win_end": 20990.6,
     "found_at": "2026-11-29T08:40:18+00:00",
+    "status": "new"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a224bd-df68-7029-bee3-fdc8c192c2b8",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a224bd-df68-7029-bee3-fdc8c192c2b8",
+    "t": 23900.6,
+    "score": 1.6415549432609673,
+    "win_start": 23855.6,
+    "win_end": 23930.6,
+    "found_at": "2026-11-29T09:32:49+00:00",
+    "status": "new"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a224bd-df68-7029-bee3-fdc8c192c2b8",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a224bd-df68-7029-bee3-fdc8c192c2b8",
+    "t": 23670.6,
+    "score": 1.6026704783613832,
+    "win_start": 23625.6,
+    "win_end": 23700.6,
+    "found_at": "2026-11-29T09:32:49+00:00",
+    "status": "new"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a224bd-df68-7029-bee3-fdc8c192c2b8",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a224bd-df68-7029-bee3-fdc8c192c2b8",
+    "t": 24450.6,
+    "score": 1.3695847877918232,
+    "win_start": 24405.6,
+    "win_end": 24480.6,
+    "found_at": "2026-11-29T09:32:49+00:00",
+    "status": "new"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a224bd-df68-7029-bee3-fdc8c192c2b8",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a224bd-df68-7029-bee3-fdc8c192c2b8",
+    "t": 24245.6,
+    "score": 1.3099376965073408,
+    "win_start": 24200.6,
+    "win_end": 24275.6,
+    "found_at": "2026-11-29T09:32:49+00:00",
     "status": "new"
   }
 ]

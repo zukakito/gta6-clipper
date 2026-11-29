@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-11-29T08:34:58+00:00",
-    "new": 0,
-    "known": 281,
+    "checked_at": "2026-11-29T09:31:57+00:00",
+    "new": 1,
+    "known": 282,
     "youtube_open": 104,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -67,9 +67,9 @@
       "Reach – $9,000 Jason Pool Campaign"
     ]
   },
-  "last_scout": "2026-11-29T08:34:58+00:00",
-  "last_run": "2026-11-29T08:41:02+00:00",
-  "run_seconds": 367,
+  "last_scout": "2026-11-29T09:31:57+00:00",
+  "last_run": "2026-11-29T09:33:31+00:00",
+  "run_seconds": 147,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
@@ -85,7 +85,7 @@
   ],
   "posted_24h": 0,
   "posted_total": 0,
-  "queued_candidates": 75,
+  "queued_candidates": 76,
   "pending_submissions": 0,
   "rendered_files": [],
   "last_rerun": "2026-11-26T15:06:06+00:00",
