@@ -1,7 +1,7 @@
 {
   "scout": {
-    "checked_at": "2026-11-29T02:35:58+00:00",
-    "new": 5,
+    "checked_at": "2026-11-29T03:35:06+00:00",
+    "new": 0,
     "known": 279,
     "youtube_open": 101,
     "needs_review": [
@@ -65,9 +65,9 @@
       "$7,500 Expedia x IShowSpeed Campaign"
     ]
   },
-  "last_scout": "2026-11-29T02:35:58+00:00",
-  "last_run": "2026-11-29T02:44:54+00:00",
-  "run_seconds": 559,
+  "last_scout": "2026-11-29T03:35:06+00:00",
+  "last_run": "2026-11-29T03:41:03+00:00",
+  "run_seconds": 359,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
