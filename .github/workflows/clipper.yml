@@ -11,6 +11,9 @@ on:
       rerun:
         description: 'Re-run clips through the current pipeline: file names (comma-separated) or "since:2026-11-24T14:45Z"'
         default: ""
+      calibrate:
+        description: 'Compare judge models on moments: "<campaign_id>:<twitch vod id>@<window start s>,..."'
+        default: ""
 
 concurrency:
   group: clipper
@@ -72,8 +75,11 @@ jobs:
       - name: Run pipeline
         env:
           RERUN: ${{ github.event.inputs.rerun }}
+          CALIBRATE: ${{ github.event.inputs.calibrate }}
         run: |
-          if [ -n "$RERUN" ]; then
+          if [ -n "$CALIBRATE" ]; then
+            python -m pipeline.run --no-scout --calibrate "$CALIBRATE"
+          elif [ -n "$RERUN" ]; then
             python -m pipeline.run --no-scout --rerun "$RERUN"
           elif [ "${{ github.event.inputs.mode }}" = "scout-only" ]; then
             python -m pipeline.run --scout-only
