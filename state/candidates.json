@@ -338,84 +338,6 @@
     "vod_id": "twitchvod:v2941120302",
     "vod_url": "https://www.twitch.tv/videos/2941120302",
     "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 14120.0,
-    "score": 3.5970259695799442,
-    "win_start": 14075.0,
-    "win_end": 14150.0,
-    "found_at": "2026-11-26T11:36:45+00:00",
-    "status": "rejected",
-    "reason": "The transcript does not clearly describe a specific GTA 6 gameplay event; it only shows vague celebration without a discernible setup or payoff, making the moment uninformative for viewers."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 10810.0,
-    "score": 3.4194741184998856,
-    "win_start": 10800.0,
-    "win_end": 10840.0,
-    "found_at": "2026-11-26T11:36:45+00:00",
-    "status": "rejected",
-    "reason": "gameplay is black/loading for 42% of the clip"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 12890.0,
-    "score": 3.241310419736726,
-    "win_start": 12845.0,
-    "win_end": 12920.0,
-    "found_at": "2026-11-26T11:36:45+00:00",
-    "status": "rejected",
-    "reason": "The transcript does not describe a clear in‑game moment, reaction, or payoff. There is no identifiable setup and payoff, making it unsuitable for a Shorts clip."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 12530.0,
-    "score": 2.2697865390663603,
-    "win_start": 12485.0,
-    "win_end": 12560.0,
-    "found_at": "2026-11-26T11:36:45+00:00",
-    "status": "rejected",
-    "reason": "The transcript does not show a distinct GTA 6 gameplay moment such as a chase, crash, or funny reaction; it is only vague dialogue with no clear payoff, so it fails the campaign criteria."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 12025.0,
-    "score": 2.1533326869735534,
-    "win_start": 11980.0,
-    "win_end": 12055.0,
-    "found_at": "2026-11-26T11:36:45+00:00",
-    "status": "rejected",
-    "reason": "The transcript does not clearly describe a specific GTA 6 gameplay event or a distinct reaction; it is mostly vague frustration without a recognizable setup, payoff, or visual cue, making it unsuitable for a Shorts clip."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 11070.0,
-    "score": 2.141228614331826,
-    "win_start": 11025.0,
-    "win_end": 11100.0,
-    "found_at": "2026-11-26T11:36:45+00:00",
-    "status": "rejected",
-    "reason": "The transcript does not show a clear gameplay moment, reaction, or event; it is just chatter without observable action, so it fails the campaign's requirement for an interesting clip."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
     "t": 16820.0,
     "score": 2.593426576895926,
     "win_start": 16775.0,
@@ -1586,7 +1508,8 @@
     "win_start": 16975.6,
     "win_end": 17050.6,
     "found_at": "2026-11-29T07:15:32+00:00",
-    "status": "new"
+    "status": "error",
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*16975.60-17050.60', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a224bd-df6_17020.mp4', 'https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -1598,7 +1521,8 @@
     "win_start": 17145.6,
     "win_end": 17220.6,
     "found_at": "2026-11-29T07:15:32+00:00",
-    "status": "new"
+    "status": "rejected",
+    "reason": "prefilter: 7 slurs in the window"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -1673,7 +1597,8 @@
     "win_start": 4515.0,
     "win_end": 4590.0,
     "found_at": "2026-11-29T07:15:48+00:00",
-    "status": "new"
+    "status": "rejected",
+    "reason": "prefilter: Just chat banter, no gameplay action"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1790,9 +1715,10 @@
     "win_start": 9630.0,
     "win_end": 9705.0,
     "found_at": "2026-11-29T07:17:50+00:00",
-    "status": "new",
+    "status": "rejected",
     "backfill": true,
-    "deferrals": 1
+    "deferrals": 1,
+    "reason": "vision review: The footage is extremely dark and blurry, making it nearly impossible to see the gameplay or the specific 'heel to eye' event on a mobile screen. The low visibility significantly undermines the hook and viewer engagement. [failed: clear_picture] [score 4 < 6]"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1804,8 +1730,9 @@
     "win_start": 10215.0,
     "win_end": 10290.0,
     "found_at": "2026-11-29T07:17:50+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "reason": "prefilter: Chat banter, no in-game action"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1996,8 +1923,9 @@
     "win_start": 41896.484,
     "win_end": 41971.484,
     "found_at": "2026-11-29T07:19:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "reason": "prefilter: No clear in-game event or reaction"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2023,8 +1951,9 @@
     "win_start": 6240.0,
     "win_end": 6315.0,
     "found_at": "2026-11-29T07:19:56+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "reason": "Insufficient evidence of a clear gameplay moment in the transcript."
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2036,8 +1965,9 @@
     "win_start": 8000.0,
     "win_end": 8075.0,
     "found_at": "2026-11-29T07:19:56+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "reason": "prefilter: Just stream setup, no game action"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2185,9 +2115,10 @@
     "win_start": 4059.0,
     "win_end": 4134.0,
     "found_at": "2026-11-29T07:21:18+00:00",
-    "status": "new",
+    "status": "rejected",
     "backfill": true,
-    "deferrals": 2
+    "deferrals": 2,
+    "reason": "prefilter: Just idle chat, no in-game action"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2200,7 +2131,8 @@
     "win_end": 1419.0,
     "found_at": "2026-11-29T07:21:18+00:00",
     "status": "new",
-    "backfill": true
+    "backfill": true,
+    "deferrals": 1
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2320,8 +2252,9 @@
     "win_start": 3575.0,
     "win_end": 3650.0,
     "found_at": "2026-11-29T07:21:34+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "reason": "prefilter: No clear in-game event or reaction"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2333,8 +2266,9 @@
     "win_start": 2430.0,
     "win_end": 2505.0,
     "found_at": "2026-11-29T07:21:34+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "reason": "prefilter: Just chat talk, no in-game action"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2374,8 +2308,9 @@
     "win_start": 34226.484,
     "win_end": 34301.484,
     "found_at": "2026-11-29T07:22:00+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*34226.48-34301.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_34271.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2520,8 +2455,9 @@
     "win_start": 29261.483999999997,
     "win_end": 29336.483999999997,
     "found_at": "2026-11-29T07:22:39+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*29261.48-29336.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_29306.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2613,8 +2549,9 @@
     "win_start": 2955.0,
     "win_end": 3030.0,
     "found_at": "2026-11-29T07:22:51+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*2955.00-3030.00', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1fa65-962_3000.mp4', 'https://kick.com/dasgasd3m/videos/01a1fa65-9620-775a-8dc0-b3e82aa77f6c#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2626,8 +2563,9 @@
     "win_start": 875.0,
     "win_end": 950.0,
     "found_at": "2026-11-29T07:22:51+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*875.00-950.00', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1fa65-962_920.mp4', 'https://kick.com/dasgasd3m/videos/01a1fa65-9620-775a-8dc0-b3e82aa77f6c#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2693,8 +2631,9 @@
     "win_start": 26001.483999999997,
     "win_end": 26076.483999999997,
     "found_at": "2026-11-29T07:23:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "reason": "prefilter: Just chat banter, no in-game action"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2706,8 +2645,9 @@
     "win_start": 26421.483999999997,
     "win_end": 26496.483999999997,
     "found_at": "2026-11-29T07:23:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*26421.48-26496.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_26466.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2801,8 +2741,9 @@
     "win_start": 24201.483999999997,
     "win_end": 24276.483999999997,
     "found_at": "2026-11-29T07:23:22+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*24201.48-24276.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_24246.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2921,8 +2862,9 @@
     "win_start": 14641.483999999997,
     "win_end": 14716.483999999997,
     "found_at": "2026-11-29T07:24:07+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*14641.48-14716.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_14686.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -3014,8 +2956,9 @@
     "win_start": 14496.483999999997,
     "win_end": 14566.483999999997,
     "found_at": "2026-11-29T07:24:41+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*14496.48-14566.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_14541.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -3041,8 +2984,9 @@
     "win_start": 10206.483999999997,
     "win_end": 10281.483999999997,
     "found_at": "2026-11-29T07:25:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*10206.48-10281.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_10251.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -3159,8 +3103,9 @@
     "win_start": 20020.6,
     "win_end": 20095.6,
     "found_at": "2026-11-29T08:40:18+00:00",
-    "status": "new",
-    "deferrals": 1
+    "status": "error",
+    "deferrals": 1,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*20020.60-20095.60', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a224bd-df6_20065.mp4', 'https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",

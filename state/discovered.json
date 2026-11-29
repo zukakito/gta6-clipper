@@ -537,12 +537,15 @@
     "name": "BenDaDonnn x Puffco GTA 6",
     "host": "Launch Clipping",
     "board": "content_rewards",
-    "type": "unknown",
-    "cpm": 1,
-    "budget_left_usd": 10000,
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 7500,
     "platforms": [
-      "youtube",
-      "tiktok"
+      "facebook",
+      "instagram",
+      "tiktok",
+      "x",
+      "youtube"
     ],
     "apply_first": false,
     "streamer": "BenDaDonnn",
@@ -551,7 +554,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T11:29:46+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "gattouz-gta-vi-1win": {
     "name": "GATTOUZ × GTA VI × 1WIN",
@@ -559,10 +562,11 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.35,
-    "budget_left_usd": 8883,
+    "budget_left_usd": 8900,
     "platforms": [
-      "youtube",
-      "tiktok"
+      "instagram",
+      "tiktok",
+      "x"
     ],
     "apply_first": false,
     "streamer": "Gattouz0",
@@ -571,7 +575,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-28T10:30:47+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "yourrage-5-000-gta-6-pool-campaign": {
     "name": "YourRAGE $5,000 GTA 6 Pool Campaign",
@@ -761,7 +765,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-27T12:38:14+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "3-000-8lanco-every-little-thing-sound-campaign": {
     "name": "$3,000 8lanco 'Every Little Thing' Sound Campaign",
@@ -909,7 +913,7 @@
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 1000,
+    "budget_left_usd": 2000,
     "platforms": [
       "tiktok"
     ],
@@ -920,7 +924,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-20T23:52:30+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "gta-vi-music-10-tracks": {
     "name": "[GTA VI] MUSIC | 10 TRACKS",
@@ -1335,7 +1339,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-11-29T10:32:00+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "take-me-droma-gta-6-edits": {
     "name": "Take me - DROMA [GTA 6 + EDITS]",
@@ -1596,12 +1600,9 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 4389,
+    "budget_left_usd": 4400,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x"
+      "instagram"
     ],
     "apply_first": false,
     "streamer": "Lauren Hamden",
@@ -1610,7 +1611,7 @@
     "first_seen": "2026-11-21T21:45:08+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-26T14:26:12+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "clipup-official-gta-vi-clipup-logo-campaign": {
     "name": "ClipUp Official - GTA VI Clipup Logo Campaign",
@@ -1980,9 +1981,9 @@
     "name": "GTA VI Clipup Logo Campaign",
     "host": "ClipUp Official",
     "board": "content_rewards",
-    "type": "unknown",
+    "type": "cpm",
     "cpm": 0.25,
-    "budget_left_usd": 9000,
+    "budget_left_usd": 5600,
     "platforms": [
       "instagram",
       "tiktok",
@@ -1991,11 +1992,11 @@
     "apply_first": false,
     "streamer": "Clipup",
     "url": "https://whop.com/experiences/exp_KZckYGtrnbujDg/campaigns/6e9ca548-f36c-42c2-abc0-61f89b4b53ba",
-    "status": "unknown",
+    "status": "open",
     "first_seen": "2026-11-22T07:12:27+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-27T19:39:16+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "gta-vi-things-i-could-ve-said-music-campaign": {
     "name": "GTA VI \"Things I Could've Said\" Music Campaign",
@@ -2213,7 +2214,7 @@
     "first_seen": "2026-11-23T02:38:41+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-28T12:29:20+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "whethan-dev-bass-down-low-gta-vi": {
     "name": "Whethan & DEV - Bass Down Low (GTA VI)",
@@ -2243,7 +2244,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 4900,
+    "budget_left_usd": 4600,
     "platforms": [
       "tiktok"
     ],
@@ -2254,7 +2255,7 @@
     "first_seen": "2026-11-23T02:38:41+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-27T12:38:14+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "reach-gta-6": {
     "name": "Reach GTA 6",
@@ -2406,7 +2407,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 3700,
+    "budget_left_usd": 3600,
     "platforms": [
       "instagram"
     ],
@@ -2417,7 +2418,7 @@
     "first_seen": "2026-11-23T20:28:36+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-27T12:38:14+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "gta-6-movie-edits-daniel-donato": {
     "name": "GTA 6 & Movie Edits | Daniel Donato",
@@ -3087,14 +3088,14 @@
       "instagram",
       "tiktok"
     ],
-    "apply_first": true,
+    "apply_first": false,
     "streamer": null,
     "url": null,
     "status": "open",
     "first_seen": "2026-11-25T11:01:23+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-25T19:35:51+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "clipped-shipped": {
     "name": "Clipped & Shipped",
@@ -3531,12 +3532,10 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 4993,
+    "budget_left_usd": 4700,
     "platforms": [
-      "youtube",
       "tiktok",
-      "instagram",
-      "x"
+      "youtube"
     ],
     "apply_first": false,
     "streamer": null,
@@ -3545,7 +3544,7 @@
     "first_seen": "2026-11-26T14:26:12+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-27T02:42:16+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "whop-com-experiences-exp-qgkfydnx5owf8u-campaigns-ec9a0d02-4ff0-4d0d-a85f-9b5bcf": {
     "name": "whop.com/experiences/exp_qgkfydNX5oWf8u/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
@@ -3601,7 +3600,7 @@
     "board": "clipster",
     "type": "cpm",
     "cpm": 0.35,
-    "budget_left_usd": 3500,
+    "budget_left_usd": 4800,
     "platforms": [
       "tiktok",
       "instagram",
@@ -3614,7 +3613,7 @@
     "first_seen": "2026-11-26T19:42:52+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-27T11:31:23+00:00"
+    "last_seen": "2026-11-29T12:29:32+00:00"
   },
   "all-again-gta-6-edits": {
     "name": "All Again [GTA 6 EDITS]",
@@ -4998,5 +4997,44 @@
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
     "last_seen": "2026-11-29T11:29:23+00:00"
+  },
+  "two-faced-purc-hate-on-gta-6": {
+    "name": "Two Faced - purc [HATE ON GTA 6]",
+    "host": null,
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 2600,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-11-29T12:29:32+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-11-29T12:29:32+00:00"
+  },
+  "patch-edits": {
+    "name": "Patch [EDITS]",
+    "host": null,
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 2000,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-11-29T12:29:32+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-11-29T12:29:32+00:00"
   }
 }
