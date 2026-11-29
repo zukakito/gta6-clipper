@@ -1,0 +1,750 @@
+[
+  {
+    "campaign_id": "bobby-vanriper-gta6",
+    "vod_url": "https://www.twitch.tv/videos/2942785451",
+    "win_start": 1735.0,
+    "at": "2026-11-29T15:22:00+00:00",
+    "results": [
+      {
+        "judge": "groq-gpt-oss-120b",
+        "secs": 2.3,
+        "keep": false,
+        "score": 4,
+        "what_happens": "Bobby exits a green car, gets into a yellow Whiz 25G van and drives down a suburban street.",
+        "hook": "He swaps cars and drives away",
+        "title": "Bobby Vanriper switches to a yellow van #shorts",
+        "reason": "The clip only shows a simple vehicle change with no clear funny, crazy or surprising event and lacks a strong payoff, making it unlikely to meet engagement criteria.",
+        "start": 0,
+        "end": 30
+      },
+      {
+        "judge": "gemini-flash",
+        "secs": 0.3,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-nemotron-vl-free",
+        "secs": 56.3,
+        "keep": false,
+        "score": 5,
+        "what_happens": "Bobby Vanriper drives a Whiz van in GTA 6, police vehicles block the road ahead, and he reacts to a pit maneuver by saying he is going to kill them.",
+        "hook": "Cops pit maneuver the van",
+        "title": "Bobby Vanriper reacts to pit maneuver #shorts",
+        "reason": "The transcript is too sparse and incoherent to confirm a clear setup and payoff; the key moment rests on a single line without visual confirmation of the actual pit maneuver, so a stranger could not follow the story without context.",
+        "start": 48,
+        "end": 54
+      },
+      {
+        "judge": "or-gemma4-31b-free",
+        "secs": 6.2,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-claude-haiku-5.5",
+        "secs": 5.8,
+        "keep": false,
+        "score": 5,
+        "what_happens": "Bobby is driving a yellow Whiz van while police chase him, and he fires at officers near a police car. The transcript only shows 'Nice pit maneuver wow' around second 51 and 'I'm going to kill you' near the end. Most of his speech is garbled, and the window ends before any clear outcome.",
+        "hook": "",
+        "title": "",
+        "reason": "The transcript is mostly incoherent and the streamer's words don't establish a clear setup and payoff. The chase outcome (escape, capture or wreck) falls outside the 75 s window, and the on-screen chat ('escape lolz', 'take the car') is not the streamer's speech. A stranger could not follow the moment without outside context, so this fails the strict bar.",
+        "start": 40,
+        "end": 58
+      },
+      {
+        "judge": "or-gpt-6-luna",
+        "secs": 11.8,
+        "keep": false,
+        "score": 4,
+        "what_happens": "The frames show Bobby driving a van near police vehicles, and he says “Nice pit maneuver.” The transcript does not clearly establish the sequence or payoff around that remark.",
+        "hook": "He reacts to a pit maneuver",
+        "title": "",
+        "reason": "Reject: the transcript is too sparse and fragmented to give a stranger a clear setup and payoff. The frames show police vehicles, but the action behind the pit-maneuver remark is not clear enough to support a self-contained clip.",
+        "start": 16.9,
+        "end": 51
+      },
+      {
+        "judge": "or-deepseek-v4.1-flash",
+        "secs": 46.6,
+        "keep": true,
+        "score": 7,
+        "what_happens": "During a police chase, Bobby's Whiz van is involved in a pit maneuver; he reacts by yelling threats at the cops.",
+        "hook": "Police chase ends in pit maneuver",
+        "title": "Bobby Vanriper: Police Chase Ends in Pit Maneuver #shorts",
+        "reason": "Clear GTA 6 police chase with a pit maneuver and an immediate reaction from Bobby; the cut has a setup, payoff, and streamer reaction without idle or unrelated content.",
+        "start": 40.0,
+        "end": 75.0
+      },
+      {
+        "judge": "or-qwen3.8-flash",
+        "secs": 122.6,
+        "keep": false,
+        "score": 3,
+        "what_happens": "Bobby reacts to a pit maneuver and says he will kill someone, but the clip does not clearly show the maneuver or enough setup.",
+        "hook": "Bobby reacts to pit maneuver",
+        "title": "Bobby reacts to pit maneuver #shorts",
+        "reason": "The transcript is too thin and partly incoherent, and the frames do not clearly show the pit maneuver or a complete setup-payoff moment.",
+        "start": 16.9,
+        "end": 54.0
+      }
+    ],
+    "heard": "What the fuck? fuck? oh, oh, oh, this is gonna be insane. insane Oh Oh Yo, what is or farming bro, we'd rather be Jason or Nice pit maneuver wow Oh I'm going to kill you. I'm going to kill you.",
+    "seen": {
+      "summary": "The player character exits a green car, enters a yellow Whiz van, and drives down a suburban street.",
+      "events": [
+        "Player character exits a green vehicle",
+        "Player character enters a yellow Whiz 25G van",
+        "Player drives the van down the street"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "campaign_id": "bobby-vanriper-gta6",
+    "vod_url": "https://www.twitch.tv/videos/2942785451",
+    "win_start": 9630.0,
+    "at": "2026-11-29T15:26:53+00:00",
+    "results": [
+      {
+        "judge": "groq-gpt-oss-120b",
+        "secs": 1.4,
+        "keep": false,
+        "score": 3,
+        "what_happens": "The clip only shows a GTA 6 mission failure menu with options to retry or quit.",
+        "hook": "",
+        "title": "",
+        "reason": "No GTA 6 gameplay occurs; the moment is just a failure screen with no clear setup or payoff, making it unsuitable for the campaign.",
+        "start": null,
+        "end": null
+      },
+      {
+        "judge": "gemini-flash",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-nemotron-vl-free",
+        "secs": 25.5,
+        "keep": false,
+        "score": 1,
+        "what_happens": "The streamer reacts to a GTA VI scene where a male character chokes and grabs a female character against a wall, followed by on-screen text reading PHOTO STUDIO. The streamer says he called it and reacts with disbelief.",
+        "hook": "Streamer reacts to choking scene",
+        "title": "",
+        "reason": "The frames show sexual/intimate gameplay content and a character choking/grabbing another against a wall, which violates the campaign rules prohibiting sexual content, nudity, and graphic violence. The streamer's language also references choking and sexual acts.",
+        "start": 19,
+        "end": 54
+      },
+      {
+        "judge": "or-gemma4-31b-free",
+        "secs": 6.3,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-claude-haiku-5.5",
+        "secs": 3.3,
+        "keep": false,
+        "score": 3,
+        "what_happens": "Bobby is in a GTA 6 mission scene where a character is choked and pinned on the floor, with a sexualised remark ('This is kinda hot') and the mission pause menu ('Retry Checkpoint', 'Restart Mission') appearing on screen.",
+        "hook": "",
+        "title": "",
+        "reason": "Rejected: the moment is a mission scene with choking and violence, a sexualised remark, and a mission-failure/pause menu. It is not a clear setup and payoff, and it would need outside context to follow. Clipping it risks graphic content, sexual content and story spoilers, and it breaks the campaign's no-low-effort and no-graphic-content rules.",
+        "start": 0,
+        "end": 0
+      },
+      {
+        "judge": "or-gpt-6-luna",
+        "secs": 7.7,
+        "keep": false,
+        "score": 4,
+        "what_happens": "The footage shows a close-quarters choking scene. Bobby calls it “kinda hot” and says he predicted a heel going into someone’s eye; the footage later shows a retry checkpoint.",
+        "hook": "",
+        "title": "",
+        "reason": "Reject: the scene is sexualized violence, which breaks the campaign rules, and Bobby’s comments risk making him look bad. The visible retry checkpoint also weakens the moment’s payoff.",
+        "start": 41.2,
+        "end": 54.0
+      },
+      {
+        "judge": "or-deepseek-v4.1-flash",
+        "secs": 10.6,
+        "keep": false,
+        "score": 2,
+        "what_happens": "A GTA 6 cutscene shows a man pinning and choking a woman on a bed while Bobby reacts, saying it is \"kinda hot\" and later yelling \"Not the face.\"",
+        "hook": "Man pins woman on bed",
+        "title": "Bobby Vanriper watches a GTA 6 cutscene #shorts",
+        "reason": "Reject: the clip is mainly a story cutscene with sexual and violent content, the streamer's own gameplay is not the focus, and his comments make him look bad. Campaign rules forbid sexual content and negative portrayal of the streamer.",
+        "start": 19.6,
+        "end": 65.0
+      },
+      {
+        "judge": "or-qwen3.8-flash",
+        "secs": 357.7,
+        "keep": true,
+        "score": 7,
+        "what_happens": "Bobby is in a GTA 6 fight and says he predicted putting a heel in the target's eye. He reacts strongly when it happens.",
+        "hook": "He predicts heel in eye",
+        "title": "Bobby Vanriper Predicts Heel in Eye GTA 6 #shorts",
+        "reason": "GTA VI gameplay with Bobby present; the transcript confirms he predicted a heel-to-eye melee move and reacts strongly. The cut includes setup, payoff, and reaction.",
+        "start": 19.6,
+        "end": 54.0
+      }
+    ],
+    "heard": "Where's Jason? Oh my god. Choking this bitch out. This is kinda hot. It's kinda hot. Oh my god. Stop. Yes, I said it! Oh my god, I called it! What the fuck? I actually called it. I said I'm gonna put a heel in his eye, and I actually called it. I swear to god, I've never seen anything on this game, and I just called it. Holy shit. Make me a game developer, bro. Yo! Oh my god! Oh my god! Not the face man! Not the face! Where's the money? Where's the fucking money? Wait wait wait wait wait! There's these corporate girls!",
+    "seen": {
+      "summary": "The stream shows a mission failure screen in GTA 6 with options to retry or quit, following a cutscene.",
+      "events": [
+        "Mission failure screen appears with 'Very Hard' difficulty",
+        "Options to 'Retry Checkpoint' or 'Quit Mission' are shown"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "campaign_id": "bobby-vanriper-gta6",
+    "vod_url": "https://www.twitch.tv/videos/2942785451",
+    "win_start": 13365.0,
+    "at": "2026-11-29T15:34:19+00:00",
+    "results": [
+      {
+        "judge": "groq-gpt-oss-120b",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "gemini-flash",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-nemotron-vl-free",
+        "secs": 25.1,
+        "keep": false,
+        "score": 3,
+        "what_happens": "The streamer is in a swimming pool with other characters, then walks to a bar and looks at a drink menu while talking about being drunk and someone named Jason.",
+        "hook": "",
+        "title": "",
+        "reason": "No clear funny, crazy, or surprising moment; mostly chatting while swimming and walking to a bar with no payoff. The transcript is scattered and the 'wait wait wait' leads to nothing visible in the window.",
+        "start": 0,
+        "end": 0
+      },
+      {
+        "judge": "or-gemma4-31b-free",
+        "secs": 6.3,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-claude-haiku-5.5",
+        "secs": 4.1,
+        "keep": false,
+        "score": 3,
+        "what_happens": "Bobby chats while drinking and walking around a poolside resort and a bar menu in GTA 6. There is no clear setup-and-payoff event.",
+        "hook": "",
+        "title": "",
+        "reason": "Rejected. The moment is mostly off-topic chat while swimming, walking and browsing a bar menu, with no clear event or payoff. The talk is sexualised (\"extra horny\", a bikini bar scene, a bartender) and references drug spending, which falls under the sexual-content and campaign-rule exclusions. The 'wait wait wait' line is also incoherent without context.",
+        "start": 0,
+        "end": 0
+      },
+      {
+        "judge": "or-gpt-6-luna",
+        "secs": 7.8,
+        "keep": false,
+        "score": 3,
+        "what_happens": "After swimming, Bobby talks about returning to Jason while drunk, then the character goes to a bartender and orders scotch. The footage includes sexual innuendo and a character in a bikini, so it is not suitable for this campaign.",
+        "hook": "",
+        "title": "",
+        "reason": "Reject: the dialogue includes sexual innuendo, and the frames show a character in a bikini. The bartender sequence also lacks a clear, compelling payoff within a suitable cut.",
+        "start": 29.4,
+        "end": 60.7
+      },
+      {
+        "judge": "or-deepseek-v4.1-flash",
+        "secs": 29.2,
+        "keep": false,
+        "score": 3,
+        "what_happens": "Bobby's GTA 6 character asks for a bartender at a bar, orders scotch on the rocks, and then says he has spent a thousand dollars on drugs.",
+        "hook": "Bobby orders scotch at the bar",
+        "title": "Bobby Vanriper Orders Scotch at GTA 6 Bar #shorts",
+        "reason": "Reject: the earlier 'cheat on Jason'/'extra horny' lines are risky sexual innuendo, and the remaining bar chatter has no clear funny, crazy or surprising payoff or reaction for a stranger. The drug-spending line is isolated, not a self-contained moment.",
+        "start": 43.8,
+        "end": 74.0
+      },
+      {
+        "judge": "or-qwen3.8-flash",
+        "secs": 149.2,
+        "keep": false,
+        "score": 3,
+        "what_happens": "Bobby's GTA 6 character swims while drunk, then goes to a bar and orders drinks. The clip has no strong payoff beyond ordering a scotch.",
+        "hook": "Drunk character orders bar drinks",
+        "title": "Bobby Vanriper orders drinks in GTA 6 #shorts",
+        "reason": "Reject: no clear funny, crazy, or surprising setup and payoff; mostly drunk chatter and ordering drinks. Sexual innuendo and bikini framing also risk the no sexual content rule.",
+        "start": 35.9,
+        "end": 68.2
+      }
+    ],
+    "heard": "Jump! Cannonball! Did we get Jason here? Let's cheat on Jason right now because we're drunk. Haha, Haha, you wish you knew me. We're hammered swimming. kinda wet, not gonna lie. What if we go back to Jason, he's gonna be like geeked. He's gonna be geeked or extra horny because we're drunk. I live here homie. We got another, let me get a bartender. Wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait Let's get a... another scotch on the rocks here. We're slammed right now. I've spent a thousand dollars on drugs.",
+    "seen": {
+      "summary": "A character swims in a pool, walks through a resort garden, and enters a nightclub to approach the bar.",
+      "events": [
+        "Character swims across a pool",
+        "Character walks through a garden area",
+        "Character approaches a nightclub bar"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "campaign_id": "bobby-vanriper-gta6",
+    "vod_url": "https://www.twitch.tv/videos/2942785451",
+    "win_start": 1945.0,
+    "at": "2026-11-29T15:38:38+00:00",
+    "results": [
+      {
+        "judge": "groq-gpt-oss-120b",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "gemini-flash",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-nemotron-vl-free",
+        "secs": 30.4,
+        "keep": false,
+        "score": 4,
+        "what_happens": "The streamer drives a damaged white SUV on a highway while law enforcement vehicles follow, then expresses disbelief that someone survived an unclear event before the view shifts to an aerial landscape.",
+        "hook": "",
+        "title": "",
+        "reason": "The transcript is scattered and includes an incoherent line at 29.4 seconds. The payoff for 'how are you alive' is never shown or explained, so a stranger cannot follow a clear setup, moment, and reaction without outside context.",
+        "start": 0,
+        "end": 0
+      },
+      {
+        "judge": "or-gemma4-31b-free",
+        "secs": 6.3,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-claude-haiku-5.5",
+        "secs": 7.2,
+        "keep": false,
+        "score": 4,
+        "what_happens": "The streamer is in a police chase with sheriff SUVs in what appears to be a non-GTA rural setting, and the transcript is too garbled to confirm the setup or payoff.",
+        "hook": "",
+        "title": "",
+        "reason": "Rejected: the frames show a HUD and sheriff-SUV chase that do not clearly confirm GTA VI gameplay, and the transcript is garbled and ASR-broken with no clear setup or payoff a stranger could follow. Campaign rules require GTA VI only and a clear moment, so this is too weak and uncertain to post.",
+        "start": 0,
+        "end": 0
+      },
+      {
+        "judge": "or-gpt-6-luna",
+        "secs": 15.4,
+        "keep": false,
+        "score": 5,
+        "what_happens": "Bobby says cops are on him, and the frames show a police vehicle following his car. He later reacts by asking how someone is still alive, but the transcript does not make clear who he means or what happened.",
+        "hook": "He drives with cops behind him",
+        "title": "Bobby Vanriper Drives With Cops Behind Him #shorts",
+        "reason": "The pursuit is visible, but the apparent payoff and the person Bobby is reacting to are unclear. The cut is mostly driving and commentary, without a clear, self-contained moment a new viewer can follow.",
+        "start": 26,
+        "end": 56
+      },
+      {
+        "judge": "or-deepseek-v4.1-flash",
+        "secs": 19.8,
+        "keep": false,
+        "score": 4,
+        "what_happens": "Bobby drives with a sheriff cruiser chasing him, his white SUV ends up with a shattered rear window beside the patrol car, and he later reacts to the chase. His lines around the reaction are garbled and the payoff is never clearly stated, so there is no clean setup-and-payoff a stranger could follow.",
+        "hook": "Cops chase him, car window broken",
+        "title": "Bobby Vanriper's cop chase ends with a broken window #shorts",
+        "reason": "The audio is mostly mumbled and incoherent ('I'm driving on brake roading', 'now we are this guy's I'm getting slime I gotta get these truck now'), the key reaction at 45 s is unintelligible and needs outside context to follow, and no clear setup and payoff can be confirmed from the streamer's words or the game text, so neither a grounded hook nor readable captions can be written without guessing.",
+        "start": 24.7,
+        "end": 56.0
+      },
+      {
+        "judge": "or-qwen3.8-flash",
+        "secs": 477.8,
+        "keep": true,
+        "score": 7,
+        "what_happens": "Bobby crashes in GTA 6, gets chased by cops, and reacts after surviving the chase.",
+        "hook": "Bobby crashes, cops chase him",
+        "title": "Bobby Vanriper crashes during GTA VI police chase #shorts",
+        "reason": "The cut has a clear setup and payoff: Bobby crashes, cops chase him, and his first reaction confirms he survived. Bobby is visible and GTA 6 gameplay is clear.",
+        "start": 1.6,
+        "end": 52.3
+      }
+    ],
+    "heard": "Oh I just crashed. Yeah it's wrapped. I'm driving on brake roading. Look at all the cops on me! now we are this guy's I'm getting slime I gotta get these truck now how how the fuck fuck are you alive bro I don't know that was so fun I think slumped bro holy shit. That was a crazy chase. Ooh, look at this truck for me.",
+    "seen": {
+      "summary": "A police car drives on a highway, crashes into traffic, and ends up in a field before the character is seen running on foot.",
+      "events": [
+        "White police car drives on highway",
+        "Police car crashes into other vehicles",
+        "Police car crashes into a field",
+        "Character runs on foot near parked trucks"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "campaign_id": "bobby-vanriper-gta6",
+    "vod_url": "https://www.twitch.tv/videos/2942785451",
+    "win_start": 3575.0,
+    "at": "2026-11-29T15:48:31+00:00",
+    "results": [
+      {
+        "judge": "groq-gpt-oss-120b",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "gemini-flash",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-nemotron-vl-free",
+        "secs": 25.7,
+        "keep": false,
+        "score": 4,
+        "what_happens": "The streamer drives to a hotel valet, asks the price, then reacts to something off-screen while the conversation shifts to Red Dead Redemption 2 poker.",
+        "hook": "Streamer reacts to burnt person",
+        "title": "Bobby Vanriper GTA 6 valet moment #shorts",
+        "reason": "The transcript is scattered and lacks a clear setup and payoff a stranger can follow; it references Red Dead Redemption 2, creating confusion about whether this is GTA 6 only; no strong funny, crazy, or surprising moment is clearly shown.",
+        "start": 30,
+        "end": 45
+      },
+      {
+        "judge": "or-gemma4-31b-free",
+        "secs": 6.4,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-claude-haiku-5.5",
+        "secs": 5.1,
+        "keep": false,
+        "score": 4,
+        "what_happens": "Unclear. The streamer asks about valet parking ($50) in GTA VI, then reacts to chat about Red Dead Redemption 2 poker. The frames show a valet stand and a group outside the Grand Majestic Aparthotel, but no clear event.",
+        "hook": "Streamer asks about valet parking prices",
+        "title": "Bobby Vanriper asks about GTA 6 valet parking #shorts",
+        "reason": "The moment has no clear setup and payoff. The 'shot them up' line is chat text about a different game (Red Dead Redemption 2), not the streamer's GTA 6 gameplay. The transcript is largely incoherent and the on-screen text is unreadable, so a stranger could not follow it without outside context.",
+        "start": 30,
+        "end": 50
+      },
+      {
+        "judge": "or-gpt-6-luna",
+        "secs": 9.4,
+        "keep": false,
+        "score": 5,
+        "what_happens": "Bobby asks how much valet parking costs and gets the answer “Fifty.” He reacts with “What the fuck?”",
+        "hook": "The valet charges fifty dollars",
+        "title": "Bobby Vanriper Asks the Valet Price #shorts",
+        "reason": "The valet price and reaction are clear, but the exchange has little payoff and is not compelling enough for this campaign’s required standout moment.",
+        "start": 20.8,
+        "end": 33.1
+      },
+      {
+        "judge": "or-deepseek-v4.1-flash",
+        "secs": 8.1,
+        "keep": false,
+        "score": 3,
+        "what_happens": "Bobby drives through the city at night, spots a valet stand and asks the price (\"Fifty\"), then reacts in surprise at a very red/burnt-looking person on the sidewalk while chat talks about Red Dead Redemption 2 poker. No clear event happens beyond driving, asking a price and two startled comments.",
+        "hook": "Bobby asks the valet price then spots a red pedestrian",
+        "title": "Bobby Vanriper asks valet price in GTA 6 #shorts",
+        "reason": "The window is just driving, asking a valet price and remarking that a pedestrian looks red/burnt. There is no clear setup and payoff a stranger could follow, and the most repeated lines are the streamer reading a chat message about Red Dead Redemption 2 poker, not a GTA 6 event. Too thin and context-dependent to publish.",
+        "start": 18.9,
+        "end": 36.0
+      },
+      {
+        "judge": "or-qwen3.8-flash",
+        "secs": 184.2,
+        "keep": false,
+        "score": 4,
+        "what_happens": "Bobby says someone is red and burnt, then reacts to an on-screen chat message about losing poker and shooting someone. The cut is mostly a chat reaction while he is walking near a red car, not a clear GTA 6 gameplay moment.",
+        "hook": "He reads a chat message",
+        "title": "Bobby Vanriper Reacts to GTA 6 Chat #shorts",
+        "reason": "The moment is mainly reading/reacting to chat while driving/walking, with no clear in-game setup and payoff; it is too low-effort for the campaign.",
+        "start": 43.6,
+        "end": 53.8
+      }
+    ],
+    "heard": "Look, there's someone over there. Hold on. What the hell they got going on here? Yo, how much is valet? Fifty. What the fuck? Look how red he is, bro. He's so burnt. Playing Red Dead Redemption 2 in poker, but I lost. So I shot them up. Bro, what? Oh, you're playing poker in Red Dead. yeah psych major holy by the elevator they don't seem to garden now they got something going on",
+    "seen": {
+      "summary": "The streamer drives a car at night, then stands outside a building and opens the weapon menu.",
+      "events": [
+        "Player drives a car down a street",
+        "Player character stands outside a building",
+        "Player opens the weapon wheel menu"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "campaign_id": "bobby-vanriper-gta6",
+    "vod_url": "https://www.twitch.tv/videos/2942785451",
+    "win_start": 14055.0,
+    "at": "2026-11-29T15:53:05+00:00",
+    "results": [
+      {
+        "judge": "groq-gpt-oss-120b",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "gemini-flash",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-nemotron-vl-free",
+        "secs": 54.3,
+        "keep": true,
+        "score": 8,
+        "what_happens": "Bobby Vanriper jumps out of a vehicle during a police chase, reacts with shock, climbs a ladder, and spots a briefcase.",
+        "hook": "Streamer spots briefcase after jump",
+        "title": "Bobby Vanriper spots briefcase after jump #shorts",
+        "reason": "Clear GTA 6 gameplay featuring Bobby with a setup (jump out), moment (ladder and briefcase discovery), and strong reaction (OHHHHH). No rule violations; the streamer is present and the payoff is visible within the window.",
+        "start": 41.0,
+        "end": 71.0
+      },
+      {
+        "judge": "or-gemma4-31b-free",
+        "secs": 6.4,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-claude-haiku-5.5",
+        "secs": 6.1,
+        "keep": false,
+        "score": 5,
+        "what_happens": "Bobby is in a GTA 6 police chase. A police vehicle crashes and explodes at a checkpoint, and he jumps out into water. He climbs a ladder and talks about a briefcase. The transcript is fragmented, and the key payoff depends on context the cut does not show.",
+        "hook": "Bobby jumps out into water during chase",
+        "title": "Bobby Vanriper jumps into water during police chase #shorts",
+        "reason": "Transcript is fragmented, with a long silent gap from 26s to 41s and mumbled lines like 'to be remained active for senior caution'. The briefcase payoff is unclear, and a stranger cannot follow the story without outside context. Frames show a crash and water, but the moment is not self-contained enough for a Short.",
+        "start": 36,
+        "end": 58
+      },
+      {
+        "judge": "or-gpt-6-luna",
+        "secs": 8.9,
+        "keep": true,
+        "score": 7,
+        "what_happens": "A vehicle crashes at a roadblock, and Bobby jumps out into the water. Underwater, he spots a ladder and reacts.",
+        "hook": "He escapes into the water",
+        "title": "Bobby Vanriper Escapes Into the Water #shorts",
+        "reason": "The frames show a vehicle collision followed by Bobby underwater, and his words follow the escape and ladder discovery. The crash, escape, and reaction make a clear short moment.",
+        "start": 41.9,
+        "end": 71.9
+      },
+      {
+        "judge": "or-deepseek-v4.1-flash",
+        "secs": 39.5,
+        "keep": true,
+        "score": 7,
+        "what_happens": "After a crash near a police car, Bobby jumps out into the water, finds a ladder, and discovers a briefcase that he picks up.",
+        "hook": "He finds a briefcase underwater",
+        "title": "Bobby Vanriper Finds a Briefcase Underwater #shorts",
+        "reason": "The cut has a clear setup (crash and jump into water), a surprising payoff (finding a briefcase), and Bobby's first reaction; no campaign rule is broken.",
+        "start": 41.9,
+        "end": 73.6
+      },
+      {
+        "judge": "or-qwen3.8-flash",
+        "secs": 222.0,
+        "keep": true,
+        "score": 7,
+        "what_happens": "Bobby Vanriper is in a GTA VI shootout, jumps out into water, and grabs a briefcase after finding a ladder.",
+        "hook": "He jumps into water, grabs briefcase",
+        "title": "Bobby Vanriper Jumps Into Water, Grabs Briefcase #shorts",
+        "reason": "Clear setup, jump-out reaction, and briefcase payoff; no spoilers or campaign rule breaks.",
+        "start": 21.6,
+        "end": 62.0
+      }
+    ],
+    "heard": "Oh we're kicked. Jason shoot! AHHHH! We gotta heal! All units have an officer down on the real to island, to be remained active for senior caution. You just gotta kill this guy! Oh my god! Oh my god! Oh Oh my god! the f- Jump out! OHHHHH! There's a ladder! What What is this briefcase? I want it. Can I have the briefcase please? Oh, Oh, I have it. might get away.",
+    "seen": {
+      "summary": "The player drives a black SUV, engages in a gunfight on a highway, and a character climbs a ladder.",
+      "events": [
+        "Player drives a black SUV on a highway",
+        "Player shoots at a pedestrian on the road",
+        "Player aims a rifle from a vehicle",
+        "Female character climbs a ladder"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "campaign_id": "bobby-vanriper-gta6",
+    "vod_url": "https://www.twitch.tv/videos/2942785451",
+    "win_start": 5185.0,
+    "at": "2026-11-29T15:59:20+00:00",
+    "results": [
+      {
+        "judge": "groq-gpt-oss-120b",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "gemini-flash",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-nemotron-vl-free",
+        "secs": 49.5,
+        "keep": false,
+        "score": 4,
+        "what_happens": "The streamer rides in a car at night while complaining that another player named Lucy is driving recklessly, cutting over without signaling, and causing them to miss an exit.",
+        "hook": "Passenger yells about reckless driving",
+        "title": "",
+        "reason": "The clip is mostly the streamer chatting while driving and complaining about another player's driving. No clear visual payoff, crash, or surprising moment is shown in the frames or confirmed by the transcript. Chatting while driving is explicitly not a moment, and the payoff (missing an exit) is too weak for a stranger scrolling Shorts.",
+        "start": 30,
+        "end": 55
+      },
+      {
+        "judge": "or-gemma4-31b-free",
+        "secs": 6.3,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-claude-haiku-5.5",
+        "secs": 4.4,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-gpt-6-luna",
+        "secs": 4.2,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-deepseek-v4.1-flash",
+        "secs": 10.3,
+        "keep": false,
+        "score": 4,
+        "what_happens": "Bobby rides along while Lucy drives the race to the Y Hotel, cutting across lanes without signalling, and they blow past their exit as Bobby reacts.",
+        "hook": "Lucy misses the exit",
+        "title": "Bobby Vanriper: Lucy Misses the Exit #shorts",
+        "reason": "It is a routine drive with complaining chatter and a minor missed exit; there is no clear setup and payoff or strong first reaction a stranger scrolling Shorts would care about, so it fails the 7+ bar.",
+        "start": 6.7,
+        "end": 54.0
+      },
+      {
+        "judge": "or-qwen3.8-flash",
+        "secs": 193.5,
+        "keep": false,
+        "score": 4,
+        "what_happens": "Bobby is in a car at night during a hotel race and complains about someone driving badly, then says they missed the exit. The clip is mostly driving and talking, with no clear crash, chase, or payoff shown.",
+        "hook": "Bobby misses exit during race",
+        "title": "Bobby Vanriper misses exit in GTA VI #shorts",
+        "reason": "The moment is mostly driving and incoherent commentary; it lacks a clear setup and payoff that a stranger can follow, so it is too weak for the campaign.",
+        "start": 15,
+        "end": 58
+      }
+    ],
+    "heard": "Oh here we go. Oh Lucy you fucking... Lucy Lucy is trying to kill us. she doing that oh my god what is she doing because you're driving like a nut and you're cutting over last second you're not using your signal how to hit slimed bro now you follow me shit we miss our exit",
+    "seen": {
+      "summary": "A player drives a teal sports car through a city at night, navigating streets and highways while a streamer is visible in the webcam.",
+      "events": [
+        "Player drives a teal sports car through city intersections",
+        "Car passes under an overpass",
+        "Vehicle drives along a highway with palm trees"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "campaign_id": "bobby-vanriper-gta6",
+    "vod_url": "https://www.twitch.tv/videos/2942785451",
+    "win_start": 13720.0,
+    "at": "2026-11-29T16:04:24+00:00",
+    "results": [
+      {
+        "judge": "groq-gpt-oss-120b",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "gemini-flash",
+        "secs": 0.0,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-nemotron-vl-free",
+        "secs": 58.9,
+        "keep": true,
+        "score": 7,
+        "what_happens": "Bobby Vanriper plays GTA 6 when a sticky bomb explodes near his character on the street. He laughs and says 'day uh oh' as the fire burns behind him.",
+        "hook": "Sticky bomb explodes near streamer",
+        "title": "Bobby Vanriper sticky bomb explodes #shorts",
+        "reason": "Clear explosion moment with streamer reaction and on-screen confirmation of sticky bomb.",
+        "start": 30.5,
+        "end": 60.5
+      },
+      {
+        "judge": "or-gemma4-31b-free",
+        "secs": 6.3,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-claude-haiku-5.5",
+        "secs": 4.6,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-gpt-6-luna",
+        "secs": 4.3,
+        "error": "no LLM available for cut/title - retry next run"
+      },
+      {
+        "judge": "or-deepseek-v4.1-flash",
+        "secs": 42.8,
+        "keep": true,
+        "score": 8,
+        "what_happens": "Bobby says he thought they were having a nice day, then a sticky bomb goes off in the street and he reacts with \"uh oh.\"",
+        "hook": "Bobby's sticky bomb explodes",
+        "title": "Bobby Vanriper's Sticky Bomb Explodes #shorts",
+        "reason": "Clear GTA 6 gameplay with a visible sticky-bomb explosion and Bobby's immediate reaction; Bobby is on camera and there are no campaign red flags.",
+        "start": 27.0,
+        "end": 57.0
+      },
+      {
+        "judge": "or-qwen3.8-flash",
+        "secs": 207.6,
+        "keep": false,
+        "score": 5,
+        "what_happens": "Bobby's GTA 6 stream shows a sticky bomb and a street explosion, but the spoken lines are incomplete and the reaction is delayed.",
+        "hook": "Sticky bomb explodes on street",
+        "title": "Bobby Vanriper sticky bomb explosion #shorts",
+        "reason": "The transcript is too thin and partly incoherent, and the sticky bomb/explosion is not clearly tied to Bobby's gameplay or a first reaction, making it too weak for the campaign.",
+        "start": 30.5,
+        "end": 54.7
+      }
+    ],
+    "heard": "Oh my god, this guy's trying to kill me. Dude, the Road Ragers are actually so fucking annoying. Oh Had a little too much it I thought we were having a nice day uh oh",
+    "seen": {
+      "summary": "Streamer drives a car, shoots a pedestrian, checks inventory, and aims a rifle at a vehicle on a city street.",
+      "events": [
+        "Player drives a teal convertible car",
+        "Player shoots at a man in a blue shirt",
+        "Player opens the weapon inventory menu",
+        "Player aims a rifle at a yellow car"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    }
+  }
+]
