@@ -581,7 +581,19 @@
   "kickvod:01a224bd-df68-7029-bee3-fdc8c192c2b8": {
     "url": "https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "title": "kick-vod video #01a224bd-df68-7029-bee3-fdc8c192c2b8",
-    "scanned_until": 12820.6,
-    "last_scan": "2026-11-29T04:44:15+00:00"
+    "scanned_until": 16420.6,
+    "last_scan": "2026-11-29T06:04:17+00:00"
+  },
+  "twitchvod:v2943840595": {
+    "url": "https://www.twitch.tv/videos/2943840595",
+    "title": "[77/365] ⛄🎁 LETS GET VERIFIED!! ⛄🎁 GTA GAMEPLAY GETTING TO 90% ⛄🎁 FORTNITE TOURNY TMR FOR 100$? ⛄🎁 !CLIPPING ⛄🎁 !DISCORD",
+    "scanned_until": 15684.0,
+    "last_scan": "2026-11-29T06:04:53+00:00"
+  },
+  "twitchvod:v2943625683": {
+    "url": "https://www.twitch.tv/videos/2943625683",
+    "title": "[77/365] ⛄🎁 LETS GET VERIFIED!! ⛄🎁 GTA GAMEPLAY GETTING TO 90% ⛄🎁 FORTNITE TOURNY TMR FOR 100$? ⛄🎁 !CLIPPING ⛄🎁 !DISCORD",
+    "scanned_until": 3600.0,
+    "last_scan": "2026-11-29T06:05:40+00:00"
   }
 }

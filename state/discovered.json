@@ -280,8 +280,8 @@
     "host": "Ruckus",
     "board": "content_rewards",
     "type": "cpm",
-    "cpm": 2.0,
-    "budget_left_usd": 79,
+    "cpm": 2,
+    "budget_left_usd": 1000,
     "platforms": [
       "youtube",
       "tiktok"
@@ -293,7 +293,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-28T21:51:45+00:00"
+    "last_seen": "2026-11-29T06:03:50+00:00"
   },
   "kreekcraft-gta-6-clipping": {
     "name": "KreekCraft GTA 6 Clipping",
@@ -345,7 +345,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.7,
-    "budget_left_usd": 647,
+    "budget_left_usd": 2000,
     "platforms": [
       "youtube",
       "tiktok",
@@ -359,7 +359,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T02:35:58+00:00"
+    "last_seen": "2026-11-29T06:03:50+00:00"
   },
   "fr-4-000-bichou-miami-gta-6": {
     "name": "FR $4,000 BICHOU MIAMI GTA 6",
@@ -538,8 +538,8 @@
     "host": "BenDaDonnn",
     "board": "content_rewards",
     "type": "cpm",
-    "cpm": 1.0,
-    "budget_left_usd": 3100,
+    "cpm": 1,
+    "budget_left_usd": 10000,
     "platforms": [
       "youtube",
       "tiktok"
@@ -551,7 +551,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T02:35:58+00:00"
+    "last_seen": "2026-11-29T06:03:50+00:00"
   },
   "gattouz-gta-vi-1win": {
     "name": "GATTOUZ × GTA VI × 1WIN",
@@ -2183,8 +2183,8 @@
     "cpm": 0.7,
     "budget_left_usd": 957,
     "platforms": [
-      "tiktok",
-      "youtube"
+      "youtube",
+      "tiktok"
     ],
     "apply_first": false,
     "streamer": null,
@@ -2193,7 +2193,7 @@
     "first_seen": "2026-11-22T20:49:54+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-28T22:49:24+00:00"
+    "last_seen": "2026-11-29T06:03:25+00:00"
   },
   "gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "GTA VI Lucia vs Fanvue AI Lucia",
@@ -2484,15 +2484,18 @@
     "last_seen": "2026-11-29T01:13:07+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
-    "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
+    "name": "Bounty – GTA VI Lucia vs Fanvue AI Lucia",
     "host": null,
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 13000,
+    "budget_left_usd": 12554,
     "platforms": [
+      "youtube",
+      "tiktok",
       "instagram",
-      "tiktok"
+      "x",
+      "facebook"
     ],
     "apply_first": false,
     "streamer": null,
@@ -2501,7 +2504,7 @@
     "first_seen": "2026-11-24T04:03:42+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-28T18:55:22+00:00"
+    "last_seen": "2026-11-29T06:03:25+00:00"
   },
   "donbet-donbet-logo-campaign-gta6": {
     "name": "DonBet - DonBet Logo Campaign (GTA6)",
@@ -3556,12 +3559,12 @@
     "last_seen": "2026-11-29T02:35:55+00:00"
   },
   "music-promo-clippers-gta-vi-things-i-could-ve-said": {
-    "name": "Music Promo Clippers GTA VI \"Things I Could've Said\"",
+    "name": "Music Promo Clippers – GTA VI \"Things I Could've Said\"",
     "host": null,
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.18,
-    "budget_left_usd": 997,
+    "budget_left_usd": 987,
     "platforms": [
       "youtube",
       "tiktok"
@@ -3573,7 +3576,7 @@
     "first_seen": "2026-11-26T19:42:52+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-28T21:51:45+00:00"
+    "last_seen": "2026-11-29T06:03:25+00:00"
   },
   "gta-clips-arthurtv": {
     "name": "GTA Clips (ArthurTV)",
@@ -3636,16 +3639,16 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 442,
+    "budget_left_usd": 1000,
     "platforms": [],
     "apply_first": false,
-    "streamer": null,
+    "streamer": "worm",
     "url": null,
     "status": "open",
     "first_seen": "2026-11-27T02:42:16+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T02:35:58+00:00"
+    "last_seen": "2026-11-29T06:03:50+00:00"
   },
   "money-for-nothing-gta-6-edits": {
     "name": "Money For Nothing [GTA 6 EDITS]",
@@ -4836,17 +4839,17 @@
     "host": null,
     "board": "content_rewards",
     "type": "cpm",
-    "cpm": 1.0,
-    "budget_left_usd": 6900,
+    "cpm": 1,
+    "budget_left_usd": 10000,
     "platforms": [],
     "apply_first": false,
-    "streamer": null,
+    "streamer": "BICHOU MIAMI",
     "url": null,
     "status": "open",
     "first_seen": "2026-11-28T22:49:24+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-29T02:35:58+00:00"
+    "last_seen": "2026-11-29T06:03:50+00:00"
   },
   "whop-com-experiences-exp-6n20gxkjadve2m-campaigns-bd9632e3-c2f9-4277-bd18-ce4042": {
     "name": "whop.com/experiences/exp_6N20gxKJAdve2m/campaigns/bd9632e3-c2f9-4277-bd18-ce4042734181",
@@ -4902,5 +4905,51 @@
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
     "last_seen": "2026-11-29T02:35:55+00:00"
+  },
+  "ruckus-dasgasd3m-x-ruckus-gta-6": {
+    "name": "Ruckus – Dasgasd3m x RUCKUS | GTA 6",
+    "host": null,
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 2.0,
+    "budget_left_usd": 181,
+    "platforms": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "x",
+      "facebook"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-11-29T06:03:25+00:00",
+    "source_board": "https://gtaclipper.com/campaigns",
+    "needs_review": true,
+    "last_seen": "2026-11-29T06:03:25+00:00"
+  },
+  "reach-9-000-jason-pool-campaign": {
+    "name": "Reach – $9,000 Jason Pool Campaign",
+    "host": null,
+    "board": "content_rewards",
+    "type": "pool",
+    "cpm": null,
+    "budget_left_usd": null,
+    "platforms": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "x",
+      "facebook"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-11-29T06:03:25+00:00",
+    "source_board": "https://gtaclipper.com/campaigns",
+    "needs_review": true,
+    "last_seen": "2026-11-29T06:03:25+00:00"
   }
 }
