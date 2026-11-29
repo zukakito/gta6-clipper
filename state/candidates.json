@@ -334,84 +334,6 @@
     "reason": "The transcript does not describe a concrete GTA 6 gameplay moment such as a chase, crash, or funny reaction. It is vague chatter without a clear setup and payoff, so it would not engage viewers."
   },
   {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 16820.0,
-    "score": 2.593426576895926,
-    "win_start": 16775.0,
-    "win_end": 16850.0,
-    "found_at": "2026-11-26T12:45:03+00:00",
-    "status": "rejected",
-    "reason": "No clear gameplay moment, reaction, or event is described; the transcript is just filler talk, which does not meet the campaign's requirement for an interesting GTA 6 clip."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 16040.0,
-    "score": 2.485619820032181,
-    "win_start": 15995.0,
-    "win_end": 16070.0,
-    "found_at": "2026-11-26T12:45:03+00:00",
-    "status": "rejected",
-    "reason": "No identifiable GTA 6 gameplay moment, chase, crash, or reaction is evident; the transcript is only incoherent talk, so the clip lacks a clear setup and payoff."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 15080.0,
-    "score": 2.323572952497032,
-    "win_start": 15035.0,
-    "win_end": 15110.0,
-    "found_at": "2026-11-26T12:45:03+00:00",
-    "status": "rejected",
-    "reason": "gameplay is black/loading for 58% of the clip"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 16420.0,
-    "score": 2.152920934904468,
-    "win_start": 16375.0,
-    "win_end": 16450.0,
-    "found_at": "2026-11-26T12:45:03+00:00",
-    "status": "rejected",
-    "reason": "The transcript does not reveal any clear in‑game action, setup, or payoff; there is no identifiable moment that a viewer could understand without additional context."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 16205.0,
-    "score": 1.9487398007182284,
-    "win_start": 16160.0,
-    "win_end": 16235.0,
-    "found_at": "2026-11-26T12:45:03+00:00",
-    "status": "rejected",
-    "reason": "The transcript does not clearly describe any specific GTA 6 gameplay event, chase, crash, or other moment that a viewer can understand without additional context. There is no distinct setup, payoff, or reaction that meets the campaign's standards for an engaging short."
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2941120302",
-    "vod_url": "https://www.twitch.tv/videos/2941120302",
-    "vod_title": "Streaming GTA 6 (gone right)",
-    "t": 15380.0,
-    "score": 1.5763011434299696,
-    "win_start": 15335.0,
-    "win_end": 15410.0,
-    "found_at": "2026-11-26T12:45:03+00:00",
-    "status": "rejected",
-    "reason": "gameplay is black/loading for 42% of the clip"
-  },
-  {
     "campaign_id": "parkerr-gta6",
     "vod_id": "twitchvod:v2941649729",
     "vod_url": "https://www.twitch.tv/videos/2941649729",
@@ -1534,7 +1456,9 @@
     "win_start": 16845.6,
     "win_end": 16920.6,
     "found_at": "2026-11-29T07:15:32+00:00",
-    "status": "new"
+    "status": "rejected",
+    "heard": "nigga like a mexican uncle named oscar who watches soccer and drinks modelos in his garage all day chill his ass who said about faco gta6 i just got the new car look like an uncle are you ready i i like those glasses yeah i i'm ready let me see let me see shine gta6 yeah and i love carrie GTA 6 And I love dicks GTA 6 I just got a knee I just got a knee GTA GTA 6 I just got a knee 6 I just got a knee GTA 6 I just got Yo Nigga hit now GTA dick I I just got a knee Hold on, I got a fun description. I feel like I'm on coke right now, nigga. That Wendy's, nigga, that Wendy's gave you energy. And I just woke up too. How I played a bot, DJ",
+    "reason": "prefilter: 4 slurs in the window"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -1676,8 +1600,9 @@
     "win_start": 20822.834,
     "win_end": 20897.834,
     "found_at": "2026-11-29T07:16:50+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*20822.83-20897.83', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1fa65-962_20867.mp4', 'https://kick.com/dasgasd3m/videos/01a1fa65-9620-775a-8dc0-b3e82aa77f6c#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -1689,8 +1614,9 @@
     "win_start": 20397.834,
     "win_end": 20472.834,
     "found_at": "2026-11-29T07:16:50+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*20397.83-20472.83', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1fa65-962_20442.mp4', 'https://kick.com/dasgasd3m/videos/01a1fa65-9620-775a-8dc0-b3e82aa77f6c#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -1979,8 +1905,10 @@
     "win_start": 7840.0,
     "win_end": 7915.0,
     "found_at": "2026-11-29T07:19:56+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I started to lose my guns. Oh, Oh, I got them back. Interesting. We gotta go here, right? Also Also with save. Alpha, uh, if I'm live later and you're live while I'm live, I'll try to radio, green boy. 72%. Let's fucking go, dude. my god. I think I want to do the finale Sunday. I'm going to dress up and everything. I want to beat the game before Monday. Because I want to get back into the Fortnite streams and the Minecraft. I think I'm going to get... I'm going to hop back on Minecraft, rainboy. Can you promote my Discord? Promoting my Discord. Put it in self-promo so people join. I'm sure Vingx and everybody will join. And And they'll probably help, they can help you out too, like games and",
+    "reason": "prefilter: Just chat, no in-game event"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -1992,8 +1920,10 @@
     "win_start": 6490.0,
     "win_end": 6565.0,
     "found_at": "2026-11-29T07:19:56+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Oh my god. We're cooked. I don't like this music. I don't like this music. Oh my god. Oh my god. Oh my god. Mia's kidnapped, guys. Should we let her go? Oh shit, they went through here. I can't drive the car. I can't drive this car on off-roading man",
+    "reason": "vision review: The visual content does not support the hook or title. The frames show a car driving through a rural area and stopping in a junkyard, with no visual evidence of a kidnapping, a character named Mia, or any panic-inducing event. The gameplay is just driving, which fails to match the dramatic narrative"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2006,7 +1936,9 @@
     "win_end": 7565.0,
     "found_at": "2026-11-29T07:19:56+00:00",
     "status": "new",
-    "backfill": true
+    "backfill": true,
+    "heard": "You think they think you ready? Like when you go back to the rest, they're gonna thank you for all this? You think they're gonna crown your bitch ass? Now why don't y'all chill the fuck out, get back in your cars, and we can forget this shit ever happened. Oh my god, that kid fucking sucked. Pick up the gun, Lucia. Oh! Oh my god, oh! It's our turn. Oh, fuck. Did we kill that guy? Good aim. I kind of want this guy's gun. Thank you. My god the guy on the roof is shooting. What the fuck?",
+    "deferrals": 1
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2130,9 +2062,15 @@
     "win_start": 1344.0,
     "win_end": 1419.0,
     "found_at": "2026-11-29T07:21:18+00:00",
-    "status": "new",
+    "status": "rejected",
     "backfill": true,
-    "deferrals": 1
+    "deferrals": 1,
+    "heard": "Driving in this is so hard. I've always wanted to do this, I'm sorry. On board car, suspect people identified as a late model Fister Comet. Come on. Oh! Oh no! I tried. Dang it.",
+    "reason": "No clear GTA VI gameplay event is described; the transcript only shows vague reactions without a concrete setup or payoff.",
+    "judge": {
+      "score": 4,
+      "what_happens": "The streamer reacts with surprise and frustration, but the transcript does not reveal a specific in‑game event."
+    }
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2144,8 +2082,10 @@
     "win_start": 2624.0,
     "win_end": 2699.0,
     "found_at": "2026-11-29T07:21:18+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "and you can celebrate a successful run why am I on this account? I don't know, who is it? Titan? well this is it man, you've learned all you can from me. You'll go far my friend. Good career for you if you want it. it. could be like me one day, but yeah, for me time I tap out of this business. If I go dark, I'm living a good life. Sun, beard, nose down, that pure white sand for the IAA. Fucking ads. You got another ad? I thought we got rid of them today. Hey, you should just sub. You're always in the stream, bro. You have Amazon Prime? Does your dad or mom have Amazon Prime? Where's that mom? Oh, shitting. Yeah? Connect it to your Twitch so that you can sub and then you don't have ads. It's ",
+    "reason": "prefilter: only chat, no in-game action"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2157,8 +2097,10 @@
     "win_start": 4819.0,
     "win_end": 4884.0,
     "found_at": "2026-11-29T07:21:18+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "B-trailer is eastbound. Suspects vehicle is a 2010 Dalivander bar. Suspects may be in possession of a weapon, weapon, we're going to confirm. Available in a separate landing contact. Stop! Don't have me at all! Joining him from the West Infantry. I'm fucked. Shit! It's my turn! Hurry up! Oh Thanks for help you see ya our Jason what the fuck was that? Would you wear it? Yeah, I'd put it on.",
+    "reason": "prefilter: No clear in-game action or reaction"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2170,8 +2112,10 @@
     "win_start": 2934.0,
     "win_end": 3009.0,
     "found_at": "2026-11-29T07:21:18+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Oh like her prime? Her Amazon Prime? I mean I guess you could wait. But yeah that's what I would definitely connect Twitch Prime bro it's so worth it. Games uses it all the time. What was that? What the hell was that noise?",
+    "reason": "prefilter: No in-game action, just chat talk"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2183,8 +2127,10 @@
     "win_start": 3854.0,
     "win_end": 3929.0,
     "found_at": "2026-11-29T07:21:18+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Who's RK? RK would want to buy this. Where is he? I just saw it on the map. Oh here it is. Taking a fast shoot right now in LA while watching a a you employed piece of shit. Wait what? Are you in LA right now? I've never been to LA. I'm gonna go probably over the summer. I wanna go to San Diego in October. October. I'll probably when I go to like LA, like San Diego, because I wanna go to TwitchCon year and stream it meet some people so probably I'll probably do that San Diego next year hold up let me redo that clip yeah I I think you're reading a new chat okay haha",
+    "reason": "prefilter: Just chat reading, no in-game action"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2322,8 +2268,10 @@
     "win_start": 32981.484,
     "win_end": 33056.484,
     "found_at": "2026-11-29T07:22:00+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Cookie, huh? Lucia? Beautiful. The name, too. Ha, ha, ha. I'm Frankie Delight. Can I have my paycheck? You don't. Shut up, Lucia. I try not to in public. Oh, well. That is a shame, huh? I got it in the office, Vic. Come on. Hey, hey, hey, hey, hey, hey, hey, easy with that, easy with that. I told you, one swing, one. That's all you need. The fuck? I will be coming here with Jason. That lazy fucko was supposed to walk me to my car, but he went home early. What's up with that, hmm? That shit looks way too real. This, This, like, the strip club, like, they made their booties look fucking real. The sweat, the texture. at this horny-ass bald nigga. That little-ass, saggy-ass butt. There's your is",
+    "reason": "prefilter: Just chat, no in-game action"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2335,8 +2283,10 @@
     "win_start": 35661.484,
     "win_end": 35736.484,
     "found_at": "2026-11-29T07:22:00+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Oh shit! Oh shit! Oh shit! Oh shit! Really guys? Oh shit! I was kidding! Let's go! Say it again! Oh shit! We're just messing with you! Wow! Damn it! Shit! Yeah! Try driving it now! Stupid bitch. Oh shit. Like, why the fuck would it give me the ignite option? Why would it give me the ignite option? you're lucky I didn't do worse stupid bitch",
+    "reason": "vision review: The clip fails the gameplay check because the middle frame (16s) shows a 'Wasted' screen, which is a death screen rather than active gameplay. Additionally, the hook is misleading; the visual evidence shows the character walking away from a crashed vehicle, not driving it, and the 'Wasted' screen in"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2348,8 +2298,9 @@
     "win_start": 32831.484,
     "win_end": 32906.484,
     "found_at": "2026-11-29T07:22:00+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*32831.48-32906.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_32876.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2389,8 +2340,10 @@
     "win_start": 1045.0,
     "win_end": 1120.0,
     "found_at": "2026-11-29T07:22:14+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I have like a woman, I got you. Hold on. Okay. Oh my goodness, Jason is texting me? What is that? I think this is happening, my phone. Oh, I just said a curb. I bet. I'm so sorry, this rain is stressing me out. I need to go on Stamatic right now. Shit talking me God that guy is so hot oh Oh my god, I said a trooper I just said a trooper Peace Now we try like a man Clip that, bro, that was funny I'll be driving a little bit Dude, I'm flying right now We must beat this storm",
+    "reason": "prefilter: No clear in-game action or funny moment detected"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2402,8 +2355,10 @@
     "win_start": 490.0,
     "win_end": 565.0,
     "found_at": "2026-11-29T07:22:14+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "sweet damn Avery Allen and Co. Aviation Services what you talking about McCombin skips I hope you're talking about not playing for the the land me see a brick to a drug bust that's how I feel before the government is trying to want to hear it said hop off the crack. I tell him I'm going to sell the crack right now. That's why I'm in the plane. I'm going to sell all the crack to the homeless people. That's the target audience. You asked for some? Yeah, but at least because you don't have a girlfriend. Yes.",
+    "reason": "prefilter: No game action, just chat chatter"
   },
   {
     "campaign_id": "bobby-vanriper-gta6",
@@ -2577,8 +2532,9 @@
     "win_start": 3150.0,
     "win_end": 3217.833999999999,
     "found_at": "2026-11-29T07:22:51+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*3150.00-3217.83', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1fa65-962_3195.mp4', 'https://kick.com/dasgasd3m/videos/01a1fa65-9620-775a-8dc0-b3e82aa77f6c#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2755,8 +2711,10 @@
     "win_start": 23906.483999999997,
     "win_end": 23981.483999999997,
     "found_at": "2026-11-29T07:23:22+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Keep a brick and a stick in my kitchen I'm the biggest in my city Right back on the road to the richest I gave the hood division I dropped me a bag told them young niggas spinning Leather spikes growing They're gonna be pissed cause I'm back They're gonna be pissed cause I'm back I need I need I need my shit Oh shit I need my shit. Shit the fuck out. And there's cops too. Oh my god. Fucking A, get down. Dude, you are fucking a shitty ass metagamer. God, you need to get fucking raped, bro. You just need to get fucking held down and fucking raped until you brutally fucking bleed and die. Fucking retard. Oh my god. I'm an 18 year old dropout. I don't give a fuck.",
+    "reason": "prefilter: No game action described"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2796,8 +2754,10 @@
     "win_start": 19986.483999999997,
     "win_end": 20061.483999999997,
     "found_at": "2026-11-29T07:23:38+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Oh yeah, Tootsie. About to fuck this shit out my boyfriend. Oh, look good. Oh shit, Jason got some Tootsie. Yeah, we about to fuck. Tootsie makes you dumb horny. Cheating on his pregnant girlfriend? That's a real nigga. Alright, bro. About to dance. Oh yeah, daddy. Oh shit, I'm about to get high as fuck. Oh yeah oh yeah holy shit it's kicking in that's just he's kicking in this is the first stage is tootsie excited and there's then there's horny and there's angry and it's back to horny it's a high low high coke Xanax and what the fuck okay that's normal",
+    "reason": "prefilter: No in-game action described"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2809,8 +2769,10 @@
     "win_start": 21366.483999999997,
     "win_end": 21441.483999999997,
     "found_at": "2026-11-29T07:23:38+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Does that mean he's shot a fucker? Oh no, Mumble Man! Ah, look up! Look out! Brian! Brian! Brian! Get off! you see where they're taking Lori? You ain't got no fucking choice! Brian! Come They're They're coming in! Got him! He's gone. Holy shit. Rip that truck! Can't let him put her in there! Fuck there's a lot of... He's going for the trash! Let's go. Where the fuck is he Holy Holy fucking shit! Can I just slime her out? Holy shit. I'm not a Quarannian, but I avoid pork. Oh yeah, I'm not fucking Muslim. What's a Quranian? Shut the fuck up! You guys You guys are gonna be Muslim? Yeah, I'm good. You good? Yeah, I got it. I got it. I got it. Fuck this. I'm going down. Get my lady back, dude! I ",
+    "reason": "prefilter: No clear in-game action described"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2876,8 +2838,10 @@
     "win_start": 17986.483999999997,
     "win_end": 18061.483999999997,
     "found_at": "2026-11-29T07:24:07+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "else can get yeah don't tell me twice I'm in a pink oh yeah appreciate it appreciate it new with a middle my baby girl man you do Mandy Who this? Who you is, nigga? I feel like causing mayhem on a family of four. If I find a family of four, I'm rope tying them. Can I buy rope tie at the gun store? I want to buy rope tie at the gun store and just fucking tie people up. Oh, my God. That is so much fun. If I can do that in real life like no bullshit. I'll just I'll just I'll just I if that was legal to rope tie somebody never Look at you guys all fresh for a brand new day of bullshit I'm helping me up Yeah, okay fucking help it, bitch",
+    "reason": "prefilter: No in-game action, just chat chatter"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2889,8 +2853,10 @@
     "win_start": 16901.483999999997,
     "win_end": 16976.483999999997,
     "found_at": "2026-11-29T07:24:07+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Yo, say oh god there isn't a clip of you going No, no does not mean no No does not mean no Say oh god there's no clip of you saying Bro, Bro, she is my girlfriend in the game would I cheat on her? Okay, exactly my point Uh oh, almost done You wouldn't cheat on her in real life But you'd cheat on her in the game, buddy There's a male strip club in his game? Done Way to spoil Yo Isn't there swingers like resort where you can see dicks remember the lead. Oh, yeah, there is Okay, we lost don't You heard I don't I don't watch Twitter I don't watch Twitter no no no no no this is from the like the early leak You know, Carol has this theory that they make these things hard to understand, so couples ",
+    "reason": "prefilter: Just chat banter, no in‑game action"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -2998,8 +2964,10 @@
     "win_start": 7906.483999999997,
     "win_end": 7981.483999999997,
     "found_at": "2026-11-29T07:25:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I'm gonna do this. Oh, Oh, I can't come? I'm gonna do this. Look at my watch, look at my chain, I don't froze Swear the money came from nowhere, different city I'll go, yeah Boy, I ball like no hell, I call an Uber up anywhere And I don't know it's home, and I don't know it's home Long hair, light skin, ass-fetched, see a dime Late nights in the store, you can't be wasting all my time Uber everywhere, we take off, we don't pay Young nigga getting cake, I be ballin' like 2K While I'm chillin' in my section, this newbie, she in my face Take her home, she'll give me face, I met her mom just like toothpaste",
+    "reason": "prefilter: No game action, just chat talk"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -3011,8 +2979,9 @@
     "win_start": 10501.483999999997,
     "win_end": 10576.483999999997,
     "found_at": "2026-11-29T07:25:06+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*10501.48-10576.48', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a1f251-0b4_10546.mp4', 'https://kick.com/dasgasd3m/videos/01a1f251-0b40-71d3-989b-8dfe35e54e0f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
