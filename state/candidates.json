@@ -4386,5 +4386,69 @@
     "status": "rejected",
     "heard": "I took a risk, got on the plane with that shit, I was niggas shit, I left the airport with my luck You niggas trapping out the pound, I'm selling whole pounds of money Boyay on that bank block and fucked his face up When bro ain't had no BZ when he got his rank up The JBOA nigga forgot to pull a tank up Nigga keep talking about this, put it belt their ass Whole time you got all these fucking dead niggas He's a little scared, broke out the gels, he really scared They caught him as I'm crib, last time they grabbed him Bid up cause that he just punched all on granny And all around the street niggas got under the dammy Nigga, it's Mr. Disrespectful, and I'm gonna fuck who you is, nigga, I will d",
     "reason": "prefilter: 13 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 40319.083,
+    "score": 2.5107295459237338,
+    "win_start": 40274.083,
+    "win_end": 40349.083,
+    "found_at": "2026-11-30T15:29:12+00:00",
+    "status": "rejected",
+    "heard": "I'm sorry. I'm going to go to the next video. So",
+    "reason": "too little speech (11 words)"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "I Followed A COP In GTA 6 For 24 Hours.",
+    "t": 380.0,
+    "score": 2.3817859495642,
+    "win_start": 335.0,
+    "win_end": 410.0,
+    "found_at": "2026-11-30T15:39:08+00:00",
+    "status": "rejected",
+    "heard": "Oh, yes. I'm ready. I'm ready. Oh, he just ran over a dog. He ran over a dog. Oh, my gosh. Officer. Bro. Oh, my gosh. L-cop. He didn't even stop to help the dog. Oh, my gosh. All right. We're going to keep following this guy. Nah, he needs to go to jail, bro. He needs to go to prison, actually. Oh, wait. Where Where are we going? Where are we going? are we taking a left right here? What's over here? Oh, are you okay? Wait. Oh, my gosh. Bro, there was an accident. That cop is still driving. He's not even going to check on that guy. All right, let's not be too close to the cop because I don't want to accidentally hit him again. Bro, Bro, where the heck is this cop taking me right now? are we g",
+    "seen": {
+      "summary": "The player drives a white sedan through a sunny suburban neighborhood while the streamer reacts on camera.",
+      "events": [
+        "Player drives a white sedan down a two-lane road",
+        "Vehicle passes a parked truck and other cars",
+        "Streamer's facecam shows changing expressions"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just commentary, no in-game action"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "I Followed A COP In GTA 6 For 24 Hours.",
+    "t": 90.0,
+    "score": 1.7308417921018222,
+    "win_start": 45.0,
+    "win_end": 120.0,
+    "found_at": "2026-11-30T15:39:08+00:00",
+    "status": "rendered",
+    "heard": "outfit actually. No, we have a star. That is not what I wanted. Okay. Let's take the hat on and then then glasses on. Maybe they won't recognize me. All right. Oh my gosh. What are they doing over here? Oh, what are they doing? Oh my gosh. What is happening over here? What the heck? What? Oh, is he going to fly? Oh, they shot him. Oh my gosh. All right. Um, wait, why is this, why is this guy looking at me? Why is this girl looking at me? Okay. I'll walk away. I'll walk away. I'm sorry. I'm sorry. But guys, we're not actually going to walk away. We're going to keep watching. Okay. We're gonna keep watching. I want to see where these cops go. What do they do? We're gonna watch from right here ",
+    "seen": {
+      "summary": "The streamer walks through Vice City past a police car and an Ammu-Nation store, occasionally opening the map.",
+      "events": [
+        "Player character walks on the street",
+        "Police car with flashing lights is visible",
+        "Player opens the map menu",
+        "Simpsons overlay appears on screen"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    }
   }
 ]

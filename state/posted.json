@@ -1354,5 +1354,18 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-yennyutw3v8_90.mp4",
+    "title": "Foltyn Follows Cops and Gets Arrested in GTA 6 @FoltynFamily #shorts",
+    "posted_at": "2026-11-30T15:41:30+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_offset": 66.2,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1T-ZCwVWRu44JAMGVpbvSgJLxvQGnHGjO",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
