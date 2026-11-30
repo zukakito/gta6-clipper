@@ -23,6 +23,9 @@ def _listing_url(src: str) -> str:
         return s + "/videos?filter=archives&sort=time"
     if "kick.com" in s and "/videos" not in s:
         return s + "/videos"
+    if "youtube.com/" in s and ("/@" in s or "/channel/" in s or "/c/" in s) \
+            and not s.endswith(("/videos", "/streams", "/shorts")):
+        return s + "/videos"   # the channel root lists its tabs (Videos/Live/Shorts), not the videos themselves
     return s
 
 
