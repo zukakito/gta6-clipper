@@ -4292,5 +4292,99 @@
     "status": "rejected",
     "heard": "I'm like this nigga so fucking hard like you was goddamn my real deal favorite rapper down there Like yo ass hard as hell Keep doing that rap shit man Stay goddamn out the way fool Gotta pop it for y'all niggas or shit man For real Hey Q, go Hey Hey nigga Eddie made that Hey nigga Eddie Me and Block ran up a dub Ain't had to leave the crib Another low jazz hit the phone headed to the ATM He talking about some old shit Already slammed on them Don't shoot from deep We We get up close I love to grab on real Walking sass my bitch Get what she want bet she step out trail And CK got did the worst way Boy Boy I just lost the film He died right after his birthday Bro you know how the dog feel Got so",
     "reason": "prefilter: 4 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 38610.2,
+    "score": 2.8169900896392863,
+    "win_start": 38565.2,
+    "win_end": 38640.2,
+    "found_at": "2026-11-30T15:22:53+00:00",
+    "status": "rejected",
+    "heard": "The Thank you. Thank you.",
+    "reason": "too little speech (5 words)"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 39215.2,
+    "score": 2.4300694959829774,
+    "win_start": 39170.2,
+    "win_end": 39245.2,
+    "found_at": "2026-11-30T15:22:53+00:00",
+    "status": "rejected",
+    "heard": "Thank you. Thank you. Thank you.",
+    "reason": "too little speech (6 words)"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 37985.2,
+    "score": 2.1939122024682836,
+    "win_start": 37940.2,
+    "win_end": 38015.2,
+    "found_at": "2026-11-30T15:22:53+00:00",
+    "status": "rejected",
+    "heard": "I'm sorry. so I'm going to go to the next one.",
+    "reason": "too little speech (11 words)"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 39745.2,
+    "score": 1.9674779034655359,
+    "win_start": 39700.2,
+    "win_end": 39775.2,
+    "found_at": "2026-11-30T15:22:53+00:00",
+    "status": "rejected",
+    "heard": "Thank you. I'm going to go. Thank you.",
+    "reason": "too little speech (8 words)"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 39585.2,
+    "score": 1.9630906319207384,
+    "win_start": 39540.2,
+    "win_end": 39615.2,
+    "found_at": "2026-11-30T15:22:53+00:00",
+    "status": "rejected",
+    "heard": "I'm going to go ahead and put it in the middle of the room. I'm going to go ahead and put it in the middle of the room. I'm going to go ahead and put it in the middle of the bag.",
+    "seen": {
+      "summary": "The streamer is lying on a bed in a red blanket while a 'Still Night' music overlay is displayed on the screen.",
+      "events": [
+        "Streamer lies on a bed in a red blanket",
+        "Streamer moves their legs and shifts position"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just talking, no game action"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 37720.2,
+    "score": 1.9307814755961261,
+    "win_start": 37675.2,
+    "win_end": 37750.2,
+    "found_at": "2026-11-30T15:22:53+00:00",
+    "status": "rejected",
+    "heard": "I took a risk, got on the plane with that shit, I was niggas shit, I left the airport with my luck You niggas trapping out the pound, I'm selling whole pounds of money Boyay on that bank block and fucked his face up When bro ain't had no BZ when he got his rank up The JBOA nigga forgot to pull a tank up Nigga keep talking about this, put it belt their ass Whole time you got all these fucking dead niggas He's a little scared, broke out the gels, he really scared They caught him as I'm crib, last time they grabbed him Bid up cause that he just punched all on granny And all around the street niggas got under the dammy Nigga, it's Mr. Disrespectful, and I'm gonna fuck who you is, nigga, I will d",
+    "reason": "prefilter: 13 slurs in the window"
   }
 ]
