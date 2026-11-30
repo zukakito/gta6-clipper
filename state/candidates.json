@@ -2691,5 +2691,243 @@
     "found_at": "2026-11-29T09:32:49+00:00",
     "status": "error",
     "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*24200.60-24275.60', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a224bd-df6_24245.mp4', 'https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 1080.2,
+    "score": 2.1222034454338923,
+    "win_start": 1035.2,
+    "win_end": 1110.2,
+    "found_at": "2026-11-30T05:54:17+00:00",
+    "status": "rejected",
+    "heard": "But I'm really not sorry. Whoa, I'm no no sorry. Whoa, beating on his booty. Yo, that nigga got some booty cheeks. That nigga got some booty cheeks. That nigga got some booty cheeks. That nigga got some booty cheeks. That nigga car got a SpongeBob Amelia Burger King for free. That nigga car got a SpongeBob Amelia Burger King for free. That nigga bust the nut. He ski. I'm trying to ski, ski, ski. I'm right in the forest. Ain't no snow. Ski, ski, ski. I'm snipping on cocaine. This shit going crazy. I nuttin' Cory booty I'm havin' him a baby Ayy, I nuttin' Cory lil' ass I nuttin' his butt for real Ayy, I nuttin' Cory ass He ain't takin' no fuckin' pill Damn, Cory gon' take this dick Cory gon' t",
+    "reason": "prefilter: 10 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 3105.2,
+    "score": 2.0249234304421075,
+    "win_start": 3060.2,
+    "win_end": 3135.2,
+    "found_at": "2026-11-30T05:54:17+00:00",
+    "status": "rejected",
+    "heard": "Team USA vs Team Mexico? What the fuck is this? This Civil War ass shit. This nigga's souls, bruh. What, you was there in Spirit Souls? Matter of moments. That nigga, Solz, was there in spirit, yo. Now, imagine it was Team USA versus Team Dominican. It'd be like, Hey, nigga, Solz, man. You know what we need to do? We need to do a basketball game. Because I'm going to be part, yo. We need to get a bunch of white motherfuckers. like white ass racist skinhead white power ass niggas off omegle fly them out to a basketball court court and then get all your dominican cousins and then i'll include myself because i'm actually puerto rican so i'm like your next door neighbor shit and then it'll show ",
+    "reason": "prefilter: 4 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 2510.2,
+    "score": 2.005457600352414,
+    "win_start": 2465.2,
+    "win_end": 2540.2,
+    "found_at": "2026-11-30T05:54:17+00:00",
+    "status": "rejected",
+    "heard": "NFL contract right now. Ew, this nigga did it in Philadelphia? Yuck. Wait, V-Loan on? He's low-key bringing V-Loan back? Hold Hold on. shit sounded tough. I love this nigga's voice. Margiela, Margiela, Margiela. Oh, yeah. Hold on. Hold on. See, I don't like that shit, nigga. I don't like that shit. Nah, Nah, I don't even want to watch this video no more. I hate... if you niggas know me when I react to shit bro I I hate hearing shit quality a snippet show me a good HD quality bro I'm gonna deadass click the fuck off bro he just ruined the whole fucking snippet he just ruined the whole fucking snippet I don't wanna hear",
+    "reason": "prefilter: 4 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 3245.2,
+    "score": 1.6172050541705107,
+    "win_start": 3200.2,
+    "win_end": 3275.2,
+    "found_at": "2026-11-30T05:54:17+00:00",
+    "status": "rejected",
+    "heard": "I'm gonna get a big ass dick on my hands. So So when I'm fucking fisting your ass nigga. feel a cock in your butt. Fuck is you talking about? You gotta do the AI video of you as him. Shit will be the same. What? Bro. How do that shit souls? Wait souls. How How do that shit? me on twin. I'm trying to do that shit. I'm trying to. Damn it bro. Hey. Hey. Hey. Damn Damn it. this shit look gay. See that little shit right there with his little tongue. When a nigga start biting his tongue. He gay. Now that's gay. I think this nigga's gay. But he's still tough. Nigga looks like, oh, I'll go. Yeah. Who the fuck? Who the fuck is this? Who the fuck is this, yo? This is AI. What the fuck? I'll go.",
+    "reason": "prefilter: 4 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 2270.2,
+    "score": 1.5909989313227915,
+    "win_start": 2225.2,
+    "win_end": 2300.2,
+    "found_at": "2026-11-30T05:54:17+00:00",
+    "status": "rejected",
+    "heard": "thanks yeah i think hey chat what do y'all rate my spanish niggas loki i loki turn into a beaner nigga nigga what bro what i have taken teslas and on me right you went from french to spanish at this just use a translator four out of ten okay bro half the eye niggas don't even speak english how the fuck you gonna judge my Spanish eh urgent tsunami tsunami warning after a massive 7.5 earthquake hits Alaska waves and are about to hit directly at the fucking IE exactly where V-Lone lives will it kill him maybe not the nigga so fucking fat he might bounce back the shit into a tidal wave holy fuck wow wow bro this is news for the unemployed, my nigga, that nigga said, bang, he got built in shock, ",
+    "reason": "prefilter: 7 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 2815.2,
+    "score": 1.5401945069599636,
+    "win_start": 2770.2,
+    "win_end": 2845.2,
+    "found_at": "2026-11-30T05:54:17+00:00",
+    "status": "rejected",
+    "heard": "Has she ever read a fucking Bible? What the fuck? Well, first things first, putting your kid out there to the world knowing that he's disabled is a sin of greed. Because you're gaining exposure literally putting your son out there, clip farming him, letting him fucking sit there and make him look like a fool. That's That's a sin. Let's talk about it. that's a fucking sin. So, if you want to come in this bitch talking about some, it's a mentality and if you believe in God, my son's not retarded. Like, nigga, what the fuck? And then, you getting pregnant again? That's a sin, nigga. I don't know what sin it is, but that's gluttony, bro. Like, Like, you know that them babies ain't coming out nor",
+    "reason": "prefilter: 4 slurs in the window"
+  },
+  {
+    "campaign_id": "kreekcraft-gta6",
+    "vod_id": "twitchvod:v2944924498",
+    "vod_url": "https://www.twitch.tv/videos/2944924498",
+    "vod_title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "t": 3969.0,
+    "score": 2.267905018373198,
+    "win_start": 3924.0,
+    "win_end": 3999.0,
+    "found_at": "2026-11-30T05:55:08+00:00",
+    "status": "rejected",
+    "heard": "January 3rd will henceforth be free roses yapping in honor of my birthday one nine one seven very day in 1917 mere months before our nation entered the first but not the last great war of this troubled century oh Shoot the cops they're on to me They're on to me Sorry lost each other for a sec. Hey buddy I was just thinking, you remember that time we went out to the Rusty and I met that Bachelorette party and I got all kinds of fuck Chad, up they're trying to stop us! What tattoo was that again? We got to go to the bunker we got to go to the bunker we got to go to the bunker we got to go to the bunker oh shoot oh shoot where's it at where's it at? Where's it at? Uh uh uh Uh uh Here here here ",
+    "seen": {
+      "summary": "The streamer plays through a mission involving an office, a balcony, and driving a white car through the city.",
+      "events": [
+        "Player character walks through an office",
+        "Player character stands on a balcony",
+        "Player opens the map",
+        "Player drives a white car down a street"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Calm driving, no notable event"
+  },
+  {
+    "campaign_id": "kreekcraft-gta6",
+    "vod_id": "twitchvod:v2944924498",
+    "vod_url": "https://www.twitch.tv/videos/2944924498",
+    "vod_title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "t": 3759.0,
+    "score": 2.178554850966368,
+    "win_start": 3714.0,
+    "win_end": 3789.0,
+    "found_at": "2026-11-30T05:55:08+00:00",
+    "status": "rejected",
+    "heard": "work now does it is broke it's broke they don't broke my they don't broke my helicopter helicopter give me this give me this give me this actually no don't give me somebody give me their car I need I need I need a car Give me your car! Get out of the car! With your dumb shoes on. Get out of the car! Oh My god Okay we go, we go, we go, we go, we go, we go, we go, we go, we go. We good. Alright dispatch, let's find this fucking cabron.",
+    "seen": {
+      "summary": "The player exits a helicopter onto a city street and then drives a white car through traffic.",
+      "events": [
+        "Player exits a helicopter",
+        "A character is seen standing in the street",
+        "Player drives a white car through traffic",
+        "A bus passes the player's vehicle"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just calm driving, no event"
+  },
+  {
+    "campaign_id": "kreekcraft-gta6",
+    "vod_id": "twitchvod:v2944924498",
+    "vod_url": "https://www.twitch.tv/videos/2944924498",
+    "vod_title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "t": 5449.0,
+    "score": 2.037459822114063,
+    "win_start": 5404.0,
+    "win_end": 5479.0,
+    "found_at": "2026-11-30T05:55:08+00:00",
+    "status": "rejected",
+    "heard": "How do I enter right with the clock? So y'all see a clock anywhere? Bro, I feel like I'm losing my mind. Interact with the clock. Yeah, break the cycle. Oh. of this program. What the heck? Congratulations.",
+    "seen": {
+      "summary": "The player character walks through an office building, moving from a hallway into a room with a desk and computer.",
+      "events": [
+        "Player moves from a hallway into an office",
+        "Player enters a dark room with a desk and computer"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just walking, no action or reaction"
+  },
+  {
+    "campaign_id": "kreekcraft-gta6",
+    "vod_id": "twitchvod:v2944924498",
+    "vod_url": "https://www.twitch.tv/videos/2944924498",
+    "vod_title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "t": 3174.0,
+    "score": 1.868487848699118,
+    "win_start": 3129.0,
+    "win_end": 3204.0,
+    "found_at": "2026-11-30T05:55:08+00:00",
+    "status": "rejected",
+    "heard": "We got to talk to who? He's right here. Okay. All right. Well, let's do it, baby. Let's do it. Let's go. Let's go. Let's head over there Apparently this quest chain Is called kill the president Well Mandy Chat Mandy or Lucia Chat Mandy or Lucia One of them is a serial killer Technically, they're both serial killers. But one of them will serial kill you. Yeah, y'all got the right answer. Y'all got the right answer. Y'all got the right answer.",
+    "seen": {
+      "summary": "The streamer is viewing the game map and observing the city from a high vantage point at night.",
+      "events": [
+        "Map screen displays city layout with 'JASIN & LUCIA' header",
+        "View switches to a close-up of a graffiti-covered wall",
+        "Aerial view shows a city skyline at night",
+        "View pans across a highway and city lights"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat, no in-game action"
+  },
+  {
+    "campaign_id": "kreekcraft-gta6",
+    "vod_id": "twitchvod:v2944924498",
+    "vod_url": "https://www.twitch.tv/videos/2944924498",
+    "vod_title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "t": 3019.0,
+    "score": 1.7848756948715578,
+    "win_start": 2974.0,
+    "win_end": 3049.0,
+    "found_at": "2026-11-30T05:55:08+00:00",
+    "status": "rejected",
+    "heard": "What is that? Like a little island place. Some sort of like shipment yard. Thank you. I appreciate it. No emojis though. Good lord. Okay. There There should be another bunker somewhere this island. Apparently it's way bigger. Let's see if we can find it. Ok well there's something down there.",
+    "seen": {
+      "summary": "Streamer plays GTA 6 at night, piloting a helicopter over a coastal area before landing on a road.",
+      "events": [
+        "Helicopter flies over water and land",
+        "Helicopter lands on a road",
+        "View shifts to a high vantage point overlooking the coast"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just talking, no in-game action"
+  },
+  {
+    "campaign_id": "kreekcraft-gta6",
+    "vod_id": "twitchvod:v2944924498",
+    "vod_url": "https://www.twitch.tv/videos/2944924498",
+    "vod_title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "t": 2299.0,
+    "score": 1.6445932399453134,
+    "win_start": 2254.0,
+    "win_end": 2329.0,
+    "found_at": "2026-11-30T05:55:08+00:00",
+    "status": "rejected",
+    "heard": "F.R. My last chat. Wanted to say him sincerely sorry. Not sorry. Rolling on the floor laughing emoji. Rolling on the floor laughing emoji. Body. Rolling on the floor laughing emoji. Body. Rolling on the floor laughing emoji. Keys are superior informing a team called the Ops. Reply if you are with me. Nobody be on his team. Nobody be on his team. I just got $30,000 from that. Oh my god. Okay, now we can finish looking for this freaking bunker. We escaped the government's trap. We gotta go this way. Is there a helicopter? If your brother died, how come you've never told anyone? Uh... They said if I told anybody I'd die. You coming back soon? No? Sorry, Lucia.",
+    "seen": {
+      "summary": "The player character moves from a grassy area into a shack, then drives a boat across a lake while checking a phone.",
+      "events": [
+        "Player character stands in grass near a shack",
+        "Character enters a wooden building",
+        "Character gets into a boat",
+        "Boat drives across the water",
+        "Player opens a phone chat interface"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just calm boat drive, no action"
   }
 ]

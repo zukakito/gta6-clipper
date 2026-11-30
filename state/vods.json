@@ -719,37 +719,61 @@
   "twitchvod:v2944697080": {
     "url": "https://www.twitch.tv/videos/2944697080",
     "title": "🏅 IM ALWAYS LIVE 🏅 TONZ TAKES OVER VALORANT TOURNEY 🏅 $100K ON THE LINE 🏅 PRO PLAYER POV 🏅 1ST PLACE INCOMING 🏅 IRL LATER?🏅 !CLIPPING 2026-11-29 21:54",
-    "scanned_until": 24942.0,
+    "scanned_until": 28400.0,
     "scanned": [
       [
         0.0,
-        24942.0
+        28400.0
       ]
     ],
-    "last_scan": "2026-11-30T04:20:32+00:00"
+    "last_scan": "2026-11-30T05:54:01+00:00"
   },
   "twitchvod:v2944924498": {
     "url": "https://www.twitch.tv/videos/2944924498",
     "title": "GTA 6 JUPITER INCIDENT (PART 2) 2026-11-30 02:45",
-    "scanned_until": 2214.0,
+    "scanned_until": 5814.0,
     "scanned": [
       [
         0.0,
-        2214.0
+        5814.0
       ]
     ],
-    "last_scan": "2026-11-30T02:55:59+00:00"
+    "last_scan": "2026-11-30T05:55:08+00:00"
   },
   "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b": {
     "url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "scanned_until": 550.2,
+    "scanned_until": 4150.2,
     "scanned": [
       [
         0.0,
-        550.2
+        4150.2
       ]
     ],
-    "last_scan": "2026-11-30T04:19:58+00:00"
+    "last_scan": "2026-11-30T05:54:17+00:00"
+  },
+  "twitchvod:v2944692290": {
+    "url": "https://www.twitch.tv/videos/2944692290",
+    "title": "[78/365] ⛄🎁 FORTNITE CUSTOMS WITH VIEWERS FOR $⛄🎁 GTA GAMEPLAY GETTING TO 90% ⛄🎁 TROLLING⛄🎁 !CLIPPING ⛄🎁 !DISCORD",
+    "scanned_until": 14743.0,
+    "scanned": [
+      [
+        0.0,
+        14743.0
+      ]
+    ],
+    "last_scan": "2026-11-30T05:55:08+00:00"
+  },
+  "twitchvod:v2944960661": {
+    "url": "https://www.twitch.tv/videos/2944960661",
+    "title": "🔴GRANDMA ROTATED AWAY FOREVER?🔴FORTNITE ENDS IN 6 DAYS?🔴NEW WEBSITE OUT NOW!🔴DAY 155/365🔴!website !clipping !newvid",
+    "scanned_until": 2329.0,
+    "scanned": [
+      [
+        0.0,
+        2329.0
+      ]
+    ],
+    "last_scan": "2026-11-30T05:54:50+00:00"
   }
 }
