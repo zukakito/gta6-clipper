@@ -4176,5 +4176,121 @@
       "model": "qwen/qwen3.8-27b"
     },
     "reason": "prefilter: Only hateful chat, no gameplay action"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 35840.2,
+    "score": 2.0568352832103534,
+    "win_start": 35795.2,
+    "win_end": 35870.2,
+    "found_at": "2026-11-30T15:09:34+00:00",
+    "status": "rejected",
+    "heard": "So One Time One Time One Time To Hong Kong One Time One Time One One Time One Time I'm going to go back to Hong Kong I'll send you back to Hong Kong One time, one time, love me love me long time, long time Fuck it, fuck it, fuck it, fuck it One time, Hong Kong, Hong Kong One time, Hong Kong One time, one time One time, love me long time Feed on my lungs, long, go",
+    "seen": {
+      "summary": "The streamer is seen lying on a bed in a decorated room, occasionally moving and sitting up.",
+      "events": [
+        "Streamer lies on a bed",
+        "Streamer moves and sits up",
+        "Streamer lies back down"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: No in-game action, just idle chat"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 36025.2,
+    "score": 1.5635458140916336,
+    "win_start": 35980.2,
+    "win_end": 36055.2,
+    "found_at": "2026-11-30T15:09:34+00:00",
+    "status": "rejected",
+    "heard": "go Oh, please. Cromed the 2-1 out, said paper made me sneeze. Turned up the music, bro, sit back, we just got in the speed. Merged on Riverview, then I got off the street. Just lost my Drake back to old days, XD with lemon squeeze. Bro, I just crapped out, I'm for no gratities. Step on the paper, then up the Drake, keep it not real for me. And his partner got him a Glock 23. I'm finna take it, I'm gon' drink em if he move his feet Bet, bro like then what's next? Dick, I just peeped the VIX Sex, I do not want that Stretch, test words, know the rest Bump the stops on that yass, kept trailing, put him to the test This a long slide with the fat back on top of MOS",
+    "seen": {
+      "summary": "The streamer is lying on a bed in a decorated room while music video clips play on a monitor.",
+      "events": [
+        "Streamer lies on bed",
+        "Music video clips play on screen",
+        "Screen goes black between clips"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: No in-game action or funny moment detected"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 36675.2,
+    "score": 1.346100484317819,
+    "win_start": 36630.2,
+    "win_end": 36705.2,
+    "found_at": "2026-11-30T15:09:34+00:00",
+    "status": "rejected",
+    "heard": "This is a show of the show. Niggas back up. Brofish tellin' the fiend fucked up co-op, they asked me callin' for Becca. This hoe flocked out, she got a fat ass, I told her I'm finna smack up. Play ballin' two-seater, we got five hoes, we made them bitches slap up. It's a flatback on my 35, tap trash, make niggas back up. Go deep in the Jag truck, see we hot, cause we just fucked the taz up. Marseille's Benz took from my friend, cause he ain't wanna smack none. Quattro on electric, got touch screen, so I see when I back up. Slammed on his ass, but fully Drake ain't got, but he got passed up. MDX the fast, but burned out, so I'm low-keyin' after. Yeah.",
+    "seen": {
+      "summary": "The streamer is in their bedroom watching a music video that transitions to a text screen.",
+      "events": [
+        "Music video scenes change from dialogue to money counting",
+        "Video transitions to a black screen with scrolling text"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: No in-game action or reaction visible"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 37280.2,
+    "score": 1.136645888646014,
+    "win_start": 37235.2,
+    "win_end": 37310.2,
+    "found_at": "2026-11-30T15:09:34+00:00",
+    "status": "rejected",
+    "heard": "We the face of rangers, pop out that cup, watch how we kill niggas, I hang with wig splitters, uh, uh, Lacking on that block with tumors lean inside his soda, we getting back and that's the fact, you know them boys ain't getting older. He was loafing, put his bitch into that glizzy, got the roll on, we get over, hopping out with different blitz, I should've told him. Smoking on these dead niggas, buddy in the front, with a buddy in the front, with a snake in the red, and a K3, But he was far away from the bank Nigga, how you making racks up out of bus stop? You trying to make your camp look good, you need to fucking stop Every time Livy in the city, that nigga duck his top Q5 ain't get a cha",
+    "reason": "prefilter: 6 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 36555.2,
+    "score": 1.1216417444183355,
+    "win_start": 36510.2,
+    "win_end": 36585.2,
+    "found_at": "2026-11-30T15:09:34+00:00",
+    "status": "rejected",
+    "heard": "She's too ARP with the fully middle peak This Selma might just block endo off Niggas Niggas can't come up the street She still got one too really making niggas beat they feet Niggas beats they smiling in your face Acting Acting like they your peak I come from work, geez, make sure they know Straight and thump on they knees Walking up on me like, come on man One more time, yeah, I need you Say he on that with us, just don't know that I can't wait to see you Switches blasts if you ball up the street No, I wouldn't wanna be you Catch her off snoozing, we smack nuggas That's where we gonna leave you I like my regga, Glock clip, a cub Rocked out with the C2 Told him big ass G-Locs I can't rock ou",
+    "reason": "prefilter: 6 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 37515.2,
+    "score": 1.1137972387143011,
+    "win_start": 37470.2,
+    "win_end": 37540.2,
+    "found_at": "2026-11-30T15:09:34+00:00",
+    "status": "rejected",
+    "heard": "I'm like this nigga so fucking hard like you was goddamn my real deal favorite rapper down there Like yo ass hard as hell Keep doing that rap shit man Stay goddamn out the way fool Gotta pop it for y'all niggas or shit man For real Hey Q, go Hey Hey nigga Eddie made that Hey nigga Eddie Me and Block ran up a dub Ain't had to leave the crib Another low jazz hit the phone headed to the ATM He talking about some old shit Already slammed on them Don't shoot from deep We We get up close I love to grab on real Walking sass my bitch Get what she want bet she step out trail And CK got did the worst way Boy Boy I just lost the film He died right after his birthday Bro you know how the dog feel Got so",
+    "reason": "prefilter: 4 slurs in the window"
   }
 ]
