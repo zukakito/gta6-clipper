@@ -1,9 +1,9 @@
 {
   "scout": {
-    "checked_at": "2026-11-30T09:36:03+00:00",
+    "checked_at": "2026-11-30T10:54:21+00:00",
     "new": 0,
     "known": 294,
-    "youtube_open": 97,
+    "youtube_open": 98,
     "needs_review": [
       "Jack [GTA LOGO]",
       "$2,500 Pilat Clipping Campaign",
@@ -68,10 +68,10 @@
       "Burst Clipping"
     ]
   },
-  "last_scout": "2026-11-30T09:36:03+00:00",
-  "last_run": "2026-11-30T09:45:19+00:00",
-  "run_seconds": 562,
-  "made_this_run": 1,
+  "last_scout": "2026-11-30T10:54:21+00:00",
+  "last_run": "2026-11-30T10:58:52+00:00",
+  "run_seconds": 305,
+  "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "lacy-gta6-pool",
@@ -88,9 +88,7 @@
   "posted_total": 0,
   "queued_candidates": 0,
   "pending_submissions": 0,
-  "rendered_files": [
-    "boeshi-gta6_twitchvod-v294508097_4822.mp4"
-  ],
+  "rendered_files": [],
   "last_rerun": "2026-11-26T15:06:06+00:00",
   "rerun_made": 5,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00"
