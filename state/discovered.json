@@ -754,7 +754,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T02:45:05+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "3-000-8lanco-every-little-thing-sound-campaign": {
     "name": "$3,000 8lanco 'Every Little Thing' Sound Campaign",
@@ -1796,7 +1796,7 @@
     "first_seen": "2026-11-22T05:38:49+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "ritmo-salsa": {
     "name": "RITMO SALSA",
@@ -2450,7 +2450,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "arthurtv": {
     "name": "ArthurTV",
@@ -2469,7 +2469,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty GTA VI Lucia vs Fanvue AI Lucia",
@@ -2477,10 +2477,11 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 12495,
+    "budget_left_usd": 13000,
     "platforms": [
-      "youtube",
-      "tiktok"
+      "instagram",
+      "tiktok",
+      "x"
     ],
     "apply_first": false,
     "streamer": null,
@@ -2489,7 +2490,7 @@
     "first_seen": "2026-11-24T04:03:42+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T05:53:56+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "donbet-donbet-logo-campaign-gta6": {
     "name": "DonBet - DonBet Logo Campaign (GTA6)",
@@ -3121,7 +3122,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "the-clip-ship": {
     "name": "The Clip Ship",
@@ -3140,7 +3141,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "phonknight": {
     "name": "Phonknight",
@@ -3180,7 +3181,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "ishowspeed-spotted-with-rayhaan": {
     "name": "Ishowspeed spotted with Rayhaan",
@@ -3756,7 +3757,7 @@
     "first_seen": "2026-11-27T14:00:14+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "droma": {
     "name": "DROMA",
@@ -4166,7 +4167,7 @@
     "first_seen": "2026-11-27T15:00:45+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "7-500-expedia-x-ishowspeed-campaign": {
     "name": "$7,500 Expedia x IShowSpeed Campaign",
@@ -4333,7 +4334,7 @@
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 4200,
+    "budget_left_usd": 4100,
     "platforms": [
       "tiktok",
       "instagram"
@@ -4345,7 +4346,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-28T15:52:39+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "purc": {
     "name": "purc",
@@ -4365,7 +4366,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "rayhaan-perfumes": {
     "name": "Rayhaan Perfumes",
@@ -4385,7 +4386,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "lxnder": {
     "name": "LXNDER",
@@ -4423,7 +4424,7 @@
     "first_seen": "2026-11-28T17:50:37+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "clippedin-8lanco-every-little-thing-sound-campaign": {
     "name": "ClippedIn - 8lanco 'Every Little Thing' Sound Campaign",
@@ -5048,7 +5049,7 @@
     "first_seen": "2026-11-29T13:45:05+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-11-30T05:53:23+00:00"
+    "last_seen": "2026-11-30T09:36:02+00:00"
   },
   "get-away-slowed": {
     "name": "get away (Slowed)",

@@ -1341,5 +1341,18 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294508097_4822.mp4",
+    "title": "GTA 6: Boeshi Says He Lost The Cops, Then Car Crumples #shorts",
+    "posted_at": "2026-11-30T09:40:56+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2945080971",
+    "vod_offset": 4794.9,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1H2gr8t4e1JqcVCLg3rKbtOvfZoBt9N4n",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
