@@ -47,7 +47,7 @@ campaigns:
     # Joined 22 Nov 2026 (Reach campaigns now open to India). Each clip needs 500 views to count.
     min_views_per_clip: 500
     joined: true
-    enabled: true
+    enabled: false   # pool ended (archived) - checked 30 Nov
 
   - id: kai-cenat-gta6-pool
     streamer: "Kai Cenat"
@@ -74,7 +74,7 @@ campaigns:
       and reactions work best. Audience should be mostly USA/CA/AU/UK/NZ - write in English.
     verified_brief: true
     joined: true
-    enabled: true
+    enabled: false   # submissions closed - checked 30 Nov
 
   - id: kreekcraft-gta6
     streamer: "KreekCraft"
@@ -101,7 +101,7 @@ campaigns:
       US/UK/CA/AU. Keep clips public for 30+ days. New accounts must follow the warm-up process.
     verified_brief: true
     joined: true
-    enabled: true
+    enabled: false   # paused, budget used up ($6,824/$6,824) - checked 30 Nov
 
   - id: dylan-page-gta6
     name: "$5,000 Dylan Page GTA VI Marathon (NewsDaddy)"
@@ -190,7 +190,7 @@ campaigns:
       content, no botting; one violation removes us from every Reach campaign.
     verified_brief: true
     joined: true    # 22 Nov 2026
-    enabled: true
+    enabled: false   # paused, budget used up ($2,500/$2,500) - checked 30 Nov
 
   - id: tomo-gta6
     name: "TOMO GTA VI Clipping (Clipping Nation)"
@@ -257,7 +257,7 @@ campaigns:
       Never post the same or near-identical clip more than 5 times. 40%+ Tier 1 audience. Keep clips up 30+ days.
     verified_brief: true
     joined: true
-    enabled: true
+    enabled: false   # paused, budget used up ($1,400/$1,400) - checked 30 Nov
 
   - id: boeshi-gta6
     streamer: "Boeshi"
@@ -307,7 +307,7 @@ campaigns:
       Discord membership). 1%+ engagement. Keep clips up 30+ days. No low-effort content.
     verified_brief: true
     joined: true
-    enabled: true
+    enabled: false   # paused, budget used up ($1,000/$1,000) - checked 30 Nov
 
   - id: parkerr-gta6
     streamer: "Parkerr"
