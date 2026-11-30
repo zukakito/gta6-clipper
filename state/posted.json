@@ -1341,5 +1341,18 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294508097_4822.mp4",
+    "title": "Boeshi Says No Cops, Then Crashes in GTA 6 #shorts",
+    "posted_at": "2026-11-30T13:39:31+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2945080971",
+    "vod_offset": 4781.7,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/188_cdKvsVkd0fX2whBQ3GhyYdYKrr1VP",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
