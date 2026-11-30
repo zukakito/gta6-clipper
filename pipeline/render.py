@@ -242,7 +242,10 @@ def _clean(s: str) -> str:
 
 
 def build_ass(words: list[dict], clip_start: float, clip_end: float, hook: str, tag: str,
-              disclosure: bool, vertical: bool = True, split: bool = False, setup: str = "", ending: str = "") -> str:
+              disclosure: bool, vertical: bool = True, split: bool = False, setup: str = "", ending: str = "",
+              quiet: tuple[float, float] | None = None) -> str:
+    """quiet: a stretch of the clip reused as the cold-open teaser; the setup/end lines skip it, because the teaser
+    draws the hook in the same place and the two texts would overlap (30 Nov Boeshi clip)."""
     pw, ph = (W, H) if vertical else (1920, 1080)
     cap_size = 84 if split else (78 if vertical else 64)
     cap_y = 1180 if split else (int(ph * 0.70) if vertical else int(ph * 0.88))
@@ -271,10 +274,18 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         ev.append(f"Dialogue: 1,{_ts(0)},{_ts(dur)},Hook,,0,0,0,,{_clean(hook).upper()}")
     # Our own storytelling: a setup line at the start and a closing line at the end (on the seam, or under the hook).
     story_pos = f"{{\\an5\\pos({pw // 2},640)}}" if split else f"{{\\an8\\pos({pw // 2},300)}}"
+    def spans(a: float, b: float) -> list[tuple[float, float]]:
+        if not quiet:
+            return [(a, b)]
+        qa, qb = quiet
+        out = ([(a, min(b, qa))] if a < qa else []) + ([(max(a, qb), b)] if b > qb else [])
+        return [(x, y) for x, y in out if y - x >= 0.8]
     if setup:
-        ev.append(f"Dialogue: 1,{_ts(0)},{_ts(min(3.5, dur))},Hook,,0,0,0,,{story_pos}{_clean(setup).upper()}")
+        for a, b in spans(0, min(3.5, dur)):
+            ev.append(f"Dialogue: 1,{_ts(a)},{_ts(b)},Hook,,0,0,0,,{story_pos}{_clean(setup).upper()}")
     if ending and dur > 8:
-        ev.append(f"Dialogue: 1,{_ts(dur - 2.8)},{_ts(dur)},Hook,,0,0,0,,{story_pos}{_clean(ending).upper()}")
+        for a, b in spans(dur - 2.8, dur):
+            ev.append(f"Dialogue: 1,{_ts(a)},{_ts(b)},Hook,,0,0,0,,{story_pos}{_clean(ending).upper()}")
     if tag:
         ev.append(f"Dialogue: 1,{_ts(0)},{_ts(dur)},Tag,,0,0,0,,{_clean(tag).upper()}")
     if disclosure:
@@ -392,8 +403,12 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
     main_hook = "" if teaser_t is not None else hook   # with a cold open the hook rides on the teaser instead
     if face is None and teaser_t is not None:
         main_hook = hook   # vertical layouts keep the hook on screen the whole time
+    quiet = None
+    if teaser_t is not None:   # same window _add_cold_open will cut: keep the story lines out of it
+        qa = min(max(0.0, teaser_t - 0.4), max(0.0, total - 1.6))
+        quiet = (qa - 0.1, qa + 1.7)
     ass_path.write_text(build_ass(cap_words, 0.0, total, main_hook, tag, disclosure, split=bool(face),
-                                  setup=setup if teaser_t is not None or not face else "", ending=ending),
+                                  setup=setup if teaser_t is not None or not face else "", ending=ending, quiet=quiet),
                         encoding="utf-8")
     if face:
         fc = _filter_split(face, ass_path, vtrim, overlay_img)
