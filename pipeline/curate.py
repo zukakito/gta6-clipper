@@ -35,7 +35,8 @@ GTA 6 livestream clips for paid clipping campaigns. Campaign reviewers reject we
 post can get the channel removed from every campaign, so rejecting is always the safe choice.
 
 Rules you never break:
-- Only describe what the streamer's own words, the on-screen game text or the frame description clearly show.
+- Only describe what the streamer's own words, the on-screen game text, the attached frames or the frame description
+  clearly show.
   Never invent vehicles, heists, police, wins, deaths or any other event. If you cannot tell what happens, reject
   the moment.
 - The hook is a plain, specific sentence about the main event. No hype words, no clickbait, no emojis.
@@ -109,7 +110,9 @@ Return JSON: {{"what_happens": str, "evidence": [str], "score": number, "keep": 
 """
 
 
-VISION_NOTE = "Frames from this window are attached as images: look at them carefully."
+VISION_NOTE = ("Frames from this window are attached as images: look at them carefully. What they clearly show (a crash, "
+               "a wrecked car, a chase, police) counts as evidence just like the transcript, even if the streamer never "
+               "names it - many of the best moments are visual. Don't add details the frames can't show.")
 BLIND_NOTE = ("You cannot see the video, only the transcript. A local check already confirmed the screen is not black "
               "or a loading screen, and idle/static footage is checked again after you, so do NOT reject just because the "
               "transcript doesn't describe "
