@@ -3179,20 +3179,29 @@
     "score": 2.1470407229901567,
     "win_start": 4777.0,
     "win_end": 4852.0,
-    "found_at": "2026-11-30T09:37:25+00:00",
-    "status": "rendered",
-    "heard": "This is actually difficult, it took me more like 20 times. Hey, I got out! I think we're almost out of the way There's no cops behind us. Yeah, we're good. We're good. We're good. We're good. WRONG! I mean what account you talking about like which account did you lose I didn't lose an account the Singaporean government She watching the stream. Oh shoot my bad Can you say Are we driving We switched the car There's my car right now I made this car into a freaking beetle bro What are you doing?",
+    "found_at": "2026-11-30T13:23:33+00:00",
+    "status": "rejected",
+    "heard": "I think we're almost out of the way. There's no cops behind us. Yeah, we're good. We're good, we're good. We're good. Wrong! I mean, what account are you talking about? Like, which account did you lose? I didn't lose an account. The Singaporean government... She was watching the stream? Oh, shoot. My bad. Hey, can you say We switched the car I made this part of a freaking beetle Brothers struggle. Oh sure. I gotta go. How am I gonna go?",
     "seen": {
-      "summary": "A player drives a black sedan on a highway before crashing the vehicle onto a grassy median, leaving it heavily damaged.",
+      "summary": "The player drives a black sedan on a sunny highway before crashing the vehicle into a grassy median, leaving it heavily damaged.",
       "events": [
         "Player drives a black sedan on a highway",
-        "Car veers off the road onto a grassy median",
-        "Vehicle becomes heavily damaged and crumpled",
-        "Car comes to a stop on the grass"
+        "Car crashes into a grassy median",
+        "Vehicle becomes heavily damaged and tilted",
+        "Police cars appear in the background"
       ],
       "action": 2,
       "gameplay": true,
       "model": "qwen/qwen3.8-27b"
+    },
+    "rerun": true,
+    "reason": "No clear setup and payoff: the crash itself is never shown or narrated in the transcript, the 'Wrong!' line is followed by unrelated chat about accounts and the Singaporean government that needs outside context to follow, and the audio around the 45s spike is garbled with no readable reaction. The wrecked car is only visible in the frames, so the moment cannot be described from the streamer's words or the game text.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Boeshi says there are no cops behind him and that they are clear, then the car he is driving ends up wrecked on the grass while he reacts with his hands on his head. The middle of the window is unrelated chat about accounts and the Singaporean government, not gameplay.",
+      "start": 4.7,
+      "end": 34.7,
+      "judged_by": "deepseek-v4.1-flash"
     }
   },
   {
