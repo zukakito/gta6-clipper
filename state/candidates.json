@@ -4534,5 +4534,110 @@
     "status": "rejected",
     "heard": "Thank you. Thank you. Thank you.",
     "reason": "too little speech (6 words)"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 46649.083,
+    "score": 2.3700819379370186,
+    "win_start": 46604.083,
+    "win_end": 46679.083,
+    "found_at": "2026-11-30T17:45:58+00:00",
+    "status": "rejected",
+    "heard": "I'm good. I don't want to make no bad, y'all. Today I don't realize. Today I don't realize anything. I wanna be unemployed.",
+    "seen": {
+      "summary": "The streamer is in their room wearing a Santa hat, interacting with the camera while a Discord interface is visible on the screen.",
+      "events": [
+        "Streamer leans forward into the camera",
+        "Streamer puts on a Santa hat",
+        "Screen displays a Discord 'Go Live' prompt"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: No in-game action, just chat interaction"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 46774.083,
+    "score": 2.2362912712028558,
+    "win_start": 46729.083,
+    "win_end": 46804.083,
+    "found_at": "2026-11-30T17:45:58+00:00",
+    "status": "rejected",
+    "heard": "Beyblade nigga. Beyblade nigga. Do you think I want a fucking Beyblade nigga? The fuck is this yo? The fuck I look like. In a big 2027? A fucking Beyblade cuz? Come on son. Come on get the fuck out of here with that bullshit. Boy. These weak ass fucking shoes that my bus driver used to wear. Like this shit sucks Nigga this shit But The fuck it Yo What the fuck is this Cyber Monday Who the fuck is actually wearing these bullshit ass shoes Some nigga at Central Park that likes to run like Ever so often Even this nigga hate wearing these bitches He like he tearing up Yo they paid this nigga to wear this bullshit He don't even wanna wear it He don't even wanna wear it They're like oh you can hav",
+    "reason": "prefilter: 7 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 45794.083,
+    "score": 1.946422405358196,
+    "win_start": 45749.083,
+    "win_end": 45824.083,
+    "found_at": "2026-11-30T17:45:58+00:00",
+    "status": "rejected",
+    "heard": "Um, that nigga slumped, yo. Tyson Fury, wait, diagnosed with schizophrenic? What the fuck, nigga? Tyson Fury had voices in his head that told him to kill his family as he reveals... Wait, he got schizophrenia from boxing? How is that even possible? This has got to be a shock value to sell more tickets, no? There's got to be shock value to sell more tickets, no? Like, come on. They're going to let this nigga box with the brain of mush? They're going to let this nigga box with a fucking mushy-ass brain? Mushy-brain-ass nigga? What is this? What clip is this?",
+    "reason": "prefilter: 5 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 46894.083,
+    "score": 1.9284268276245484,
+    "win_start": 46849.083,
+    "win_end": 46924.083,
+    "found_at": "2026-11-30T17:45:58+00:00",
+    "status": "rejected",
+    "heard": "What I appreciate most about this massager Is how versatile it is for different types of muscle care Holy Holy AI heat function adds a new dimension to the percussion therapy Providing a soothing warmth that helps loosen tight areas The The app connectivity offers guided routines That take the guesswork out of recovery the device itself is quiet enough to use while watching TV It's light enough to hold for Nigga, ass this shit was two hundred dollars okay i guess like what is this bullshit a amazon kindle a fucking kindle in 2026 what are we doing bro who the fuck still uses a kindle fire that shit is ass this is for a bunch of fucking old people nigga Old ass gifts My days bro A Google Pixe",
+    "reason": "prefilter: 3 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 45934.083,
+    "score": 1.8751287245746655,
+    "win_start": 45889.083,
+    "win_end": 45964.083,
+    "found_at": "2026-11-30T17:45:58+00:00",
+    "status": "rejected",
+    "heard": "I got niggas on my ceiling penetrating my roof. They can probably hear me too, to be honest. Miserable. Alright. Oh, I'm deafing. You hear me? You hear me? You hear me? Wait. Wait. Wait. Wait. Wait. Wait. Wait. Wait. Wait. Alright. Alright. They probably heard you look. No, here's the thing. Here's the thing. They for sure see me in the morning. Because some niggas asked about me. Or they asked me to move my car. I was just looking. They asked me to move my car. And nigga. They just got busy. They got busy penetrating roofs at this time. I needed to get a new roof. They're renovating. They're working on making a new roof.",
+    "reason": "prefilter: 3 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 46509.083,
+    "score": 1.7025604249651247,
+    "win_start": 46464.083,
+    "win_end": 46539.083,
+    "found_at": "2026-11-30T17:45:58+00:00",
+    "status": "rejected",
+    "heard": "Thank you. City don't pay you a little far, you look. But But you taste what my dog, my dog, my God, everything. yeah. Thank you.",
+    "seen": {
+      "summary": "The streamer is sitting in a kitchen, occasionally moving his head while the background remains static.",
+      "events": [
+        "Streamer's head moves in and out of the frame",
+        "Streamer turns his head to look down"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: No game action, just chat talk"
   }
 ]
