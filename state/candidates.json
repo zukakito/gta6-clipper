@@ -3922,5 +3922,130 @@
       "model": "qwen/qwen3.8-27b"
     },
     "reason": "prefilter: Calm driving, no game action or reaction"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 28260.2,
+    "score": 1.7772206383043077,
+    "win_start": 28215.2,
+    "win_end": 28290.2,
+    "found_at": "2026-11-30T13:30:56+00:00",
+    "status": "rejected",
+    "heard": "How old is someone like, hear something up? How old do I think? Yo, are you Celeste? Yo, dude, what the fuck, man? I did it. Like, you escaped David? Grabbed the reboot? Nigga. Something very cool. Yo, shit, I'm not that bad. Holy shit, nigga. Shit, I'm not that bad. Hey, okay, okay. Okay, I feel like enough time to pass. David is a shitty person, but he made some fire-ass music. No. Nigga, you're so upset. Nah, Nah, that's just ass. You're always... You're always... artists you fuck with. You're always supposed to separate the artists from the art. Hey, Jason. Yo, Kari, Kari, Kari. You're always supposed to separate the fucking artists from the art, gang. always don't I think like that's li",
+    "reason": "prefilter: 5 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 27845.2,
+    "score": 1.6191609528466921,
+    "win_start": 27800.2,
+    "win_end": 27875.2,
+    "found_at": "2026-11-30T13:30:56+00:00",
+    "status": "rejected",
+    "heard": "Yo, that shit is hilarious. It's beginning to look a lot like Christmas. Toys in every store. But the prettiest sight to see is the holly that will be. I can't drag, tell me you want a different card, we can't drag it. Yo. Yo, I'm good. Yo, I'm good. Yo. What were you thinking? Like, no, no, like, what are you doing here? Bro, my fucking PC shit itself. Yo, I'm good. Yo, I'm good. I was just laughing my ass off. I was like, what is that? Because it kept getting progressively and progressively louder. That shit is frimy. What was it? The The stream? was it just that again? I think it was stream because I just sparked up. Wait, you been unbanned on kick?",
+    "seen": {
+      "summary": "The streamer is relaxing in a decorated room, lying on a couch and later sitting in a chair while a music video plays.",
+      "events": [
+        "Streamer lies on a couch",
+        "Music video plays on screen",
+        "Streamer sits up in a chair"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat, no game action"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 27035.2,
+    "score": 1.602783583459152,
+    "win_start": 26990.2,
+    "win_end": 27065.2,
+    "found_at": "2026-11-30T13:30:56+00:00",
+    "status": "rejected",
+    "heard": "What the fuck? Yo, y'all niggas. I guess you didn't do that shit. Nah, man. But But you're just a fake. no, no, no, no. Actually, chill. That's not even on guys' name and story mission. Guys have story mission. Like, Like, genuinely, I don't respect you at all, gang. a fucking fake Nazi. At least be real and then I'll fucking, like, like you. At least believe in what you fucking do. No, gang. It's some love shit, gang. Like, I will respect you if you're a real Nazi, gang, but... Oh. You know, you are what? What is fucking smart, that shit? Gang, he believes in Jesus. A Jew. Okay, let him, let him work and believe, bro. Let him believe, he wanna believe, bro. No, I don't respect larves, gang.",
+    "seen": {
+      "summary": "The streamer is lying on a couch in a bedroom decorated with Christmas lights while a music request overlay is visible.",
+      "events": [
+        "Streamer lies on a couch",
+        "Music request overlay for 'See Me Again' is displayed"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: No in-game action, just idle chat"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 27705.2,
+    "score": 1.5442680480818705,
+    "win_start": 27660.2,
+    "win_end": 27735.2,
+    "found_at": "2026-11-30T13:30:56+00:00",
+    "status": "rejected",
+    "heard": "I'm gonna leave the muscle in this place. I'm gonna leave the muscle in this place. Nigga room look like big bucks room. What the fuck? Am I the first person to tell you that? Yeah I guess. No I swear to god your room look like old big bucks room. Bro. What the fuck is that? Is that history? Yo! Yo what's that echo? Yo on god. Yo! Yo! Who the fuck is that? Yo, Yo, yo, yo are you replaying your streams back and back? Why do I hear it on your screens here? here? my god, my god, my god Bro Bro Bro my god.",
+    "seen": {
+      "summary": "The streamer is lying on a couch in a decorated room while a music video plays in a corner window.",
+      "events": [
+        "Streamer lying on a couch",
+        "Music video playing in a picture-in-picture window"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat, no game action"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 27160.2,
+    "score": 1.5404607743787269,
+    "win_start": 27115.2,
+    "win_end": 27190.2,
+    "found_at": "2026-11-30T13:30:56+00:00",
+    "status": "rejected",
+    "heard": "it's straight up just larp bro chill hey hey car but chill out yeah so i don't go to jail yo the the only way you're gonna go to jail is if you don't beat up somebody you're fucking do something to somebody that's a hate crime well well if you call somebody a fucking hard no if you call somebody a hard hard in your own fucking backyard no no no in your backyard if you're out there in somebody's calling a nigger a nigger, dude. Funny face. Yes, you do it. He's in his backyard, dumbass. No, he said that's why. Yeah, exactly. So he's a fucking pussy and he doesn't believe in what he believes in. He wouldn't go to jail for what he believes in. He wouldn't do anything that what he believes in. He",
+    "seen": {
+      "summary": "The streamer is lying on a couch in a bedroom while various YouTube videos play in a picture-in-picture window.",
+      "events": [
+        "Streamer lies on a couch",
+        "YouTube videos play in a picture-in-picture window"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Only chat rant, no in-game action"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 27350.2,
+    "score": 1.5314315361741486,
+    "win_start": 27305.2,
+    "win_end": 27380.2,
+    "found_at": "2026-11-30T13:30:56+00:00",
+    "status": "rejected",
+    "heard": "thing at least fucking back up your whole thing these back up your whole belief and at least back up your whole story simple as that look you make an egg sandwich bro i know you're seeing me i'm gonna spark up again bro i'm bored You got a good ass job bro, I ain't gonna lie Nigga, new missions, why are you fucking doing that shit? New missions, what the fuck? I'm taking the money back to, um, Yesenie Or Or whatever the nigga name is killed him, he did Exactly, cake farts, he believes in Jesus He just didn't believe in I was like, oh nigga, how? Or like the universe He believes in Jesus Christ I just got that nigga last chapter We just met that nigga Literally bro, ay, that nigga Moses is a ",
+    "reason": "prefilter: 7 slurs in the window"
   }
 ]
