@@ -349,7 +349,7 @@ def rerun(spec: str, candidates: list[dict], posted: list[dict]) -> int:
     "-<file name>" leaves that clip out.
     The old records move to state/superseded.json (their Drive folders stay as they are)."""
     parts = [x.strip() for x in spec.split(",") if x.strip()]
-    files = {x for x in parts if not x.startswith(("since:", "-"))}
+    files = {x for x in parts if not x.startswith(("since:", "-")) and "@" not in x}
     skip = {x[1:] for x in parts if x.startswith("-")}   # "-name.mp4" keeps that clip out (e.g. one already published)
     since = next((parse_iso(x[6:]) for x in parts if x.startswith("since:")), None)
     pick = [p for p in posted if p.get("privacy") == "dry_run" and p.get("vod_url") and p.get("file") not in skip
@@ -369,6 +369,17 @@ def rerun(spec: str, candidates: list[dict], posted: list[dict]) -> int:
         posted.remove(p)
         superseded.append({**p, "superseded_at": iso()})
         n += 1
+    for x in [x for x in parts if re.fullmatch(r"\d+@\d+(?:\.\d+)?", x)]:   # "<twitch vod id>@<moment second>"
+        vid, t = x.split("@")
+        cand = next((c for c in candidates if c.get("vod_url", "").rstrip("/").endswith(vid)
+                     and abs(float(c.get("t", -1e9)) - float(t)) < 5), None)
+        if cand:
+            cand.update({"status": "new", "found_at": iso(), "rerun": True})
+            for k in ("reason", "error", "deferrals", "judge"):
+                cand.pop(k, None)
+            n += 1
+        else:
+            log.warning("rerun: no moment %s in candidates", x)
     save_state("superseded.json", superseded)
     save_state("posted.json", posted)
     save_state("candidates.json", candidates)
