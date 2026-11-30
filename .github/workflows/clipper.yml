@@ -54,10 +54,15 @@ jobs:
           mkdir -p fonts
           curl -fsSL -o fonts/Montserrat.ttf "https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf" || true
 
+      - name: JavaScript runtime for yt-dlp (YouTube needs it to unlock video formats)
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
       - name: Python deps
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q -r requirements.txt && pip install -q -U yt-dlp
+          pip install -q -r requirements.txt && pip install -q -U "yt-dlp[default]"
 
       - name: Optional yt-dlp cookies
         if: env.YTDLP_COOKIES != ''
