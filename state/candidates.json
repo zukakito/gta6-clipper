@@ -2929,5 +2929,202 @@
       "model": "qwen/qwen3.8-27b"
     },
     "reason": "prefilter: Just calm boat drive, no action"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 4735.2,
+    "score": 2.265421812325341,
+    "win_start": 4690.2,
+    "win_end": 4765.2,
+    "found_at": "2026-11-30T07:41:24+00:00",
+    "status": "rejected",
+    "heard": "need to restrain him. Hospital staff have already grabbed a wrap to secure Chris. What is going on? A wrap? What is going on? That's a thing? Is this a thing? No, Chris. What are you doing? Damn. They're putting this thing into a burrito, a Chipotle wrap. Why don't you want to try to hurt myself? Please come do this. What is this for? Why are you guys doing this? Because he ran, brother. I didn't run. I was trying to go home. I came in here for help, medical assistance! Yeah, this nigga's literally a human werewolf. And you guys are f***ing arresting me. Just Just a second, just a second. the f*** off of your ass! Get the f*** out of here now! Please! Yeah! Just for like... Yeah, this nigga'",
+    "seen": {
+      "summary": "The player character is tackled and restrained by police officers inside a building.",
+      "events": [
+        "Player character is tackled to the floor",
+        "Police officers restrain the player",
+        "Player is handcuffed"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "The window is mainly a scripted story cutscene with documentary narration rather than the streamer's own gameplay and reaction, the narration teases future story escalation, and the in-game audio contains a slur, which the rules require rejecting.",
+    "judge": {
+      "score": 5,
+      "what_happens": "In a GTA 6 bodycam-style story scene, hospital staff restrain a man named Chris with a wrap while he shouts that he only came in for medical help; Dasgas Dom watches on his facecam, confused and laughing, and the scene's narration says Chris's encounters with police will escalate.",
+      "start": 0.0,
+      "end": 45.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 6980.2,
+    "score": 2.257435714717917,
+    "win_start": 6935.2,
+    "win_end": 7010.2,
+    "found_at": "2026-11-30T07:41:24+00:00",
+    "status": "rejected",
+    "heard": "Wait. Wait. Wait. when you focused on your grind. If that bitch giving, ain't mine. Made a dollar from a dime. Got Got addicted to this lifestyle of drugs, and women. The drugs we ought to live with me. Wait, wait, wait, wait. Pause it, pause it, pause it, pause it. So, so you, so you underground. Nigga, I'm, Nigga, I'm about to be mainstream. This shit going. Nah, nigga, stay underground. Nigga, that shit, shit. Gang, you need the content that bad, bro? Can't whip another brother up. Nigga I am not your brother Nigga Nigga you ugly as fuck Oh that shit was funny my bad Hey gang I ain't gonna lie you funny as hell though You You like one of them tiki statues in Hawaii but with your hands I a",
+    "reason": "prefilter: 8 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 5630.2,
+    "score": 2.1444960811628757,
+    "win_start": 5585.2,
+    "win_end": 5660.2,
+    "found_at": "2026-11-30T07:41:24+00:00",
+    "status": "rejected",
+    "heard": "Quote on quote venom but it will never work. Not like a wound or anything. Wait. V-Lone. If it was me and you in a desert. Nah. You're about to say. Okay. I would minister Haldol. I I got you. got you. I got you. I got you. I got you. I got you. I got you. I got you. I got you. Okay. No no see. Surgeons eventually remove the. Alright. It's me and you in the desert right? And I got venom on my dick. And you gotta suck. I'm sucking the shit out of it. You're gay. Bullet. Gay ass nigga said that. I thought you finished it. I felt a probe. I felt something that didn't need. I I think Beast would do it. actually. After multiple... I'm like, Beast, I'm like, Beast, you you gotta suck this dick. st",
+    "seen": {
+      "summary": "The streamer plays a police roleplay scenario on a highway while reacting to a narrative story told via overlays.",
+      "events": [
+        "Police officers standing near a black SUV",
+        "Streamer reacts in webcam",
+        "Overlay images of documents and evidence appear"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Not GTA 6 gameplay - the window shows real-world police bodycam footage (Axon, 'ACTUAL CASE FOOTAGE') that Dom is reacting to, which breaks the campaign's GTA 6-only rule. The transcript also contains explicit sexual talk and a slur, both of which are disqualifying, and there is no in-game setup or payoff.",
+    "judge": {
+      "score": 1,
+      "what_happens": "Dom reacts to a real-world police bodycam video (labelled 'ACTUAL CASE FOOTAGE') showing officers discussing a taser probe removal; no GTA 6 gameplay appears in the window. The audio is Dom joking about venom and taser probes in explicit sexual terms, including a slur.",
+      "start": 0,
+      "end": 30,
+      "judged_by": "deepseek-v4.1-flash"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 7710.2,
+    "score": 2.124317115236873,
+    "win_start": 7665.2,
+    "win_end": 7740.2,
+    "found_at": "2026-11-30T07:41:24+00:00",
+    "status": "rejected",
+    "heard": "Oh, shit. Oh, shit, man. Hold on, cunt. Yo, that's gotta be G-Electricity, fam. Yo, god damn, this nigga look like him, bro. What? I look nothing like J-Shock. Ugly-ass, caution-ass-looking-ass, nigga. Fuck wrong with you. Big-nosed-ass, nigga. Big-nosed? You don't see the top of your head? But you just licking the top of my dick, and this fat nigga can't even hold his phone correctly, fat-ass boy. What? You You supposed to be little? look nothing like that, nigga. You look nothing like him, nigga. That's your brother. You just like an albino version of that nigga. Bro, you trash, bro. Your joke's sucking. A nigga at the bottom fat and shit. Scruffy as fuck. Fat ass, boy. T-Pain looking ass,",
+    "reason": "prefilter: 18 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 7305.2,
+    "score": 1.9067482134558555,
+    "win_start": 7260.2,
+    "win_end": 7335.2,
+    "found_at": "2026-11-30T07:41:24+00:00",
+    "status": "rejected",
+    "heard": "nigga. Chilling nigga. Chilling nigga. nigga. Why nigga nigga don't care if nigga. What the fuck nigga. Like nigga I'm scared nigga. I don't fall nigga. Yo Zeus get the fuck out my ear. Hey bro stop me. Hey you look gay as shit. I know you put some dick dick in your ass two times in your life. At least You're a ball as shit. Look at your room. Fuck your ass ass nigga. They put dick between your gap mouth. You gay as fuck. They put dick your mouth nigga. I hate you, Georgia niggas. I ain't gonna lie, bro. It's gonna be a day that's gonna be an earthquake, and it's gonna kill all you niggas. Nah, don't worry about me. That earthquake gonna kill you, though, bitch. That earthquake gonna kill yo",
+    "reason": "prefilter: 28 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
+    "t": 6110.2,
+    "score": 1.6852492404864898,
+    "win_start": 6065.2,
+    "win_end": 6140.2,
+    "found_at": "2026-11-30T07:41:24+00:00",
+    "status": "rejected",
+    "heard": "Damn, nigga that look just like me, nigga. Even Even on the phone it look like me. Nigga that look just like me. I look just like Boone. He said dance there, king? That's how average it is. Yo, it literally has my Deftones shirt on and it's a picture of my fucking face on the Deftones shirt. Look at that he said dance, nigga. Oh my god. I do not have a headset dent, bro. Yes, you do. No, I don't. You're You're trying to play this shit on the back of your head because you're a headset, man. do not have a fucking headset dent. You got a peanut, nigga. You got a peanut, bro. No, I don't, bro. I literally wear my headphones the way I wear them so I don't get a headset dent. Fuck, nigga. Yeah, th",
+    "reason": "prefilter: 8 slurs in the window"
+  },
+  {
+    "campaign_id": "kreekcraft-gta6",
+    "vod_id": "twitchvod:v2944924498",
+    "vod_url": "https://www.twitch.tv/videos/2944924498",
+    "vod_title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "t": 5979.0,
+    "score": 1.2032965423906736,
+    "win_start": 5934.0,
+    "win_end": 6009.0,
+    "found_at": "2026-11-30T07:52:19+00:00",
+    "status": "rejected",
+    "heard": "What is this? So we were asked to find a new direction for integrating KitKat with gaming. Given that there is a major release coming up at the end of the year, we figured that it would be fun to explore the opportunities around that. One of the challenges with the storyline is that we needed a Miami-style set. Oh, I wonder what game they're talking about. Probably Roblox. I'm probably talking about Roblox. and trying to build such a set would have been absolutely crazy, but now technology is enabling us to use virtual stages. What could be better than stepping into a game itself? And And with an LED hall, it really did feel like you're stepping right into a virtual experience. better not be",
+    "seen": {
+      "summary": "The streamer is watching a YouTube video featuring interviews and behind-the-scenes footage.",
+      "events": [
+        "Streamer watches a video",
+        "Video shows a man speaking",
+        "Video shows a film set",
+        "Video shows a smiling man",
+        "Video shows a group of people walking"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: No in-game action or funny moment detected"
+  },
+  {
+    "campaign_id": "kreekcraft-gta6",
+    "vod_id": "twitchvod:v2944924498",
+    "vod_url": "https://www.twitch.tv/videos/2944924498",
+    "vod_title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "t": 5824.0,
+    "score": 1.0938632005551416,
+    "win_start": 5814.0,
+    "win_end": 5854.0,
+    "found_at": "2026-11-30T07:52:19+00:00",
+    "status": "rejected",
+    "heard": "Here's what we got to give away. We got number one, a box of Kit Kats. This This is from Kit Kat. paying for this. Number two, a $100 PlayStation gift card. Number three, a $50 PlayStation gift card. All right, that's what we got to give away. So for the giveaway, this is sponsored by Kit Kat. they have a video they want me to watch while we do the giveaway. Here it is. So once again, we're giving away three things. Number one,",
+    "seen": {
+      "summary": "The streamer is at the main menu, gesturing and talking, then opens a browser to view a YouTube video.",
+      "events": [
+        "Streamer gestures with hands and touches face",
+        "Streamer opens a web browser window showing a YouTube video"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just giveaway talk, no in-game action"
+  },
+  {
+    "campaign_id": "kreekcraft-gta6",
+    "vod_id": "twitchvod:v2944924498",
+    "vod_url": "https://www.twitch.tv/videos/2944924498",
+    "vod_title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "t": 6394.0,
+    "score": 1.0106240150627679,
+    "win_start": 6349.0,
+    "win_end": 6424.0,
+    "found_at": "2026-11-30T07:52:19+00:00",
+    "status": "rejected",
+    "heard": "Which is also very nice, but I find it really cool that you have the perfect illusion of being in a different country in a different country. With a wonderful sun-office. But there are still hotdog buyers. It's quite funny because I was working on this behind the scenes and then I get a message one day saying hey we need a hotdog guy. Can you be a hotdog guy please? So one week later I'm standing in a hotdog costume on set. I think that's the CEO. Okay, one more minute, Chad. We'll draw a winner. One more minute. The rested boxes was this idea of... Oh, that's what we're giving away. of merging the heist storyline with the opportunity for viewers to win a trip to Miami Miami so it became the",
+    "seen": {
+      "summary": "The streamer is seated at a desk watching a video that features behind-the-scenes footage and interviews.",
+      "events": [
+        "Streamer watches a video with changing scenes",
+        "Video shows a film set with an ARRI camera",
+        "Video shows a man in an office",
+        "Video shows a red 'rested' logo"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: No in-game action, just off-topic talk"
   }
 ]
