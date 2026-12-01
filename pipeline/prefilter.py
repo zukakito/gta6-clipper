@@ -38,10 +38,12 @@ def quick_check(text: str, streamer: str, cfg: dict, scene_text: str = "") -> tu
 
 Could this window contain a clip-worthy moment? That means something happening in the game (crash, chase, fail,
 fight, death, police, funny NPC, surprise, mission twist, big win) with {streamer} reacting to it, or a genuinely
-funny or quotable line about the game.
+funny or quotable line about the game. {streamer}'s own reaction to the game itself also counts, even with no action:
+how real it looks, the map size, the water or graphics, a strange NPC, trying a feature for the first time
+(top clips by other clippers are exactly these: "finds out how big the map is", "says the water looks like AI").
 A visible event in the picture description (crash, chase, shootout, police, fall) counts as something happening.
 Answer "maybe": false ONLY if it is clearly just talking to chat, reading donations/subs/raids, stream setup,
-food or other off-topic talk, browsing menus, loading, or calm driving where nothing happens.
+food or other off-topic talk, browsing menus, loading, or calm driving with no comment about the game.
 JSON: {{"maybe": true or false, "why": "max 12 words"}}"""
     res = llm.ask(prompt, want_json=True, temperature=0.1, system=QUICK_SYSTEM, effort="low", retries=1,
                   models=cfg.get("quick_models") or ["openai/gpt-oss-20b"], providers=["groq"])
