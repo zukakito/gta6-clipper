@@ -348,5 +348,33 @@
     "url": null,
     "privacy": "dry_run",
     "superseded_at": "2026-11-30T13:23:33+00:00"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294598102_4100.mp4",
+    "title": "Boeshi Goes Limp in GTA 6 Boat Chase #shorts",
+    "posted_at": "2026-12-01T11:44:20+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2945981026",
+    "vod_offset": 4074.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1JZuN30g0ecFbYiNxD2rKHCqnZ4TTJZvf",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run",
+    "superseded_at": "2026-12-01T13:21:10+00:00"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "file": "dasgasd3m-ruckus_kickvod-01a22fea-fcb_22418.mp4",
+    "title": "Dasgas Dom Robs Jewelry Store, Alarm Goes Off #shorts",
+    "posted_at": "2026-12-01T12:17:04+00:00",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_offset": 22393.5,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1gZ4RVPEGZRqaZNXI8Td0JHHiSBcrnWnD",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run",
+    "superseded_at": "2026-12-01T13:21:10+00:00"
   }
 ]

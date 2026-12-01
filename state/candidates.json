@@ -5598,9 +5598,22 @@
     "score": 2.345875988129369,
     "win_start": 4055.0,
     "win_end": 4130.0,
-    "found_at": "2026-12-01T11:39:56+00:00",
-    "status": "rendered",
-    "heard": "Here we go. RRAAAA! Oh, I'm so cool. I'm so freaking cool. Shoot him. GAAA! Hell yeah. Got him. Got him. Now we're driving the boat. Now we're driving the boat. Now we're driving the boat. Oh, let's go. Alright, come on, come on. Let's go Damn what the hell happened Why Why did my Jason go bro Stop what am I doing Drive the boat bro drive the boat Come on drive the boat drive the boat Why did I go limp I I like lost all feeling in my body Bro what was that I went paralyzed on, come on, come on, come on, let's go, jump, what? I jumped, let's go, let's go, kill him, come on, come on, come on, come on,"
+    "found_at": "2026-12-01T13:21:10+00:00",
+    "status": "rejected",
+    "heard": "Here we go. RRAAAA! Oh, I'm so cool. I'm so freaking cool. Shoot him. GAAA! Hell yeah. Got him. Got him. Now we're driving the boat. Now we're driving the boat. Now we're driving the boat. Oh, let's go. Alright, come on, come on. Let's go Damn what the hell happened Why Why did my Jason go bro Stop what am I doing Drive the boat bro drive the boat Come on drive the boat drive the boat Why did I go limp I I like lost all feeling in my body Bro what was that I went paralyzed on, come on, come on, come on, let's go, jump, what? I jumped, let's go, let's go, kill him, come on, come on, come on, come on,",
+    "rerun": true,
+    "seen": {
+      "summary": "The player drives a speedboat through a city canal, passing under a bridge and alongside other docked boats.",
+      "events": [
+        "Player drives a speedboat through a canal",
+        "Player character is seen standing on the boat deck",
+        "Boat passes under a bridge"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Calm boat drive, no action or reaction"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -5757,20 +5770,22 @@
     "score": 1.642811871711296,
     "win_start": 22373.0,
     "win_end": 22448.0,
-    "found_at": "2026-12-01T12:05:36+00:00",
-    "status": "rendered",
+    "found_at": "2026-12-01T13:21:10+00:00",
+    "status": "rejected",
     "heard": "alright girl girl I say this is a friend those crows feet are walking all over your face I'll send you to my surgeon could be over please fucking make sure everybody's going for keep going for cool you don't have to do this get down get down take it all right let's do Don't do this please! Let's do it. I want auto jury. I want auto jury. jury, auto jury, auto jury. Very calm, very- very- don't care, I don't give a fuck what you is. You're You're my bitch, okay? what you are right now. You're gonna do as I tell you. Motherfucker. Auto jury is mine. Why is the alarm going off? Whose alarm is that? Fix your car. The fuck, boy? boy? I'm gonna press the alarm, we're good. I should've never taken ",
     "seen": {
-      "summary": "A player character enters a jewelry store, points a gun at an employee, and the employee is seen kneeling on the floor.",
+      "summary": "The player enters a jewelry store, points a gun at an employee, and forces them to the ground.",
       "events": [
         "Player enters the store through a door",
-        "Player aims a weapon at a store employee",
-        "Employee is seen kneeling on the floor"
+        "Player points a gun at a store employee",
+        "Employee crouches on the floor"
       ],
       "action": 2,
       "gameplay": true,
       "model": "qwen/qwen3.8-27b"
-    }
+    },
+    "rerun": true,
+    "reason": "vision review: The clip contains excessive profanity and aggressive language ('Motherfucker', 'Fuck') in the transcript, which makes it unsafe for advertisers. Additionally, the visual of the character holding a gun to a civilian's head is a high-risk element for brand safety. [failed: brand_safe] [score 5 < 6]"
   },
   {
     "campaign_id": "boeshi-gta6",
