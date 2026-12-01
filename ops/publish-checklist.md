@@ -3,16 +3,16 @@
 _Re-reviewed against each campaign's own brief on 22 Nov 2026; publishing rules updated 27 Nov. Claude runs this on every clip before publishing. Weekdays: publish between 19:00 and 22:00 IST; weekends: checks every 2 h from 12:00 to 20:00 IST, publish as soon as a clip passes (max 3 a day, at least 1 h apart). A clip that fails any line is not published. If a brief changes, update this doc first. Copies: this repo (ops/publish-checklist.md), the owner's Mac (Downloads/zukakito-publishing/), and the Claude project._
 
 ## A. Every clip: YouTube and channel
-1. **Length and format:** vertical 1080×1920, 30–58 s, plays to the end with no frozen or corrupted frames.
+1. **Length and format:** vertical 1080×1920, 15–30 s (aim for about 20 s; changed 1 Dec after the competitor analysis), plays to the end with no frozen or corrupted frames.
 2. **Picture and sound:** sharp (no pixelated facecam), audio and video in sync (within 0.1 s), voice clear, no long silent or black/loading stretches.
 3. **Captions:** match what is actually said (spot-check against the audio), swear words bleeped, readable without sound, English only.
-4. **Hook and title:** say plainly what happens; no hype or clickbait (epic, insane, mystery, surprise…); no fabricated context; no major story spoilers in the hook or cover.
+4. **Hook and title:** say plainly what happens; titles may be conversational or ironic with at most one emoji (😭 or 💀) at the end, but never misleading; no hype or clickbait (epic, insane, mystery, surprise…); no fabricated context; no major story spoilers in the hook or cover.
 5. **Community Guidelines:** no sexual content or nudity (strip clubs, lap dances), no graphic gore, no hate or harassment, no real personal information, nothing that mocks or degrades the streamer.
 6. **Copyright:** footage only from the campaign's approved streams. After upload, YouTube Studio's **Checks** step must show **no copyright claims** (stream music can trigger Content ID). Any claim means don't publish.
 7. **Upload settings:** category Gaming; audience "Not made for kids"; **"Includes paid promotion" ticked** (Content Rewards campaigns are paid); altered/synthetic content "No"; likes visible; added to the streamer's playlist.
 8. **No duplicates:** not a near-copy of a clip we already posted from the same part of the stream; never post near-identical clips more than 5 times; each video is submitted to **one campaign only**.
 9. **Shown as it happened:** no fake reactions, no edited dialogue that changes meaning, no footage from other streamers, trailers or leaks.
-10. **Campaign still payable:** the campaign is open and has budget left. Skip campaigns that have closed or run out.
+10. **Campaign still payable:** the campaign is open and has budget left **for YouTube**: some campaigns split the budget by platform (Foltyn: YouTube $1,500 of $5,000, full on 1 Dec), so check the YouTube line, not just the total. Skip campaigns that have closed or run out.
 
 ## B. Campaign-specific checks (from each brief)
 
@@ -47,6 +47,7 @@ _Re-reviewed against each campaign's own brief on 22 Nov 2026; publishing rules 
 ### Boeshi — ClipLaunch
 - Source: **recent** GTA 6 Twitch VODs (twitch.tv/darealboeshi).
 - **Official Boeshi overlay visible for the whole clip.**
+- Show his webcam on top (face-on-top layout, like the brief's examples). His cam sits top-left of the stream; the pipeline uses a fixed position for it since 1 Dec.
 - Tag **twitch.tv/darealboeshi** in the caption (e.g. "FULL STREAM at twitch.tv/darealboeshi"). Meme captions allowed but must stay accurate.
 
 ### Bobby Vanriper — Clipping Nation
@@ -71,7 +72,7 @@ _Re-reviewed against each campaign's own brief on 22 Nov 2026; publishing rules 
 - Source: only Foltyn's **new GTA 6 videos on YouTube** (@FoltynGaming3). No GTA 5, no other creators.
 - **@FoltynFamily must be the first line of the description.** Never negative toward Foltyn. No external logos (stake, rainbet, kalshi etc.).
 - Own edit and own caption: no reposts of the same clip, no stolen clips or reworded captions. Clips need 0.75%+ engagement to be approved; YouTube pays from $20 (about 13.4K views).
-- The pipeline can't read his YouTube videos yet: GitHub's servers get YouTube's "confirm you're not a bot" block (no YTDLP_COOKIES secret).
+- **YouTube budget full on 1 Dec ($1,487 of $1,500): don't publish Foltyn clips unless it reopens.** YouTube cookies (YTDLP_COOKIES) were re-exported from an Incognito window on 1 Dec.
 
 ### BrettLiftsXP — joined 28 Nov, not clipped
 - Off in the pipeline: his brief bans AI clipping tools (Opus, Vizard), wants 50% Tier 1 audience, membership of whop.com/clips-by-jai and phone analytics screen recordings. Don't publish Brett clips.
