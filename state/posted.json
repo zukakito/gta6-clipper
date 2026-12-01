@@ -1367,5 +1367,18 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "file": "dasgasd3m-ruckus_kickvod-01a22fea-fcb_34179.mp4",
+    "title": "Dasgas Dom saves a furry from the cops in GTA 6 💀 #shorts",
+    "posted_at": "2026-12-01T14:23:58+00:00",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_offset": 34161.433,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1AmT4OO-wdmquNOyZW8KzXtG-aIVWwAMX",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
