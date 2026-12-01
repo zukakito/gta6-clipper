@@ -1380,5 +1380,18 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "file": "dasgasd3m-ruckus_kickvod-01a22fea-fcb_22418.mp4",
+    "title": "Dasgas Dom Robs Jewelry Store, Alarm Goes Off #shorts",
+    "posted_at": "2026-12-01T12:17:04+00:00",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_offset": 22393.5,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1gZ4RVPEGZRqaZNXI8Td0JHHiSBcrnWnD",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
