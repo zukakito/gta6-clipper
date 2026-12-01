@@ -1367,5 +1367,18 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294598102_4100.mp4",
+    "title": "Boeshi Goes Limp in GTA 6 Boat Chase #shorts",
+    "posted_at": "2026-12-01T11:44:20+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2945981026",
+    "vod_offset": 4074.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1JZuN30g0ecFbYiNxD2rKHCqnZ4TTJZvf",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
