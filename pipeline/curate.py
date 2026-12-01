@@ -39,11 +39,14 @@ Rules you never break:
   clearly show.
   Never invent vehicles, heists, police, wins, deaths or any other event. If you cannot tell what happens, reject
   the moment.
-- The hook is a plain, specific sentence about the main event. No hype words, no clickbait, no emojis.
+- The hook says plainly what happens - short and punchy, like a viewer's reaction line. No hype words, no clickbait,
+  no emojis in the hook.
 - No story spoilers (character deaths, betrayals, the ending), no sexual content, no graphic gore, nothing that makes
   the streamer look bad, nothing that breaks the campaign's rules.
 - A Short needs a setup, a moment and a reaction a stranger can follow without context. Chatting while driving,
   shopping or walking around is not a moment.
+- Favour personality: the streamer's reaction, a funny line, irony or an awkward/relatable moment beats plain action.
+  A clip that is only driving, shooting or a crash with no reaction from the streamer is weak.
 
 Work in this order: first write down what happens and quote the transcript lines that prove it, then score how much
 a stranger scrolling Shorts would care (1-10), then decide. Only moments scoring 7 or more are kept."""
@@ -80,8 +83,9 @@ Decide:
    gameplay and reaction must be the focus); or anything breaks
    the campaign rules. Otherwise true. Be strict - campaign reviewers reject weak clips.
 2. start, end: the best self-contained cut between {minlen} and {maxlen} seconds. Start right before the
-   setup (strong first 2 seconds), end right after the payoff/reaction. Prefer 30-45 s so a new viewer gets the whole
-   story: setup, the moment, and the streamer's reaction. Use transcript times.
+   setup (strong first 2 seconds), end right after the payoff/reaction. Prefer 15-25 s: short clips get watched to the end
+   and replayed. Keep just the setup line, the moment and the streamer's reaction; cut everything before and after.
+   Use transcript times.
 3. hook: a clear one-line summary of the scene, max 6 words, that says concretely WHAT HAPPENS (who does what)
    (good: "He robs a store for $13", "Cops lock him inside the store", "Car flips off the bridge";
    bad: "Wait for it", "Crazy moment", "Epic car chase surprise", "Lost him, hilarious reaction",
@@ -94,8 +98,11 @@ Decide:
    get six stars") and the window ends before it happens, the hook must not say it happened - or set keep: false
    when the payoff is missing. A short paraphrase of the streamer's reaction is ideal. If the transcript is too thin
    to tell what happens (a few scattered words, mostly silence), set keep: false rather than guessing.
-4. title: YouTube title under 70 chars, specific (what actually happens), includes the streamer's name, no hype
-   words, ends with " #shorts".
+4. title: YouTube title under 70 chars, includes the streamer's name, says what actually happens in a
+   conversational, slightly ironic way - like a viewer telling a friend (good: "Boeshi gives Jason's fries to a
+   stranger in GTA 6 😭", "Boeshi's 'honest work' speech aged fast in GTA 6", "The bridge just ends... he didn't
+   brake 💀"). At most one emoji (😭 or 💀), at the end. Still no hype words and nothing the clip doesn't show.
+   Ends with " #shorts".
 5. description: 2 short lines describing the moment + required names/hashtags + "Clip from {streamer}'s GTA 6 stream."
 6. tags: 8-12 lowercase tags.
 7. what_happens: one or two sentences on what happens in the cut; evidence: 1-3 short transcript quotes that prove
@@ -143,7 +150,8 @@ Current hook: {hook}
 Current title: {title}
 Transcript: {transcript}
 Rules: hook max 6 words; title under 70 chars, includes "{streamer}", ends with " #shorts". Never use these words:
-epic, hilarious, insane, crazy, wild, shock, mystery, surprise, revealed, chaos. No emojis, no clickbait.
+epic, hilarious, insane, crazy, wild, shock, mystery, surprise, revealed, chaos. No emojis in the hook; at most one
+(😭 or 💀) at the end of the title. No clickbait.
 Return JSON: {{"hook": str, "title": str}}"""
 
 
@@ -241,7 +249,7 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
 
     if not isinstance(res, dict):
         # Heuristic fallback: centre a ~40 s cut so the spike lands ~60% in.
-        length = min(maxlen, max(minlen, 40))
+        length = min(maxlen, max(minlen, 22))
         start = max(0.0, peak_rel - 0.6 * length)
         res = {"keep": True, "reason": "heuristic", "start": start, "end": min(window_len, start + length),
                "hook": f"{streamer} in GTA 6", "title": f"{streamer} GTA 6 moment #shorts",
