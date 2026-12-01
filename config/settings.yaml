@@ -45,8 +45,8 @@ storage:
   drive_folder: "Zukakito Clips"
 
 clipping:
-  short_min_sec: 30
-  short_max_sec: 58
+  short_min_sec: 15                # 1 Dec: top Boeshi Shorts by other clippers are 11-25 s; ours (35-45 s) got far fewer views
+  short_max_sec: 30
   min_gap_same_vod_sec: 360         # skip moments within 6 min of a clip already made from the same stream
   long_target_min: 8               # long-form compilations, only for campaigns with format: long
   highlights_per_vod: 6            # candidate moments scored per VOD
