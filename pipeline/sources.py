@@ -79,6 +79,9 @@ def recent_vods(src: str, lookback_hours: int, limit: int = 4, since: str | None
                 log.warning("sources: could not read VOD %s (bot check, sub-only or age gate?)", vurl)
                 continue
             ts = info.get("timestamp") or info.get("release_timestamp")
+            if "youtube" in (info.get("extractor_key") or "").lower() and not ts and not info.get("duration"):
+                log.warning("sources: YouTube gave no details for %s - bot check? The YTDLP_COOKIES secret has "
+                            "probably expired and needs a fresh export", vurl)
             started = dt.datetime.fromtimestamp(ts, dt.timezone.utc) if ts else None
             if started and started < cutoff:
                 continue
