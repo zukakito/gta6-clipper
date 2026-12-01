@@ -280,7 +280,7 @@
     "host": "Ruckus",
     "board": "content_rewards",
     "type": "cpm",
-    "cpm": 2,
+    "cpm": 2.0,
     "budget_left_usd": 216,
     "platforms": [
       "youtube",
@@ -293,7 +293,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-30T22:46:37+00:00"
+    "last_seen": "2026-12-01T01:47:00+00:00"
   },
   "kreekcraft-gta-6-clipping": {
     "name": "KreekCraft GTA 6 Clipping",
@@ -345,7 +345,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.7,
-    "budget_left_usd": 915,
+    "budget_left_usd": 1085,
     "platforms": [
       "youtube",
       "tiktok",
@@ -359,7 +359,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-30T22:46:37+00:00"
+    "last_seen": "2026-12-01T01:47:00+00:00"
   },
   "fr-4-000-bichou-miami-gta-6": {
     "name": "FR $4,000 BICHOU MIAMI GTA 6",
@@ -536,8 +536,8 @@
     "host": "Launch Clipping",
     "board": "content_rewards",
     "type": "cpm",
-    "cpm": 1,
-    "budget_left_usd": 4421,
+    "cpm": 1.0,
+    "budget_left_usd": 3900,
     "platforms": [
       "facebook",
       "instagram",
@@ -552,7 +552,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-30T22:46:37+00:00"
+    "last_seen": "2026-12-01T01:47:00+00:00"
   },
   "gattouz-gta-vi-1win": {
     "name": "GATTOUZ × GTA VI × 1WIN",
@@ -644,7 +644,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 155,
+    "budget_left_usd": 148,
     "platforms": [
       "youtube",
       "tiktok"
@@ -656,7 +656,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-30T22:46:37+00:00"
+    "last_seen": "2026-12-01T01:47:00+00:00"
   },
   "5-000-lauren-hamden-gta-6-clipping-campaign": {
     "name": "$5,000 Lauren Hamden GTA 6 Clipping Campaign",
@@ -2215,7 +2215,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 254,
+    "budget_left_usd": 219,
     "platforms": [
       "youtube",
       "tiktok",
@@ -2229,7 +2229,7 @@
     "first_seen": "2026-11-23T02:38:41+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-30T16:11:54+00:00"
+    "last_seen": "2026-12-01T01:47:00+00:00"
   },
   "gta-clips": {
     "name": "GTA Clips",
@@ -3527,7 +3527,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 1300,
+    "budget_left_usd": 2300,
     "platforms": [
       "tiktok",
       "youtube"
@@ -3539,7 +3539,7 @@
     "first_seen": "2026-11-26T14:26:12+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-30T22:46:37+00:00"
+    "last_seen": "2026-12-01T01:47:00+00:00"
   },
   "whop-com-experiences-exp-qgkfydnx5owf8u-campaigns-ec9a0d02-4ff0-4d0d-a85f-9b5bcf": {
     "name": "whop.com/experiences/exp_qgkfydNX5oWf8u/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
@@ -4837,7 +4837,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 871,
+    "budget_left_usd": 600,
     "platforms": [
       "instagram",
       "tiktok",
@@ -4851,7 +4851,7 @@
     "first_seen": "2026-11-28T22:49:24+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-30T21:31:33+00:00"
+    "last_seen": "2026-12-01T01:47:00+00:00"
   },
   "whop-com-experiences-exp-6n20gxkjadve2m-campaigns-bd9632e3-c2f9-4277-bd18-ce4042": {
     "name": "whop.com/experiences/exp_6N20gxKJAdve2m/campaigns/bd9632e3-c2f9-4277-bd18-ce4042734181",
