@@ -205,7 +205,7 @@ def fixed_facecam(src: Path, box) -> tuple[int, int, int, int] | None:
     bx, by, bw, bh = int(fx * W0), int(fy * H0), int(fw * W0), int(fh * H0)
     want_h = int(bw * 640 / W)
     if want_h <= bh:          # cam is taller than the panel: trim top/bottom, keeping more of the top (the face)
-        by += int((bh - want_h) * 0.4)
+        by += int((bh - want_h) * 0.15)   # keep headroom: faces sit near the top of a webcam
         bh = want_h
     else:                     # cam is wider: trim the sides evenly
         want_w = int(bh * W / 640)
