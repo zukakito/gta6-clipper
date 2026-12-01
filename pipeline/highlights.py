@@ -48,14 +48,23 @@ def chat_series(url: str, start: float, end: float) -> np.ndarray | None:
 
 def _audio_piece(url: str, start: float, end: float, vod_key: str) -> np.ndarray | None:
     """Download only the audio for [start, end] and compute loudness per BIN seconds."""
-    out = WORK / f"audio_{re.sub(r'[^a-z0-9]', '_', vod_key.lower())}_{int(start)}.m4a"
+    key = re.sub(r'[^a-z0-9]', '_', vod_key.lower())
+    out = WORK / f"audio_{key}_{int(start)}.m4a"
+    yt = "youtube.com/" in url or "youtu.be/" in url
+    src, cut = out, []
     try:
-        if not out.exists():
+        if yt:   # YouTube videos are short: one plain audio download is far faster than ffmpeg section cuts
+            src = WORK / f"audio_{key}_full.m4a"
+            cut = ["-ss", str(start), "-to", str(end)]
+            if not src.exists():
+                subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "bestaudio[ext=m4a]/bestaudio",
+                                "-o", str(src), url], check=True, timeout=600)
+        elif not out.exists():
             subprocess.run([
                 "yt-dlp", "-q", "--no-warnings", "-f", "Audio_Only/bestaudio/worst",
                 "--download-sections", f"*{int(start)}-{int(end)}", "-o", str(out), url,
             ], check=True, timeout=AUDIO_TIMEOUT)   # a stuck download must not eat the whole run
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(out), "-ac", "1", "-ar", "4000", "-f", "s16le", "-"],
+        raw = subprocess.run(["ffmpeg", "-v", "error", *cut, "-i", str(src), "-ac", "1", "-ar", "4000", "-f", "s16le", "-"],
                              check=True, capture_output=True, timeout=900).stdout
         x = np.frombuffer(raw, dtype=np.int16).astype(np.float32)
         per = 4000 * BIN
