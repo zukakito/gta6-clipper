@@ -186,6 +186,37 @@ def detect_facecam(src: Path, start: float, end: float) -> tuple[int, int, int, 
     return bx, by, bw, bh
 
 
+def _probe_size(src: Path) -> tuple[int, int]:
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                        "-of", "csv=p=0", str(src)], capture_output=True, text=True, timeout=60)
+    w, h = r.stdout.strip().split("\n")[0].split(",")[:2]
+    return int(w), int(h)
+
+
+def fixed_facecam(src: Path, box) -> tuple[int, int, int, int] | None:
+    """Webcam position set per campaign ([x, y, w, h] as fractions of the stream frame) for streamers whose cam the
+    face detector misses (headphones, face turned to the screen). Cropped to the shape of the 1080x640 top panel."""
+    try:
+        W0, H0 = _probe_size(src)
+        fx, fy, fw, fh = (float(v) for v in box)
+    except Exception as e:  # noqa: BLE001
+        log.warning("render: bad facecam box %s (%s)", box, e)
+        return None
+    bx, by, bw, bh = int(fx * W0), int(fy * H0), int(fw * W0), int(fh * H0)
+    want_h = int(bw * 640 / W)
+    if want_h <= bh:          # cam is taller than the panel: trim top/bottom, keeping more of the top (the face)
+        by += int((bh - want_h) * 0.4)
+        bh = want_h
+    else:                     # cam is wider: trim the sides evenly
+        want_w = int(bh * W / 640)
+        bx += (bw - want_w) // 2
+        bw = want_w
+    bw, bh = bw - bw % 2, bh - bh % 2
+    if bw < 100 or bh < 60:
+        return None
+    return max(0, bx), max(0, by), bw, bh
+
+
 # ---------------------------------------------------------------- dead-air trimming
 def speech_segments(words: list[dict], start: float, end: float, max_gap: float = 2.0,
                     pad: float = 0.35) -> list[tuple[float, float]]:
@@ -361,14 +392,16 @@ def _filter_vertical(layout: str, ass_path: Path, overlay_img: Path | None = Non
 def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict], hook: str, tag: str,
                  disclosure: bool, layout: str, name: str, overlay_img: Path | None = None,
                  trim_silence: bool = True, min_len: float = 0.0, teaser_at: float | None = None,
-                 setup: str = "", ending: str = "") -> Path:
+                 setup: str = "", ending: str = "", facecam_box=None) -> Path:
     """teaser_at: moment (seconds in the source window) shown as a 1.6 s cold open before the clip, with the hook.
     setup / ending: short storytelling lines shown at the start / end of the clip."""
     out = OUT / f"{name}.mp4"
     ass_path = WORK / f"{name}.ass"
     orig_start = rel_start
     extra = ["-i", str(overlay_img)] if overlay_img else []
-    face = detect_facecam(src, rel_start, rel_end) if layout in ("auto", "split") else None
+    face = None
+    if layout in ("auto", "split"):
+        face = (fixed_facecam(src, facecam_box) if facecam_box else None) or detect_facecam(src, rel_start, rel_end)
     segs = speech_segments(words, rel_start, rel_end) if trim_silence else [(0.0, rel_end - rel_start)]
     vtrim = atrim = ""
     orig_len = rel_end - rel_start
