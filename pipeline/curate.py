@@ -43,8 +43,10 @@ Rules you never break:
   no emojis in the hook.
 - No story spoilers (character deaths, betrayals, the ending), no sexual content, no graphic gore, nothing that makes
   the streamer look bad, nothing that breaks the campaign's rules.
-- A Short needs a setup, a moment and a reaction a stranger can follow without context. Chatting while driving,
-  shopping or walking around is not a moment.
+- A Short needs a setup, a moment and a reaction a stranger can follow without context. Chatting with chat about
+  other things while driving, shopping or walking around is not a moment. But a funny or quotable reaction to the
+  game itself is (how real it looks, the map size, a strange NPC, a first try at a feature): those are some of the
+  best-performing streamer clips.
 - Favour personality: the streamer's reaction, a funny line, irony or an awkward/relatable moment beats plain action.
   A clip that is only driving, shooting or a crash with no reaction from the streamer is weak.
 
