@@ -58,8 +58,9 @@ def _merge(iv: list) -> list:
 
 
 def _scan(c: dict, v: dict, st: dict, start: float, end: float, candidates: list[dict], clip_cfg: dict,
-          backfill: bool = False) -> None:
-    """Find candidate moments in [start, end] of one VOD and remember that range as scanned."""
+          backfill: bool = False) -> bool:
+    """Find candidate moments in [start, end] of one VOD and remember that range as scanned.
+    Returns False (range left unscanned, retried on a later run) when the VOD's audio/chat could not be read."""
     gta = _gta_ranges(v)
     if gta == []:   # the VOD says which games were played and none of them is GTA
         log.info("discover: %s has no GTA segment (%s) - skipping", v["url"],
@@ -67,6 +68,16 @@ def _scan(c: dict, v: dict, st: dict, start: float, end: float, candidates: list
         peaks = []
     else:
         peaks = highlights.find_peaks(v["url"], start, end, v["id"], k=clip_cfg["highlights_per_vod"])
+        if peaks is None:   # neither chat nor audio could be read: retry this stretch on a later run
+            key = str(int(start))
+            fails = st.setdefault("fails", {})
+            fails[key] = fails.get(key, 0) + 1
+            if fails[key] < 3:
+                log.warning("discover: could not analyse %s %.0f-%.0fs (try %d/3), will retry",
+                            v["id"], start, end, fails[key])
+                return False
+            log.warning("discover: giving up on %s %.0f-%.0fs after 3 tries", v["id"], start, end)
+            peaks = []
         if gta is not None:
             kept = [p for p in peaks if any(a <= p["t"] <= b for a, b in gta)]
             if len(kept) < len(peaks):
@@ -81,6 +92,7 @@ def _scan(c: dict, v: dict, st: dict, start: float, end: float, candidates: list
                            **({"backfill": True} if backfill else {})})
     st["scanned"] = _merge((st.get("scanned") or []) + [[start, end]])
     st["last_scan"] = iso()
+    return True
 
 
 def _backfill_gap(st: dict, edge: float) -> tuple[float, float] | None:
@@ -103,6 +115,7 @@ def _backfill_gap(st: dict, edge: float) -> tuple[float, float] | None:
 def discover_moments(cfg: dict, vod_state: dict, candidates: list[dict], deadline: float) -> None:
     clip_cfg = cfg["clipping"]
     seen = []   # (campaign, vod) pairs for the backfill pass
+    failed = set()   # VODs whose audio/chat could not be read this run: don't keep retrying them
     for c in sorted(campaigns(), key=_campaign_priority, reverse=True):
         for src in c.get("sources") or []:
             if time.time() > deadline:
@@ -129,8 +142,10 @@ def discover_moments(cfg: dict, vod_state: dict, candidates: list[dict], deadlin
                 if new < 60 or (v["is_live"] and new < 600):
                     continue  # wait for at least 10 new minutes on live VODs
                 end = min(edge, start + SCAN_CHUNK_SEC)
-                _scan(c, v, st, start, end, candidates, clip_cfg)
-                st["scanned_until"] = end
+                if _scan(c, v, st, start, end, candidates, clip_cfg):
+                    st["scanned_until"] = end
+                else:
+                    failed.add(v["id"])
                 save_state("vods.json", vod_state)
                 save_state("candidates.json", candidates)
 
@@ -145,6 +160,8 @@ def discover_moments(cfg: dict, vod_state: dict, candidates: list[dict], deadlin
         for c, v, st, edge in seen:
             if time.time() > deadline:
                 return
+            if v["id"] in failed:
+                continue
             top = st.get("scanned_until")   # only behind the live scanner, which handles the newest minutes
             gap = _backfill_gap(st, min(edge, top) if top is not None else edge)
             if not gap:
@@ -152,7 +169,8 @@ def discover_moments(cfg: dict, vod_state: dict, candidates: list[dict], deadlin
             progress = True
             log.info("backfill: %s %.0f-%.0fs", v["id"], gap[0], gap[1])
             try:
-                _scan(c, v, st, gap[0], gap[1], candidates, clip_cfg, backfill=True)
+                if not _scan(c, v, st, gap[0], gap[1], candidates, clip_cfg, backfill=True):
+                    failed.add(v["id"])
             except Exception as e:  # noqa: BLE001
                 log.warning("backfill: %s failed: %s", v["id"], e)
                 st["scanned"] = _merge((st.get("scanned") or []) + [list(gap)])   # don't retry a broken stretch forever
@@ -485,6 +503,11 @@ def main() -> None:
                 x["status"], x["found_at"], x["requeued"] = "new", iso(), "dark_fix"
                 x.pop("reason", None)
         status["requeued_dark_v1"] = iso()
+    if not status.get("rescan_audio_fail_v1"):   # 1 Dec: a timed-out audio download still marked Boeshi's first hour scanned
+        st = vod_state.get("twitchvod:v2945981026")
+        if st:
+            st["scanned"] = [[max(a, 3600.0), b] for a, b in st.get("scanned") or [] if b > 3600]
+        status["rescan_audio_fail_v1"] = iso()
     made = produce(cfg, candidates, posted, min(deadline - 25 * 60, t0 + 15 * 60))   # render queued moments first, max 15 min
     discover_moments(cfg, vod_state, candidates, deadline - 20 * 60)
     made += produce(cfg, candidates, posted, deadline)
