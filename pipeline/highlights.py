@@ -46,7 +46,7 @@ def chat_series(url: str, start: float, end: float) -> np.ndarray | None:
         return None
 
 
-def audio_series(url: str, start: float, end: float, vod_key: str) -> np.ndarray | None:
+def _audio_piece(url: str, start: float, end: float, vod_key: str) -> np.ndarray | None:
     """Download only the audio for [start, end] and compute loudness per BIN seconds."""
     out = WORK / f"audio_{re.sub(r'[^a-z0-9]', '_', vod_key.lower())}_{int(start)}.m4a"
     try:
@@ -54,7 +54,7 @@ def audio_series(url: str, start: float, end: float, vod_key: str) -> np.ndarray
             subprocess.run([
                 "yt-dlp", "-q", "--no-warnings", "-f", "Audio_Only/bestaudio/worst",
                 "--download-sections", f"*{int(start)}-{int(end)}", "-o", str(out), url,
-            ], check=True, timeout=600)   # a stuck download must not eat the whole run
+            ], check=True, timeout=AUDIO_TIMEOUT)   # a stuck download must not eat the whole run
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(out), "-ac", "1", "-ar", "4000", "-f", "s16le", "-"],
                              check=True, capture_output=True, timeout=900).stdout
         x = np.frombuffer(raw, dtype=np.int16).astype(np.float32)
@@ -71,17 +71,39 @@ def audio_series(url: str, start: float, end: float, vod_key: str) -> np.ndarray
         out.unlink(missing_ok=True)
 
 
+AUDIO_PIECE_SEC = 1200   # live Twitch VODs download slowly: 20-minute pieces each get their own time limit
+AUDIO_TIMEOUT = 300
+
+
+def audio_series(url: str, start: float, end: float, vod_key: str) -> np.ndarray | None:
+    """Loudness per BIN seconds for [start, end], downloaded in pieces. None if any piece fails."""
+    parts, a = [], start
+    while a < end - 1:
+        b = min(end, a + AUDIO_PIECE_SEC)
+        if end - b < 120:   # don't leave a tiny last piece (too short to measure)
+            b = end
+        s = _audio_piece(url, a, b, vod_key)
+        if s is None:
+            return None
+        want = max(1, int((b - a) // BIN))
+        parts.append(np.pad(s[:want], (0, max(0, want - len(s))), mode="edge"))
+        a = b
+    return np.concatenate(parts) if parts else None
+
+
 def _z(a: np.ndarray) -> np.ndarray:
     a = np.convolve(a, np.ones(3) / 3, mode="same")  # light smoothing
     sd = a.std()
     return (a - a.mean()) / sd if sd > 0 else a * 0
 
 
-def find_peaks(url: str, start: float, end: float, vod_key: str, k: int = 6, min_gap: float = 120) -> list[dict]:
+def find_peaks(url: str, start: float, end: float, vod_key: str, k: int = 6,
+               min_gap: float = 120) -> list[dict] | None:
+    """Top moments in [start, end]. None means neither chat nor audio could be read (retry the window later)."""
     chat = chat_series(url, start, end)
     audio = audio_series(url, start, end, vod_key)
     if chat is None and audio is None:
-        return []
+        return None
     n = max(len(s) for s in (chat, audio) if s is not None)
     score = np.zeros(n)
     if chat is not None:
