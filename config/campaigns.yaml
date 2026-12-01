@@ -362,7 +362,7 @@ campaigns:
       Clips need 0.75%+ engagement to be approved. Good audio and video quality only.
     verified_brief: true
     joined: true      # joined 28 Nov 2026
-    enabled: true
+    enabled: false   # YouTube budget full ($1,487/$1,500) on 1 Dec - only TikTok budget left. Re-enable if YouTube reopens.
 
   - id: brettliftsxp-gta6
     streamer: "BrettLiftsXP"
