@@ -223,6 +223,7 @@ campaigns:
     format: short
     must_include: ["Dasgas Dom", "kick.com/dasgasd3m", "#dasgasdom3"]
     overlay_text: "DASGAS DOM"
+    facecam: [0.0, 0.0, 0.265, 0.40]     # his webcam, top-left of the Kick stream (checked 1 Dec)
     rules: >
       Dom (dasgasd3m, Kick streamer) - keep his face or voice in the edit. Footage only from his GTA 6 playthrough
       streams on kick.com/dasgasd3m from 18 Nov 2026 (no leaks, trailers or other streams). Clip funny, emotional
@@ -275,6 +276,7 @@ campaigns:
     format: short
     must_include: ["Full stream at twitch.tv/darealboeshi"]
     overlay_text: "BOESHI"
+    facecam: [0.0, 0.115, 0.225, 0.275]   # his webcam, top-left of the stream (checked 1 Dec): face on top like other clippers
     overlay_image_url: https://drive.google.com/uc?export=download&id=1WRa2iLdB9JofEZiK0ckR5UKaJSe1x7nn
     rules: >
       Only recent GTA 6 content from Boeshi's Twitch VODs. The official overlay must stay visible the whole clip.
