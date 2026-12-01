@@ -803,6 +803,33 @@
   "kickvod:01a22fea-fcb8-72a7-9bb1-4fdc0738f05b": {
     "url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "title": "kick-vod video #01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
+    "scanned_until": 15968.0,
+    "scanned": [
+      [
+        0.0,
+        15968.0
+      ]
+    ],
+    "last_scan": "2026-12-01T09:24:19+00:00"
+  },
+  "youtube:Jzsi737ys0M": {
+    "url": "https://www.youtube.com/watch?v=Jzsi737ys0M",
+    "title": "I Broke EVERY LAW In GTA 6..",
+    "scanned_until": null
+  },
+  "youtube:AXjk2qZ8_7Y": {
+    "url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "title": "POOR To RICH In GTA 6..",
+    "scanned_until": null
+  },
+  "youtube:sFSFMBy7zkw": {
+    "url": "https://www.youtube.com/watch?v=sFSFMBy7zkw",
+    "title": "I Followed An NPC In GTA 6 For 24 Hours..",
+    "scanned_until": null
+  },
+  "twitchvod:v2945981026": {
+    "url": "https://www.twitch.tv/videos/2945981026",
+    "title": "Streaming GTA 6 (gone wrong) 2026-12-01 09:12",
     "scanned_until": 3600.0,
     "scanned": [
       [
@@ -810,6 +837,6 @@
         3600.0
       ]
     ],
-    "last_scan": "2026-12-01T06:24:49+00:00"
+    "last_scan": "2026-12-01T09:22:10+00:00"
   }
 }
