@@ -1,6 +1,6 @@
 {
   "scout": {
-    "checked_at": "2026-12-01T20:46:17+00:00",
+    "checked_at": "2026-12-01T22:47:16+00:00",
     "new": 0,
     "known": 308,
     "youtube_open": 104,
@@ -72,9 +72,9 @@
       "Reach $25,000 Lacy 30 Day Campaign"
     ]
   },
-  "last_scout": "2026-12-01T20:46:17+00:00",
-  "last_run": "2026-12-01T20:47:38+00:00",
-  "run_seconds": 87,
+  "last_scout": "2026-12-01T22:47:16+00:00",
+  "last_run": "2026-12-01T22:47:24+00:00",
+  "run_seconds": 11,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
