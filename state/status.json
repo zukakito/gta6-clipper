@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-12-01T14:14:50+00:00",
-    "new": 0,
-    "known": 306,
+    "checked_at": "2026-12-01T16:34:10+00:00",
+    "new": 1,
+    "known": 307,
     "youtube_open": 105,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -71,10 +71,10 @@
       "The Clip Ship GTA VI - Clips/Memes - 310babii"
     ]
   },
-  "last_scout": "2026-12-01T14:14:50+00:00",
-  "last_run": "2026-12-01T14:27:21+00:00",
-  "run_seconds": 972,
-  "made_this_run": 1,
+  "last_scout": "2026-12-01T16:34:10+00:00",
+  "last_run": "2026-12-01T16:34:21+00:00",
+  "run_seconds": 16,
+  "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "dasgasd3m-ruckus",
@@ -84,9 +84,7 @@
   "posted_total": 0,
   "queued_candidates": 0,
   "pending_submissions": 0,
-  "rendered_files": [
-    "dasgasd3m-ruckus_kickvod-01a22fea-fcb_34179.mp4"
-  ],
+  "rendered_files": [],
   "last_rerun": "2026-12-01T13:23:04+00:00",
   "rerun_made": 0,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
