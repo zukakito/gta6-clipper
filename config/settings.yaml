@@ -61,7 +61,7 @@ clipping:
     - {name: deepseek-v4.1-flash, provider: openrouter, model: deepseek/deepseek-v4.1-flash, images: true}   # 7/7, ~$0.0015/moment
     - {name: nemotron-vl-free, provider: openrouter, model: "nvidia/nemotron-3.5-super-vl:free", images: true}  # 6/7, free, slow
     - {name: groq-gpt-oss-120b, provider: groq, model: openai/gpt-oss-120b, images: false}  # reads the frame description
-  quick_judge: true                # cheap first pass (small model, own quota) before the judge; fails open
+  quick_judge: false               # off since 2 Dec: the 20B quick check threw away real reactions ("OUT THE ENGINE!", "Who's grave is this?") as "just chat"; the DeepSeek judge is cheap enough to see every window
   quick_models: [openai/gpt-oss-20b]
   max_slurs: 3                     # windows with this many hard slurs are dropped before the judge
   layout: auto                     # auto = facecam on top + gameplay below when a webcam is found, else zoomed gameplay
