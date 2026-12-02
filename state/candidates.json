@@ -1,59 +1,6 @@
 [
   {
     "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a224bd-df68-7029-bee3-fdc8c192c2b8",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a224bd-df68-7029-bee3-fdc8c192c2b8",
-    "t": 23900.6,
-    "score": 1.6415549432609673,
-    "win_start": 23855.6,
-    "win_end": 23930.6,
-    "found_at": "2026-11-29T09:32:49+00:00",
-    "status": "error",
-    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*23855.60-23930.60', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a224bd-df6_23900.mp4', 'https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a224bd-df68-7029-bee3-fdc8c192c2b8",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a224bd-df68-7029-bee3-fdc8c192c2b8",
-    "t": 23670.6,
-    "score": 1.6026704783613832,
-    "win_start": 23625.6,
-    "win_end": 23700.6,
-    "found_at": "2026-11-29T09:32:49+00:00",
-    "status": "rejected",
-    "deferrals": 1,
-    "reason": "Contains repeated racial slurs, no clear GTA 6 gameplay event, and lacks a self‑contained setup and payoff; violates campaign rules."
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a224bd-df68-7029-bee3-fdc8c192c2b8",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a224bd-df68-7029-bee3-fdc8c192c2b8",
-    "t": 24450.6,
-    "score": 1.3695847877918232,
-    "win_start": 24405.6,
-    "win_end": 24480.6,
-    "found_at": "2026-11-29T09:32:49+00:00",
-    "status": "rejected",
-    "reason": "No clear gameplay event or reaction; only vague conversation without visible payoff."
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a224bd-df68-7029-bee3-fdc8c192c2b8",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a224bd-df68-7029-bee3-fdc8c192c2b8",
-    "t": 24245.6,
-    "score": 1.3099376965073408,
-    "win_start": 24200.6,
-    "win_end": 24275.6,
-    "found_at": "2026-11-29T09:32:49+00:00",
-    "status": "error",
-    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*24200.60-24275.60', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a224bd-df6_24245.mp4', 'https://kick.com/dasgasd3m/videos/01a224bd-df68-7029-bee3-fdc8c192c2b8#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
     "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
     "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
@@ -4692,5 +4639,692 @@
     "backfill": true,
     "heard": "I am pissed. I'm fucking pissed. I'm fucking pissed, dog. Them niggas tried it. Them niggas tried it. Fuck Pandora. They failed me again another year. I've been listening to Pandora for two years now. They failed me another year, bro. Like today's hits. I don't even listen to Ella Langley, by the way. On my mother's life. I didn't even hear the fucking... Who the fuck is Benson Boone, nigga? One job, gang. I'm pissed. I'm pissed, bro. Pandora, y'all gotta do better, man. I was so excited to show you my Pandora rap, bro. that just pissed me the fuck off seven years ago a man in Wuhan China starts feeling ill becoming the first confirmed case of COVID-19 oh brother",
     "reason": "prefilter: 3 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "t": 17135.5,
+    "score": 2.6911065893476125,
+    "win_start": 17090.5,
+    "win_end": 17165.5,
+    "found_at": "2026-12-02T11:02:35+00:00",
+    "status": "rejected",
+    "heard": "You see the title right here? You You said 1G? Yeah, that's what makes me I love that shit, they say that's big or you are I am big, and big, nice is different Bitch I'm fucking back Bitch ain't this nigga insane I been gone through so much pain Gone Gone through so much pain But I been arranged I said, but I'm too insane Got a seizure from my chain I'm in seizure, I was back Can't even play the game I said my life a gamble, baby moped up like a camel And I look outside, ancient change Been sober for a week Sober for a day Sober Sober for a week what's the day?",
+    "reason": "gameplay is black/loading for 42% of the clip"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "t": 15670.5,
+    "score": 1.88139618495795,
+    "win_start": 15625.5,
+    "win_end": 15700.5,
+    "found_at": "2026-12-02T11:02:35+00:00",
+    "status": "rejected",
+    "heard": "You know? Just Just shut your nasty, funky ass up, bitch. bro look funky as fuck you. Oh, grown ass bitch. You You all the fuck are monkey at your big ass age, bitch. Go take your ass to bed and go talk to a nine to five tomorrow. You nasty, broke ass bitch. why he look like the lizard off Gringo? With all the motherfuckers, with all the motherfuckers, with all the motherfuckers, wait. Why he look like the lizard off Gringo? Yo, what the fuck? Yo, what up, bro? Yo, that Druski emo is literally him. Oh, shit. Gang nigga twerk. Twerk, nigga twerk. Twerk, nigga twerk. twerk, twerk. Aw, come on, bro. Oh, shit, hold on. Yeah, Beast. Yeah, Beast. Hey, okay. Yeah, Beast. Get in there, Beast. Beast,",
+    "reason": "prefilter: 8 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "t": 17390.5,
+    "score": 1.752695580614167,
+    "win_start": 17345.5,
+    "win_end": 17420.5,
+    "found_at": "2026-12-02T11:02:35+00:00",
+    "status": "rejected",
+    "heard": "That weak-ass car. I'll be straight off that music shit, too, with that weak-ass fucking car. Is she running? Wait, I'm going, too? Oh, shit. I'm driving. I'm driving. Where you going, bitch? Now, fuck that. Fuck that. Where she going? That is a lot of people where my mom thinks that we make a business It's more to go home everybody get the fuck back everybody get the fuck back Everybody get the fuck back everybody get the fuck back We could be playing bowling I'll I'll give back in the mentioned to mention a wall in I wall in the water back to the misuse. Alright, sorry sorry I'm playing bowling I got playing bowling I got flamed I'm playing so much and again playing bowling again everybody",
+    "seen": {
+      "summary": "The player drives a black car with purple underglow through nighttime city streets, passing pedestrians and a club area.",
+      "events": [
+        "Two female characters walk towards a parked car",
+        "Player drives a black car with purple underglow through city streets",
+        "Car passes a group of people on a sidewalk"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just talking, no in-game event"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "t": 17625.5,
+    "score": 1.5077188089873852,
+    "win_start": 17580.5,
+    "win_end": 17655.5,
+    "found_at": "2026-12-02T11:02:35+00:00",
+    "status": "rejected",
+    "heard": "OMG look at this shit This is deadass Miami nigga what? Roxy how many girls you have on your broke ass label? I'm talking about the dude she with. Nigga I'm mad as fuck. That's come all just another bitch ass nigga. Give me some more fries. What? What is your problem? What my problem? What's your problem? Oh shit. OMG she gone to his house party. We're gonna go after her or what? I mean D the one still eating and he's supposed to be. to be the boss oh the boss I come on let's go niggas got mad as fuck nigga got mad as fuck cuz his homeless ass don't got a job time I some bitch you got already fucking fries you got the fucking cheeky shit shit with peewee long dick roast off you want to give ",
+    "reason": "prefilter: 9 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "t": 16170.5,
+    "score": 1.4695163938622247,
+    "win_start": 16125.5,
+    "win_end": 16200.5,
+    "found_at": "2026-12-02T11:02:35+00:00",
+    "status": "rejected",
+    "heard": "Big ass fucking shit you got on top of your head, bitch. That shit suck, nigga. I am gay. I am gay. Now you got tilted towers on your fucking head, bro. And you from Florida? Let's get it on, bro. I I want to die today, bro. you at? Man, extraterrestrial here is back. Man, take your hat off right now, bro. If I take my hat off, bro, it's going to be a catastrophe. You don't want that, bro. You and me both don't want that. Man, Jamaican patty chest ass. Jamaican patty chest ass. That shit ass, gang. Your Your mans look like a lizard, nigga. You talking about Iguana, nigga? close to an Iguana. The fuck is you talking about? The fuck that ugly ass Morph DeAndre Thaw, nigga? That troglodyte, nig",
+    "reason": "prefilter: 19 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "t": 17265.5,
+    "score": 1.445230179890632,
+    "win_start": 17220.5,
+    "win_end": 17295.5,
+    "found_at": "2026-12-02T11:02:35+00:00",
+    "status": "rejected",
+    "heard": "Bon yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo yo absolutely the fuck not dude alright alright motherfucker your wife she gonna get a dance too shit hey what happened with the dimes yeah yeah all you and everybody making hell of noise i told him to take that shit outside up up outside that's all you said i gotta go outside to find dimes what the fuck am i at my ass. Ooh, bitch. Damn, hey, mom. That fat-ass butt. Let a nigga come hit, dawg. I ain't buying that. that. He tried to run off. I dumped the Draco where it's fine, that. Seven, sis, to God, I got... Hold on. Hold on, hold on, nigga. Dump the clip where I got to find that. Seven, sis, you know, I dump",
+    "seen": {
+      "summary": "The player character navigates through a crowded nightclub, observing dancers on stage and interacting with NPCs.",
+      "events": [
+        "Player character walks through a crowded club",
+        "Dancers perform on a stage",
+        "Player approaches a man in a grey sweatshirt"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "The entire window is a GTA 6 strip-club scene with dancers clearly visible in the frames and dialogue about getting dances. Campaign rules explicitly exclude sexual content and strip-club scenes even when censored, so this clip cannot be submitted. The audio is also largely mumbled and repetitive, with no clean setup and payoff.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dom's GTA 6 character is inside a strip club where dancers perform on stage and around the room; the in-game subtitles show an NPC telling him to bring the girls out to the parking lot while Dom reacts over voice chat. The whole window is a strip-club scene with dancers visible on screen.",
+      "start": 6.5,
+      "end": 30.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 13273.0,
+    "score": 2.279654292953408,
+    "win_start": 13228.0,
+    "win_end": 13303.0,
+    "found_at": "2026-12-02T11:02:47+00:00",
+    "status": "rejected",
+    "heard": "we're at uh do you guys know what time it is my tiktok viewers my my my yes she me me knows w w i look at work at w akiza outro time everyone start spamming outro in the chat right now spam outro time right now spam damn we've been streaming for three hours 40 minutes holy moly that didn't even feel like see when i'm having fun time passes by fast okay outro time i'm so i'm so tired now kind of i'm not even that tired i'm not gonna lie i just should go to sleep all right right habibis today we did uh fun things today we stole a safe but we also got hella stuff done uh what did we do we did um we uh stole a car i know that we did a few bank stuff um and then we also did we also did the flippi",
+    "seen": {
+      "summary": "The streamer is shown in a webcam view, talking and gesturing in his room without any visible game footage.",
+      "events": [
+        "Streamer gestures with hand",
+        "Streamer talks into microphone"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Only chat, no game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 10338.0,
+    "score": 2.2257505990603064,
+    "win_start": 10293.0,
+    "win_end": 10368.0,
+    "found_at": "2026-12-02T11:02:47+00:00",
+    "status": "rejected",
+    "heard": "Purchases You're right I'm down play. I'm I'm down play. I'm out. Right here is good. make him cry bro. Thank you. Bye girl. Why he so angry bro? Why he so angry? Why was he so angry? Why Why was he so angry? Look at him. so angry. Boy. But, okay, we got a good car. Yay, we did it! Alright, music video done. Bye. Tell the girls bye. Bye, tell the girls bye. The boys in GTA crying. Beautiful. I don't want to hear no bootyhole rap no more.",
+    "seen": {
+      "summary": "A character interacts with NPCs on a street at night before approaching a vehicle.",
+      "events": [
+        "Character stands talking to a group of NPCs",
+        "Character approaches and opens a car door",
+        "Character stands on a sidewalk near a parked silver sedan"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat, no in-game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 9838.0,
+    "score": 2.111191340921436,
+    "win_start": 9793.0,
+    "win_end": 9868.0,
+    "found_at": "2026-12-02T11:02:47+00:00",
+    "status": "rejected",
+    "heard": "I'm gonna be hard. I'm gonna be hard. Who's grave is this? Why is this a mission? Why do we go from like stealing cars, guns, and drugs to this? Alright, guess what? Yeah, then how they getting this live, bro. What kind of production team on his life? Do people actually do there's no way they'd be doing this by cheeky boy bullshit What are you talking about? What are you talking about? What are you talking about? What do you mean? How? How? out. Don't make me beat your hat.",
+    "reason": "prefilter: No clear game action or reaction detected"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 11848.0,
+    "score": 2.0037934945776037,
+    "win_start": 11803.0,
+    "win_end": 11878.0,
+    "found_at": "2026-12-02T11:02:47+00:00",
+    "status": "rejected",
+    "heard": "my bad guys my bad guys there's so much noise I'm getting overstimulated hey guys can you pedestrians be quiet oh my god be cool with the car yeah it's not hung my car is going out w w kareem w kareem yo what's good uh don will conquer how are you did you do the kyle mission yet no i don't think so which one is the kyle mission you're not allowed to go sleep watch to the end. I have no energy to scream right now Would you just say that to me randomly I make life worse for everyone",
+    "reason": "prefilter: Just chat, no game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 12193.0,
+    "score": 1.9645765813495661,
+    "win_start": 12148.0,
+    "win_end": 12223.0,
+    "found_at": "2026-12-02T11:02:47+00:00",
+    "status": "rejected",
+    "heard": "No, I don't want to do this. I don't want to do this. I don't want to do this. No, no, okay. I don't want to do this Okay, bro, what is this I got guys I don't kill the girl Can I can I not get out? Can I not get out? I'm just not gonna do anything. I'm just not gonna do anything What what? I'm done done No, we're done we don't we ain't doing it we ain't doing anything Why didn't do it by itself what do you do but I'm not doing it and I'm not doing anything No, no No, no no no oh wait no we're not showing this we can't show",
+    "seen": {
+      "summary": "Streamer plays GTA 6 where a character interacts with a woman on a beach lounge chair before the screen glitches.",
+      "events": [
+        "Character in yellow cap leans over woman on lounge chair",
+        "Chat messages appear on screen",
+        "Screen glitches to blue static in final frame"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just idle chat, no game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 12458.0,
+    "score": 1.9577748194451963,
+    "win_start": 12413.0,
+    "win_end": 12488.0,
+    "found_at": "2026-12-02T11:02:47+00:00",
+    "status": "rejected",
+    "heard": "Not that. Okay, we're not watching. Ah! Okay, we can't watch. Can we not watch this? Alright. Open the window. Okay, okay, we're opening. W-W- Open, open quick. Oh, funny. W-W-W. Let's go. Let's go, let's go. come on come on secure okay let's go let's go quick quick quick let's go let's go let's go let's let's go quick quick let's go get the safe get the same whatever is I is a stream is already recorded what do you what do you mean it's not pre-recorded I do answer bro I'm just trying to play the game so we did it we did it we did it holy moly damn holy moly",
+    "seen": {
+      "summary": "The player opens a safe inside a house, then a black pickup truck crashes through the exterior wall.",
+      "events": [
+        "Player character opens a safe",
+        "Player character looks out a window",
+        "Black pickup truck crashes into a house wall",
+        "Debris flies from the impact"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Only chat talk, no reaction to crash"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 7068.0,
+    "score": 2.041682546051293,
+    "win_start": 7023.0,
+    "win_end": 7098.0,
+    "found_at": "2026-12-02T11:02:55+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "You can hide real fucking good Thanks, but I Can leave right that yeah the bank accounts empty Nicole they knew about it We've been monitoring their communications. That's how we know In case you were wondering they do plan on killing you once you're done with your last job for them can imagine it'll be quick, but oh A lot of scummy scum going on here! A lot of scummy scum! Hey no bad Boshi Bad- no bad Bad Boshi Boshi no scream to curse curse say goodnight to curse Okay Okay curse get to go- you get to live just because that was pretty funny curse Yo what's good Nagi? WHY ARE YOU LATE Nagi? Get to it soon yeah? You You need to move on this thing fast too late. Love Love you. mean, if a bank ",
+    "seen": {
+      "summary": "Cinematic cutscene showing characters talking in a warehouse and a parking lot, with a streamer reacting in the corner.",
+      "events": [
+        "Characters talking in a warehouse",
+        "Man standing in front of a computer screen",
+        "Characters standing in a parking lot with a car"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat, no in-game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 6173.0,
+    "score": 2.006417721135211,
+    "win_start": 6138.0,
+    "win_end": 6203.0,
+    "found_at": "2026-12-02T11:02:55+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "For sure. Oh my God. Oh Oh my God. people. Undercover people. Undercover people. Oh my God. Oh, we... What else? What else is there? We got a camera. We got a camera. Cameras! Cameras are watching us! Is that a hard mission? I I have no idea. are just the ones you can see. Kareem counted 105 points of coverage just on this floor. Holy Holy mo- points. That is insane. That's insane. Insane in the membrane. Insane in the membrane. Have a good night. Yo! You're not allowed to leave! You stay cursed. You stay. Can I study? Where else am I studying? Where else am I studying? Come on, study, study. Study study study study study study study study Ooh, Ooh, study member So, I like to get a personal ",
+    "seen": {
+      "summary": "Two characters crouch behind a counter in a bank while NPCs stand at the front desk.",
+      "events": [
+        "Player character crouches behind a counter",
+        "Another character crouches nearby",
+        "NPCs stand at the bank counter",
+        "Lights in the bank turn off"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "vision review: The hook 'Cameras are watching him everywhere' and the title '105 points of coverage' are not supported by the visual evidence in the provided frames. The frames show the character walking through a bank lobby and talking to an NPC, but no security cameras are visible in the environment, nor is the "
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 9498.0,
+    "score": 1.8215315065872202,
+    "win_start": 9453.0,
+    "win_end": 9528.0,
+    "found_at": "2026-12-02T11:02:55+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Oh, we're getting the geek load! We're getting the geek load! Let's freaking go! Thanks for happening. Alright, let's go. Map updated. Map updated. Come on, map updated. Randy, Randy, Randy. Still Still practice safe. can still the practice safe. Let's Let's do... gotta shoot the statue room. Let me wait for the... I'm gonna wait for Randy. Randy, give me the D. Give me. Where's the location? What? More games you stream? I'm gonna stream more other games in general. After this, it's gonna be Resident Evil. I gotta finish Resident Evil. I gotta change this. too much is happening Let me just put on some symphony Why is there so much noise? Okay, I'm getting out of this area. There's too much n",
+    "seen": {
+      "summary": "The player drives a car at night, periodically stopping to check the map and read phone messages.",
+      "events": [
+        "Player drives a car through city streets",
+        "Player opens the in-game map menu",
+        "Player opens the phone to view messages",
+        "Player stops the car at an intersection"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just calm driving, no game event or reaction"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 9313.0,
+    "score": 1.7976582630102822,
+    "win_start": 9268.0,
+    "win_end": 9343.0,
+    "found_at": "2026-12-02T11:02:55+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Listen, I really want to appreciate all of you guys who, like, actually come into the stream and stuff. Like, genuinely. Like, because I've been, I think I've been trying to stream and stuff like that for, like, two years. And, like, now in the recent, like, two past two weeks, I finally am getting, like, some, like, you know, growth in that aspect. Like, yes, I may have a lot of followers on, like, all these other platforms. but streaming is a way different like um like venture i don't know i don't know how to explain it it but it's it's it has no discovery page you get what i mean there's like really no algorithm that you can like follow so the fact that you guys are here watching me just ",
+    "reason": "prefilter: Just chat talk, no game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 7498.0,
+    "score": 1.769183399432027,
+    "win_start": 7453.0,
+    "win_end": 7528.0,
+    "found_at": "2026-12-02T11:02:55+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "get in the car let's go all right dubs all right didn't kill anybody oh that's a little grand theft auto who's calling us this time hey Cracker I'm thinking we need to double down on insurance you can't crack a ball what do you do And blackly and blackly what's up y'all what's good naggy? Yeah, no bro naggy. I don't know why I know I'm talking right now, bro. They all they all they all are like freaking Popping people all I know literally bro. I don't know why they're not talking I'm telling you a funeral You have to leave them Alright Alright I'll see you habibi they be a good",
+    "seen": {
+      "summary": "The player drives a white sedan along a nighttime highway, passing other vehicles and highway signs.",
+      "events": [
+        "Player drives a white sedan on a highway",
+        "A black car drives alongside the player",
+        "Player passes under highway signs",
+        "Player drives on an elevated bridge section"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat, no game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 8528.0,
+    "score": 1.6704330809324646,
+    "win_start": 8483.0,
+    "win_end": 8558.0,
+    "found_at": "2026-12-02T11:02:55+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Ah! Ryan! Damn it! I I guess! Let's go! There There you go! OUT THE ENGINE! Ah! Ah! ha! Okay! Alright! Alright! got it! There There you go! OUT THE ENGINE! oh the truck trucks it holy holy was it oh yes this from the truck grandma is a under facts okay we did it we did it where we going casual we're just talking like this was casual casual average days",
+    "reason": "prefilter: No clear in-game action or reaction"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 4508.0,
+    "score": 3.106594083191187,
+    "win_start": 4463.0,
+    "win_end": 4538.0,
+    "found_at": "2026-12-02T11:03:03+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Me Drake will help me climb. Bro, how do I? Oh my god, this has to be the worst freaking I'm so pissed right now. My bad. I had to do that. I had to do that. I had to just go into that little area. That pisses me off. That pisses me off. That pisses me off. That's insane. That's insane Ten minute like That's ridiculous. You guys can't blame me for that that you guys can't but you guys can't blame me for that I waited for him till daytime. You guys see that I waited till daytime Daytime Daytime You see that is a rage bait stream from GTA. Gay theft. Gay. Theft. Auto. Interpeace. You're right. Hey bro. Oh shoot. Even you said go up the stairs.",
+    "seen": {
+      "summary": "Streamer plays a character walking through a nighttime city street and entering a venue, reacting to the events.",
+      "events": [
+        "Character walks through a dark alley",
+        "Character stands near a red wall",
+        "Character enters a room with people",
+        "Streamer reacts to gameplay"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just walking, no action or funny line"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 5028.0,
+    "score": 2.5879378860716944,
+    "win_start": 4983.0,
+    "win_end": 5058.0,
+    "found_at": "2026-12-02T11:03:03+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Yeah, whatever we're good we're good I guess we're good people All right, dubs we got them I think we're good I think we're good I think we're gonna get them for more, right? let's go let's go we did it flipping did it you know you could have gotten free ones ones in one of the rooms hey man whatever it's okay I couldn't find the room I don't want to be walking around for 30 minutes you should have told me you should have told me Kohent you should have told me I don't know why you until after I bought the frickin shoe oh going these these security in the place and shit I'm a talk shot you know only guess this nah down play up there",
+    "seen": {
+      "summary": "The player character walks through a club interior and exits to an outdoor lounge area before re-entering the building.",
+      "events": [
+        "Character walks from indoor club to outdoor lounge",
+        "Character enters Agua Club Lounge"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat chatter, no in-game event"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 5878.0,
+    "score": 2.4578354480961826,
+    "win_start": 5833.0,
+    "win_end": 5908.0,
+    "found_at": "2026-12-02T11:03:03+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Oh gosh, no because your officers suck Your officers suck W we out What is play here nah? Oh Oh wait That's cool kids never heard flash of yesterday's police. Hey, sir. That was good. We're good. I'm great. You're good as it be like the cool kids That's a cool kid You know I gotta go to sleep who said you could go to sleep for my favorite streamer. I love all your vids I love you too, Marcelo you go and You can't leave curse You're not allowed That's an alley-pills. Yeah, I took some don't worry I'm just in the back, yeah. I'm I'm in your big nose. you see your man nose? Can you see your face? Namaste!",
+    "seen": {
+      "summary": "A player rides a scooter through city streets and onto a highway while the streamer talks in the corner.",
+      "events": [
+        "Player rides a scooter from a side street onto a highway",
+        "Player travels along the highway past other traffic",
+        "Streamer's webcam shows him gesturing and talking"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Only calm driving, no game action or funny line"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 2793.0,
+    "score": 2.2782991638848378,
+    "win_start": 2748.0,
+    "win_end": 2823.0,
+    "found_at": "2026-12-02T11:03:03+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I don't know. I don't know what to do. I want to do it again. I'm just angry. By the way, you turned a 10-minute mission into a 40-minute mission yesterday. This is very unexpected for you, to be fair. What are you talking about? What is very expected for you? Frick you, Real Amar! I don't know how it became 40 minutes, okay? I don't know. All right. Let's meet Draekwon. Scope out the bank. Should we meet Draekwon or scope out the bank? Let's meet Draekwon real quick. man dude it's because i have no heels bruh it sucks all right to be honest i there are definitely more chance i feel like i'm gonna have done should i try one more time habibi should i try i understand why your favorite spot ge",
+    "reason": "prefilter: Just chat banter, no in-game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 3968.0,
+    "score": 2.1885428558437394,
+    "win_start": 3923.0,
+    "win_end": 3998.0,
+    "found_at": "2026-12-02T11:03:03+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Man Right now No, I don't want this Okay, we're gonna play symphony we're playing symphony calm myself down, you know, it'd be nice Oh Guys remember that one song that used to be a meme where once like it goes like You know what I'm talking about? Do you have a reason to know what I'm talking about?",
+    "seen": {
+      "summary": "The streamer drives a black sedan along a nighttime highway while adjusting their headphones and interacting with the in-game radio.",
+      "events": [
+        "Player drives a black sedan on a highway",
+        "Radio station changes to Kaleidoscope FM",
+        "Map updates and navigation prompts appear",
+        "Streamer adjusts headphones in webcam"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just calm driving, no game event or reaction"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 3693.0,
+    "score": 2.177523228500846,
+    "win_start": 3648.0,
+    "win_end": 3723.0,
+    "found_at": "2026-12-02T11:03:03+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "You ain't sick! That's right, if she's telling me I'm about to actually go on a murder speed. God. Let's finish this stupid Draekwon mission or whatever. And then after... Oh, Oh, come on now. god, dude. I, I, dude, I just, I just want to freaking, I just want to, why, why is it like this, I ain't meant for this life, bro, I ain't meant for this life, bro, why is it so hard to get freaking adrenaline, why is it, I didn't know this guy streamed at school, yo, what's good, Masid, how are you, Habibi, I didn't, like, why don't I have that many zombies, stuff or why don't i have enough like adrenaline like why why did they why is it so hard to get those those items and then on top of that like l",
+    "seen": {
+      "summary": "The streamers are standing on a street at night and then open the game map to view the city layout.",
+      "events": [
+        "Player character stands on a sidewalk at night",
+        "Streamers open the game map",
+        "Map view shows a highway interchange and city layout"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat, no game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 1980.0,
+    "score": 2.0392101399189233,
+    "win_start": 1935.0,
+    "win_end": 2010.0,
+    "found_at": "2026-12-02T11:03:10+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Let's let's respond to him. It'd be like um damn should I let you cook a little longer? Oh, well, thanks for the cash Okay, I mean I none of don't both these I think this is more funnier. I think it's funnier All right, okay Let us do this. Are you guys ready? Julian plays yo, how long I how you doing? I saw your short lol you go I'm doing pretty well. How you doing twin? Alright Meeting at Sincerforia National Bank Be there Ooh, we got a meeting Alright, let me try doing this We got good guns now I'm gonna try to Woo! Are you guys ready? Are you guys ready? Are you guys ready for this? Are you guys ready? We're about to raid them We're about to raid We're about to raid We're We're about to ",
+    "seen": {
+      "summary": "Streamer reads a text message on the in-game phone, then stands near a wall before raising a weapon.",
+      "events": [
+        "Player reads text messages on phone",
+        "Player stands near a wall",
+        "Player raises weapon"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Only chat reading, no in-game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 775.0,
+    "score": 1.8293047331303147,
+    "win_start": 730.0,
+    "win_end": 805.0,
+    "found_at": "2026-12-02T11:03:10+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "then of course I got you. But yeah. Alright, Habibis. I'm going to take a break from eating. You guys ready for some gata? You guys ready for some more gata? You need a Discord comment? What's the Discord comment? Oh shoot! That's goated! WM. Discord comment. I didn't even know how you could do the commands. I tried to figure that out. I'll do Discord commands for the Twitch. But Habibis, are you guys ready for some gata? Who's ready? Who's Who's ready for gata? ready for guitar? Habibus, who's ready for guitar? Come on. I want to see yeses. I want to see yeses in the chat. I want to see yeses. Boggle, frick you. Bomb Boggle. Bomb him. Now. He has like an hour to watch you before I have to g",
+    "seen": {
+      "summary": "The frames show only the streamer's webcam feed and chat overlay, with no visible game footage.",
+      "events": [
+        "Streamer points finger at camera",
+        "Streamer gestures with hand"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Only chat, no game action or commentary"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 920.0,
+    "score": 1.6657029319971386,
+    "win_start": 875.0,
+    "win_end": 950.0,
+    "found_at": "2026-12-02T11:03:10+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "If I see you in the next stream, I'll mod you. If I don't see you, then, like, I just need to see you be consistent in the streams. If you are, then you are. But, um, yeah, if I see you next, in the next stream, I'll make you a mod. How the frick did I know that was a shoe store? Well, why did you not know that was a shoe store? What do you mean? When I had to cover my screen? Oh, yeah. Yeah, I didn't know either. But, yeah, okay, I can explain. What are you talking about you can explain? Alright, okay, let's go. Let's play Kareem How How old am I? 22 Yo Who subbed? Yo WM Thank Thank you for the subs WM WM Love you twin you twin WM WM WM I wanna see W's W W Thanks for the gifted subs Habibi ",
+    "seen": {
+      "summary": "The player is standing in a bedroom with flamingo wallpaper, interacting with the Photo Studio menu.",
+      "events": [
+        "Player character stands shirtless in a room",
+        "Photo Studio menu is displayed",
+        "Character turns to look at a bedroom"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chat, no game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 1040.0,
+    "score": 1.4379566990351895,
+    "win_start": 995.0,
+    "win_end": 1070.0,
+    "found_at": "2026-12-02T11:03:10+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I gotta see what's on the map. Statue of appraisal. Wait for a call. Send more money to Lorena. Okay, let's send money to Lorena. Can I do that? Myself? Ooh, we got the golden checking account. Let's freaking go. Who's our... Lorena, Lorena. Where is Lorena? How do I do that? How do I do the Lorena? Checking account. Pay someone. All right, yeah, we can just do this. Buck em. Buck em. Buck em. Buck buck buck. What's up, Lululama? Wait, wait, what? Lululama, what did you? you? what, what? Bagel, don't push it. What did Bagel say? Let me see. I want to see what Bagel said. Mind me, I'll take care of your nose. INSANE! I'll fr- Frick you, Bagel! Frick you? Fake you? Fake you? you? why are you s",
+    "seen": {
+      "summary": "The player is standing in an apartment, using the in-game phone to check their bank account and process a $5,000 transfer.",
+      "events": [
+        "Player opens phone to check bank balance",
+        "Player initiates a $5,000 transfer",
+        "Player navigates phone home screen"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Just chatting, no in-game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 1770.0,
+    "score": 1.4306364415367874,
+    "win_start": 1725.0,
+    "win_end": 1800.0,
+    "found_at": "2026-12-02T11:03:10+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Glad you're doing good Um, Cal Um, Um, first mention I find was the moon from the dead is this? Thanks for these I don't know what this is Dude Uh, Uh, yo, W Tyrone with the bits you, twin You got high bullshit? No, No, I didn't like this weird thing with identity going on Uh, bro, I'm gonna need you to come to the Link Link me at the club for real The girl's just mad at me about the other night Okay Lick back Okay, let me say lick back Gotta get our lick back I'm gonna act like a white boy Don't know what a lick back is Boshie, it's okay We We don't judge Boggle Boggle Stop becoming Stop being a nice person When we had you guys wanna go to the shoe store You figure I I can't even spam W now",
+    "seen": {
+      "summary": "The player holds a phone showing a social media feed while standing on a sidewalk with pedestrians walking by.",
+      "events": [
+        "Player holds phone displaying social media feed",
+        "Pedestrians walk past in the background"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "prefilter: Only chat reading, no in-game action"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "vod_id": "twitchvod:v2946899875",
+    "vod_url": "https://www.twitch.tv/videos/2946899875",
+    "vod_title": "Streaming GTA 6 (gone wrong)",
+    "t": 1635.0,
+    "score": 1.3052246059781731,
+    "win_start": 1590.0,
+    "win_end": 1665.0,
+    "found_at": "2026-12-02T11:03:10+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Destroy them. Damn. I was gonna use the motorcycle that was out here. What the frick? Where'd it go? Alright, new car. I I don't want to use the pickup truck. too hard. Too hard to drive, bro. Alright, can I go in this car? There's a guy cloned. Gosh darn it. I got a freaking car guy. Alright, we're going into this parking lot. Ooh. It's got a bike. That's not that great of a bike. Let's hop. Hopped. Alright, alright. Come on. Ooh, I got a green one. Ooh. Alright, there you go. Dubs. Dubs, dubs. Let's go! Okay, let me wipe my nose. Why are your name and his user? Because the Singaporean government took over. Yo, Gilberto, thank you for the bits. W. Boji Jason wants to show others his shoes. ",
+    "seen": {
+      "summary": "The player walks through the city, smashes a car window, rides a motorcycle, and checks the map for a robbery.",
+      "events": [
+        "Player walks on sidewalk near a shooting range sign",
+        "Player approaches a white car and smashes the window",
+        "Player rides a motorcycle through the streets",
+        "Player stops next to a white van with a driver visible",
+        "Map view shows a robbery opportunity marker"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No clear payoff a stranger would care about: it is a slow vehicle hunt on foot followed by chat talk ('Why are your name and his user?' / 'Because the Singaporean government took over') that needs outside context. The frames show only walking, a parked car, a bike ride past a building and the map screen - no chase, crash, police or strong reaction. The 'dubs' celebration over a green bike is too thin for a Short.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Boeshi hunts for a ride in GTA 6, refuses the pickup truck because it's too hard to drive, finds a bike in a parking lot and celebrates getting a green one with a 'dubs' chant before the clip turns into chat talk.",
+      "start": 22.1,
+      "end": 40.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   }
 ]
