@@ -5465,5 +5465,54 @@
     "found_at": "2026-12-02T13:19:44+00:00",
     "status": "error",
     "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*27050.80-27125.80', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a234f0-7aa_27095.mp4', 'https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "t": 19290.5,
+    "score": 1.4306746376892048,
+    "win_start": 19245.5,
+    "win_end": 19320.5,
+    "found_at": "2026-12-02T22:02:28+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I'm gonna fuck fuck this dumbass bitch so put her in her fucking place I'm in. Some bullshit, nigga. Fuck you, cello. The fuck did I do? Not shit. Yeah, Ellen shut it down for taking her hairstyle. Honestly, it probably got robbed recently. That's what happened. But even then, it would show up. Don't tell me they took the hairstyle at the fucking game. My nigga. Holy fucking shit, bro. Bro, and then I broke up with this bitch. Bro, I'm leaving her. Fucking stupid ass, dumb ass bitch. Wait what is your violent level are you on Irredeemable? I'm very close to Irredeemable",
+    "seen": {
+      "summary": "The player rides a motorcycle through the city, crashes, and is seen lying on the ground or standing behind a fence.",
+      "events": [
+        "Player rides a motorcycle through city streets",
+        "Player crashes and falls off the motorcycle",
+        "Player character is seen lying on the ground",
+        "Player character is seen standing behind a chain-link fence"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Reject: the audio is a profanity- and slur-filled misogynistic rant with no coherent setup or payoff, and it portrays the streamer negatively. There is no followable moment for a stranger, and the language breaks campaign rules (slurs/hate, explicit adult content).",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dom rides a motorcycle through the city streets, then the clip cuts to a close-up of a dog/NPC near a fence and back to him picking up a red sports bike against a wall. The audio is almost entirely profanity and a misogynistic rant with no clear in-game setup or payoff.",
+      "start": 30.0,
+      "end": 52.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
+    "t": 19590.5,
+    "score": 1.1747185588032985,
+    "win_start": 19545.5,
+    "win_end": 19600.801,
+    "found_at": "2026-12-02T22:02:28+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "it's a block up for lower your dose on steroids dude Kona shut the fuck up nigga fuck are you talking talking about what the dead snatch a mod bro I already snatched your shit once bro stop talking crazy nigga I gotta fix my car see what this place can do with our road niggas began to come in my chat saying weird shit. This is it. I went back and bought it. I went to Salon Perez. Thank you, bro. Got fucking... Got fucking... Justin Justin being a fucking dumbass it Sarah's. Fucking retard, nigga. Salon Perez...",
+    "reason": "prefilter: 5 slurs in the window"
   }
 ]
