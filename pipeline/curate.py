@@ -96,7 +96,9 @@ Decide:
    twists - never name a story character being killed, stabbed or betrayed in the hook or title.
    GROUND IT IN THE TRANSCRIPT: only state events the streamer's own words, the on-screen game text or the frame
    description clearly confirm (if none of them shows a tank, a heist
-   or the police, don't put them in the hook or title). If the transcript only promises something ("we're going to
+   or the police, don't put them in the hook or title). Name a weapon, vehicle or
+   result only if the transcript, the on-screen text (HUD) or the frames state it - never guess ("shotgun" when
+   the HUD says assault rifle), and never claim what happens after the cut ends ("he gets back up"). If the transcript only promises something ("we're going to
    get six stars") and the window ends before it happens, the hook must not say it happened - or set keep: false
    when the payoff is missing. A short paraphrase of the streamer's reaction is ideal. If the transcript is too thin
    to tell what happens (a few scattered words, mostly silence), set keep: false rather than guessing.
