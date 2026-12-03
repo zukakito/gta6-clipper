@@ -25,6 +25,7 @@ TDIR = STATE / "transcripts"
 BUDGET = "whisper_budget.json"
 CHUNK_SEC = 600
 OVERLAP_SEC = 60
+CAPS: dict = {}   # one-off jobs (transcribe mode) may raise the scout's caps up to Groq's own limits
 
 SCOUT_SYSTEM = """You are the best clipper on a team that cuts GTA 6 livestreams into YouTube Shorts and Reels. You
 know exactly which 15-25 second moments blow up: the funny, absurd, ironic or relatable ones a stranger gets in
@@ -75,7 +76,9 @@ def _budget_ok(sec: float) -> bool:
         b = {"day": day, "day_sec": 0, "hour": hour, "hour_sec": 0}
     if b.get("hour") != hour:
         b["hour"], b["hour_sec"] = hour, 0
-    if b["day_sec"] + sec > c.get("max_audio_sec_day", 18000) or b["hour_sec"] + sec > c.get("max_audio_sec_hour", 5400):
+    day_cap = CAPS.get("day", c.get("max_audio_sec_day", 18000))
+    hour_cap = CAPS.get("hour", c.get("max_audio_sec_hour", 5400))
+    if b["day_sec"] + sec > day_cap or b["hour_sec"] + sec > hour_cap:
         log.info("transcript: whisper budget reached (day %.0fs, hour %.0fs) - skipping", b["day_sec"], b["hour_sec"])
         return False
     b["day_sec"] += sec
@@ -202,3 +205,27 @@ def scout(campaign: dict, vod: dict, start: float, end: float, sdir: Path, strea
     if not lines:
         return []
     return find_moments(lines, streamer, start, end)
+
+
+def transcribe_vod(vod: str, start: float, end: float, streamer: str) -> int:
+    """One-off: transcribe [start, end] of a Twitch VOD into state/transcripts (for the judge benchmark: lets us find
+    the moments other clippers turned into hits by searching what was said). Uses up to 7,000 s of Whisper an hour."""
+    import subprocess
+    CAPS.update({"hour": 7000, "day": 26000})
+    f = WORK / f"vod_{vod}.m4a"
+    subprocess.run(["yt-dlp", "-q", "--no-warnings", "-N", "8", "-f", "Audio_Only/bestaudio/worst", "-o", str(f),
+                    f"https://www.twitch.tv/videos/{vod}"], check=True, timeout=1500)
+    total = _probe(f)
+    end = min(end, total) if end > 0 else total
+    sdir = speech_dir(f"twitchvod:v{vod}", start)
+    a = start
+    while a < end - 30:
+        b = min(end, a + 1200)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.0f}", "-t", f"{b - a:.0f}", "-i", str(f), "-vn", "-ac", "1",
+                        "-ar", "16000", "-c:a", "libmp3lame", "-b:a", "32k", str(sdir / f"{int(a)}_{int(b)}.mp3")],
+                       check=True, timeout=600)
+        a = b
+    f.unlink(missing_ok=True)
+    lines = transcribe_pieces(f"twitchvod:v{vod}", sdir, streamer)
+    log.info("transcribe: %s %.0f-%.0fs -> %d lines (of %.0f s)", vod, start, end, len(lines), total)
+    return len(lines)
