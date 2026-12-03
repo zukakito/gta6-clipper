@@ -708,6 +708,11 @@ def main() -> None:
     if args.calibrate.startswith("locate:"):   # same workflow input, so the workflow file needs no change
         locate(args.calibrate[7:])
         return
+    if args.calibrate.startswith("transcribe:"):   # "transcribe:<twitch vod id>@<start>-<end>" (end 0 = to the end)
+        vod, rng = args.calibrate[11:].split("@")
+        a, b = (float(x) for x in rng.split("-"))
+        transcript.transcribe_vod(vod.strip(), a, b, "Boeshi")
+        return
     if args.calibrate.startswith("match:"):
         match(args.calibrate[6:])
         return
