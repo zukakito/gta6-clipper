@@ -1,0 +1,792 @@
+{
+  "summary": {
+    "anthropic/claude-sonnet-5.5": {
+      "hit_avg": 2.5,
+      "miss_avg": 3.29,
+      "correct": "7/9"
+    },
+    "google/gemini-4-hydrogen": {
+      "hit_avg": 2.5,
+      "miss_avg": 3.29,
+      "correct": "7/9"
+    },
+    "openai/gpt-6.1-terra": {
+      "hit_avg": 4.0,
+      "miss_avg": 4.14,
+      "correct": "7/9"
+    },
+    "anthropic/claude-haiku-5.5": {
+      "hit_avg": 3.5,
+      "miss_avg": 3.43,
+      "correct": "7/9"
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "hit_avg": 3.0,
+      "miss_avg": 3.14,
+      "correct": "7/9"
+    },
+    "scout": [
+      {
+        "vod": "2946899875",
+        "flagged": 25,
+        "hits": 2,
+        "caught": [
+          "thought he got him, then another guy - Wasted (1.2K)",
+          "jinx: driving skills tight -> wrecks traffic, 'not a scratch' (1K)"
+        ],
+        "moments": [
+          {
+            "t": 554.0,
+            "funny": 9.0,
+            "quote": "my mouth is just moving for the ventriloquism of my butthole.",
+            "why": "Absurd ventriloquism claim that escalates a poop joke."
+          },
+          {
+            "t": 363.0,
+            "funny": 8.0,
+            "quote": "it's what fuels the frickin' gains. RAAAHHHHH!",
+            "why": "Relatable food guilt instantly justified by gym-bro logic and a scream."
+          },
+          {
+            "t": 277.0,
+            "funny": 7.0,
+            "quote": "Why would I not wear the same shirt if it's in my house?",
+            "why": "Relatable lazy logic everyone has defended."
+          },
+          {
+            "t": 1091.0,
+            "funny": 7.0,
+            "quote": "Look, Lucia's all dressed. Alhamdulillah. She is no longer in her panties.",
+            "why": "Relatable GTA moment—finally changing the character out of underwear, with a funny exclamation."
+          },
+          {
+            "t": 1466.0,
+            "funny": 8.0,
+            "quote": "I'm trying to get in the freaking vibe! Just not letting me vibe!",
+            "why": "Relatable controller-disconnect rage that escalates instantly."
+          },
+          {
+            "t": 1271.0,
+            "funny": 7.0,
+            "quote": "It's like a dog, but it's also Hot Dog.",
+            "why": "Absurd, self-contained cat-naming logic with a clean punchline."
+          },
+          {
+            "t": 2219.0,
+            "funny": 7.0,
+            "quote": "I don't know why I'm ducking.",
+            "why": "He spends 20 seconds eating apples for a health buff, then realizes he's crouching for no reason — a perfect small fail."
+          },
+          {
+            "t": 1917.0,
+            "funny": 7.0,
+            "quote": "Hey, those bastards started giving me a pity settlement.",
+            "why": "A guy who was on fire and got hit by a car sends you a pity settlement — absurd GTA logic."
+          },
+          {
+            "t": 2148.0,
+            "funny": 7.0,
+            "quote": "Freaking iguana.",
+            "why": "He refuses a chicken, then immediately gets distracted by an iguana — classic GTA NPC chaos."
+          },
+          {
+            "t": 2729.0,
+            "funny": 8.0,
+            "quote": "I spat on my monitor, I friggin' got angry.",
+            "why": "Absurd overreaction to a game, then he insists he's calm."
+          },
+          {
+            "t": 3084.0,
+            "funny": 9.0,
+            "quote": "I didn't even do anything!",
+            "why": "Gets attacked right after equipping guns – classic GTA unfairness that anyone who's played can relate to."
+          },
+          {
+            "t": 3806.0,
+            "funny": 8.0,
+            "quote": "Is that a cat? Is that a freaking chicken? Why are there chickens, bro? There's chickens in Miami, bro.",
+            "why": "Absurd in-game detail - chickens wandering Miami - and his genuine confusion sells it in three seconds."
+          },
+          {
+            "t": 3539.0,
+            "funny": 7.0,
+            "quote": "I'm gonna cry bro. ... I'm not actually gonna cry, I'm just really mad right now.",
+            "why": "Instant self-own reversal: dramatic meltdown immediately undercut by his own correction."
+          },
+          {
+            "t": 4161.0,
+            "funny": 7.0,
+            "quote": "Let me- so many damn people! I'm over simulated. I'm stressed.",
+            "why": "Instantly relatable gamer meltdown from a crowd of NPCs, with a funny made-up word as the punchline."
+          },
+          {
+            "t": 4253.0,
+            "funny": 7.0,
+            "quote": "Oh my god, no. I don't go through here. Why is this so hard to freaking find? Guys, this proves I do not go to the clubs. I do not know how to navigate them.",
+            "why": "A small fail anyone who's been lost in a game (or a club) feels, capped with a self-roast punchline."
+          },
+          {
+            "t": 4724.0,
+            "funny": 8.0,
+            "quote": "I thought we were holding hands for a second. I was like, ayo!",
+            "why": "He misreads a game prompt as a romantic hand-hold and instantly panics - absurd and quotable in three seconds."
+          },
+          {
+            "t": 4346.0,
+            "funny": 7.0,
+            "quote": "I can't even see! getting so overstimulated right now!",
+            "why": "Instantly relatable crowd-panic meltdown anyone who's been lost in a game (or a mall) feels."
+          },
+          {
+            "t": 5035.0,
+            "funny": 7.0,
+            "quote": "I don't know why you waited until after I bought the freaking shoe!",
+            "why": "He celebrates buying shoes, then instantly learns they were free in a room — pure buyer's remorse."
+          },
+          {
+            "t": 5463.0,
+            "funny": 8.0,
+            "quote": "Driving skills are absolutely tight.",
+            "why": "He brags about his driving then immediately something goes wrong."
+          },
+          {
+            "t": 5792.0,
+            "funny": 7.0,
+            "quote": "Last time it was like a Soviet Union helmet.",
+            "why": "He compares a game helmet to a Soviet Union helmet, absurd and specific."
+          },
+          {
+            "t": 6441.0,
+            "funny": 8.0,
+            "quote": "Oh, you mean like Stockholm Syndrome at first sight?",
+            "why": "Absurdly romanticizes a kidnapping/streaming situation in one line."
+          },
+          {
+            "t": 6055.0,
+            "funny": 8.0,
+            "quote": "Should we hold hands while scouting the bank?",
+            "why": "Cute couple behavior during a bank heist is absurd and shareable."
+          },
+          {
+            "t": 6167.0,
+            "funny": 7.0,
+            "quote": "Holy mo- 105 points. That is insane, that's insane.",
+            "why": "Genuine shock at absurdly detailed game world."
+          },
+          {
+            "t": 6937.0,
+            "funny": 9.0,
+            "quote": "I like breathing!",
+            "why": "A completely random, absurd line that sounds like a weird NPC or a streamer's brain short-circuiting."
+          },
+          {
+            "t": 6649.0,
+            "funny": 8.0,
+            "quote": "Holy undetection.",
+            "why": "A made-up word that perfectly captures a sneaky win and sounds hilarious out of context."
+          }
+        ]
+      }
+    ],
+    "first_judge_keeps": {
+      "hit": "0/2",
+      "miss": "4/7"
+    }
+  },
+  "moments": [
+    {
+      "vod": "2946899875",
+      "win_start": 2060.0,
+      "label": "hit",
+      "note": "thought he got him, then another guy - Wasted (1.2K)",
+      "at": "2026-12-03T14:42:18+00:00",
+      "final": {
+        "anthropic/claude-sonnet-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 3,
+          "payoff": 4,
+          "clarity": 3,
+          "reason": "The first 8 seconds are 'Where you at?' and dim, quiet building-clearing, with a long gap in the talking. The funny part is 'I'm gonna die' followed by two 'Got him's, but it's a quick, muddled gunfight. The WASTED screen and the street the editor describes aren't in the attached frames, so I can't confirm the 'dies anyway' twist. Without it this is generic gunplay, nothing like the top Shorts, which are short, character-driven bits.",
+          "hook": "\"I'm gonna die.\" \"Got him.\"",
+          "title": "Boeshi says he's gonna die, then yells 'Got him' twice 💀"
+        },
+        "google/gemini-4-hydrogen": {
+          "overall": 3.0,
+          "stop_scroll": 3,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "Starts on a blurry wall for several seconds with standard 'where is he' comms, and the payoff is just a routine gunfight death rather than a funny or surprising GTA 6 moment.",
+          "hook": "Said 'Got him' twice and still died",
+          "title": "Boeshi yelled 'Got him' twice and still got wasted 💀"
+        },
+        "openai/gpt-6.1-terra": {
+          "overall": 5.0,
+          "stop_scroll": 5,
+          "payoff": 5,
+          "clarity": 6,
+          "reason": "The death prediction has a little irony, but the opening is mostly searching and the WASTED screen is a familiar payoff. I wouldn't bet on it beating 2,000 views.",
+          "hook": "I'm gonna die. Got him. No!",
+          "title": "Boeshi predicted his own GTA 6 death 💀"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "overall": 4.0,
+          "stop_scroll": 4,
+          "payoff": 4,
+          "clarity": 4,
+          "reason": "The 'I'm gonna die' and 'Got him' lines are a real beat, but the opening frame is a dark loading screen and the cut ends mid-word on 'I'm', so the WASTED and street payoff isn't visible in the frames. The 'where is he' opener is flat and a stranger won't know the setup.",
+          "hook": "He said he was gonna die",
+          "title": "Boeshi says he's gonna die, then 'Got him' 😭"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "overall": 4.0,
+          "stop_scroll": 4,
+          "payoff": 5,
+          "clarity": 6,
+          "reason": "First 3s are just 'Where you at?' over a dark interior with no action, so the scroll isn't stopped. The 'I'm gonna die' → 'Got him' → 'No!' → 'Got him' beat is a decent ironic death-and-respawn, but it's a generic fight death with no character or story hook, well below the 1.6K-15.9K clips.",
+          "hook": "He said he'd die. He was right.",
+          "title": "Boeshi called his own death and got it right 💀"
+        }
+      },
+      "heard": "I can't even see. Alright, I don't got any heroes, but we're charging them. Where you at? Where is he? Ah, frick! Shoot, I'm gonna die. Got him. No! Got him. I'm so close I need I need heels I needed heels I need heels I need heels I need heels I need heels I can do this I can do this oh I'm so much better I'm so much better with all these guns roll I'm doing pretty good. You're going out? Going out, where are you going? You're not allowed to leave! Alright, Alright, okay. So we got to, your stash is lost. okay. We We got to eat something. got to get some heals.",
+      "first": {
+        "keep": false,
+        "score": 3,
+        "what_happens": "Boeshi pushes into an interior with a rifle drawn during a fight, calls out that he's going to die, says 'Got him' twice, and the attached frames show the WASTED death screen followed by his character standing back out on the street.",
+        "hook": "He said he got him",
+        "title": "Boeshi calls the kill in GTA 6 and the game disagrees 💀 #shorts",
+        "reason": "The audio is scattered and incoherent across the window - nearly 30 seconds of repeated 'I need heels' and a fragmentary 'we got to eat something' - so there is no followable setup and payoff a stranger could track. The only clear visual beat is a death screen, which gives no reaction from the streamer tied to it, and the rest is his character standing on a street. Nothing here meets the bar for a self-contained Short.",
+        "start": 12.5,
+        "end": 30.0,
+        "judged_by": "deepseek-v4.1-flash"
+      }
+    },
+    {
+      "vod": "2946899875",
+      "win_start": 5445.0,
+      "label": "hit",
+      "note": "jinx: driving skills tight -> wrecks traffic, 'not a scratch' (1K)",
+      "at": "2026-12-03T14:43:51+00:00",
+      "final": {
+        "anthropic/claude-sonnet-5.5": {
+          "overall": 2.0,
+          "stop_scroll": 3,
+          "payoff": 2,
+          "clarity": 3,
+          "reason": "This is a mission dialogue clip with no Boeshi reaction. The streamer is mumbling and barely visible in the webcam, and nothing funny happens beyond a line about taking a car 'to the bank.' The top performers have a clear stranger, a visible gag or a spoken joke, and this has none of those. It resembles the rejected silent-streamer clips.",
+          "hook": "They're taking this pink car to the bank",
+          "title": "Boeshi's pink convertible is apparently a symbol in GTA 6 💀"
+        },
+        "google/gemini-4-hydrogen": {
+          "overall": 2.0,
+          "stop_scroll": 3,
+          "payoff": 2,
+          "clarity": 4,
+          "reason": "It is 25 seconds of routine driving and mid-mission dialogue with a mumbled, unreactive streamer and no visual or comedic payoff at the end.",
+          "hook": "They already think they won",
+          "title": "Boeshi drives a pink convertible while they brag"
+        },
+        "openai/gpt-6.1-terra": {
+          "overall": 3.0,
+          "stop_scroll": 3,
+          "payoff": 2,
+          "clarity": 4,
+          "reason": "The pink car is visible, but the hook relies on dialogue and context. There's no clear payoff or strong Boeshi reaction to compete with his better clips.",
+          "hook": "This car is a symbol?",
+          "title": "Boeshi hears what this pink car represents"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 2,
+          "clarity": 3,
+          "reason": "The best line, 'all the way to the bank', sits in a mumbled cutscene with no visible reaction. The payoff is talk, not a laugh or a 'no way' moment, so a stranger gets no clear premise.",
+          "hook": "Pink convertible, straight to the bank",
+          "title": "Boeshi takes the pink convertible all the way to the bank"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "overall": 2.0,
+          "stop_scroll": 3,
+          "payoff": 2,
+          "clarity": 3,
+          "reason": "It is mostly a cutscene with mumbled streamer audio and no clear visual event or reaction. The twerking/bank subtitles are odd but not enough to hook or pay off for a stranger.",
+          "hook": "Twerking on the car, then the bank",
+          "title": "Boeshi's car is a symbol, then it's bank time 💀"
+        }
+      },
+      "heard": "if you really talk about that that's insane my god that's me my bad my bad have you just woke up go to it i'm j clips how are you habibi driving skills are absolutely right let's go yeah he's right right there he tops it oh no don't say that otherwise it's gonna get jinxed bro video again you sure you didn't just want a new sports car Strong ass strong that car though Frickin scratch All the way to the bank yes, sir all right there we go that these are literally literally yeah geez uh but we gonna ride out in this soon though so I'm gonna need you then hey is that your car oh just couldn't the oil change for balls goddamn we could have had",
+      "first": {
+        "keep": false,
+        "score": 3,
+        "what_happens": "The clip is mostly an in-game mission/cutscene conversation while driving a pink convertible. Characters discuss a video and call a car a symbol, with subtitles about someone twerking on it and taking it to the bank. The streamer's own audio is mumbled and not the focus.",
+        "hook": "",
+        "title": "",
+        "reason": "Mainly a story cutscene/mission dialogue, not a streamer-led gameplay moment or reaction. The subtitles include slurs, and there is no clear setup/payoff a Shorts viewer would follow without context.",
+        "start": 0,
+        "end": 0,
+        "judged_by": "deepseek-v4.1-flash"
+      }
+    },
+    {
+      "vod": "2945080971",
+      "win_start": 4777.0,
+      "label": "miss",
+      "note": "ours: no cops then crashes (279 views)",
+      "at": "2026-12-03T14:45:07+00:00",
+      "final": {
+        "anthropic/claude-sonnet-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "Boeshi repeats 'we're good' and then 'Wrong!' lands, but nothing on screen explains what went wrong. The editor says most of the window is chat talk about a lost account, and the frames show a calm highway drive. The one wrecked-car frame isn't tied to the line. The 'no cops, then crash' idea already flopped at 279 views.",
+          "hook": "No cops behind us... right?",
+          "title": "Boeshi swears he lost the cops in GTA 6 💀"
+        },
+        "google/gemini-4-hydrogen": {
+          "overall": 2.0,
+          "stop_scroll": 3,
+          "payoff": 2,
+          "clarity": 3,
+          "reason": "Just 15 seconds of driving down an empty road in an already-wrecked car while reading chat; 'Wrong!' at the end has no visible payoff or clear context, and a similar 'no cops' Boeshi clip already flopped at 279 views.",
+          "hook": "He really thought they were good",
+          "title": "Boeshi thought there were no cops behind him 💀"
+        },
+        "openai/gpt-6.1-terra": {
+          "overall": 4.0,
+          "stop_scroll": 4,
+          "payoff": 3,
+          "clarity": 5,
+          "reason": "The wrecked car gives his confidence some irony, but the opening is slow and 'Wrong!' doesn't have a clear visual payoff. I wouldn't bet on this outperforming his stronger clips.",
+          "hook": "We're good. The car disagrees.",
+          "title": "Boeshi Says They're Good in a Wrecked Car"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 5,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "Nearly the same premise as 'Boeshi Says No Cops, Then Crashes' (279 views), and the 'Wrong!' beat is followed by talk about a lost account, not a visible laugh. Post only if the crash is clearly on screen in the first seconds.",
+          "hook": "He said 'we're good.' Then: 'Wrong!'",
+          "title": "Boeshi said we're good. The car disagrees 💀"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "overall": 3.0,
+          "stop_scroll": 5,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "The hook line is decent, but it lands after the first 3 seconds; the payoff is just 'Wrong!' with no clear crash, and most of the cut is chat about a lost account/Singapore. Too close to the rejected 'No Cops, Then Crashes' cut.",
+          "hook": "No cops behind us... right?",
+          "title": "Boeshi says 'we're good' while his ride is wrecked 💀"
+        }
+      },
+      "heard": "I think we're almost out of the way. There's no cops behind us. Yeah, we're good. We're good, we're good. We're good. Wrong! I mean, what account are you talking about? Like, which account did you lose? I didn't lose an account. The Singaporean government... She was watching the stream? Oh, shoot. My bad. Hey, can you say We switched the car I made this part of a freaking beetle Brothers struggle. Oh sure. I gotta go. How am I gonna go?",
+      "first": {
+        "keep": false,
+        "score": 4,
+        "what_happens": "Boeshi says there are no cops behind them and that they're good, then the rest of the window is him talking to chat about a lost account and the Singaporean government, while on-screen mission text says the current ride is wrecked and a new vehicle is waiting.",
+        "hook": "",
+        "title": "",
+        "reason": "The window is dominated by chat conversation about an account and the Singaporean government that a stranger cannot follow without outside context, and the 'we're good' setup has no confirmable payoff inside the window - the wrecked car is only hinted at by garbled OCR and frames, with no transcribable streamer reaction line. Rejecting is the safe call.",
+        "start": 4.7,
+        "end": 19.7,
+        "judged_by": "deepseek-v4.1-flash"
+      }
+    },
+    {
+      "vod": "2945981026",
+      "win_start": 4055.0,
+      "label": "miss",
+      "note": "ours: Jason goes limp (273 views)",
+      "at": "2026-12-03T14:46:54+00:00",
+      "final": {
+        "anthropic/claude-sonnet-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 5,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "The 'I went paralyzed' line is a decent hook, but the frames show only a normal boat ride, with no visible limp or glitch to prove it. The last 12 seconds are nearly silent, and 22 s is long for a thin payoff. A similar 'Jason Goes Limp' cut got only 273 views.",
+          "hook": "Mid-chase, his body just stopped working",
+          "title": "Boeshi lost all feeling in his body during a GTA 6 boat chase 💀"
+        },
+        "google/gemini-4-hydrogen": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "The boat canopy hides Jason so you can't even see him go limp, and the back half is 12 seconds of quiet driving. Plus the channel already posted a longer version of this moment that stalled at 273 views.",
+          "hook": "Jason went paralyzed mid-boat chase",
+          "title": "Boeshi's Jason went paralyzed mid-chase in GTA 6 💀"
+        },
+        "openai/gpt-6.1-terra": {
+          "overall": 4.0,
+          "stop_scroll": 5,
+          "payoff": 4,
+          "clarity": 6,
+          "reason": "The chase gives it urgency, but the limp moment is clearer in his reaction than in the footage. The same premise got 273 views at 39 seconds; this is shorter, but still has a long gap after the punchline.",
+          "hook": "Worst time to go limp",
+          "title": "Boeshi went limp during a boat chase 💀"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 4,
+          "clarity": 4,
+          "reason": "The chase and the 'I went paralyzed' line are a real moment, but the frames show a calm boat ride and the limp never registers visually, so a stranger has to take the reaction on faith. It's the same 'goes limp' idea as 'Boeshi's Jason Goes Limp' (273 views), so I wouldn't bet on it beating 2,000 views.",
+          "hook": "Mid boat chase, Boeshi goes paralyzed",
+          "title": "Boeshi goes limp mid boat chase, then 'I went paralyzed' 😭"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 3,
+          "clarity": 5,
+          "reason": "Similar limp clip got 273 views; hook arrives late and the payoff is confusion, not a laugh or shareable moment. Unlikely to beat 2K views.",
+          "hook": "He went limp mid-boat chase",
+          "title": "Boeshi went limp mid-boat chase and had no idea why 😭"
+        }
+      },
+      "heard": "Here we go. RRAAAA! Oh, I'm so cool. I'm so freaking cool. Shoot him. GAAA! Hell yeah. Got him. Got him. Now we're driving the boat. Now we're driving the boat. Now we're driving the boat. Oh, let's go. Alright, come on, come on. Let's go Damn what the hell happened Why Why did my Jason go bro Stop what am I doing Drive the boat bro drive the boat Come on drive the boat drive the boat Why did I go limp I I like lost all feeling in my body Bro what was that I went paralyzed on, come on, come on, come on, let's go, jump, what? I jumped, let's go, let's go, kill him, come on, come on, come on, come on,",
+      "first": {
+        "keep": true,
+        "score": 7,
+        "what_happens": "Boeshi is driving a boat in GTA 6 while another boat chases him on the water. Mid-chase his character goes limp and he reacts in confusion, saying he lost all feeling in his body and went paralyzed.",
+        "hook": "He lost all feeling in his body",
+        "title": "Boeshi's GTA 6 character goes limp mid-chase 💀 #shorts",
+        "reason": "Real GTA 6 boat chase with a clear, quotable reaction from Boeshi about his character going limp; grounded in his own words and the on-screen chase text, no spoilers or rule breaks.",
+        "start": 42.0,
+        "end": 63.8,
+        "judged_by": "deepseek-v4.1-flash"
+      }
+    },
+    {
+      "vod": "2947773233",
+      "win_start": 790.0,
+      "label": "miss",
+      "note": "bumper - owner: not funny",
+      "at": "2026-12-03T14:48:55+00:00",
+      "final": {
+        "anthropic/claude-sonnet-5.5": {
+          "overall": 4.0,
+          "stop_scroll": 4,
+          "payoff": 4,
+          "clarity": 5,
+          "reason": "The setup is relatable (a car you can't enter, then the bumper is gone), but the payoff is a mild 'I'm overstimulated' line with no clear visual punch. The bumper falling off is never shown on screen, and the '2,000' and 'The flip' bits are confusing. The channel owner already rejected this exact angle as flat, and the top performers have a clear absurd character or object moment, not just a reaction.",
+          "hook": "GTA 6 won't let him in. Then this.",
+          "title": "Boeshi can't get in a parked car and loses his bumper 💀"
+        },
+        "google/gemini-4-hydrogen": {
+          "overall": 3.0,
+          "stop_scroll": 3,
+          "payoff": 3,
+          "clarity": 3,
+          "reason": "Dark parking-lot footage with scattered rambling and no clear visual gag in the first 3 seconds. Discovering a missing bumper and a random $2,000 popup isn't a real comedic payoff, and a stranger won't understand what car he was even trying to enter.",
+          "hook": "Even a parked car confused him",
+          "title": "Boeshi couldn't enter a car, then noticed his bumper 💀"
+        },
+        "openai/gpt-6.1-terra": {
+          "overall": 4.0,
+          "stop_scroll": 4,
+          "payoff": 4,
+          "clarity": 5,
+          "reason": "The car confusion and missing bumper are minor setbacks, with no strong visual gag. The owner already rejected the bumper premise as flat; I wouldn't bet on 2,000 views.",
+          "hook": "He can't even get in the car",
+          "title": "Boeshi can't get in the car, then notices his bumper 💀"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "overall": 4.0,
+          "stop_scroll": 4,
+          "payoff": 4,
+          "clarity": 3,
+          "reason": "The game refusing him entry and the bumper falling off is a real moment, but a stranger can't tell whose car it is or why it matters, and the 'overstimulated' punchline is the same beat the owner already rejected as flat. Nothing here clearly beats 2,000 views.",
+          "hook": "GTA 6 locked him out of the car",
+          "title": "Boeshi can't get in the car and the bumper's gone 💀"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "overall": 3.0,
+          "stop_scroll": 3,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "The owner already rejected this exact bumper/overstimulated beat as flat, and the numbers back it: the first 3 s are confused mumbling with no strong visual, and the payoff is a mild 'same' line rather than a laugh. It reads as filler between real moments.",
+          "hook": "He can't get in. His bumper's gone",
+          "title": "Boeshi can't get in his car and the bumper's already gone 💀"
+        }
+      },
+      "heard": "the stuff that's like not as interesting out of the way so let's do that all right let's go into this this come on why is it let me in the car what why can't i go in this car okay i get why am i not allowed to go in that car what okay maybe that's maybe it's raul's car or something what am i why the hell did my front bumper already fall off? The flip. Oh, we got 2,000. Too much is happening right now. I'm getting overstimulated. Changing Changing your shoes must be for your health. are you talking about? Follower goal met. W. We met the follower goal of 6,300. W. Love you guys. You guys like my little animation here? Look. If you go. Why do you always want me to go to the shoe store in GTA, bro? You guys are all freaks You guys are all freaks Alright Let us What should we play? We got Symphony playing right now Tee Grizzly Hmm Hmm",
+      "first": {
+        "keep": true,
+        "score": 7,
+        "what_happens": "Boeshi tries to get into a parked car in GTA 6 and can't understand why the game won't let him in, then notices his front bumper has already fallen off and says the situation is overstimulating him.",
+        "hook": "He can't get in. Bumper's already gone",
+        "title": "Boeshi can't get in his car... the bumper already fell off 💀 #shorts",
+        "reason": "Clear GTA 6 gameplay with a setup (can't enter the car) and a payoff (the baffled 'my front bumper already fall off?' line plus his overstimulated reaction). The streamer's own reaction carries the moment, the overlay is visible in every frame, and nothing in the window is a cutscene, spoiler or campaign violation. Short enough to be self-contained.",
+        "start": 18.3,
+        "end": 37.5,
+        "judged_by": "deepseek-v4.1-flash"
+      }
+    },
+    {
+      "vod": "2947773233",
+      "win_start": 14937.0,
+      "label": "miss",
+      "note": "shotgun NPC won't stay down (rejected)",
+      "at": "2026-12-03T14:50:33+00:00",
+      "final": {
+        "anthropic/claude-sonnet-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "The 'NPCs won't die to shotguns' complaint is relatable, but the frames show a dark parking garage with a 4-star wanted level, and nothing visibly shows an NPC refusing to go down. The 28 s runtime is long, and it's mostly repeated 'how are you still up' with no clear punchline or visible reaction beat. Similar long, low-clarity cuts (36-45 s) flopped.",
+          "hook": "GTA 6 cops can tank shotguns",
+          "title": "Boeshi can't get GTA 6 NPCs to stay down 💀"
+        },
+        "google/gemini-4-hydrogen": {
+          "overall": 4.0,
+          "stop_scroll": 4,
+          "payoff": 3,
+          "clarity": 5,
+          "reason": "It is 28 seconds of generic firefight frustration in a dark garage where the NPC is hard to see, with a long quiet stretch before cutting off mid-sentence.",
+          "hook": "This NPC refused to stay down",
+          "title": "Boeshi hit him with a shotgun and he still stood up 💀"
+        },
+        "openai/gpt-6.1-terra": {
+          "overall": 5.0,
+          "stop_scroll": 6,
+          "payoff": 5,
+          "clarity": 6,
+          "reason": "The stubborn NPC is relatable, but the dark, cluttered gameplay makes the action hard to read. Boeshi's reaction lands, though 28 seconds is long for a repeated gag.",
+          "hook": "This NPC won't stay down",
+          "title": "Boeshi can't keep this GTA 6 NPC down 😭"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "overall": 4.0,
+          "stop_scroll": 5,
+          "payoff": 4,
+          "clarity": 6,
+          "reason": "The 'How are you still standing?' opener is a decent hook, but the frames are dark silhouettes and the NPC is barely readable, so a stranger may not see the joke. The reactions are mostly talk with no clear laugh, and the cut ends mid-sentence on 'I have no freaking'.",
+          "hook": "GTA 6 NPCs refuse to stay down",
+          "title": "Boeshi fires a shotgun and this NPC won't stay down 😭"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "overall": 4.0,
+          "stop_scroll": 4,
+          "payoff": 5,
+          "clarity": 5,
+          "reason": "The 'how are you still standing / get down / stay down' repetition is a mild bit, but the garage footage is nearly black and the shotgun hits read as nothing on screen, so a stranger sees a dark room and a guy complaining. No single 'no way' beat lands.",
+          "hook": "Shotgun to the chest. Still standing.",
+          "title": "Boeshi's shotgun does nothing to GTA 6 NPCs 💀"
+        }
+      },
+      "heard": "This is fucking crazy. Alright. I'm so freaking locked. Any more? Alright, no. We're good. I might die. Alright, open. I need this. I need... Open! Come on. Can you take zombies? Dubs. Alright, let me... Let Let me take... Come on. Alright. How are you still standing? Bro, why can't these freaking NPCs take shotguns? How are you still up? Get down. Stay down. Jeez, bro. Oh my god that's over No way you're getting up No! I have no freaking This is why I love",
+      "first": {
+        "keep": true,
+        "score": 8,
+        "what_happens": "Boeshi fires a shotgun at an NPC and is baffled that they won't drop. He repeatedly asks how they're still standing and reacts as the NPC stays up.",
+        "hook": "NPCs won't go down to shotguns",
+        "title": "Boeshi can't drop an NPC with a shotgun in GTA 6 💀 #shorts",
+        "reason": "Clear, funny self-contained GTA 6 reaction to a shotgun not dropping an NPC; overlay visible, no rule breaks.",
+        "start": 43.8,
+        "end": 72.0,
+        "judged_by": "deepseek-v4.1-flash"
+      }
+    },
+    {
+      "vod": "2941120302",
+      "win_start": 7020.0,
+      "label": "miss",
+      "note": "ours: ATV follows Boeshi (149 views)",
+      "at": "2026-12-03T14:52:24+00:00",
+      "final": {
+        "anthropic/claude-sonnet-5.5": {
+          "overall": 5.0,
+          "stop_scroll": 6,
+          "payoff": 5,
+          "clarity": 7,
+          "reason": "The premise is easy to get: a riderless ATV keeps chasing him, and the 'haunted ATV' line lands, but it only arrives at 21s. Before that it's mostly repeated 'what is happening' with no escalation, and the ATV is small and far away in the frames, so nothing dramatic is visible. It's longer than the 11-14s clips that win, so it needs a tight trim.",
+          "hook": "This ATV has no driver and won't stop",
+          "title": "Boeshi is being chased by a haunted ATV in GTA 6 💀"
+        },
+        "google/gemini-4-hydrogen": {
+          "overall": 7.0,
+          "stop_scroll": 7,
+          "payoff": 6,
+          "clarity": 8,
+          "reason": "The empty ATV turning onto the street behind him is an instant visual hook, though he mostly repeats his confusion and the cut ends mid-sentence without a bigger payoff.",
+          "hook": "Nobody is driving that ATV",
+          "title": "Boeshi gets stalked by an empty ATV in GTA 6 💀"
+        },
+        "openai/gpt-6.1-terra": {
+          "overall": 6.0,
+          "stop_scroll": 7,
+          "payoff": 6,
+          "clarity": 7,
+          "reason": "The riderless ATV is a curious visual, and Boeshi's haunted ATV line pays it off. But the reaction repeats for 24 seconds without a stronger escalation, so I wouldn't bet on it clearing 2,000 views.",
+          "hook": "Nobody's driving the ATV following him",
+          "title": "Boeshi can't shake this riderless ATV in GTA 6"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "overall": 4.0,
+          "stop_scroll": 6,
+          "payoff": 4,
+          "clarity": 6,
+          "reason": "The ATV-following premise is curious enough to hold a stranger's first seconds, but the transcript is mostly repeated 'what is happening' with no clear laugh, and the 'haunted ATV' punchline lands at 21 s with the sentence cut off. Solid, but below the 15.9K fries clip and not a bet to beat 2,000 views.",
+          "hook": "This riderless ATV won't stop following him",
+          "title": "Boeshi says he has a haunted ATV now 💀"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "overall": 4.0,
+          "stop_scroll": 5,
+          "payoff": 4,
+          "clarity": 5,
+          "reason": "The premise is funny but the ATV is a tiny speck in the distance and the clip is just repeated 'what is going on' with no resolution or punchline — it ends mid-sentence. Nothing escalates, so it plays like a slow confusion clip rather than a bet-worthy moment.",
+          "hook": "A haunted ATV is following me",
+          "title": "Boeshi can't shake the riderless ATV following him 💀"
+        }
+      },
+      "heard": "Yeah, I'm freaking an empty freaking freaking Empty freaking ATV was attacking me you guys saw that How would you do that? No, it's back. He's back. It's following me What the hell did you do? Is the ATV following me? What the hell are you trying to hit me? What is going on? What is happening? What is the ATV following me? Dude I have a haunted ATV I have a haunted ATV following me bro. What the hell is happening? What is this ATV following me? Dude, what is going on? Why is this ATV falling? Is this a glitch? What is happening? Can I ride this ATV? Don't hit me then. Come on.",
+      "first": {
+        "keep": true,
+        "score": 8,
+        "what_happens": "While driving through a residential GTA 6 street, Boeshi notices a riderless ATV that keeps following him no matter where he goes. He reacts with confusion and jokes that he has a 'haunted ATV' tailing him.",
+        "hook": "An empty ATV is following him",
+        "title": "Boeshi is being followed by an empty ATV in GTA 6 💀 #shorts",
+        "reason": "Clear setup (the ATV returns) and payoff (the 'haunted ATV' line) with a funny, quotable streamer reaction to an in-game glitch; gameplay is visible with the overlay on screen and nothing breaks campaign rules.",
+        "start": 21.9,
+        "end": 46.0,
+        "judged_by": "deepseek-v4.1-flash"
+      }
+    },
+    {
+      "vod": "2946899875",
+      "win_start": 1590.0,
+      "label": "miss",
+      "note": "slow vehicle hunt + chat talk",
+      "at": "2026-12-03T14:53:48+00:00",
+      "final": {
+        "anthropic/claude-sonnet-5.5": {
+          "overall": 2.0,
+          "stop_scroll": 3,
+          "payoff": 2,
+          "clarity": 4,
+          "reason": "Nothing happens beyond a guy walking through a parking lot and picking a green motorcycle. 'Dubs' is a flat celebration with no joke or surprise, and the pickup-truck dismissal the editor mentioned isn't in the transcript. The top performers have a clear gag or odd character moment, and this has none. It's also 25 s, longer than most hits, and it's mostly aimless chatter.",
+          "hook": "He rejected every car for this bike",
+          "title": "Boeshi spends 25 seconds picking a GTA 6 bike and calls it a W"
+        },
+        "google/gemini-4-hydrogen": {
+          "overall": 2.0,
+          "stop_scroll": 2,
+          "payoff": 2,
+          "clarity": 5,
+          "reason": "Nothing actually happens: he jogs across a parking lot, hops on a green motorcycle, and says 'Dubs.' There is no hook in the first 3 seconds and zero comedic payoff.",
+          "hook": "He really celebrated finding a green bike",
+          "title": "Boeshi treated a parked motorcycle like a trophy 💀"
+        },
+        "openai/gpt-6.1-terra": {
+          "overall": 3.0,
+          "stop_scroll": 3,
+          "payoff": 2,
+          "clarity": 7,
+          "reason": "The opening is ordinary parking-lot gameplay, and finding a bike doesn't deliver a notable payoff. The flat 'Dubs' isn't enough to bet on this beating 2,000 views.",
+          "hook": "Not a great bike. Still dubs.",
+          "title": "Boeshi wasn't sold on the bike, then called it a dub"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "The first 3 seconds show a parking lot and a car, but \"can I go in this car?\" has no stakes, and most of the 25 seconds is chat talk. The only beat is a flat \"Dubs\" after he picks a green bike, which is too small to hold a stranger.",
+          "hook": "Skipped the truck for a green bike",
+          "title": "Boeshi skipped the truck and took the green bike 💀"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "overall": 2.0,
+          "stop_scroll": 2,
+          "payoff": 2,
+          "clarity": 6,
+          "reason": "The first seconds are mundane parking-lot chatter ('can I go in this car?') with no visual hook, and the only beat is hopping on a green bike followed by a flat 'Dubs.' No laugh, no 'no way' moment, and the editor notes most of the window is username chat and bit thanks.",
+          "hook": "He found a green bike. Dubs.",
+          "title": "Boeshi picks a green bike and celebrates with a flat 'Dubs'"
+        }
+      },
+      "heard": "Destroy them. Damn. I was gonna use the motorcycle that was out here. What the frick? Where'd it go? Alright, new car. I I don't want to use the pickup truck. too hard. Too hard to drive, bro. Alright, can I go in this car? There's a guy cloned. Gosh darn it. I got a freaking car guy. Alright, we're going into this parking lot. Ooh. It's got a bike. That's not that great of a bike. Let's hop. Hopped. Alright, alright. Come on. Ooh, I got a green one. Ooh. Alright, there you go. Dubs. Dubs, dubs. Let's go! Okay, let me wipe my nose. Why are your name and his user? Because the Singaporean government took over. Yo, Gilberto, thank you for the bits. W. Boji Jason wants to show others his shoes. Andrew, stop being a gunner! Goat! Goat! Goat Gilbert. Goat Gilbert. I love you Gilbert. I love you so much Gilbert. Alright, let's go to Guardia. Alright, let's go. Ooh, wait. They have a car? I thin",
+      "first": {
+        "keep": false,
+        "score": 3,
+        "what_happens": "Boeshi wanders a GTA 6 parking lot looking for a ride, dismisses the pickup truck as too hard to drive, hops on a green motorcycle and celebrates with a flat 'Dubs.' Most of the window is him chatting with chat about usernames and thanking Gilbert for bits.",
+        "hook": "The pickup truck was too hard for him",
+        "title": "Boeshi skips the pickup truck for a green bike in GTA 6 #shorts",
+        "reason": "No real moment: the clip is wandering a parking lot, hopping on a bike and saying 'Dubs', then drifting into unrelated chat talk about usernames and bits. No setup and payoff, no funny or quotable reaction to the game, no police chase or unexpected encounter the frames confirm. Campaign reviewers would reject it.",
+        "start": 15.2,
+        "end": 39.9,
+        "judged_by": "deepseek-v4.1-flash"
+      }
+    },
+    {
+      "vod": "2946899875",
+      "win_start": 4463.0,
+      "label": "miss",
+      "note": "complaining to chat while walking",
+      "at": "2026-12-03T14:55:08+00:00",
+      "final": {
+        "anthropic/claude-sonnet-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 4,
+          "clarity": 3,
+          "reason": "Boeshi's frustration is real, but the cut never shows what went wrong. A stranger only hears 'that pisses me off' and 'ten minute... I waited for him till daytime' with no explanation, and the visuals are a dark street, a sit prompt and a Jack of Hearts title card. The one relatable beat, being mad that waiting for daytime didn't help, is buried at the end and runs 20 s.",
+          "hook": "He waited until daytime for this",
+          "title": "Boeshi waited for daytime and GTA 6 still got him 💀"
+        },
+        "google/gemini-4-hydrogen": {
+          "overall": 2.0,
+          "stop_scroll": 3,
+          "payoff": 2,
+          "clarity": 2,
+          "reason": "Starts mid-rant about something we never see, followed by a dark screen and a normal cutscene time-skip with no comedic payoff.",
+          "hook": "He waited outside all night for Dre'Quan",
+          "title": "Boeshi waited outside till daytime for Dre'Quan 😭"
+        },
+        "openai/gpt-6.1-terra": {
+          "overall": 3.0,
+          "stop_scroll": 3,
+          "payoff": 2,
+          "clarity": 3,
+          "reason": "The opening is a vague complaint over a mostly static scene. We never clearly see what went wrong, and the cutscene doesn't deliver a strong payoff.",
+          "hook": "He waited until daytime for this",
+          "title": "Boeshi waited until daytime for Dre'Quan"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 3,
+          "clarity": 3,
+          "reason": "The visible action is a character sitting on a ledge while a notification says to wait, and the venting repeats 'That pisses me off' without a clear laugh or reaction. A stranger can't tell what he's upset about or why waiting matters, so the cut doesn't earn a stay.",
+          "hook": "Dre'Quan said wait there. He waited.",
+          "title": "Boeshi waited for Dre'Quan, then just sat down 💀"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "overall": 3.0,
+          "stop_scroll": 4,
+          "payoff": 3,
+          "clarity": 4,
+          "reason": "The hook is just him repeating 'that pisses me off' with no visible cause; the frames show sitting on a bench and a neon sign, so there's no laugh or 'no way' beat, only venting. A stranger can't tell what went wrong or why it matters.",
+          "hook": "Waited till daytime. Still my fault",
+          "title": "Boeshi waited till daytime for Dre'Quan and still got blamed 💀"
+        }
+      },
+      "heard": "Me Drake will help me climb. Bro, how do I? Oh my god, this has to be the worst freaking I'm so pissed right now. My bad. I had to do that. I had to do that. I had to just go into that little area. That pisses me off. That pisses me off. That pisses me off. That's insane. That's insane Ten minute like That's ridiculous. You guys can't blame me for that that you guys can't but you guys can't blame me for that I waited for him till daytime. You guys see that I waited till daytime Daytime Daytime You see that is a rage bait stream from GTA. Gay theft. Gay. Theft. Auto. Interpeace. You're right. Hey bro. Oh shoot. Even you said go up the stairs.",
+      "first": {
+        "keep": false,
+        "score": 3,
+        "what_happens": "Boeshi is stuck on something in GTA 6 and vents that he waited until daytime for another character before it went wrong, then his character walks the street, sits down and waits for Dre'Quan before a story cutscene plays.",
+        "hook": "Waited till daytime, still mad",
+        "title": "Boeshi waited till daytime in GTA 6 and still got mad #shorts",
+        "reason": "The frustration is real but the cause is never shown or explained, so the moment needs outside context to follow; the window is mostly walking, sitting and waiting, and it ends inside a story cutscene rather than on a payoff. No clear setup and payoff for a stranger.",
+        "start": 25.9,
+        "end": 45.9,
+        "judged_by": "deepseek-v4.1-flash"
+      }
+    }
+  ]
+}
