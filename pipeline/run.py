@@ -12,7 +12,8 @@ import datetime as dt
 import time
 import traceback
 
-from . import curate, drive, highlights, llm, prefilter, publish, render, review, safety, scene, scout, screen, sources, submit
+from . import (curate, drive, highlights, llm, prefilter, publish, render, review, safety, scene, scout, screen, sources,
+               submit, transcript)
 from .common import OUT, campaigns, iso, load_state, log, now, parse_iso, save_state, settings, slug
 
 RUN_BUDGET_SEC = 50 * 60
@@ -67,7 +68,20 @@ def _scan(c: dict, v: dict, st: dict, start: float, end: float, candidates: list
                  ", ".join(sorted({ch[2] for ch in v.get("chapters") or []}))[:120])
         peaks = []
     else:
-        peaks = highlights.find_peaks(v["url"], start, end, v["id"], k=clip_cfg["highlights_per_vod"])
+        sdir = transcript.speech_dir(v["id"], start) if transcript.enabled_for(c) else None
+        peaks = highlights.find_peaks(v["url"], start, end, v["id"], k=clip_cfg["highlights_per_vod"], speech_dir=sdir)
+        if peaks is not None and sdir is not None:   # also read what was said: quiet funny moments have no peak
+            try:
+                for m in transcript.scout(c, v, start, end, sdir, curate.streamer_name(c)):
+                    near = next((p for p in peaks if abs(p["t"] - m["t"]) < 45), None)
+                    if near:   # a peak and the transcript agree: one window covering both, note why it's funny
+                        ws, we = min(near["win_start"], m["win_start"]), max(near["win_end"], m["win_end"])
+                        near.update({k: m[k] for k in ("funny", "quote", "why")}, t_funny=m["t"],
+                                    score=max(near["score"], m["score"]), win_start=ws, win_end=min(we, ws + 100))
+                    else:
+                        peaks.append(m)
+            except Exception as e:  # noqa: BLE001
+                log.warning("discover: transcript scout failed on %s: %s", v["id"], e)
         if peaks is None:   # neither chat nor audio could be read: retry this stretch on a later run
             key = str(int(start))
             fails = st.setdefault("fails", {})
@@ -178,6 +192,14 @@ def discover_moments(cfg: dict, vod_state: dict, candidates: list[dict], deadlin
             save_state("candidates.json", candidates)
 
 
+def _hint(cand: dict) -> str:
+    """Why the transcript scout flagged a moment (empty for plain chat/audio peaks)."""
+    if not cand.get("why"):
+        return ""
+    t = cand.get("t_funny", cand["t"])
+    return f'around second {t - cand["win_start"]:.0f}: "{cand.get("quote", "")}" - {cand["why"]}'
+
+
 def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: float) -> int:
     camp = {c["id"]: c for c in campaigns()}
     p_cfg, clip_cfg = cfg["posting"], cfg["clipping"]
@@ -243,7 +265,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             meta = curate.curate(c, words, win_len, cand["t"] - cand["win_start"], clip_cfg,
                                  images=curate.frames(src, 0, win_len, n=4),
                                  require_llm=p_cfg.get("require_llm", True), screen_lines=screen.as_prompt(ocr),
-                                 scene_text=seen["text"])
+                                 scene_text=seen["text"], hint=_hint(cand))
             if meta.get("defer"):
                 cand["deferrals"] = cand.get("deferrals", 0) + 1
                 if cand["deferrals"] >= 6:
@@ -263,6 +285,34 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                 cand["status"], cand["reason"] = "rejected", f"unsafe topic or story spoiler in the cut: {bad.group(0)!r}"
                 log.info("rejected %s: %s", name, cand["reason"])
                 continue
+            fj = cfg.get("final_judge") or {}
+            if fj.get("enabled"):   # 3 Dec: a stronger model decides if the cut is worth posting and writes the hook
+                cap = int(fj.get("max_per_vod_day", 3))
+                recent = [p for p in posted if p.get("vod_url") == cand["vod_url"]
+                          and parse_iso(p["posted_at"]) > now() - dt.timedelta(hours=24)]
+                if len(recent) >= cap:
+                    cand["status"], cand["reason"] = "rejected", f"already {len(recent)} clips from this stream today"
+                    log.info("rejected %s: %s", name, cand["reason"])
+                    continue
+                fin = curate.final_judge(c, words, meta, curate.frames(src, meta["start"], meta["end"], n=4), fj,
+                                         hint=_hint(cand))
+                if fin is None:
+                    cand["deferrals"] = cand.get("deferrals", 0) + 1
+                    if cand["deferrals"] >= 6:
+                        cand["status"], cand["reason"] = "stale", "final judge never answered"
+                    log.info("deferred %s: final judge unavailable", name)
+                    continue
+                cand["final"] = {k: fin.get(k) for k in ("overall", "stop_scroll", "payoff", "clarity", "reason",
+                                                          "hook", "title", "model")}
+                cand["judge"] = {k: meta.get(k) for k in ("score", "what_happens", "start", "end", "judged_by")
+                                 if meta.get(k) is not None}
+                if fin["overall"] < float(fj.get("min_score", 8)):
+                    cand["status"] = "rejected"
+                    cand["reason"] = f"final judge {fin['overall']:g}: {str(fin.get('reason'))[:250]}"
+                    log.info("final judge rejected %s: %s", name, cand["reason"])
+                    continue
+                curate.apply_copy(c, meta, fin)
+                meta["final"] = cand["final"]
             ok, why = curate.quality_gate(c, src, words, meta["start"], meta["end"])
             if ok:
                 ok, why = safety.check(src, meta["start"], meta["end"])   # local NSFW / idle / censor check
@@ -457,6 +507,101 @@ def calibrate(spec: str, cfg: dict) -> None:
         save_state("calibration.json", out)
 
 
+def locate(spec: str) -> None:
+    """When did chat talk about something? spec: "<twitch vod id>:<regex>;<vod id>:<regex>..." (case-insensitive).
+    Reads each VOD's whole chat replay once and saves the busiest 30-s bins per pattern to state/locate.json. Used to
+    find the timestamps of moments other clippers turned into hits (for the judge benchmark)."""
+    from chat_downloader import ChatDownloader
+    out = load_state("locate.json", {})
+    by_vod: dict[str, list[str]] = {}
+    for part in [x.strip() for x in spec.split(";") if x.strip()]:
+        vod, pat = part.split(":", 1)
+        by_vod.setdefault(vod.strip(), []).append(pat)
+    for vod, pats in by_vod.items():
+        rxs = [(p, re.compile(p, re.I)) for p in pats]
+        bins: dict[str, dict[int, list[str]]] = {p: {} for p in pats}
+        n = 0
+        try:
+            for m in ChatDownloader().get_chat(f"https://www.twitch.tv/videos/{vod}", message_types=["text_message"]):
+                n += 1
+                t, msg = m.get("time_in_seconds"), m.get("message") or ""
+                if t is None:
+                    continue
+                for p, rx in rxs:
+                    if rx.search(msg):
+                        bins[p].setdefault(int(t // 30) * 30, []).append(msg[:80])
+        except Exception as e:  # noqa: BLE001
+            log.warning("locate: chat for %s stopped after %d messages: %s", vod, n, e)
+        for p in pats:
+            top = sorted(bins[p].items(), key=lambda kv: -len(kv[1]))[:12]
+            out[f"{vod}:{p}"] = {"at": iso(), "messages": n,
+                                 "bins": [{"t": t, "n": len(ms), "sample": ms[:5]} for t, ms in top]}
+            log.info("locate %s:%s (%d chat messages): %s", vod, p, n, ", ".join(f"{t}s x{len(ms)}" for t, ms in top[:8]))
+        save_state("locate.json", out)
+
+
+def bench(cfg: dict) -> None:
+    """Judge benchmark (3 Dec). config/benchmark.yaml lists moments with a label: "hit" (other clippers' Shorts of it
+    got thousands of views) or "miss" (ours that flopped / the owner disliked). Every moment goes through the first
+    judge and then each final-judge model in settings `final_judge.bench_models`; results go to
+    state/benchmark.json with a per-model summary: a good judge scores hits high and misses low."""
+    import yaml
+    from .common import CONFIG
+    spec = yaml.safe_load((CONFIG / "benchmark.yaml").read_text(encoding="utf-8")) or {}
+    camp = {c["id"]: c for c in campaigns(enabled_only=False)}
+    clip_cfg, fj = cfg["clipping"], cfg.get("final_judge") or {}
+    models = fj.get("bench_models") or fj.get("models") or []
+    old = {(r["vod"], r["win_start"]): r for r in load_state("benchmark.json", {}).get("moments", [])}
+    rows = []
+    for it in spec.get("moments") or []:
+        c = camp[it["campaign_id"]]
+        vod, ws = str(it["vod"]), float(it["win_start"])
+        we = float(it.get("win_end") or ws + 75)
+        rec = {"vod": vod, "win_start": ws, "label": it["label"], "note": it.get("note", ""), "at": iso(), "final": {}}
+        prev = old.get((vod, ws))
+        try:
+            url = f"https://www.twitch.tv/videos/{vod}"
+            src = render.download_section(url, ws, we, f"bench_{vod}_{int(ws)}")
+            words = render.transcribe(src, clip_cfg["whisper_model"], fallback=clip_cfg.get("whisper_fallback", "small"))
+            win_len = render.probe_duration(src)
+            rec["heard"] = " ".join(w["w"] for w in words)[:900]
+            ocr = screen.screen_text(src, 0, win_len) if clip_cfg.get("ocr", True) else []
+            meta = curate.curate(c, words, win_len, win_len * 0.6, clip_cfg, images=curate.frames(src, 0, win_len, n=4),
+                                 require_llm=True, screen_lines=screen.as_prompt(ocr), hint=it.get("hint", ""))
+            rec["first"] = {k: meta.get(k) for k in ("keep", "score", "what_happens", "hook", "title", "reason",
+                                                     "start", "end", "judged_by")}
+            if meta.get("start") is None or meta.get("end") is None or meta.get("end", 0) <= meta.get("start", 0):
+                meta["start"], meta["end"] = max(0.0, win_len * 0.6 - 15), min(win_len, win_len * 0.6 + 10)
+            imgs = curate.frames(src, float(meta["start"]), float(meta["end"]), n=4)
+            for m in models:
+                if prev and m in (prev.get("final") or {}) and not it.get("redo"):
+                    rec["final"][m] = prev["final"][m]
+                    continue
+                fin = curate.final_judge(c, words, meta, imgs, fj, hint=it.get("hint", ""), models=[m])
+                rec["final"][m] = {k: fin.get(k) for k in ("overall", "stop_scroll", "payoff", "clarity", "reason",
+                                                           "hook", "title")} if fin else {"error": "no answer"}
+        except Exception as e:  # noqa: BLE001
+            rec["error"] = str(e)[:300]
+            log.error("bench %s@%d failed: %s", vod, ws, e)
+        rows.append(rec)
+        save_state("benchmark.json", {"moments": rows})
+    summary = {}
+    thr = float(fj.get("min_score", 8))
+    for m in models:
+        sc = {lab: [r["final"][m]["overall"] for r in rows if r["label"] == lab and
+                    isinstance((r["final"].get(m) or {}).get("overall"), (int, float))] for lab in ("hit", "miss")}
+        ok = sum(1 for x in sc["hit"] if x >= thr) + sum(1 for x in sc["miss"] if x < thr)
+        summary[m] = {"hit_avg": round(sum(sc["hit"]) / len(sc["hit"]), 2) if sc["hit"] else None,
+                      "miss_avg": round(sum(sc["miss"]) / len(sc["miss"]), 2) if sc["miss"] else None,
+                      "correct": f"{ok}/{len(sc['hit']) + len(sc['miss'])}"}
+        log.info("bench %-34s hits avg %s, misses avg %s, correct at %g: %s", m, summary[m]["hit_avg"],
+                 summary[m]["miss_avg"], thr, summary[m]["correct"])
+    fk = {lab: [r for r in rows if r["label"] == lab and (r.get("first") or {}).get("keep")] for lab in ("hit", "miss")}
+    summary["first_judge_keeps"] = {lab: f"{len(v)}/{sum(1 for r in rows if r['label'] == lab)}" for lab, v in fk.items()}
+    log.info("bench first judge keeps: %s", summary["first_judge_keeps"])
+    save_state("benchmark.json", {"summary": summary, "moments": rows})
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--scout-only", action="store_true")
@@ -482,6 +627,12 @@ def main() -> None:
         save_state("status.json", status)
         return
 
+    if args.calibrate.startswith("locate:"):   # same workflow input, so the workflow file needs no change
+        locate(args.calibrate[7:])
+        return
+    if args.calibrate.strip() == "bench":
+        bench(cfg)
+        return
     if args.calibrate:
         calibrate(args.calibrate, cfg)
         return
