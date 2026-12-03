@@ -87,7 +87,8 @@ review:
   # Vision check on the finished Short: does the picture back up the hook? (Groq vision model, same key)
   enabled: true
   models: [qwen/qwen3.8-27b]
-  frames: 5                        # 3 Dec: with 3 frames it rejected clips because a detail (helicopter, bumper) fell between frames
+  frames: 5                        # 3 Dec: with 3 frames it rejected clips because a detail (helicopter, bumper) fell between frames; tiled into one image (Groq takes max 3)
+  openrouter_models: [deepseek/deepseek-v4.1-flash]   # fallback when Groq errors or is out of quota (~$0.002/clip)
   min_score: 6
 
 scout:
