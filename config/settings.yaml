@@ -87,7 +87,7 @@ review:
   # Vision check on the finished Short: does the picture back up the hook? (Groq vision model, same key)
   enabled: true
   models: [qwen/qwen3.8-27b]
-  frames: 3
+  frames: 5                        # 3 Dec: with 3 frames it rejected clips because a detail (helicopter, bumper) fell between frames
   min_score: 6
 
 scout:
