@@ -83,6 +83,40 @@ calibrate:                         # judges compared by `--calibrate` (workflow 
     - {name: or-deepseek-v4.1-flash, provider: openrouter, model: deepseek/deepseek-v4.1-flash, images: true}
     - {name: or-qwen3.8-flash, provider: openrouter, model: qwen/qwen3.8-flash, images: true}
 
+transcript_scout:                  # 3 Dec: read the whole stream's speech and pick quiet funny moments (no chat/audio peak)
+  enabled: true
+  campaigns: [boeshi-gta6]         # Groq free Whisper = 8 h of audio a day, shared with the per-moment transcripts
+  model: whisper-large-v3-turbo
+  max_audio_sec_day: 18000         # 5 h of stream a day for the scout (leaves ~3 h for moments + captions)
+  max_audio_sec_hour: 5400
+  providers: [openrouter]
+  models: [deepseek/deepseek-v4.1-flash]   # reads ~10 min of transcript per call, ~$0.001
+  min_funny: 7
+  keep_days: 3                     # transcripts kept in state/transcripts/
+
+final_judge:                       # 3 Dec: owner rejected the bumper clip ("not funny, hook not catchy"). A stronger model
+  enabled: true                    # sees the chosen cut and decides post/skip, then rewrites hook/title/lines
+  models: [anthropic/claude-sonnet-5.5]   # ~$0.02 per moment that passed the first judge; tune with the benchmark
+  bench_models: [anthropic/claude-sonnet-5.5, google/gemini-4-hydrogen, openai/gpt-6.1-terra, anthropic/claude-haiku-5.5, deepseek/deepseek-v4.1-flash]
+  min_score: 8
+  max_per_vod_day: 3
+  examples_hit:                    # other clippers' Shorts of our streamers (update at each competitor check)
+    - '"Boeshi gives Jason''s fries to a stranger in GTA 6.. 😭" 13 s - 15.9K views'
+    - '"Boeshi met the creepiest GTA 6 character...😭" 13 s - 7.3K'
+    - '"Boeshi''s ''Honest Work'' Speech Aged Fast in GTA 6" 11 s - 4.3K'
+    - '"The bridge doesn''t connect… 💀" (Boeshi) 14 s - 2.4K'
+    - '"Lucia''s Mom Almost Got EATEN by an Alligator" (Boeshi) 13 s - 1.8K'
+    - '"Boeshi just wanted a sandwich without pork in GTA 6" 22 s - 1.6K'
+    - '"Dasgas Dom finds out how big the GTA 6 map is 😳" 27 s - 11.5K'
+    - '"Dasgas Dom Says GTA 6 Underwater Looks Like AI" 24 s - 2.5K'
+    - '"Dasgas Dom trusted strangers on a GTA 6 bridge 😭" 19 s - 1.8K'
+  examples_miss:
+    - '"Boeshi''s bumper falls off and he''s already overstimulated 💀" - owner: not funny, hook flat (never posted)'
+    - '"Boeshi''s Jason Goes Limp" 39 s - 273 views'
+    - '"Boeshi Says No Cops, Then Crashes" 36 s - 279 views'
+    - '"Foltyn Steals a Jet" 45 s - 69 views'
+    - '"Dasgas Dom loots a stash house and only gets a protein bar" - silent streamer, nothing visible (rejected)'
+
 review:
   # Vision check on the finished Short: does the picture back up the hook? (Groq vision model, same key)
   enabled: true
