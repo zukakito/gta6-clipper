@@ -1380,5 +1380,31 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "file": "dasgasd3m-ruckus_kickvod-01a239ce-b5d_31781.mp4",
+    "title": "Dasgas Dom loots a stash house and only gets a protein bar 💀 #shorts",
+    "posted_at": "2026-12-03T13:13:45+00:00",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_offset": 31748.883,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1a6vu2cZwJi8YWLzXL4GDSS5aafY_iqzS",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "file": "dasgasd3m-ruckus_kickvod-01a239ce-b5d_30741.mp4",
+    "title": "Dasgas Dom paints his GTA 6 car and immediately doubts it 💀 #shorts",
+    "posted_at": "2026-12-03T13:21:12+00:00",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_offset": 30738.883,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/177tWl-fxZoSoxCZ4qkKwXP916rdQL6-5",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
