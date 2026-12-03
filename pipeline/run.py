@@ -674,6 +674,20 @@ def bench(cfg: dict) -> None:
                       "correct": f"{ok}/{len(sc['hit']) + len(sc['miss'])}"}
         log.info("bench %-34s hits avg %s, misses avg %s, correct at %g: %s", m, summary[m]["hit_avg"],
                  summary[m]["miss_avg"], thr, summary[m]["correct"])
+    # Transcript scout check: does it flag the hits (and how much else) in the saved transcripts?
+    scout_rows = []
+    for sc in spec.get("scout") or []:
+        lines = transcript.load_lines(f"twitchvod:v{sc['vod']}")
+        found = transcript.find_moments(lines, sc.get("streamer", "Boeshi"), float(sc["start"]), float(sc["end"]))
+        hits = [it for it in spec.get("moments") or [] if it["label"] == "hit" and str(it["vod"]) == str(sc["vod"])
+                and float(sc["start"]) <= float(it["win_start"]) <= float(sc["end"])]
+        caught = [h.get("note") for h in hits if any(float(h["win_start"]) - 20 <= f["t"] <= float(h["win_start"]) + 95
+                                                     for f in found)]
+        scout_rows.append({"vod": sc["vod"], "flagged": len(found), "hits": len(hits), "caught": caught,
+                           "moments": [{k: f[k] for k in ("t", "funny", "quote", "why")} for f in found]})
+        log.info("bench scout %s %s-%s: flagged %d moments, caught %d/%d hits %s", sc["vod"], sc["start"], sc["end"],
+                 len(found), len(caught), len(hits), caught)
+    summary["scout"] = scout_rows
     fk = {lab: [r for r in rows if r["label"] == lab and (r.get("first") or {}).get("keep")] for lab in ("hit", "miss")}
     summary["first_judge_keeps"] = {lab: f"{len(v)}/{sum(1 for r in rows if r['label'] == lab)}" for lab, v in fk.items()}
     log.info("bench first judge keeps: %s", summary["first_judge_keeps"])
