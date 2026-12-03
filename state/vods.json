@@ -879,21 +879,28 @@
   "kickvod:01a239ce-b5d0-700b-9a26-a88bea3ee5f7": {
     "url": "https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "title": "kick-vod video #01a239ce-b5d0-700b-9a26-a88bea3ee5f7",
-    "scanned_until": 16862.383,
+    "scanned_until": 20462.383,
     "scanned": [
       [
         0.0,
-        16862.383
+        20462.383
       ]
     ],
-    "last_scan": "2026-12-03T07:38:01+00:00"
+    "last_scan": "2026-12-03T10:22:51+00:00"
   },
   "twitchvod:v2947773233": {
     "url": "https://www.twitch.tv/videos/2947773233",
     "title": "Streaming GTA 6 (gone wrong) 2026-12-03 07:32",
-    "scanned_until": null,
+    "scanned_until": 17077.0,
     "fails": {
       "0": 1
-    }
+    },
+    "scanned": [
+      [
+        0.0,
+        17077.0
+      ]
+    ],
+    "last_scan": "2026-12-03T10:26:11+00:00"
   }
 }
