@@ -337,6 +337,8 @@ What gets views for this streamer (other clippers' Shorts, views after 1-3 days)
 {hits}
 What did NOT (ours, or rejected by the channel owner):
 {misses}
+These examples show the KIND of moment that works or doesn't. A cut that resembles a hit is a good sign, not a reason
+to mark it down (several clippers posting the same moment is normal - the best moments get clipped by everyone).
 
 Score this cut honestly, 1-10 each:
 - stop_scroll: do the first 3 seconds (hook text + what is on screen + what he says) make a stranger stay?
