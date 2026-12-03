@@ -1,7 +1,7 @@
 {
   "scout": {
-    "checked_at": "2026-12-03T15:35:34+00:00",
-    "new": 1,
+    "checked_at": "2026-12-03T17:41:57+00:00",
+    "new": 0,
     "known": 352,
     "youtube_open": 135,
     "needs_review": [
@@ -86,9 +86,9 @@
       "The Clip Ship GTA VI - Clips/Memes - 310babii | Audio Campaign"
     ]
   },
-  "last_scout": "2026-12-03T15:35:34+00:00",
-  "last_run": "2026-12-03T15:40:26+00:00",
-  "run_seconds": 298,
+  "last_scout": "2026-12-03T17:41:57+00:00",
+  "last_run": "2026-12-03T17:42:03+00:00",
+  "run_seconds": 12,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
