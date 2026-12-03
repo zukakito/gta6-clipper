@@ -1,567 +1,5 @@
 [
   {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2945080971",
-    "vod_url": "https://www.twitch.tv/videos/2945080971",
-    "vod_title": "Streaming GTA 6 (gone wrong) 2026-11-30 09:37",
-    "t": 4822.0,
-    "score": 2.1470407229901567,
-    "win_start": 4777.0,
-    "win_end": 4852.0,
-    "found_at": "2026-11-30T13:35:03+00:00",
-    "status": "rendered",
-    "heard": "I think we're almost out of the way. There's no cops behind us. Yeah, we're good. We're good, we're good. We're good. Wrong! I mean, what account are you talking about? Like, which account did you lose? I didn't lose an account. The Singaporean government... She was watching the stream? Oh, shoot. My bad. Hey, can you say We switched the car I made this part of a freaking beetle Brothers struggle. Oh sure. I gotta go. How am I gonna go?",
-    "seen": {
-      "summary": "A player drives a black sedan on a sunny highway before crashing the vehicle into a grassy median, leaving it heavily damaged.",
-      "events": [
-        "Player drives a black sedan on a highway",
-        "Car crashes into a grassy median",
-        "Vehicle is heavily damaged and tilted on its side",
-        "Police cars are visible in the background"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "rerun": true
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 28260.2,
-    "score": 1.7772206383043077,
-    "win_start": 28215.2,
-    "win_end": 28290.2,
-    "found_at": "2026-11-30T13:30:56+00:00",
-    "status": "rejected",
-    "heard": "How old is someone like, hear something up? How old do I think? Yo, are you Celeste? Yo, dude, what the fuck, man? I did it. Like, you escaped David? Grabbed the reboot? Nigga. Something very cool. Yo, shit, I'm not that bad. Holy shit, nigga. Shit, I'm not that bad. Hey, okay, okay. Okay, I feel like enough time to pass. David is a shitty person, but he made some fire-ass music. No. Nigga, you're so upset. Nah, Nah, that's just ass. You're always... You're always... artists you fuck with. You're always supposed to separate the artists from the art. Hey, Jason. Yo, Kari, Kari, Kari. You're always supposed to separate the fucking artists from the art, gang. always don't I think like that's li",
-    "reason": "prefilter: 5 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 27845.2,
-    "score": 1.6191609528466921,
-    "win_start": 27800.2,
-    "win_end": 27875.2,
-    "found_at": "2026-11-30T13:30:56+00:00",
-    "status": "rejected",
-    "heard": "Yo, that shit is hilarious. It's beginning to look a lot like Christmas. Toys in every store. But the prettiest sight to see is the holly that will be. I can't drag, tell me you want a different card, we can't drag it. Yo. Yo, I'm good. Yo, I'm good. Yo. What were you thinking? Like, no, no, like, what are you doing here? Bro, my fucking PC shit itself. Yo, I'm good. Yo, I'm good. I was just laughing my ass off. I was like, what is that? Because it kept getting progressively and progressively louder. That shit is frimy. What was it? The The stream? was it just that again? I think it was stream because I just sparked up. Wait, you been unbanned on kick?",
-    "seen": {
-      "summary": "The streamer is relaxing in a decorated room, lying on a couch and later sitting in a chair while a music video plays.",
-      "events": [
-        "Streamer lies on a couch",
-        "Music video plays on screen",
-        "Streamer sits up in a chair"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: Just chat, no game action"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 27035.2,
-    "score": 1.602783583459152,
-    "win_start": 26990.2,
-    "win_end": 27065.2,
-    "found_at": "2026-11-30T13:30:56+00:00",
-    "status": "rejected",
-    "heard": "What the fuck? Yo, y'all niggas. I guess you didn't do that shit. Nah, man. But But you're just a fake. no, no, no, no. Actually, chill. That's not even on guys' name and story mission. Guys have story mission. Like, Like, genuinely, I don't respect you at all, gang. a fucking fake Nazi. At least be real and then I'll fucking, like, like you. At least believe in what you fucking do. No, gang. It's some love shit, gang. Like, I will respect you if you're a real Nazi, gang, but... Oh. You know, you are what? What is fucking smart, that shit? Gang, he believes in Jesus. A Jew. Okay, let him, let him work and believe, bro. Let him believe, he wanna believe, bro. No, I don't respect larves, gang.",
-    "seen": {
-      "summary": "The streamer is lying on a couch in a bedroom decorated with Christmas lights while a music request overlay is visible.",
-      "events": [
-        "Streamer lies on a couch",
-        "Music request overlay for 'See Me Again' is displayed"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No in-game action, just idle chat"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 27705.2,
-    "score": 1.5442680480818705,
-    "win_start": 27660.2,
-    "win_end": 27735.2,
-    "found_at": "2026-11-30T13:30:56+00:00",
-    "status": "rejected",
-    "heard": "I'm gonna leave the muscle in this place. I'm gonna leave the muscle in this place. Nigga room look like big bucks room. What the fuck? Am I the first person to tell you that? Yeah I guess. No I swear to god your room look like old big bucks room. Bro. What the fuck is that? Is that history? Yo! Yo what's that echo? Yo on god. Yo! Yo! Who the fuck is that? Yo, Yo, yo, yo are you replaying your streams back and back? Why do I hear it on your screens here? here? my god, my god, my god Bro Bro Bro my god.",
-    "seen": {
-      "summary": "The streamer is lying on a couch in a decorated room while a music video plays in a corner window.",
-      "events": [
-        "Streamer lying on a couch",
-        "Music video playing in a picture-in-picture window"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: Just chat, no game action"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 27160.2,
-    "score": 1.5404607743787269,
-    "win_start": 27115.2,
-    "win_end": 27190.2,
-    "found_at": "2026-11-30T13:30:56+00:00",
-    "status": "rejected",
-    "heard": "it's straight up just larp bro chill hey hey car but chill out yeah so i don't go to jail yo the the only way you're gonna go to jail is if you don't beat up somebody you're fucking do something to somebody that's a hate crime well well if you call somebody a fucking hard no if you call somebody a hard hard in your own fucking backyard no no no in your backyard if you're out there in somebody's calling a nigger a nigger, dude. Funny face. Yes, you do it. He's in his backyard, dumbass. No, he said that's why. Yeah, exactly. So he's a fucking pussy and he doesn't believe in what he believes in. He wouldn't go to jail for what he believes in. He wouldn't do anything that what he believes in. He",
-    "seen": {
-      "summary": "The streamer is lying on a couch in a bedroom while various YouTube videos play in a picture-in-picture window.",
-      "events": [
-        "Streamer lies on a couch",
-        "YouTube videos play in a picture-in-picture window"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: Only chat rant, no in-game action"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 27350.2,
-    "score": 1.5314315361741486,
-    "win_start": 27305.2,
-    "win_end": 27380.2,
-    "found_at": "2026-11-30T13:30:56+00:00",
-    "status": "rejected",
-    "heard": "thing at least fucking back up your whole thing these back up your whole belief and at least back up your whole story simple as that look you make an egg sandwich bro i know you're seeing me i'm gonna spark up again bro i'm bored You got a good ass job bro, I ain't gonna lie Nigga, new missions, why are you fucking doing that shit? New missions, what the fuck? I'm taking the money back to, um, Yesenie Or Or whatever the nigga name is killed him, he did Exactly, cake farts, he believes in Jesus He just didn't believe in I was like, oh nigga, how? Or like the universe He believes in Jesus Christ I just got that nigga last chapter We just met that nigga Literally bro, ay, that nigga Moses is a ",
-    "reason": "prefilter: 7 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 30585.2,
-    "score": 2.19400035190839,
-    "win_start": 30540.2,
-    "win_end": 30615.2,
-    "found_at": "2026-11-30T14:51:55+00:00",
-    "status": "rejected",
-    "heard": "I think it was, that he was Pusher. I'm going to go ahead and give them a little bit. For the case of the fall, I'm going to get a G-Mitch. I'm going to try my testers, all 1-1. I'm going to go with the Matty to the Maintiff. I'm going to go with the Maintiff. I'm going to go with the Maintiff. That's many. There's everything. Messer, Stecher or a true thief. I'm going to fly. I'm going to fly. You have lost a face, but I'm proud of you. You're going to go bad, I'm going to go bad. You are no Hals-Abschneider, but Plage-Geister If he had the Combis too long open, he must pay for a penalty He should be gone, but unfortunately By the Mottak in his house, we were unknown He didn't know me when ",
-    "seen": {
-      "summary": "The streamer is lying on a bed in a decorated room while text overlays change on the screen.",
-      "events": [
-        "Streamer lies on bed",
-        "Text overlays change between frames"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No in-game action, just idle chat"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 31180.2,
-    "score": 1.95251061194355,
-    "win_start": 31135.2,
-    "win_end": 31210.2,
-    "found_at": "2026-11-30T14:51:55+00:00",
-    "status": "rejected",
-    "heard": "Are they hearing me? Christmas snow You watch the world so wisely At my journey's end Will you be my true friend? Starlight, Starlight, shine light See me through the dark night Light on paper need hope for Christmas. Yeah. Christmas, our night...",
-    "seen": {
-      "summary": "The streamer is lying on a bed in a decorated room while a Christmas graphic plays on the screen.",
-      "events": [
-        "Streamer lies on bed",
-        "Screen displays 'Merry Christmas' graphic"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No in-game action, just static Christmas chat"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 30420.2,
-    "score": 1.799600934729166,
-    "win_start": 30375.2,
-    "win_end": 30450.2,
-    "found_at": "2026-11-30T14:51:55+00:00",
-    "status": "rejected",
-    "heard": "Governor DeSantis signed the bill into law. It makes harassing or intimidating someone based on their religion or ethnicity a hate crime. So with that being said, my name is John Manodio. My online moniker is Handsome Truth. I am the founder of TV.com and the co-founder of Flyers.com. I also help support a decentralized First Amendment active club called the GDL, the Defense League. In the past two years, I have been unlawfully put in jail four times for exposing supremacy. We are supposed to have the First Amendment in this country, but unfortunately we have treasonous politicians running the state of Florida. Oh, Oh, but what do you mean, you ask? Last year, Ron DeSantis flew to Israel to ",
-    "seen": {
-      "summary": "The streamer is lying on a bed in a decorated room while a small gameplay video plays in a corner window.",
-      "events": [
-        "Streamer lies on a bed",
-        "Chat overlay displays text messages",
-        "Small gameplay video plays in a corner window"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No game action, just political commentary"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 30750.2,
-    "score": 1.5312999676581396,
-    "win_start": 30705.2,
-    "win_end": 30780.2,
-    "found_at": "2026-11-30T14:51:55+00:00",
-    "status": "rejected",
-    "heard": "Me, myself, I can't say I'm a racist. Like, I'm not a racist person. Well, you're a Christian, right? No. Oh. Got no excuse. Well, what the fuck? Hey, listen, Asian lady, what's your name? So, what about your grandpa? My grandpa's dead. Well, if your grandpa had to come back to life, he'd probably say something like this. Hold on. Why you doing with this white guy? Try to make babies and fuck up our whole genetic? Okay? Your dad an alcoholic but I come down from heaven and I tell you you stay away from the white penis and you make tiny baby I'm going to go.",
-    "seen": {
-      "summary": "The streamer is lying on a bed in a decorated room while chat overlays appear on the screen.",
-      "events": [
-        "Streamer lies on bed in red shirt",
-        "Chat overlay displays text and images",
-        "Sound effect icon appears in overlay"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No in-game action, just chat rant"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 33380.2,
-    "score": 1.3826921579722526,
-    "win_start": 33335.2,
-    "win_end": 33410.2,
-    "found_at": "2026-11-30T14:51:55+00:00",
-    "status": "rejected",
-    "heard": "Ew. Is Is that a river monster? I think I wanna like be happy today. we're gonna do- We're gonna go get like tattoos and like- Do tats, we're gonna do each other face paint, right? Okay, okay. And then we're gonna go and f***ing gobl- Now what's your gram doll? I'm trying to tap in with you. Wait, how old you is? Um, how old are you? I'm 19. No, I'm 22. Oh, yeah, I'm 19. Jake say he don't like you because you called him a nigga. Is that true? No, No, I cannot say that. Jake, why are you lying and saying Kevin called you a nigga? Um, I only had to make one phone call. One phone call and stop fucking paying me. You about to put a bag on niggas hands, Gary? Wait, so if you make one phone call, ",
-    "reason": "prefilter: 4 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 33060.2,
-    "score": 1.369431244816275,
-    "win_start": 33015.2,
-    "win_end": 33090.2,
-    "found_at": "2026-11-30T14:51:55+00:00",
-    "status": "rejected",
-    "heard": "wheeat ever so finis finis there's no place like I think you're a Nazi, quite frankly. You're a fake Nazi. White power, baby. We're going to take this country back. Nazism has been rebranded. It's being pro-white. When people say that you're a Nazi, basically saying, you ate me because I'm pro-white. This This is our country, and we need to group up because we have been completely run roughshod over by all of the Hindus, the Pakistanis, the Bangladesh. these people have come, and they've taken our inherent rights from us. I think it's totally okay in life. You lied! She She put me on nitrous and gas! She saved me from Valencia, alcohol! pay $200,000 a lot, you a big and a... You You shouldn'",
-    "seen": {
-      "summary": "The streamer is lying on a bed in a decorated room while watching various clips on a monitor.",
-      "events": [
-        "Streamer lies on a bed",
-        "Monitor displays various music videos and clips",
-        "Webcam shows streamer talking"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: Only hateful chat, no gameplay action"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 35840.2,
-    "score": 2.0568352832103534,
-    "win_start": 35795.2,
-    "win_end": 35870.2,
-    "found_at": "2026-11-30T15:09:34+00:00",
-    "status": "rejected",
-    "heard": "So One Time One Time One Time To Hong Kong One Time One Time One One Time One Time I'm going to go back to Hong Kong I'll send you back to Hong Kong One time, one time, love me love me long time, long time Fuck it, fuck it, fuck it, fuck it One time, Hong Kong, Hong Kong One time, Hong Kong One time, one time One time, love me long time Feed on my lungs, long, go",
-    "seen": {
-      "summary": "The streamer is seen lying on a bed in a decorated room, occasionally moving and sitting up.",
-      "events": [
-        "Streamer lies on a bed",
-        "Streamer moves and sits up",
-        "Streamer lies back down"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No in-game action, just idle chat"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 36025.2,
-    "score": 1.5635458140916336,
-    "win_start": 35980.2,
-    "win_end": 36055.2,
-    "found_at": "2026-11-30T15:09:34+00:00",
-    "status": "rejected",
-    "heard": "go Oh, please. Cromed the 2-1 out, said paper made me sneeze. Turned up the music, bro, sit back, we just got in the speed. Merged on Riverview, then I got off the street. Just lost my Drake back to old days, XD with lemon squeeze. Bro, I just crapped out, I'm for no gratities. Step on the paper, then up the Drake, keep it not real for me. And his partner got him a Glock 23. I'm finna take it, I'm gon' drink em if he move his feet Bet, bro like then what's next? Dick, I just peeped the VIX Sex, I do not want that Stretch, test words, know the rest Bump the stops on that yass, kept trailing, put him to the test This a long slide with the fat back on top of MOS",
-    "seen": {
-      "summary": "The streamer is lying on a bed in a decorated room while music video clips play on a monitor.",
-      "events": [
-        "Streamer lies on bed",
-        "Music video clips play on screen",
-        "Screen goes black between clips"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No in-game action or funny moment detected"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 36675.2,
-    "score": 1.346100484317819,
-    "win_start": 36630.2,
-    "win_end": 36705.2,
-    "found_at": "2026-11-30T15:09:34+00:00",
-    "status": "rejected",
-    "heard": "This is a show of the show. Niggas back up. Brofish tellin' the fiend fucked up co-op, they asked me callin' for Becca. This hoe flocked out, she got a fat ass, I told her I'm finna smack up. Play ballin' two-seater, we got five hoes, we made them bitches slap up. It's a flatback on my 35, tap trash, make niggas back up. Go deep in the Jag truck, see we hot, cause we just fucked the taz up. Marseille's Benz took from my friend, cause he ain't wanna smack none. Quattro on electric, got touch screen, so I see when I back up. Slammed on his ass, but fully Drake ain't got, but he got passed up. MDX the fast, but burned out, so I'm low-keyin' after. Yeah.",
-    "seen": {
-      "summary": "The streamer is in their bedroom watching a music video that transitions to a text screen.",
-      "events": [
-        "Music video scenes change from dialogue to money counting",
-        "Video transitions to a black screen with scrolling text"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No in-game action or reaction visible"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 37280.2,
-    "score": 1.136645888646014,
-    "win_start": 37235.2,
-    "win_end": 37310.2,
-    "found_at": "2026-11-30T15:09:34+00:00",
-    "status": "rejected",
-    "heard": "We the face of rangers, pop out that cup, watch how we kill niggas, I hang with wig splitters, uh, uh, Lacking on that block with tumors lean inside his soda, we getting back and that's the fact, you know them boys ain't getting older. He was loafing, put his bitch into that glizzy, got the roll on, we get over, hopping out with different blitz, I should've told him. Smoking on these dead niggas, buddy in the front, with a buddy in the front, with a snake in the red, and a K3, But he was far away from the bank Nigga, how you making racks up out of bus stop? You trying to make your camp look good, you need to fucking stop Every time Livy in the city, that nigga duck his top Q5 ain't get a cha",
-    "reason": "prefilter: 6 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 36555.2,
-    "score": 1.1216417444183355,
-    "win_start": 36510.2,
-    "win_end": 36585.2,
-    "found_at": "2026-11-30T15:09:34+00:00",
-    "status": "rejected",
-    "heard": "She's too ARP with the fully middle peak This Selma might just block endo off Niggas Niggas can't come up the street She still got one too really making niggas beat they feet Niggas beats they smiling in your face Acting Acting like they your peak I come from work, geez, make sure they know Straight and thump on they knees Walking up on me like, come on man One more time, yeah, I need you Say he on that with us, just don't know that I can't wait to see you Switches blasts if you ball up the street No, I wouldn't wanna be you Catch her off snoozing, we smack nuggas That's where we gonna leave you I like my regga, Glock clip, a cub Rocked out with the C2 Told him big ass G-Locs I can't rock ou",
-    "reason": "prefilter: 6 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 37515.2,
-    "score": 1.1137972387143011,
-    "win_start": 37470.2,
-    "win_end": 37540.2,
-    "found_at": "2026-11-30T15:09:34+00:00",
-    "status": "rejected",
-    "heard": "I'm like this nigga so fucking hard like you was goddamn my real deal favorite rapper down there Like yo ass hard as hell Keep doing that rap shit man Stay goddamn out the way fool Gotta pop it for y'all niggas or shit man For real Hey Q, go Hey Hey nigga Eddie made that Hey nigga Eddie Me and Block ran up a dub Ain't had to leave the crib Another low jazz hit the phone headed to the ATM He talking about some old shit Already slammed on them Don't shoot from deep We We get up close I love to grab on real Walking sass my bitch Get what she want bet she step out trail And CK got did the worst way Boy Boy I just lost the film He died right after his birthday Bro you know how the dog feel Got so",
-    "reason": "prefilter: 4 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 38610.2,
-    "score": 2.8169900896392863,
-    "win_start": 38565.2,
-    "win_end": 38640.2,
-    "found_at": "2026-11-30T15:22:53+00:00",
-    "status": "rejected",
-    "heard": "The Thank you. Thank you.",
-    "reason": "too little speech (5 words)"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 39215.2,
-    "score": 2.4300694959829774,
-    "win_start": 39170.2,
-    "win_end": 39245.2,
-    "found_at": "2026-11-30T15:22:53+00:00",
-    "status": "rejected",
-    "heard": "Thank you. Thank you. Thank you.",
-    "reason": "too little speech (6 words)"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 37985.2,
-    "score": 2.1939122024682836,
-    "win_start": 37940.2,
-    "win_end": 38015.2,
-    "found_at": "2026-11-30T15:22:53+00:00",
-    "status": "rejected",
-    "heard": "I'm sorry. so I'm going to go to the next one.",
-    "reason": "too little speech (11 words)"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 39745.2,
-    "score": 1.9674779034655359,
-    "win_start": 39700.2,
-    "win_end": 39775.2,
-    "found_at": "2026-11-30T15:22:53+00:00",
-    "status": "rejected",
-    "heard": "Thank you. I'm going to go. Thank you.",
-    "reason": "too little speech (8 words)"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 39585.2,
-    "score": 1.9630906319207384,
-    "win_start": 39540.2,
-    "win_end": 39615.2,
-    "found_at": "2026-11-30T15:22:53+00:00",
-    "status": "rejected",
-    "heard": "I'm going to go ahead and put it in the middle of the room. I'm going to go ahead and put it in the middle of the room. I'm going to go ahead and put it in the middle of the bag.",
-    "seen": {
-      "summary": "The streamer is lying on a bed in a red blanket while a 'Still Night' music overlay is displayed on the screen.",
-      "events": [
-        "Streamer lies on a bed in a red blanket",
-        "Streamer moves their legs and shifts position"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: Just talking, no game action"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 37720.2,
-    "score": 1.9307814755961261,
-    "win_start": 37675.2,
-    "win_end": 37750.2,
-    "found_at": "2026-11-30T15:22:53+00:00",
-    "status": "rejected",
-    "heard": "I took a risk, got on the plane with that shit, I was niggas shit, I left the airport with my luck You niggas trapping out the pound, I'm selling whole pounds of money Boyay on that bank block and fucked his face up When bro ain't had no BZ when he got his rank up The JBOA nigga forgot to pull a tank up Nigga keep talking about this, put it belt their ass Whole time you got all these fucking dead niggas He's a little scared, broke out the gels, he really scared They caught him as I'm crib, last time they grabbed him Bid up cause that he just punched all on granny And all around the street niggas got under the dammy Nigga, it's Mr. Disrespectful, and I'm gonna fuck who you is, nigga, I will d",
-    "reason": "prefilter: 13 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22aa5-9768-7bb9-808b-6acbf358363b",
-    "t": 40319.083,
-    "score": 2.5107295459237338,
-    "win_start": 40274.083,
-    "win_end": 40349.083,
-    "found_at": "2026-11-30T15:29:12+00:00",
-    "status": "rejected",
-    "heard": "I'm sorry. I'm going to go to the next video. So",
-    "reason": "too little speech (11 words)"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:YeNnYuTw3v8",
-    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
-    "vod_title": "I Followed A COP In GTA 6 For 24 Hours.",
-    "t": 380.0,
-    "score": 2.3817859495642,
-    "win_start": 335.0,
-    "win_end": 410.0,
-    "found_at": "2026-11-30T15:39:08+00:00",
-    "status": "rejected",
-    "heard": "Oh, yes. I'm ready. I'm ready. Oh, he just ran over a dog. He ran over a dog. Oh, my gosh. Officer. Bro. Oh, my gosh. L-cop. He didn't even stop to help the dog. Oh, my gosh. All right. We're going to keep following this guy. Nah, he needs to go to jail, bro. He needs to go to prison, actually. Oh, wait. Where Where are we going? Where are we going? are we taking a left right here? What's over here? Oh, are you okay? Wait. Oh, my gosh. Bro, there was an accident. That cop is still driving. He's not even going to check on that guy. All right, let's not be too close to the cop because I don't want to accidentally hit him again. Bro, Bro, where the heck is this cop taking me right now? are we g",
-    "seen": {
-      "summary": "The player drives a white sedan through a sunny suburban neighborhood while the streamer reacts on camera.",
-      "events": [
-        "Player drives a white sedan down a two-lane road",
-        "Vehicle passes a parked truck and other cars",
-        "Streamer's facecam shows changing expressions"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: Just commentary, no in-game action"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:YeNnYuTw3v8",
-    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
-    "vod_title": "I Followed A COP In GTA 6 For 24 Hours.",
-    "t": 90.0,
-    "score": 1.7308417921018222,
-    "win_start": 45.0,
-    "win_end": 120.0,
-    "found_at": "2026-11-30T15:39:08+00:00",
-    "status": "rendered",
-    "heard": "outfit actually. No, we have a star. That is not what I wanted. Okay. Let's take the hat on and then then glasses on. Maybe they won't recognize me. All right. Oh my gosh. What are they doing over here? Oh, what are they doing? Oh my gosh. What is happening over here? What the heck? What? Oh, is he going to fly? Oh, they shot him. Oh my gosh. All right. Um, wait, why is this, why is this guy looking at me? Why is this girl looking at me? Okay. I'll walk away. I'll walk away. I'm sorry. I'm sorry. But guys, we're not actually going to walk away. We're going to keep watching. Okay. We're gonna keep watching. I want to see where these cops go. What do they do? We're gonna watch from right here ",
-    "seen": {
-      "summary": "The streamer walks through Vice City past a police car and an Ammu-Nation store, occasionally opening the map.",
-      "events": [
-        "Player character walks on the street",
-        "Police car with flashing lights is visible",
-        "Player opens the map menu",
-        "Simpsons overlay appears on screen"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    }
-  },
-  {
     "campaign_id": "dasgasd3m-ruckus",
     "vod_id": "kickvod:01a22aa5-9768-7bb9-808b-6acbf358363b",
     "vod_url": "https://kick.com/dasgasd3m/videos/01a22aa5-9768-7bb9-808b-6acbf358363b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
@@ -5860,7 +5298,8 @@
     "win_start": 36036.883,
     "win_end": 36111.883,
     "found_at": "2026-12-03T13:02:41+00:00",
-    "status": "new"
+    "status": "error",
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*36036.88-36111.88', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a239ce-b5d_36081.mp4', 'https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -5872,7 +5311,9 @@
     "win_start": 35901.883,
     "win_end": 35976.883,
     "found_at": "2026-12-03T13:02:41+00:00",
-    "status": "new"
+    "status": "rejected",
+    "heard": "I guess BK likes little girls I love BK You right bro Niggas just jerking off sleeping Every time they wake up They They see Dom's face They jerk off go back to sleep Oh god that's what I do nigga I I be in my bed I be watching Dom Before I go to work jerk off Wake up Go Go to work jerk off again Come back to You You know come back home And shit then jerk off the nigga Dom Bro I just love coming on that nigga you know yo rat yo suck a fat dick nigga I work a job bitch ass nigga you sitting here in in a fucking dash gas dom chat ass boy",
+    "reason": "prefilter: 6 slurs in the window"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -5990,8 +5431,28 @@
     "win_start": 32076.883,
     "win_end": 32151.883,
     "found_at": "2026-12-03T13:05:17+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "You don't fuck with it, bro. You're not the real homie, I guess. Wait, what video? This edit I made this week. I think you showed me, bro. I don't think I did. You gotta show me it. 205,000. Securities high. I'm gonna do a mission. I I really miss you, bro. one of the best, like, moments in my whole life, like, genuinely was, like, when we were on the cruise together, bro. That shit was fucking fun as fuck, bro. It It was, like, low-key, like, probably, like, it might be, like, top three of my whole life. deadass. Yeah. That's understandable. Like, Dominic Dardes. Oh, shit. Drinking, Drinking, drinking random beer. Lost, can I steal any of these cars? with book art nigga what the fuck my tea",
+    "seen": {
+      "summary": "The streamer views the game map before gameplay footage shows a character walking near a parked car at night.",
+      "events": [
+        "Map view shows locations like Pawn Stash and Lombank",
+        "Character walks away from a parked car",
+        "Character stands next to a car with open door"
+      ],
+      "action": 1,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "The window contains a racial slur in the streamer's audio, which is an automatic reject. On top of that the moment is incoherent chatter about a video edit and a cruise trip that needs outside context to follow, there is no clear setup and payoff, and the on-screen action is just a map screen and a car waiting at a red light.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dom is chatting with someone about a video edit he made and a past cruise trip, then reads a message about stealing cars and reacts with a confused, profane outburst as the game sits on the map and a car at a red light.",
+      "start": 44.5,
+      "end": 62.6,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -6103,8 +5564,9 @@
     "win_start": 29361.883,
     "win_end": 29431.883,
     "found_at": "2026-12-03T13:06:11+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*29361.88-29431.88', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a239ce-b5d_29406.mp4', 'https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -6116,8 +5578,29 @@
     "win_start": 27386.883,
     "win_end": 27461.883,
     "found_at": "2026-12-03T13:06:11+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "tracker so you can't? Fuck. Alright, bet. So I can't even register this. Let me get the fuck fuck off this car then. I don't even want that motherfucker. I do want that Y-Body Challenger though. I will find that motherfucker. Yeah, I'm gonna do the robbery, but I need a better car bro I need a better go to a car woes appreciate the whip it's supposed to be a Tesla damn this nigga Jason Aaron out the whole fucking block ain't it where the fuck is this at where the fuck is we at This car is fucking terrible Why they removed the pokeballs off the inferno blacklight the pokeballs? This is literally a Tesla with four four rooms Too fofo",
+    "seen": {
+      "summary": "The player runs on foot before entering a green car and driving through suburban streets while selecting a radio station.",
+      "events": [
+        "Player character runs on foot",
+        "Player enters a green and black car",
+        "Player drives the car through intersections",
+        "Radio station selection menu is displayed"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Mostly the streamer driving around while complaining about a car. The interesting 'pokeballs / Inferno Blacklight' line needs outside GTA knowledge to follow, and the rest ('four four rooms', 'too fofo') is mumbled/garbled with no clear self-contained payoff for a stranger.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Dom picks up a green-and-black super car that he says was supposed to be a Tesla, drives it around a residential block, and complains that it is terrible and slow, asking why the 'pokeballs' were removed from the Inferno Blacklight.",
+      "start": 44.4,
+      "end": 70.1,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -6191,8 +5674,10 @@
     "win_start": 22446.883,
     "win_end": 22521.883,
     "found_at": "2026-12-03T13:06:23+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Record that fucking niggers! Record that! Fucking niggers! Go back to the plantation! You fucking nappy Motherfucking Motherfucking nasty niggers! Fire. Fire. wait, no, this game actually looks fun. Look at, uh... No, it doesn't. It's just Quill. Bro, Bro, what is my recommended? Team literally looks like me with a fucking With a fucking With With the mask on said the red one looks like Thanos My recommended is",
+    "reason": "prefilter: 3 slurs in the window"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -6204,8 +5689,10 @@
     "win_start": 24431.883,
     "win_end": 24506.883,
     "found_at": "2026-12-03T13:06:23+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "You should so I'm converting I need that shit bitch Fuck That's some bullshit That's actually some fucking bullshit that's malarkey nigga Shit about scooter premiere gang nigga fuck you and Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, straightening. Get Get the fuck outta nigga way. go walk over to these motherfucking niggas niggas motherfuck bro like",
+    "reason": "prefilter: 5 slurs in the window"
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -6217,8 +5704,9 @@
     "win_start": 24806.883,
     "win_end": 24881.883,
     "found_at": "2026-12-03T13:06:23+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*24806.88-24881.88', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a239ce-b5d_24851.mp4', 'https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -6314,8 +5802,28 @@
     "win_start": 21267.383,
     "win_end": 21342.383,
     "found_at": "2026-12-03T13:06:30+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "rejected",
+    "backfill": true,
+    "heard": "All right, Chad. Is it GTA time? Is it GDA time? GDA time? GDA? G-G-G-G-G-G? Yo, V-Lo, G-G-G-G-O is coming. They caught you. You like the interior of a Benz? You like the interior of a Benz? No, I fuck with the Beamers. But I fuck with the Beamers, so I don't know. Shut the fuck up, stupid ass bitch. I don't like that you're laughing at me. Tell the stupid ass bitch to shut the fuck up, this stupid ass bitch. yo dumb that's not me i will get you gta 6 with an xbox right now you tell her shut the fuck up you dumbass bitch okay facts i'll do it for a raid i'm not ending stream till like fucking 12 in the afternoon nigga you gotta be long done fuck it no i'm not all right fuck it do it You uh s",
+    "seen": {
+      "summary": "The streamer is on a video call with a woman via the Umingle platform, laughing and talking.",
+      "events": [
+        "Streamer joins a video call with a woman",
+        "Streamer laughs and covers his mouth",
+        "Woman gestures with her hand"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening - the frames show Discord plus the umingle chat-roulette site, not the game, so the campaign's GTA 6-only rule is broken. The audio is also aggressive insults and includes a slur, which the rules forbid, and the moment needs outside context (who is being talked about) to follow.",
+    "judge": {
+      "score": 1,
+      "what_happens": "Dom is not playing GTA 6 at all in this window: his screen shows a Discord call on the left and the umingle chat-roulette site on the right, where he is being matched with strangers. The audio is him shouting insults at someone in the call and at the person on screen, with no gameplay, no mission and no GTA 6 footage.",
+      "start": 12.8,
+      "end": 33.1,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
@@ -6327,7 +5835,99 @@
     "win_start": 21387.383,
     "win_end": 21462.383,
     "found_at": "2026-12-03T13:06:30+00:00",
-    "status": "new",
-    "backfill": true
+    "status": "error",
+    "backfill": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*21387.38-21462.38', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a239ce-b5d_21432.mp4', 'https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a239ce-b5d0-700b-9a26-a88bea3ee5f7",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a239ce-b5d0-700b-9a26-a88bea3ee5f7",
+    "t": 37601.883,
+    "score": 1.4502809035099187,
+    "win_start": 37556.883,
+    "win_end": 37631.883,
+    "found_at": "2026-12-03T15:38:40+00:00",
+    "status": "rejected",
+    "heard": "I'm a man. All you do is stuff. My My name's Fred. I got that name. tired as a bitch, nigga. Fuck y'all niggas, nigga. Fuck y'all nigga. Fuck y'all pussy and po-ass. Bitches. watching ass can't can't afford GTA Mexican beaner ass I just saved my money ass niggles niggles nigga still a nigger that nigga cello still alive I promise them a red",
+    "reason": "prefilter: 7 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a239ce-b5d0-700b-9a26-a88bea3ee5f7",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a239ce-b5d0-700b-9a26-a88bea3ee5f7",
+    "t": 37241.883,
+    "score": 1.1025887484720789,
+    "win_start": 37196.883,
+    "win_end": 37271.883,
+    "found_at": "2026-12-03T15:38:40+00:00",
+    "status": "error",
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*37196.88-37271.88', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a239ce-b5d_37241.mp4', 'https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a239ce-b5d0-700b-9a26-a88bea3ee5f7",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a239ce-b5d0-700b-9a26-a88bea3ee5f7",
+    "t": 37101.883,
+    "score": 1.0918323279442756,
+    "win_start": 37056.883,
+    "win_end": 37131.883,
+    "found_at": "2026-12-03T15:38:40+00:00",
+    "status": "rejected",
+    "heard": "Nigga, fuck. Fuck. Fuck. Oh my god. Fuck you. No, I don't, bitch. Did you swallow? Oh my fucking god. Fuck man. Oh god. Hey just so you know if we ever went to war you're not driving our drones, not a good. Fuck this. About to shoot this fucking establishment up. okay that was dog shit",
+    "seen": {
+      "summary": "Streamer plays a drone race through a pink ring, then switches to a character walking through a market.",
+      "events": [
+        "Player flies a drone through a pink ring",
+        "Drone race timer shows 'FINISHED'",
+        "Player character walks through a market area"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "The window is mostly scattered profanity with no followable setup or payoff, and the only coherent beat (a drone attempt ending) is too thin to build a hook on. It also contains an explicit joke ('Did you swallow?') and a violent-sounding line ('About to shoot this fucking establishment up'), both of which break the campaign rules and risk the channel.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Dom is flying a drone inside a warehouse during a timed challenge; the drone ends up on the ground with the timer reading FINISHED, and he dismisses the attempt as 'dog shit'.",
+      "start": 41.5,
+      "end": 62.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a239ce-b5d0-700b-9a26-a88bea3ee5f7",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a239ce-b5d0-700b-9a26-a88bea3ee5f7#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a239ce-b5d0-700b-9a26-a88bea3ee5f7",
+    "t": 37411.883,
+    "score": 1.013074911299546,
+    "win_start": 37366.883,
+    "win_end": 37441.883,
+    "found_at": "2026-12-03T15:38:40+00:00",
+    "status": "rejected",
+    "heard": "It's the tap-in. It's the tap-in with Gouwau. What up, Dylan? I'm hungry. I'm sticking my butt. You stuck it, brother. Uh-oh. Here we go. Yeah, we're gonna shine together bitch dumb if you can go a minute without crashing Oh, I'll give you five subs minute I'll crash in me with that question starting now Not isn't they're gonna walk everywhere bro. What are we doing? Yes, I did so grateful for what you're looking after Tommy giving him a good life how's Diego he's got more shifts a few I wouldn't mind if he had more reasons to leave the house",
+    "seen": {
+      "summary": "The player drives a sports car through city streets before exiting the vehicle to walk on the sidewalk.",
+      "events": [
+        "Player drives a dark sports car through city traffic",
+        "Player exits the vehicle and walks on the sidewalk",
+        "Player character stands near a wall with posters"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "The transcript is badly garbled and needs outside context: the five-sub crash bet never pays off with an actual crash or a clear reaction inside the window, and the back half becomes a story dialogue scene (Tommy/Diego) rather than Dom's gameplay. No self-contained setup-payoff and the campaign forbids cutscene-driven moments.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Dom cruises through Vice City talking with chat about a five-sub bet over whether he can go a minute without crashing, then the window cuts away to a story scene where a character talks about Tommy and Diego. No crash and no clear reaction from Dom happens inside this window.",
+      "start": 25.7,
+      "end": 50.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   }
 ]
