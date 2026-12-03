@@ -1,0 +1,16 @@
+# Judge benchmark (3 Dec). Run with workflow input calibrate = "bench"; results in state/benchmark.json.
+# hit  = a moment other clippers turned into a 1K+ view Short (found by searching our saved transcripts)
+# miss = our clips that flopped, the owner disliked, or windows the first judge rightly threw out
+# A good final judge scores hits 8+ and misses below 8. "scout" checks the transcript scout finds the hits.
+moments:
+  - {campaign_id: boeshi-gta6, vod: "2946899875", win_start: 2060, label: hit, note: "thought he got him, then another guy - Wasted (1.2K)"}
+  - {campaign_id: boeshi-gta6, vod: "2946899875", win_start: 5445, label: hit, note: "jinx: driving skills tight -> wrecks traffic, 'not a scratch' (1K)"}
+  - {campaign_id: boeshi-gta6, vod: "2945080971", win_start: 4777, label: miss, note: "ours: no cops then crashes (279 views)"}
+  - {campaign_id: boeshi-gta6, vod: "2945981026", win_start: 4055, label: miss, note: "ours: Jason goes limp (273 views)"}
+  - {campaign_id: boeshi-gta6, vod: "2947773233", win_start: 790, label: miss, note: "bumper - owner: not funny"}
+  - {campaign_id: boeshi-gta6, vod: "2947773233", win_start: 14937, label: miss, note: "shotgun NPC won't stay down (rejected)"}
+  - {campaign_id: boeshi-gta6, vod: "2941120302", win_start: 7020, label: miss, note: "ours: ATV follows Boeshi (149 views)"}
+  - {campaign_id: boeshi-gta6, vod: "2946899875", win_start: 1590, label: miss, note: "slow vehicle hunt + chat talk"}
+  - {campaign_id: boeshi-gta6, vod: "2946899875", win_start: 4463, label: miss, note: "complaining to chat while walking"}
+scout:
+  - {vod: "2946899875", start: 0, end: 7000}
