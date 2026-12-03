@@ -96,9 +96,9 @@ transcript_scout:                  # 3 Dec: read the whole stream's speech and p
 
 final_judge:                       # 3 Dec: owner rejected the bumper clip ("not funny, hook not catchy"). A stronger model
   enabled: true                    # sees the chosen cut and decides post/skip, then rewrites hook/title/lines
-  models: [anthropic/claude-sonnet-5.5]   # ~$0.02 per moment that passed the first judge; tune with the benchmark
+  models: [deepseek/deepseek-v4.1-flash, google/gemini-4-hydrogen]   # 3 Dec bench: DeepSeek separated hits from misses best (hits 4.5 vs misses 3.1 avg) at ~$0.002; Gemini is the fallback
   bench_models: [anthropic/claude-sonnet-5.5, google/gemini-4-hydrogen, openai/gpt-6.1-terra, anthropic/claude-haiku-5.5, deepseek/deepseek-v4.1-flash]
-  min_score: 8
+  min_score: 5                     # 3 Dec bench (11 moments): at 5 DeepSeek passed 2/4 competitor hits (grandma/pork, bridge jump) and 0/7 of our flops; at 8 nothing passes, not even the pork sandwich
   max_per_vod_day: 3
   examples_hit:                    # other clippers' Shorts of our streamers (update at each competitor check)
     - '"Boeshi gives Jason''s fries to a stranger in GTA 6.. 😭" 13 s - 15.9K views'
