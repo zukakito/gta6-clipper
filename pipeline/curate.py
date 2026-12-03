@@ -39,8 +39,8 @@ Rules you never break:
   clearly show.
   Never invent vehicles, heists, police, wins, deaths or any other event. If you cannot tell what happens, reject
   the moment.
-- The hook says plainly what happens - short and punchy, like a viewer's reaction line. No hype words, no clickbait,
-  no emojis in the hook.
+- The hook is what makes a stranger stop scrolling: punchy, ironic or curious, like the funniest comment under the
+  video - but every fact in it is true. No hype words, no clickbait lies, no emojis in the hook.
 - No story spoilers (character deaths, betrayals, the ending), no sexual content, no graphic gore, nothing that makes
   the streamer look bad, nothing that breaks the campaign's rules.
 - A Short needs a setup, a moment and a reaction a stranger can follow without context. Chatting with chat about
@@ -65,7 +65,7 @@ MUST INCLUDE IN TITLE OR DESCRIPTION: {must}
 CAMPAIGN RULES (obey strictly): {rules}
 
 Below is a timestamped transcript (seconds from the start of the downloaded window, window length {dur:.0f}s).
-A chat/audio spike happened near second {peak:.0f}.
+A chat/audio spike happened near second {peak:.0f}.{hint}
 
 {transcript}
 
@@ -88,10 +88,12 @@ Decide:
    setup (strong first 2 seconds), end right after the payoff/reaction. Prefer 15-25 s: short clips get watched to the end
    and replayed. Keep just the setup line, the moment and the streamer's reaction; cut everything before and after.
    Use transcript times.
-3. hook: a clear one-line summary of the scene, max 6 words, that says concretely WHAT HAPPENS (who does what)
-   (good: "He robs a store for $13", "Cops lock him inside the store", "Car flips off the bridge";
-   bad: "Wait for it", "Crazy moment", "Epic car chase surprise", "Lost him, hilarious reaction",
-   "Video tape mystery revealed"). Never use hype words (epic, hilarious, insane, crazy, wild, shock, mystery,
+3. hook: the text on screen for the first seconds, max 7 words. It decides whether people keep watching, so write it
+   like the funniest comment under the video or a friend's one-line text about THIS moment: punchy, ironic or
+   curious, and concrete (good: "GTA 6 only sells pork sandwiches", "The bridge just ends", "He trusted a stranger.
+   Big mistake", "Outplayed by a dog", "No cops behind us... right?", "He robs a store for $13";
+   bad - flat: "His front bumper already fell off", "He drives to the mission"; bad - empty: "Wait for it",
+   "Crazy moment", "Epic car chase surprise", "Lost him, hilarious reaction", "Video tape mystery revealed"). Never use hype words (epic, hilarious, insane, crazy, wild, shock, mystery,
    surprise, revealed, chaos, huge, massive, giant, big win). No emojis, no clickbait, no spoilers of major story
    twists - never name a story character being killed, stabbed or betrayed in the hook or title.
    GROUND IT IN THE TRANSCRIPT: only state events the streamer's own words, the on-screen game text or the frame
@@ -103,7 +105,7 @@ Decide:
    when the payoff is missing. A short paraphrase of the streamer's reaction is ideal. If the transcript is too thin
    to tell what happens (a few scattered words, mostly silence), set keep: false rather than guessing.
 4. title: YouTube title under 70 chars, includes the streamer's name, says what actually happens in a
-   conversational, slightly ironic way - like a viewer telling a friend (good: "Boeshi gives Jason's fries to a
+   conversational, ironic way with a twist that makes people click - like a viewer telling a friend (good: "Boeshi gives Jason's fries to a
    stranger in GTA 6 😭", "Boeshi's 'honest work' speech aged fast in GTA 6", "The bridge just ends... he didn't
    brake 💀"). At most one emoji (😭 or 💀), at the end. Still no hype words and nothing the clip doesn't show.
    Ends with " #shorts".
@@ -153,7 +155,7 @@ Streamer: {streamer}
 Current hook: {hook}
 Current title: {title}
 Transcript: {transcript}
-Rules: hook max 6 words; title under 70 chars, includes "{streamer}", ends with " #shorts". Never use these words:
+Rules: hook max 7 words, punchy and ironic but true; title under 70 chars, includes "{streamer}", ends with " #shorts". Never use these words:
 epic, hilarious, insane, crazy, wild, shock, mystery, surprise, revealed, chaos. No emojis in the hook; at most one
 (😭 or 💀) at the end of the title. No clickbait.
 Return JSON: {{"hook": str, "title": str}}"""
@@ -212,7 +214,7 @@ def streamer_name(campaign: dict) -> str:
 def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float, cfg: dict,
            images: list[bytes] | None = None, require_llm: bool = True, screen_lines: str | None = None,
            scene_text: str = "", providers: list[str] | None = None, models: list[str] | None = None,
-           sees_images: bool | None = None) -> dict:
+           sees_images: bool | None = None, hint: str = "") -> dict:
     """One LLM call that picks the cut and writes metadata (and, with Gemini, also looks at the frames).
     Returns {"defer": True} when no LLM answered and require_llm is set - generic titles hurt reach."""
     streamer = streamer_name(campaign)
@@ -238,6 +240,7 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
         res = llm.ask(CURATE_PROMPT.format(
             name=campaign["name"], streamer=streamer, must=", ".join(must) or "none",
             rules=(campaign.get("rules") or "none").strip(), dur=window_len, peak=peak_rel,
+            hint=f"\nA scout who read the stream transcript flagged this window: {hint}" if hint else "",
             transcript=_transcript_text(words), minlen=minlen, maxlen=maxlen,
             screen=screen_lines or "(not available)",
             vision=VISION_NOTE if images and sees else SEEN_NOTE.format(scene=scene_text) if scene_text else BLIND_NOTE),
@@ -311,3 +314,95 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
         res[k] = line
     log.info("curate: keep=%s %s [%.1f-%.1f] %s", res.get("keep"), campaign["id"], s, e, res["title"])
     return res
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Final judge (3 Dec): a stronger model sees the chosen cut and decides if it is good enough to post, and rewrites
+# the on-screen text to grab attention. The first judge is cheap and fine at "what happens / is it safe", but it
+# kept passing small, flat moments (owner, 3 Dec: "moment isn't funny, hook not catchy").
+
+FINAL_SYSTEM = """You run a GTA 6 streamer-clips channel on YouTube Shorts and Instagram Reels and decide which cuts
+get posted. Only a few clips per stream earn real views, so you post only what you would bet on. You are honest and
+specific, and you never invent facts."""
+
+FINAL_PROMPT = """Streamer: {streamer}
+The first editor says this happens: {what}
+{hint}
+Transcript of the cut (seconds from the start of the cut, {dur:.0f} s long):
+{transcript}
+
+{frames_note}
+
+What gets views for this streamer (other clippers' Shorts, views after 1-3 days):
+{hits}
+What did NOT (ours, or rejected by the channel owner):
+{misses}
+
+Score this cut honestly, 1-10 each:
+- stop_scroll: do the first 3 seconds (hook text + what is on screen + what he says) make a stranger stay?
+- payoff: is there a real laugh, "no way" or "same" moment, not just talk?
+- clarity: does a stranger get it with zero context?
+- overall: would this be one of the streamer's most-viewed Shorts this week? Most cuts are 4-6. Give 8+ only if
+  you'd bet it beats 2,000 views.
+Then write the best on-screen text for it (only true facts from the transcript, the frames or the editor's summary):
+- hook: max 7 words, the line that stops the scroll - punchy, ironic or curious, like the top comment (good: "GTA 6
+  only sells pork sandwiches", "The bridge just ends", "He trusted a stranger. Big mistake", "No cops behind
+  us... right?"; bad: flat descriptions like "His front bumper already fell off", or empty bait like "Wait for it").
+  No emojis, none of these words: epic, hilarious, insane, crazy, wild, shock, mystery, surprise, revealed, chaos.
+- title: under 70 chars, includes "{streamer}", conversational with a twist, at most one 😭 or 💀 at the end.
+- setup_line and end_line: max 7 words each, shown at the start and the end ("" if nothing true and funny).
+Return JSON: {{"stop_scroll": n, "payoff": n, "clarity": n, "overall": n, "reason": "<one or two lines>",
+"hook": str, "title": str, "setup_line": str, "end_line": str}}"""
+
+
+def _bullets(items) -> str:
+    return "\n".join(f"- {x}" for x in (items or [])) or "- (none yet)"
+
+
+def final_judge(campaign: dict, words: list[dict], meta: dict, images: list[bytes] | None, fcfg: dict,
+                hint: str = "", models: list[str] | None = None) -> dict | None:
+    """Returns the final judge's scores + copy, or None if no model answered."""
+    streamer = streamer_name(campaign)
+    s, e = float(meta["start"]), float(meta["end"])
+    cut = [{**w, "s": w["s"] - s, "e": w["e"] - s} for w in words if s - 0.3 <= w["s"] <= e + 0.3]
+    prompt = FINAL_PROMPT.format(
+        streamer=streamer, what=meta.get("what_happens") or "(not given)",
+        hint=f"A scout flagged it because: {hint}" if hint else "",
+        dur=e - s, transcript=_transcript_text(cut),
+        frames_note=("Frames from the cut (in order) are attached: the stream picture, with the streamer's webcam as a "
+                     "small overlay." if images else "(no frames)"),
+        hits=_bullets(fcfg.get("examples_hit")), misses=_bullets(fcfg.get("examples_miss")))
+    for model in models or fcfg.get("models") or ["anthropic/claude-sonnet-5.5"]:
+        res = llm.ask(prompt, want_json=True, temperature=0.3, images=images, system=FINAL_SYSTEM,
+                      providers=["openrouter"], models=[model], retries=1)
+        if isinstance(res, dict) and "overall" in res:
+            try:
+                res["overall"] = float(res["overall"])
+            except (TypeError, ValueError):
+                continue
+            res["model"] = model
+            log.info("final judge %s: overall %s (stop %s, payoff %s, clarity %s) %s | hook %r", model, res.get("overall"),
+                     res.get("stop_scroll"), res.get("payoff"), res.get("clarity"), str(res.get("reason"))[:160],
+                     res.get("hook"))
+            return res
+        log.info("final judge: %s gave no answer", model)
+    return None
+
+
+def apply_copy(campaign: dict, meta: dict, new: dict) -> None:
+    """Use the final judge's hook/title/lines when they pass the same hard filters as the first judge's."""
+    streamer = streamer_name(campaign)
+    must = campaign.get("must_include") or []
+    hook = str(new.get("hook") or "").strip().strip('"')
+    if hook and len(hook.split()) <= 9 and not HYPE.search(hook) and not BANNED_TOPIC.search(hook) \
+            and not re.search(r"[\U0001F300-\U0001FAFF]", hook):
+        meta["hook"] = hook
+    title = re.sub(r"\s*#shorts\s*", " ", str(new.get("title") or ""), flags=re.I).strip()
+    if title and streamer.lower() in title.lower() and len(title) <= 90 and not HYPE.search(title) \
+            and not BANNED_TOPIC.search(title):
+        title = _ensure(title, [m for m in must if not m.startswith("#") and len(m) <= 20 and "." not in m], 90)
+        meta["title"] = (title[:90] + " #shorts").strip()
+    for k in ("setup_line", "end_line"):
+        if k in new:
+            line = _strip_hype(str(new.get(k) or ""))
+            meta[k] = "" if len(line.split()) > 9 or BANNED_TOPIC.search(line) else line
