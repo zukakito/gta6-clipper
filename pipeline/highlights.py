@@ -46,8 +46,9 @@ def chat_series(url: str, start: float, end: float) -> np.ndarray | None:
         return None
 
 
-def _audio_piece(url: str, start: float, end: float, vod_key: str) -> np.ndarray | None:
-    """Download only the audio for [start, end] and compute loudness per BIN seconds."""
+def _audio_piece(url: str, start: float, end: float, vod_key: str, speech_out: Path | None = None) -> np.ndarray | None:
+    """Download only the audio for [start, end] and compute loudness per BIN seconds.
+    speech_out: also keep a small 16 kHz mono mp3 of the piece there (for the transcript scout)."""
     key = re.sub(r'[^a-z0-9]', '_', vod_key.lower())
     out = WORK / f"audio_{key}_{int(start)}.m4a"
     yt = "youtube.com/" in url or "youtu.be/" in url
@@ -66,6 +67,12 @@ def _audio_piece(url: str, start: float, end: float, vod_key: str) -> np.ndarray
             ], check=True, timeout=AUDIO_TIMEOUT)   # a stuck download must not eat the whole run
         raw = subprocess.run(["ffmpeg", "-v", "error", *cut, "-i", str(src), "-ac", "1", "-ar", "4000", "-f", "s16le", "-"],
                              check=True, capture_output=True, timeout=900).stdout
+        if speech_out is not None:
+            try:   # 20 min at 32 kbps is ~5 MB, well under Groq's 25 MB upload limit
+                subprocess.run(["ffmpeg", "-v", "error", "-y", *cut, "-i", str(src), "-vn", "-ac", "1", "-ar", "16000",
+                                "-c:a", "libmp3lame", "-b:a", "32k", str(speech_out)], check=True, timeout=600)
+            except Exception as e:  # noqa: BLE001
+                log.warning("highlights: could not keep speech audio (%s)", e)
         x = np.frombuffer(raw, dtype=np.int16).astype(np.float32)
         per = 4000 * BIN
         n = len(x) // per
@@ -84,14 +91,14 @@ AUDIO_PIECE_SEC = 1200   # live Twitch VODs download slowly: 20-minute pieces ea
 AUDIO_TIMEOUT = 300
 
 
-def audio_series(url: str, start: float, end: float, vod_key: str) -> np.ndarray | None:
+def audio_series(url: str, start: float, end: float, vod_key: str, speech_dir: Path | None = None) -> np.ndarray | None:
     """Loudness per BIN seconds for [start, end], downloaded in pieces. None if any piece fails."""
     parts, a = [], start
     while a < end - 1:
         b = min(end, a + AUDIO_PIECE_SEC)
         if end - b < 120:   # don't leave a tiny last piece (too short to measure)
             b = end
-        s = _audio_piece(url, a, b, vod_key)
+        s = _audio_piece(url, a, b, vod_key, speech_dir / f"{int(a)}_{int(b)}.mp3" if speech_dir else None)
         if s is None:
             return None
         want = max(1, int((b - a) // BIN))
@@ -107,10 +114,10 @@ def _z(a: np.ndarray) -> np.ndarray:
 
 
 def find_peaks(url: str, start: float, end: float, vod_key: str, k: int = 6,
-               min_gap: float = 120) -> list[dict] | None:
+               min_gap: float = 120, speech_dir: Path | None = None) -> list[dict] | None:
     """Top moments in [start, end]. None means neither chat nor audio could be read (retry the window later)."""
     chat = chat_series(url, start, end)
-    audio = audio_series(url, start, end, vod_key)
+    audio = audio_series(url, start, end, vod_key, speech_dir)
     if chat is None and audio is None:
         return None
     n = max(len(s) for s in (chat, audio) if s is not None)
