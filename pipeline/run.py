@@ -540,6 +540,84 @@ def locate(spec: str) -> None:
         save_state("locate.json", out)
 
 
+def _pcm(path, start: float | None = None, dur: float | None = None, sr: int = 4000):
+    """Mono float32 audio at `sr` Hz (optionally only [start, start+dur])."""
+    import subprocess
+    import numpy as np
+    seek = (["-ss", f"{start:.2f}"] if start is not None else []) + (["-t", f"{dur:.2f}"] if dur is not None else [])
+    raw = subprocess.run(["ffmpeg", "-v", "error", *seek, "-i", str(path), "-vn", "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                         check=True, capture_output=True, timeout=900).stdout
+    x = np.frombuffer(raw, dtype=np.float32).copy()
+    return x - x.mean() if x.size else x
+
+
+def match(spec: str) -> None:
+    """Find where other clippers' Shorts come from in our streamers' VODs, by matching their audio (no chat needed).
+    spec: "<youtube id>,<youtube id>...@<twitch vod id>,<vod id>...". Saves state/match.json: for every Short the
+    best VOD second, a correlation score and how many of its 3 test snippets agree (2-3 = reliable)."""
+    import subprocess
+    import numpy as np
+    from .common import WORK
+    sr, seg_len, piece = 4000, 5.0, 1200.0
+    clips_s, vods_s = spec.split("@", 1)
+    out = load_state("match.json", {})
+    segs = {}   # youtube id -> [(offset in clip, samples)]
+    for yid in [x.strip() for x in clips_s.split(",") if x.strip()]:
+        f = WORK / f"short_{yid}.m4a"
+        try:
+            subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "bestaudio", "-o", str(f),
+                            f"https://www.youtube.com/shorts/{yid}"], check=True, timeout=300)
+            x = _pcm(f, sr=sr)
+            dur = len(x) / sr
+            segs[yid] = [(o, x[int(o * sr): int((o + seg_len) * sr)]) for o in (dur * 0.25, dur * 0.5, dur * 0.7)
+                         if o + seg_len <= dur]
+            log.info("match: %s is %.0f s", yid, dur)
+        except Exception as e:  # noqa: BLE001
+            log.warning("match: could not get %s: %s", yid, e)
+    best = {y: [] for y in segs}   # per snippet: (score, vod, second)
+    for vod in [x.strip() for x in vods_s.split(",") if x.strip()]:
+        f = WORK / f"vod_{vod}.m4a"
+        try:
+            subprocess.run(["yt-dlp", "-q", "--no-warnings", "-N", "8", "-f", "Audio_Only/bestaudio/worst", "-o", str(f),
+                            f"https://www.twitch.tv/videos/{vod}"], check=True, timeout=1500)
+            total = render.probe_duration(f)
+        except Exception as e:  # noqa: BLE001
+            log.warning("match: could not get VOD %s: %s", vod, e)
+            continue
+        a = 0.0
+        while a < total:
+            y = _pcm(f, a, piece + 10, sr)
+            if y.size < sr * 10:
+                break
+            n = 1 << int(np.ceil(np.log2(len(y) + sr * seg_len)))
+            Y = np.fft.rfft(y, n)
+            e2 = np.concatenate([[0.0], np.cumsum(y.astype(np.float64) ** 2)])
+            for yid, ss in segs.items():
+                for k, (off, s) in enumerate(ss):
+                    L = len(s)
+                    if L < sr or len(y) <= L:
+                        continue
+                    c = np.fft.irfft(Y * np.conj(np.fft.rfft(s, n)), n)[: len(y) - L]
+                    win = np.sqrt(np.maximum(e2[L:L + len(c)] - e2[:len(c)], 1e-9))
+                    ncc = c / (win * (np.linalg.norm(s) + 1e-9))
+                    i = int(np.argmax(ncc))
+                    while len(best[yid]) <= k:
+                        best[yid].append((0.0, "", 0.0))
+                    if ncc[i] > best[yid][k][0]:
+                        best[yid][k] = (float(ncc[i]), vod, a + i / sr - off)
+            a += piece
+        f.unlink(missing_ok=True)
+        log.info("match: VOD %s (%.0f s) done", vod, total)
+        for yid, b in best.items():   # save after every VOD: a long job may hit the workflow's time limit
+            if not b:
+                continue
+            top = max(b, key=lambda r: r[0])
+            agree = sum(1 for r in b if r[1] == top[1] and abs(r[2] - top[2]) < 4)
+            out[yid] = {"vod": top[1], "t": round(top[2], 1), "score": round(top[0], 3), "agree": agree, "at": iso()}
+            log.info("match %s -> %s @ %.0fs (score %.2f, %d/3 snippets agree)", yid, top[1], top[2], top[0], agree)
+        save_state("match.json", out)
+
+
 def bench(cfg: dict) -> None:
     """Judge benchmark (3 Dec). config/benchmark.yaml lists moments with a label: "hit" (other clippers' Shorts of it
     got thousands of views) or "miss" (ours that flopped / the owner disliked). Every moment goes through the first
@@ -629,6 +707,9 @@ def main() -> None:
 
     if args.calibrate.startswith("locate:"):   # same workflow input, so the workflow file needs no change
         locate(args.calibrate[7:])
+        return
+    if args.calibrate.startswith("match:"):
+        match(args.calibrate[6:])
         return
     if args.calibrate.strip() == "bench":
         bench(cfg)
