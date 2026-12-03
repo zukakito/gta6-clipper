@@ -2,7 +2,9 @@
 that the hook/title match what is actually on screen. This catches the mistakes a text-only judge can't see:
 hooks about things that never appear, map/menu/loading stretches, dark or unreadable footage, non-GTA games.
 
-Uses a vision model on Groq (same GROQ_API_KEY). Fails open: if the model is unavailable or out of quota the
+Uses a vision model on Groq (same GROQ_API_KEY), then the OpenRouter models in settings `review.openrouter_models`
+(OPENROUTER_API_KEY) when Groq errors or is out of quota. Groq's qwen takes at most 3 images, so more frames are
+tiled side by side into one image (3 Dec: 5 separate frames got a 400 and every clip went out unreviewed). Fails open: if the model is unavailable or out of quota the
 clip is kept and marked "unreviewed", because every clip is still checked by hand before publishing.
 """
 from __future__ import annotations
@@ -11,6 +13,7 @@ import base64
 import os
 import re
 import subprocess
+import tempfile
 from pathlib import Path
 
 import requests
@@ -19,6 +22,8 @@ from .common import log
 from .llm import _json
 
 GROQ_CHAT = "https://api.groq.com/openai/v1/chat/completions"
+OPENROUTER_CHAT = "https://openrouter.ai/api/v1/chat/completions"
+MAX_IMAGES = 3   # Groq vision models refuse more than 3 images per request
 
 SYSTEM = """You are the final quality reviewer for a YouTube Shorts channel that posts authorised GTA 6 livestream
 clips for paid clipping campaigns. You see frames from the finished vertical Short (the hook text and captions are
@@ -30,7 +35,7 @@ Title: {title}
 What the editor says happens: {what}
 Transcript of the cut: {transcript}
 
-The {n} attached frames are taken at {times} of the Short.
+{frames_note}
 Check:
 1. Does what you see support the hook and title? (e.g. a hook about a tank, a heist, an explosion or a win needs
    that to be visible or clearly happening; walking or driving around does not support it.)
@@ -61,6 +66,21 @@ def _frames(path: Path, n: int) -> tuple[list[bytes], list[float]]:
     return out, times
 
 
+def _tile(imgs: list[bytes]) -> bytes | None:
+    """Put the frames side by side (left to right = earliest to latest) in one JPEG."""
+    with tempfile.TemporaryDirectory() as d:
+        ins = []
+        for i, b in enumerate(imgs):
+            p = Path(d) / f"f{i}.jpg"
+            p.write_bytes(b)
+            ins += ["-i", str(p)]
+        chains = "".join(f"[{i}:v]scale=288:-2,setsar=1[v{i}];" for i in range(len(imgs)))
+        fc = chains + "".join(f"[v{i}]" for i in range(len(imgs))) + f"hstack=inputs={len(imgs)}[out]"
+        r = subprocess.run(["ffmpeg", "-v", "error", *ins, "-filter_complex", fc, "-map", "[out]", "-frames:v", "1",
+                            "-f", "image2", "-c:v", "mjpeg", "-q:v", "4", "-"], capture_output=True, timeout=60)
+        return r.stdout if r.returncode == 0 and r.stdout else None
+
+
 def _words_text(words: list[dict], start: float, end: float) -> str:
     return " ".join(w["w"] for w in words if start - 0.5 <= w["s"] <= end + 0.5)[:1500] or "(no speech)"
 
@@ -70,27 +90,45 @@ def review_clip(out: Path, meta: dict, words: list[dict], streamer: str, rcfg: d
     if not rcfg.get("enabled", True):
         return {"verdict": "unreviewed", "reason": "review disabled"}
     key = os.environ.get("GROQ_API_KEY")
-    if not key:
-        return {"verdict": "unreviewed", "reason": "no GROQ_API_KEY"}
+    if not key and not os.environ.get("OPENROUTER_API_KEY"):
+        return {"verdict": "unreviewed", "reason": "no GROQ_API_KEY or OPENROUTER_API_KEY"}
     n = int(rcfg.get("frames", 3))
     min_score = float(rcfg.get("min_score", 6))
     imgs, times = _frames(out, n)
     if not imgs:
         return {"verdict": "unreviewed", "reason": "could not grab frames"}
     total = times[-1] * (n + 1) / n if times else 0
+    when = ", ".join(f"{t:.0f}s" for t in times) + (f" (of {total:.0f}s)" if total else "")
+    if len(imgs) > MAX_IMAGES:
+        tiled = _tile(imgs)
+        if tiled:
+            note = (f"The attached image shows {len(imgs)} frames side by side, left to right, taken at {when} of the "
+                    "Short. Judge each panel separately.")
+            imgs = [tiled]
+        else:   # tiling failed: send 3 evenly spread frames rather than none
+            keep = [round(i * (len(imgs) - 1) / (MAX_IMAGES - 1)) for i in range(MAX_IMAGES)]
+            imgs, times = [imgs[i] for i in keep], [times[i] for i in keep]
+            when = ", ".join(f"{t:.0f}s" for t in times) + (f" (of {total:.0f}s)" if total else "")
+            note = f"The {len(imgs)} attached frames are taken at {when} of the Short."
+    else:
+        note = f"The {len(imgs)} attached frames are taken at {when} of the Short."
     prompt = PROMPT.format(streamer=streamer, hook=meta.get("hook", ""), title=meta.get("title", ""),
                            what=meta.get("what_happens") or "(not given)",
                            transcript=_words_text(words, meta.get("start", 0), meta.get("end", 1e9)),
-                           n=len(imgs), times=", ".join(f"{t:.0f}s" for t in times) + (f" (of {total:.0f}s)" if total else ""),
-                           min_score=f"{min_score:g}")
+                           frames_note=note, min_score=f"{min_score:g}")
     content = [{"type": "text", "text": prompt}] + [
         {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(b).decode()}}
         for b in imgs]
-    for model in rcfg.get("models") or ["qwen/qwen3.8-27b"]:
+    targets = [] if not key else [(GROQ_CHAT, key, m) for m in (rcfg.get("models") or ["qwen/qwen3.8-27b"])]
+    or_key = os.environ.get("OPENROUTER_API_KEY")
+    if or_key:
+        targets += [(OPENROUTER_CHAT, or_key, m) for m in (rcfg.get("openrouter_models") or [])]
+    for url, api_key, model in targets:
         try:
-            r = requests.post(GROQ_CHAT, headers={"Authorization": f"Bearer {key}"}, timeout=90, json={
-                "model": model, "temperature": 0.2, "max_completion_tokens": 1500,
-                "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": content}]})
+            r = requests.post(url, headers={"Authorization": f"Bearer {api_key}", "X-Title": "gta6-clipper"}, timeout=90,
+                              json={"model": model, "temperature": 0.2, "max_tokens": 1500,
+                                    "messages": [{"role": "system", "content": SYSTEM},
+                                                 {"role": "user", "content": content}]})
         except requests.RequestException as e:
             log.warning("review: %s request failed: %s", model, str(e)[:200])
             continue
