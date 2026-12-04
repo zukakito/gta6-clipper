@@ -727,6 +727,20 @@ def main() -> None:
         a, b = (float(x) for x in rng.split("-"))
         transcript.transcribe_vod(vod.strip(), a, b, "Boeshi")
         return
+    if args.calibrate.startswith("vbench:"):   # "vbench:<twitch vod id>@<start>-<end>": test the visual scouts
+        import yaml
+        from . import vscout
+        from .common import CONFIG
+        vod, rng = args.calibrate[7:].split("@")
+        a, b = (float(x) for x in rng.split("-"))
+        spec = yaml.safe_load((CONFIG / "benchmark.yaml").read_text(encoding="utf-8")) or {}
+        hits = [h for h in spec.get("moments") or [] if h["label"] == "hit" and str(h["vod"]) == vod.strip()
+                and a <= float(h["win_start"]) <= b]
+        res = vscout.bench(vod.strip(), a, b, hits, cfg.get("vscout") or {})
+        out = load_state("vbench.json", [])
+        out.append({**res, "at": iso()})
+        save_state("vbench.json", out)
+        return
     if args.calibrate.startswith("match:"):
         match(args.calibrate[6:])
         return
