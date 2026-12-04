@@ -340,19 +340,19 @@ campaigns:
 
   - id: foltyn-gta6
     streamer: "Foltyn"
-    name: "GTA 6 x Foltyn (Clipping Hall of Fame)"
+    name: "Foltyn GTA 6 (YouTube) (Clipping Hall of Fame)"
     board: content_rewards
     host: Clipping Hall of Fame
-    join_url: https://whop.com/experiences/exp_KZckYGtrnbujDg/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388
+    join_url: https://contentrewards.com/c/campaigns/fca02c06-f8ae-411b-90b3-62ef6d2a6c1b   # new YouTube-only campaign, launched + joined 4 Dec ($3,000); the old one (ec9a0d02...) is full on YouTube
     rules_doc: https://docs.google.com/document/d/1Ty8QZVEyLbMRrT0X9doqrSs2DLACPbEEa3GGtRdsYzo/edit
     type: cpm
     cpm: 1.50
-    min_payout_usd: 20      # YouTube: ~13.4K views before a clip pays
-    cap_usd: 350
+    min_payout_usd: 30      # 4 Dec campaign: $30 min = 20K views before a clip pays
+    cap_usd: 300
     # Source per brief: only NEW GTA 6 videos on Foltyn's YouTube (edited videos, not streams). No GTA 5.
     # YouTube source: may hit yt-dlp's bot check on GitHub runners (no YTDLP_COOKIES secret yet).
     sources: [https://www.youtube.com/@FoltynGaming3]
-    source_since: "2026-11-27"
+    source_since: "2026-11-18"   # 4 Dec brief: "Any GTA 6 content from Foltyn can be used"
     format: short
     must_include: ["@FoltynFamily"]
     overlay_text: "FOLTYN"
@@ -363,8 +363,8 @@ campaigns:
       no low-effort or rushed posts, no stolen clips or reworded captions from other clippers - own edit, own caption.
       Clips need 0.75%+ engagement to be approved. Good audio and video quality only.
     verified_brief: true
-    joined: true      # joined 28 Nov 2026
-    enabled: false   # YouTube budget full ($1,487/$1,500) on 1 Dec - only TikTok budget left. Re-enable if YouTube reopens.
+    joined: true      # joined 28 Nov 2026; new YouTube campaign joined 4 Dec
+    enabled: true    # 4 Dec: re-enabled for the new $3,000 YouTube campaign; YouTube cookies refreshed 4 Dec (test download OK)
 
   - id: brettliftsxp-gta6
     streamer: "BrettLiftsXP"
