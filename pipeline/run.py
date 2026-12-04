@@ -762,6 +762,51 @@ def main() -> None:
         out.append({**res, "at": iso()})
         save_state("vbench.json", out)
         return
+    if args.calibrate.startswith("vscan:"):
+        # "vscan:<twitch vod id>@<start>-<end>;<vod>@<a>-<b>": the video scout watches past
+        # streams (1-hour chunks in parallel), adds what it finds as moments and renders the best ones (owner, 4 Dec).
+        import concurrent.futures as cf
+        from . import vscout
+        candidates = load_state("candidates.json", [])
+        posted = load_state("posted.json", [])
+        c = next(x for x in campaigns() if x["id"] == "boeshi-gta6")
+        jobs = []
+        for part in [x for x in args.calibrate[6:].split(";") if x.strip()]:
+            vod, rng = part.strip().split("@")
+            a, b = (float(x) for x in rng.split("-"))
+            url = f"https://www.twitch.tv/videos/{vod}"
+            v = {"id": f"twitchvod:v{vod}", "url": url, "title": f"Boeshi stream {vod}"}
+            x = a
+            while x < b - 60:
+                jobs.append((v, x, min(b, x + 3600)))
+                x += 3600
+        found = []
+        with cf.ThreadPoolExecutor(max_workers=8) as ex:
+            futs = {ex.submit(vscout.scout, c, v, s0, e0, curate.streamer_name(c), cfg): (v, s0, e0) for v, s0, e0 in jobs}
+            for f in cf.as_completed(futs):
+                v, s0, e0 = futs[f]
+                try:
+                    found += [(v, m) for m in f.result()]
+                except Exception as e:  # noqa: BLE001
+                    log.warning("vscan: %s %.0f-%.0f failed: %s", v["id"], s0, e0, e)
+        added = 0
+        for v, m in sorted(found, key=lambda vm: -vm[1]["score"]):
+            if any(x.get("vod_id") == v["id"] and abs(x["t"] - m["t"]) < 60 and x.get("src") == "video" for x in candidates):
+                continue
+            if any(p.get("vod_url") == v["url"] and abs(float(p.get("vod_offset") or -1e9) - m["t"]) < 90 for p in posted):
+                continue
+            candidates.append({"campaign_id": c["id"], "vod_id": v["id"], "vod_url": v["url"], "vod_title": v["title"],
+                               **m, "found_at": iso(), "status": "new", "vscan": True})
+            added += 1
+        log.info("vscan: %d moments found, %d queued: %s", len(found), added,
+                 "; ".join(f'{m["t"]:.0f}s {m["score"]:g} {m["quote"][:60]}' for _, m in sorted(found, key=lambda vm: -vm[1]["score"])[:15]))
+        save_state("candidates.json", candidates)
+        cfg["posting"]["max_uploads_per_run"] = max(cfg["posting"]["max_uploads_per_run"], 6)
+        cfg["posting"]["max_uploads_per_day"] = max(cfg["posting"]["max_uploads_per_day"], 12)
+        made = produce(cfg, candidates, posted, deadline - 3 * 60)
+        save_state("candidates.json", candidates)
+        log.info("vscan: rendered %d", made)
+        return
     if args.calibrate.startswith("match:"):
         match(args.calibrate[6:])
         return
