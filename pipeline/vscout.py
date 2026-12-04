@@ -52,7 +52,9 @@ def download_lowres(url: str, start: float, end: float, name: str) -> Path:
     out = WORK / f"{name}.mp4"
     if out.exists():
         out.unlink()
-    subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "360p30/360p/480p30/worst", "--download-sections",
+    fmt = ("b[height<=360]/bv*[height<=360]+ba/b[height<=480]/worst" if "youtube.com/" in url or "youtu.be/" in url
+           else "360p30/360p/480p30/worst")   # Twitch names its formats "360p30"; YouTube needs a height filter
+    subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", fmt, "--download-sections",
                     f"*{int(start)}-{int(end)}", "-o", str(out), url], check=True, timeout=1800)
     return out
 
