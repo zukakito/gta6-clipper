@@ -1,9 +1,9 @@
 {
   "scout": {
-    "checked_at": "2026-12-04T09:49:18+00:00",
-    "new": 0,
-    "known": 357,
-    "youtube_open": 136,
+    "checked_at": "2026-12-04T11:12:19+00:00",
+    "new": 12,
+    "known": 369,
+    "youtube_open": 128,
     "needs_review": [
       "Jack [GTA LOGO]",
       "$2,500 Pilat Clipping Campaign",
@@ -84,13 +84,14 @@
       "TJR $100,000 Clipping Campaign",
       "GTA VI \"What City\" Music Campaign",
       "The Clip Ship GTA VI - Clips/Memes - 310babii | Audio Campaign",
-      "Grailbet"
+      "Grailbet",
+      "CORE Pool Campaign (YouTube)"
     ]
   },
-  "last_scout": "2026-12-04T09:49:18+00:00",
-  "last_run": "2026-12-04T10:13:03+00:00",
-  "run_seconds": 1429,
-  "made_this_run": 2,
+  "last_scout": "2026-12-04T11:12:19+00:00",
+  "last_run": "2026-12-04T11:55:34+00:00",
+  "run_seconds": 3073,
+  "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "dasgasd3m-ruckus",
@@ -98,13 +99,11 @@
   ],
   "posted_24h": 0,
   "posted_total": 0,
-  "queued_candidates": 34,
+  "queued_candidates": 10,
   "pending_submissions": 0,
   "rendered_files": [
-    "boeshi-gta6_twitchvod-v294871286_4090.mp4",
-    "boeshi-gta6_twitchvod-v294871286_4404.mp4",
-    "boeshi-gta6_twitchvod-v294871286_8238.mp4",
-    "boeshi-gta6_twitchvod-v294871286_9658.mp4"
+    "boeshi-gta6_twitchvod-v294871286_11310.mp4",
+    "boeshi-gta6_twitchvod-v294871286_9103.mp4"
   ],
   "last_rerun": "2026-12-02T13:04:58+00:00",
   "rerun_made": 0,
