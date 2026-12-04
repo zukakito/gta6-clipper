@@ -243,8 +243,10 @@ def scout(campaign: dict, vod: dict, start: float, end: float, streamer: str, cf
     for m in found:
         if m["score"] < float(c.get("min_score", 7)):
             continue
-        ws = max(0.0, min(m["start"], m["t"] - 5) - 8)
-        we = max(ws + 75, m["t"] + 20)
-        out.append({"t": m["t"], "score": m["score"], "win_start": ws, "win_end": min(we, ws + 100), "src": "video",
+        # 4 Dec audit: wide windows let the editor cut the wrong 20 s (a fox bit instead of the crash it was found for).
+        # Window = from the setup (at most 40 s before the peak) to 25 s after it.
+        ws = max(0.0, max(min(m["start"] - 4, m["t"] - 15), m["t"] - 40))
+        we = m["t"] + 25
+        out.append({"t": m["t"], "score": m["score"], "win_start": ws, "win_end": we, "src": "video",
                     "funny": m["score"], "quote": m["what"], "why": m["why"]})
     return out
