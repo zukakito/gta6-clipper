@@ -1406,5 +1406,31 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294871286_9658.mp4",
+    "title": "Boeshi tries to climb into a boat, dives instead 😭 #shorts",
+    "posted_at": "2026-12-04T10:06:05+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2948712868",
+    "vod_offset": 9643.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/14MFA5MyEfZovl2zUGqsS6a36b5UNAYR0",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294871286_4404.mp4",
+    "title": "Boeshi hears GTA 6 radio list bank robbery as a hobby 💀 #shorts",
+    "posted_at": "2026-12-04T10:13:03+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2948712868",
+    "vod_offset": 4391.5,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1ClJuKBfyjNkDPm2pdsIwOb0Otm8-TgI0",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

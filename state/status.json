@@ -1,6 +1,6 @@
 {
   "scout": {
-    "checked_at": "2026-12-04T08:10:14+00:00",
+    "checked_at": "2026-12-04T09:49:18+00:00",
     "new": 0,
     "known": 357,
     "youtube_open": 136,
@@ -87,10 +87,10 @@
       "Grailbet"
     ]
   },
-  "last_scout": "2026-12-04T08:10:14+00:00",
-  "last_run": "2026-12-04T08:18:21+00:00",
-  "run_seconds": 496,
-  "made_this_run": 0,
+  "last_scout": "2026-12-04T09:49:18+00:00",
+  "last_run": "2026-12-04T10:13:03+00:00",
+  "run_seconds": 1429,
+  "made_this_run": 2,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "dasgasd3m-ruckus",
@@ -98,9 +98,14 @@
   ],
   "posted_24h": 0,
   "posted_total": 0,
-  "queued_candidates": 0,
+  "queued_candidates": 34,
   "pending_submissions": 0,
-  "rendered_files": [],
+  "rendered_files": [
+    "boeshi-gta6_twitchvod-v294871286_4090.mp4",
+    "boeshi-gta6_twitchvod-v294871286_4404.mp4",
+    "boeshi-gta6_twitchvod-v294871286_8238.mp4",
+    "boeshi-gta6_twitchvod-v294871286_9658.mp4"
+  ],
   "last_rerun": "2026-12-02T13:04:58+00:00",
   "rerun_made": 0,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
