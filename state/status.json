@@ -1,7 +1,7 @@
 {
   "scout": {
-    "checked_at": "2026-12-04T11:12:19+00:00",
-    "new": 12,
+    "checked_at": "2026-12-04T12:10:19+00:00",
+    "new": 0,
     "known": 369,
     "youtube_open": 128,
     "needs_review": [
@@ -88,9 +88,9 @@
       "CORE Pool Campaign (YouTube)"
     ]
   },
-  "last_scout": "2026-12-04T11:12:19+00:00",
-  "last_run": "2026-12-04T11:55:34+00:00",
-  "run_seconds": 3073,
+  "last_scout": "2026-12-04T12:10:19+00:00",
+  "last_run": "2026-12-04T12:24:23+00:00",
+  "run_seconds": 850,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
@@ -99,12 +99,9 @@
   ],
   "posted_24h": 0,
   "posted_total": 0,
-  "queued_candidates": 10,
+  "queued_candidates": 0,
   "pending_submissions": 0,
-  "rendered_files": [
-    "boeshi-gta6_twitchvod-v294871286_11310.mp4",
-    "boeshi-gta6_twitchvod-v294871286_9103.mp4"
-  ],
+  "rendered_files": [],
   "last_rerun": "2026-12-02T13:04:58+00:00",
   "rerun_made": 0,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
