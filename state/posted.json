@@ -1432,5 +1432,57 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294871286_8044.mp4",
+    "title": "Boeshi dropped the bag and lost the whole heist 💀 #shorts",
+    "posted_at": "2026-12-04T15:41:02+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2948712868",
+    "vod_offset": 8025.2,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1eH8jDQ8BP-qV6dp0ZmhVcX6XAQnIhMyZ",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294777323_15836.mp4",
+    "title": "Boeshi asked if the bridge went up. It didn't 💀 #shorts",
+    "posted_at": "2026-12-04T15:44:56+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2947773233",
+    "vod_offset": 15830.3,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1-B5YZtg4Dikq8GlzEYTjZHv6jdffYroS",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294777323_9540.mp4",
+    "title": "Boeshi tried to save a stranger, then looted him for $88 💀 #shorts",
+    "posted_at": "2026-12-04T15:58:58+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2947773233",
+    "vod_offset": 9525.2,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1IaGr4evvp3RGwq7tYChIfujTPZhqkp9H",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "boeshi-gta6",
+    "file": "boeshi-gta6_twitchvod-v294777323_5141.mp4",
+    "title": "Boeshi dunks Monty until he says he'll puke 💀 #shorts",
+    "posted_at": "2026-12-04T16:06:21+00:00",
+    "vod_url": "https://www.twitch.tv/videos/2947773233",
+    "vod_offset": 5135.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1FWsPRBx5wmWwPjdftvNSLWIgyEFxQBhe",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
