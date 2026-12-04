@@ -387,7 +387,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 153,
+    "budget_left_usd": 151,
     "platforms": [
       "youtube",
       "tiktok"
@@ -399,7 +399,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T03:59:17+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "diegoloveless-gta-6-clipping": {
     "name": "DiegoLoveless GTA 6 Clipping",
@@ -620,10 +620,10 @@
   "boeshi-gta-6-clipping": {
     "name": "Boeshi GTA 6 Clipping",
     "host": "Boeshi",
-    "board": "clipping_net",
+    "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 153,
+    "budget_left_usd": 151,
     "platforms": [
       "youtube",
       "tiktok"
@@ -631,11 +631,11 @@
     "apply_first": false,
     "streamer": "Boeshi",
     "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11",
-    "status": "paid_out",
+    "status": "open",
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T11:12:17+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "bobby-van-riper-gta-vi-clipping": {
     "name": "BOBBY VAN RIPER GTA VI Clipping",
@@ -1799,7 +1799,7 @@
     "first_seen": "2026-11-22T05:38:49+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "ritmo-salsa": {
     "name": "RITMO SALSA",
@@ -2173,8 +2173,8 @@
     "cpm": 0.7,
     "budget_left_usd": 1000,
     "platforms": [
-      "tiktok",
-      "youtube"
+      "youtube",
+      "tiktok"
     ],
     "apply_first": false,
     "streamer": "GTA Clipper",
@@ -2183,7 +2183,7 @@
     "first_seen": "2026-11-22T20:49:54+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-04T14:19:06+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "GTA VI Lucia vs Fanvue AI Lucia",
@@ -2469,7 +2469,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
@@ -2641,7 +2641,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "newsdaddy": {
     "name": "NewsDaddy",
@@ -2682,7 +2682,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "rexxlife-raj-handful-of-diamond-rings-gta-6": {
     "name": "RexxLife Raj \"Handful of Diamond Rings\" GTA 6",
@@ -3122,7 +3122,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "the-clip-ship": {
     "name": "The Clip Ship",
@@ -3141,7 +3141,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "phonknight": {
     "name": "Phonknight",
@@ -3181,7 +3181,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "ishowspeed-spotted-with-rayhaan": {
     "name": "Ishowspeed spotted with Rayhaan",
@@ -3408,12 +3408,12 @@
     "last_seen": "2026-11-26T01:59:31+00:00"
   },
   "clipping-hall-of-fame-gta-6-x-foltyn": {
-    "name": "Clipping Hall of Fame GTA 6 x Foltyn",
+    "name": "Clipping Hall of Fame | GTA 6 x Foltyn",
     "host": null,
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 1428,
+    "budget_left_usd": 934,
     "platforms": [
       "youtube",
       "tiktok"
@@ -3425,7 +3425,7 @@
     "first_seen": "2026-11-26T01:59:41+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-03T17:41:56+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "reach-gta-6-clipping-campaign-lauren-hamden-gta-6": {
     "name": "Reach GTA 6 Clipping Campaign - Lauren Hamden GTA 6",
@@ -3683,7 +3683,7 @@
     "name": "$20,000 CORE Pool Campaign",
     "host": "Reach",
     "board": "content_rewards",
-    "type": "pool",
+    "type": "cpm",
     "cpm": null,
     "budget_left_usd": 20000,
     "platforms": [
@@ -3698,7 +3698,7 @@
     "first_seen": "2026-11-27T08:03:51+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T14:19:06+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "2-500-skiimasktimmy-streamer-campaign": {
     "name": "$2,500 SkiiMaskTimmy Streamer Campaign",
@@ -3755,7 +3755,7 @@
     "first_seen": "2026-11-27T14:00:14+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "droma": {
     "name": "DROMA",
@@ -3781,7 +3781,7 @@
     "name": "$5,000 CORE Pool Campaign (YouTube)",
     "host": "Reach",
     "board": "content_rewards",
-    "type": "pool",
+    "type": "cpm",
     "cpm": null,
     "budget_left_usd": 5000,
     "platforms": [
@@ -3794,7 +3794,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T14:19:06+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "5-000-clix-pool-campaign": {
     "name": "$5,000 Clix Pool Campaign",
@@ -3823,7 +3823,7 @@
     "name": "$25,000 Lacy 30 Day Campaign",
     "host": "Reach",
     "board": "content_rewards",
-    "type": "pool",
+    "type": "cpm",
     "cpm": null,
     "budget_left_usd": 25000,
     "platforms": [
@@ -3838,13 +3838,13 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T14:19:06+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "7-500-silky-pool-campaign": {
     "name": "$7,500 Silky Pool Campaign",
     "host": "Reach",
     "board": "content_rewards",
-    "type": "pool",
+    "type": "cpm",
     "cpm": null,
     "budget_left_usd": 7500,
     "platforms": [
@@ -3858,7 +3858,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T03:59:17+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "motion-clipping-stream-house-la-clipping": {
     "name": "Motion Clipping | Stream House LA Clipping",
@@ -3866,7 +3866,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 1329,
+    "budget_left_usd": 1306,
     "platforms": [
       "youtube",
       "tiktok"
@@ -3878,7 +3878,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-03T21:58:42+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "burst-clipping-fr-7-000-bichou-miami-gta-6": {
     "name": "Burst Clipping – FR $7,000 BICHOU MIAMI GTA 6",
@@ -3918,15 +3918,15 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T03:59:17+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "funnel-clips-community-brettliftsxp-gta-vi-clipping-campaign": {
-    "name": "Funnel Clips Community – BrettLiftsXP GTA VI Clipping Campaign",
+    "name": "Funnel Clips Community | BrettLiftsXP GTA VI Clipping Campaign",
     "host": null,
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 780,
+    "budget_left_usd": 711,
     "platforms": [],
     "apply_first": false,
     "streamer": null,
@@ -3935,7 +3935,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-11-27T14:00:50+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "parasocial-with-don-benitez-clip-don-s-raids": {
     "name": "(Parasocial with) Don Benitez Clip Don's Raids",
@@ -3978,7 +3978,7 @@
     "name": "Arky $3,000 Pool Campaign",
     "host": "Arky",
     "board": "content_rewards",
-    "type": "pool",
+    "type": "cpm",
     "cpm": null,
     "budget_left_usd": 3000,
     "platforms": [
@@ -3988,11 +3988,11 @@
     "apply_first": false,
     "streamer": "Arky",
     "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/5f4ea63d-3c36-4d91-884b-bdde38e64220",
-    "status": "unknown",
+    "status": "open",
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T11:12:17+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "austin-millz-clips": {
     "name": "Austin Millz Clips",
@@ -4158,7 +4158,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 2.0,
-    "budget_left_usd": 1541,
+    "budget_left_usd": 1538,
     "platforms": [
       "youtube",
       "tiktok"
@@ -4170,7 +4170,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T14:19:06+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "clipping-hall-of-fame": {
     "name": "Clipping Hall of Fame",
@@ -4340,7 +4340,7 @@
     "name": "YourRAGE $7,500 Pool Campaign",
     "host": "YourRAGE",
     "board": "content_rewards",
-    "type": "pool",
+    "type": "cpm",
     "cpm": null,
     "budget_left_usd": 7500,
     "platforms": [
@@ -4350,11 +4350,11 @@
     "apply_first": false,
     "streamer": "YourRAGE",
     "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/5f4ea63d-3c36-4d91-884b-bdde38e64220",
-    "status": "unknown",
+    "status": "open",
     "first_seen": "2026-11-28T11:28:33+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T11:12:17+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "all-again": {
     "name": "All Again",
@@ -4394,7 +4394,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "rayhaan-perfumes": {
     "name": "Rayhaan Perfumes",
@@ -4414,7 +4414,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "lxnder": {
     "name": "LXNDER",
@@ -4452,7 +4452,7 @@
     "first_seen": "2026-11-28T17:50:37+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "clippedin-8lanco-every-little-thing-sound-campaign": {
     "name": "ClippedIn - 8lanco 'Every Little Thing' Sound Campaign",
@@ -5142,7 +5142,7 @@
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 2000,
+    "budget_left_usd": 1500,
     "platforms": [
       "tiktok"
     ],
@@ -5153,7 +5153,7 @@
     "first_seen": "2026-11-29T23:51:34+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-03T15:35:33+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "ruckus-gta-6": {
     "name": "Ruckus | GTA 6",
@@ -5782,12 +5782,12 @@
     "last_seen": "2026-12-02T15:52:55+00:00"
   },
   "bounty-turning-gta-characters-into-cash": {
-    "name": "Bounty – Turning GTA Characters Into Cash",
+    "name": "Bounty | Turning GTA Characters Into Cash",
     "host": "Bounty",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 12291,
+    "budget_left_usd": 12279,
     "platforms": [],
     "apply_first": false,
     "streamer": "Bounty",
@@ -5796,7 +5796,7 @@
     "first_seen": "2026-12-02T15:52:55+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T14:19:06+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "ramirez": {
     "name": "Ramirez",
@@ -6061,7 +6061,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.65,
-    "budget_left_usd": 98620,
+    "budget_left_usd": 95902,
     "platforms": [
       "youtube",
       "tiktok"
@@ -6073,7 +6073,7 @@
     "first_seen": "2026-12-03T02:24:59+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-04T14:19:06+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "gta-vi-what-city-music-campaign": {
     "name": "GTA VI \"What City\" Music Campaign",
@@ -6093,7 +6093,7 @@
     "first_seen": "2026-12-03T04:51:55+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-04T14:19:06+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "the-clip-ship-gta-vi-clips-memes-310babii-audio-campaign": {
     "name": "The Clip Ship GTA VI - Clips/Memes - 310babii | Audio Campaign",
@@ -6218,7 +6218,7 @@
     "first_seen": "2026-12-03T15:35:33+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:14+00:00"
+    "last_seen": "2026-12-04T18:04:01+00:00"
   },
   "grailbet": {
     "name": "Grailbet",
@@ -6244,7 +6244,7 @@
   "meldr-clipping": {
     "name": "Meldr Clipping",
     "host": "Meldr",
-    "board": "clipping_net",
+    "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
     "budget_left_usd": 1000,
@@ -6252,11 +6252,11 @@
     "apply_first": false,
     "streamer": "Meldr",
     "url": null,
-    "status": "unknown",
+    "status": "open",
     "first_seen": "2026-12-03T21:58:42+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T11:12:17+00:00"
+    "last_seen": "2026-12-04T18:04:39+00:00"
   },
   "stream-house-la-clipping": {
     "name": "Stream House LA Clipping",
