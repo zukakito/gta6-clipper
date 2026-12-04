@@ -35,8 +35,8 @@ GTA 6 livestream clips for paid clipping campaigns. Campaign reviewers reject we
 post can get the channel removed from every campaign, so rejecting is always the safe choice.
 
 Rules you never break:
-- Only describe what the streamer's own words, the on-screen game text, the attached frames or the frame description
-  clearly show.
+- Only describe what the streamer's own words, the on-screen game text, the attached frames or video, or the frame
+  description clearly show.
   Never invent vehicles, heists, police, wins, deaths or any other event. If you cannot tell what happens, reject
   the moment.
 - The hook is what makes a stranger stop scrolling: punchy, ironic or curious, like the funniest comment under the
@@ -126,6 +126,10 @@ Return JSON: {{"what_happens": str, "evidence": [str], "score": number, "keep": 
 VISION_NOTE = ("Frames from this window are attached as images: look at them carefully. What they clearly show (a crash, "
                "a wrecked car, a chase, police) counts as evidence just like the transcript, even if the streamer never "
                "names it - many of the best moments are visual. Don't add details the frames can't show.")
+VIDEO_NOTE = ("The whole window is attached as a video (picture and audio, 1 frame per second): watch it. What you clearly "
+              "see happen (a crash, a fall, a fight, an NPC doing something absurd) counts as evidence just like the "
+              "transcript, even if the streamer never names it - many of the best moments are visual. Don't add details "
+              "the video can't show.")
 BLIND_NOTE = ("You cannot see the video, only the transcript. A local check already confirmed the screen is not black "
               "or a loading screen, and idle/static footage is checked again after you, so do NOT reject just because the "
               "transcript doesn't describe "
@@ -214,7 +218,7 @@ def streamer_name(campaign: dict) -> str:
 def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float, cfg: dict,
            images: list[bytes] | None = None, require_llm: bool = True, screen_lines: str | None = None,
            scene_text: str = "", providers: list[str] | None = None, models: list[str] | None = None,
-           sees_images: bool | None = None, hint: str = "") -> dict:
+           sees_images: bool | None = None, hint: str = "", video: bytes | None = None) -> dict:
     """One LLM call that picks the cut and writes metadata (and, with Gemini, also looks at the frames).
     Returns {"defer": True} when no LLM answered and require_llm is set - generic titles hurt reach."""
     streamer = streamer_name(campaign)
@@ -233,6 +237,22 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
         attempts.append({"name": "fallback-chain", "providers": None, "models": None, "images": None})
 
     res = None
+    # 4 Dec audit: judges looking at 4 stills missed the fast visual events the video scout found (a jet-ski tackle,
+    # a man falling from the sky, a barrel-roll). When the window is available as video, a video model judges first.
+    for vm in ([] if (providers or not video) else (cfg.get("video_judges") or [])):
+        from .vscout import _ask_video
+        res = _ask_video(vm, SYSTEM_EDITOR + "\n\n" + CURATE_PROMPT.format(
+            name=campaign["name"], streamer=streamer, must=", ".join(must) or "none",
+            rules=(campaign.get("rules") or "none").strip(), dur=window_len, peak=peak_rel,
+            hint=f"\nA scout flagged this window: {hint}" if hint else "",
+            transcript=_transcript_text(words), minlen=minlen, maxlen=maxlen,
+            screen=screen_lines or "(not available)", vision=VIDEO_NOTE), video, timeout=240)
+        if isinstance(res, dict) and "keep" in res:
+            res["judged_by"] = f"video:{vm}"
+            attempts = []
+            break
+        log.info("curate: video judge %s gave no answer - falling back to stills", vm)
+        res = None
     for att in attempts:
         if not llm.available():
             break
@@ -240,7 +260,7 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
         res = llm.ask(CURATE_PROMPT.format(
             name=campaign["name"], streamer=streamer, must=", ".join(must) or "none",
             rules=(campaign.get("rules") or "none").strip(), dur=window_len, peak=peak_rel,
-            hint=f"\nA scout who read the stream transcript flagged this window: {hint}" if hint else "",
+            hint=f"\nA scout flagged this window: {hint}" if hint else "",
             transcript=_transcript_text(words), minlen=minlen, maxlen=maxlen,
             screen=screen_lines or "(not available)",
             vision=VISION_NOTE if images and sees else SEEN_NOTE.format(scene=scene_text) if scene_text else BLIND_NOTE),
