@@ -5,9 +5,9 @@
 moments:
   - {campaign_id: boeshi-gta6, vod: "2946899875", win_start: 2060, label: hit, note: "thought he got him, then another guy - Wasted (1.2K)"}
   - {campaign_id: boeshi-gta6, vod: "2946899875", win_start: 5445, label: unsure, note: "jinx: driving skills tight -> 'not a scratch' (1K) - window shows a mission drive, timing probably off"}
-  - {campaign_id: boeshi-gta6, vod: "2945981026", win_start: 2745, label: hit, note: "GTA 6 only sells pork sandwiches (10+ clippers, 1.1-1.5K each)"}
-  - {campaign_id: boeshi-gta6, vod: "2945981026", win_start: 2530, label: hit, note: "pork arc: tries to put the sandwich down, beats up a grandma instead"}
-  - {campaign_id: boeshi-gta6, vod: "2945981026", win_start: 4000, label: hit, note: "truck jumps the broken bridge (2.7K, 5.7K) - 30 s before our 'goes limp' flop"}
+  - {campaign_id: boeshi-gta6, vod: "2945981026", win_start: 2745, label: hit, redo: true, hint: "around second 20: the shop menu only offers pork sandwiches and he rants 'why is there two pork sandwiches'", note: "GTA 6 only sells pork sandwiches (10+ clippers, 1.1-1.5K each)"}
+  - {campaign_id: boeshi-gta6, vod: "2945981026", win_start: 2530, label: hit, redo: true, hint: "around second 28: he buys a pork sandwich, tries to put it down and punches a grandma instead", note: "pork arc: tries to put the sandwich down, beats up a grandma instead"}
+  - {campaign_id: boeshi-gta6, vod: "2945981026", win_start: 4000, label: hit, redo: true, hint: "around second 60: he launches off the dock on a dirt bike and lands on a moving boat", note: "truck jumps the broken bridge (2.7K, 5.7K) - 30 s before our 'goes limp' flop"}
   - {campaign_id: boeshi-gta6, vod: "2945080971", win_start: 4777, label: miss, note: "ours: no cops then crashes (279 views)"}
   - {campaign_id: boeshi-gta6, vod: "2945981026", win_start: 4055, label: miss, note: "ours: Jason goes limp (273 views)"}
   - {campaign_id: boeshi-gta6, vod: "2947773233", win_start: 790, label: miss, note: "bumper - owner: not funny"}
