@@ -87,7 +87,7 @@ calibrate:                         # judges compared by `--calibrate` (workflow 
 
 video_scout:                       # 4 Dec: a video model watches each scanned stretch (5-min pieces, 1 fps + audio)
   enabled: true                    # vbench on 1 Dec 40-90 min: muse-ember caught 3/3 hits (pork, grandma, bridge jump),
-  campaigns: [boeshi-gta6]         # Gemini 4 Hydrogen 1/3, free motion/WASTED signals 0/3
+  campaigns: [boeshi-gta6, foltyn-gta6]   # Gemini 4 Hydrogen 1/3, free motion/WASTED signals 0/3; Foltyn added 4 Dec
   model: meta/muse-ember           # ~$0.003 per 5 min = ~$0.04 per hour of stream
   min_score: 7
 
