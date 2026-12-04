@@ -787,26 +787,34 @@ def main() -> None:
         save_state("vbench.json", out)
         return
     if args.calibrate.startswith("vscan:"):
-        # "vscan:<twitch vod id>@<start>-<end>;<vod>@<a>-<b>": the video scout watches past
-        # streams (1-hour chunks in parallel), adds what it finds as moments and renders the best ones (owner, 4 Dec).
+        # "vscan:<twitch vod id>@<start>-<end>;yt:<youtube id>@<a>-<b>;...": the video scout watches past streams or
+        # videos (1-hour chunks in parallel), adds what it finds as moments and renders the best ones (owner, 4 Dec).
+        # Twitch ids are Boeshi's streams; yt: ids are Foltyn's YouTube videos.
         import concurrent.futures as cf
         from . import vscout
         candidates = load_state("candidates.json", [])
         posted = load_state("posted.json", [])
-        c = next(x for x in campaigns() if x["id"] == "boeshi-gta6")
+        camp = {x["id"]: x for x in campaigns()}
         jobs = []
         for part in [x for x in args.calibrate[6:].split(";") if x.strip()]:
-            vod, rng = part.strip().split("@")
+            vod, rng = part.strip().rsplit("@", 1)
             a, b = (float(x) for x in rng.split("-"))
-            url = f"https://www.twitch.tv/videos/{vod}"
-            v = {"id": f"twitchvod:v{vod}", "url": url, "title": f"Boeshi stream {vod}"}
+            if vod.startswith("yt:"):
+                c = camp["foltyn-gta6"]
+                url = f"https://www.youtube.com/watch?v={vod[3:]}"
+                v = {"id": f"youtube:{vod[3:]}", "url": url, "title": f"Foltyn video {vod[3:]}", "c": c}
+            else:
+                c = camp["boeshi-gta6"]
+                url = f"https://www.twitch.tv/videos/{vod}"
+                v = {"id": f"twitchvod:v{vod}", "url": url, "title": f"Boeshi stream {vod}", "c": c}
             x = a
             while x < b - 60:
                 jobs.append((v, x, min(b, x + 3600)))
                 x += 3600
         found = []
         with cf.ThreadPoolExecutor(max_workers=8) as ex:
-            futs = {ex.submit(vscout.scout, c, v, s0, e0, curate.streamer_name(c), cfg): (v, s0, e0) for v, s0, e0 in jobs}
+            futs = {ex.submit(vscout.scout, v["c"], v, s0, e0, curate.streamer_name(v["c"]), cfg): (v, s0, e0)
+                    for v, s0, e0 in jobs}
             for f in cf.as_completed(futs):
                 v, s0, e0 = futs[f]
                 try:
@@ -819,7 +827,7 @@ def main() -> None:
                 continue
             if any(p.get("vod_url") == v["url"] and abs(float(p.get("vod_offset") or -1e9) - m["t"]) < 90 for p in posted):
                 continue
-            candidates.append({"campaign_id": c["id"], "vod_id": v["id"], "vod_url": v["url"], "vod_title": v["title"],
+            candidates.append({"campaign_id": v["c"]["id"], "vod_id": v["id"], "vod_url": v["url"], "vod_title": v["title"],
                                **m, "found_at": iso(), "status": "new", "vscan": True})
             added += 1
         log.info("vscan: %d moments found, %d queued: %s", len(found), added,
