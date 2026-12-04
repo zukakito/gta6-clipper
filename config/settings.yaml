@@ -57,6 +57,8 @@ clipping:
   caption_fallback: medium
   judge_effort: medium             # reasoning effort for the clip judge (gpt-oss on Groq)
   min_score: 7                     # judge's 1-10 score a moment needs to be rendered
+  video_judges: [meta/muse-ember]  # 4 Dec audit: the first judge watches the window as video (~$0.003); stills are the fallback
+  blur_game_subs: true             # 4 Dec audit: blur the game's own subtitle strip (uncensored NPC swearing got strong clips rejected); our captions stay
   judges:                          # tried in order (29 Nov calibration on 8 Bobby moments; see state/calibration.json)
     - {name: deepseek-v4.1-flash, provider: openrouter, model: deepseek/deepseek-v4.1-flash, images: true}   # 7/7, ~$0.0015/moment
     - {name: nemotron-vl-free, provider: openrouter, model: "nvidia/nemotron-3.5-super-vl:free", images: true}  # 6/7, free, slow
@@ -118,8 +120,8 @@ final_judge:                       # 3 Dec: owner rejected the bumper clip ("not
     - '"Dasgas Dom trusted strangers on a GTA 6 bridge 😭" 19 s - 1.8K'
   examples_miss:
     - '"Boeshi''s bumper falls off and he''s already overstimulated 💀" - owner: not funny, hook flat (never posted)'
-    - '"Boeshi''s Jason Goes Limp" 39 s - 273 views'
-    - '"Boeshi Says No Cops, Then Crashes" 36 s - 279 views'
+    - '"Boeshi''s Jason Goes Limp" 39 s - 273 views (too long, the "limp" is invisible, cut 30 s after the real moment - a bridge jump)'
+    - '"Boeshi Says No Cops, Then Crashes" 36 s - 279 views (long setup, the crash is barely on screen; crashes themselves are fine when the crash is the first thing you see)'
     - '"Foltyn Steals a Jet" 45 s - 69 views'
     - '"Dasgas Dom loots a stash house and only gets a protein bar" - silent streamer, nothing visible (rejected)'
 
@@ -129,6 +131,7 @@ review:
   models: [qwen/qwen3.8-27b]
   frames: 5                        # 3 Dec: with 3 frames it rejected clips because a detail (helicopter, bumper) fell between frames; tiled into one image (Groq takes max 3)
   openrouter_models: [deepseek/deepseek-v4.1-flash]   # fallback when Groq errors or is out of quota (~$0.002/clip)
+  video_models: [meta/muse-ember]  # 4 Dec audit: watches the whole finished Short (stills missed a man falling from the sky, a character on fire)
   min_score: 6
 
 scout:
