@@ -59,7 +59,8 @@ def download_lowres(url: str, start: float, end: float, name: str) -> Path:
 
 def _encode(src: Path, a: float, dur: float, fps: float = 1.0, width: int = 480) -> bytes:
     """A small mp4 of [a, a+dur] for a video model: low fps, low res, mono speech-quality audio."""
-    tmp = WORK / f"vs_{int(a)}_{int(dur)}.mp4"
+    import uuid
+    tmp = WORK / f"vs_{uuid.uuid4().hex[:8]}_{int(a)}_{int(dur)}.mp4"   # unique: scans of several hours run in parallel
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.2f}", "-t", f"{dur:.2f}", "-i", str(src),
                     "-vf", f"fps={fps},scale={width}:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "33",
                     "-ac", "1", "-ar", "16000", "-c:a", "aac", "-b:a", "32k", "-movflags", "+faststart", str(tmp)],
