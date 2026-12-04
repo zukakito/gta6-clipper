@@ -216,6 +216,34 @@ def _hint(cand: dict) -> str:
     return f'around second {t - cand["win_start"]:.0f}: "{cand.get("quote", "")}" - {cand["why"]}'
 
 
+def _snap_end(words: list[dict], start: float, end: float, win_len: float, hard_max: float) -> float:
+    """Don't end a cut in the middle of a sentence (4 Dec: the Foltyn snake clip stopped on "in their-" and the
+    captions showed "IN THEIR OH!"). If speech runs across the end, extend to the next pause (gap >= 0.45 s) when
+    that is at most 4 s away and keeps the Short within hard_max; otherwise pull back to the last pause."""
+    ws = sorted((w for w in words if w["e"] > start), key=lambda w: w["s"])
+    if not ws:
+        return end
+    def talking_at(t: float) -> bool:
+        return any(w["s"] - 0.35 < t < w["e"] + 0.35 for w in ws)
+    if not talking_at(end):
+        return end
+    i = next((k for k, w in enumerate(ws) if w["e"] + 0.35 > end), None)
+    if i is None:
+        return end
+    k = i
+    while k + 1 < len(ws) and ws[k + 1]["s"] - ws[k]["e"] < 0.45:
+        k += 1
+    new_end = ws[k]["e"] + 0.3
+    if new_end - end <= 4.0 and new_end - start <= hard_max and new_end <= win_len:
+        return round(new_end, 2)
+    back = [w for w in ws[:i] if w["e"] < end]
+    for j in range(len(back) - 1, -1, -1):
+        nxt = ws[j + 1]["s"] if j + 1 < len(ws) else 1e9
+        if nxt - back[j]["e"] >= 0.45 and back[j]["e"] + 0.3 - start >= 12:
+            return round(back[j]["e"] + 0.3, 2)
+    return end
+
+
 def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: float) -> int:
     camp = {c["id"]: c for c in campaigns()}
     p_cfg, clip_cfg = cfg["posting"], cfg["clipping"]
@@ -310,6 +338,10 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                     meta["start"], meta["end"] = round(s0, 2), round(s0 + ln, 2)
                     if meta.get("teaser") is not None and not (meta["start"] <= meta["teaser"] <= meta["end"]):
                         meta["teaser"] = round(pk, 2)
+            snapped = _snap_end(words, meta["start"], meta["end"], win_len, float(clip_cfg.get("short_max_sec", 30)) + 2)
+            if snapped != meta["end"]:
+                log.info("cut end moved to a pause: %.1f -> %.1f", meta["end"], snapped)
+                meta["end"] = snapped
             cut_said = " ".join(w["w"] for w in words if meta["start"] <= w["s"] <= meta["end"])
             cut_ocr = " | ".join(t for ts, t in ocr if meta["start"] - 2 <= ts <= meta["end"] + 2)
             spoiler = curate.SPOILER_OCR.search(cut_ocr)
