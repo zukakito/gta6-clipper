@@ -362,8 +362,10 @@ def _bullets(items) -> str:
 
 
 def final_judge(campaign: dict, words: list[dict], meta: dict, images: list[bytes] | None, fcfg: dict,
-                hint: str = "", models: list[str] | None = None) -> dict | None:
-    """Returns the final judge's scores + copy, or None if no model answered."""
+                hint: str = "", models: list[str] | None = None, video: bytes | None = None) -> dict | None:
+    """Returns the final judge's scores + copy, or None if no model answered.
+    Models written "video:<model>" watch the cut itself (`video`, picture + audio) instead of 4 stills (4 Dec: the
+    owner wants moments judged on what happens on screen)."""
     streamer = streamer_name(campaign)
     s, e = float(meta["start"]), float(meta["end"])
     cut = [{**w, "s": w["s"] - s, "e": w["e"] - s} for w in words if s - 0.3 <= w["s"] <= e + 0.3]
@@ -371,12 +373,21 @@ def final_judge(campaign: dict, words: list[dict], meta: dict, images: list[byte
         streamer=streamer, what=meta.get("what_happens") or "(not given)",
         hint=f"A scout flagged it because: {hint}" if hint else "",
         dur=e - s, transcript=_transcript_text(cut),
-        frames_note=("Frames from the cut (in order) are attached: the stream picture, with the streamer's webcam as a "
-                     "small overlay." if images else "(no frames)"),
+        frames_note="{frames_note}",
         hits=_bullets(fcfg.get("examples_hit")), misses=_bullets(fcfg.get("examples_miss")))
     for model in models or fcfg.get("models") or ["anthropic/claude-sonnet-5.5"]:
-        res = llm.ask(prompt, want_json=True, temperature=0.3, images=images, system=FINAL_SYSTEM,
-                      providers=["openrouter"], models=[model], retries=1)
+        if model.startswith("video:"):
+            if not video:
+                continue
+            from .vscout import _ask_video
+            res = _ask_video(model[6:], FINAL_SYSTEM + "\n\n" + prompt.replace(
+                "{frames_note}", "The cut itself is attached as a video (picture and audio): watch it."), video, timeout=180)
+        else:
+            res = llm.ask(prompt.replace("{frames_note}", "Frames from the cut (in order) are attached: the stream "
+                                         "picture, with the streamer's webcam as a small overlay." if images
+                                         else "(no frames)"),
+                          want_json=True, temperature=0.3, images=images, system=FINAL_SYSTEM,
+                          providers=["openrouter"], models=[model], retries=1)
         if isinstance(res, dict) and "overall" in res:
             try:
                 res["overall"] = float(res["overall"])
