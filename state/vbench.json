@@ -1,0 +1,222 @@
+[
+  {
+    "vod": "2945981026",
+    "start": 2400.0,
+    "end": 5400.0,
+    "watch:google/gemini-4-hydrogen": {
+      "model": "google/gemini-4-hydrogen",
+      "flagged": 2,
+      "kept": 2,
+      "caught": [
+        "pork arc: tries to put the sandwich down, beats up a grandma instead"
+      ],
+      "moments": [
+        {
+          "t": 2440.0,
+          "start": 2418.0,
+          "score": 7.0,
+          "what": "While trying to stealth behind an NPC with a bottle, Boeshi gets spotted, screams in panic while unloading his pistol, gets cornered in a garage shootout, and gets finished off by an attacking dog.",
+          "why": "Fast-paced chaotic shootout with funny panic screaming and an unexpected dog takedown right at the Wasted screen.",
+          "src": "watch"
+        },
+        {
+          "t": 2554.0,
+          "start": 2536.0,
+          "score": 9.0,
+          "what": "Boeshi orders food at a diner to heal, panics upon realizing they only sell pork sandwiches, tries to set the sandwich down on a table, and accidentally punches an old woman sitting there instead, kno",
+          "why": "Instant escalating comedy from a relatable cultural restriction to an absurd accidental GTA ragdoll knockout, carried by Boeshi's genuine panic and hilarious explanation as he flees the cops.",
+          "src": "watch"
+        }
+      ]
+    },
+    "watch:meta/muse-ember": {
+      "model": "meta/muse-ember",
+      "flagged": 11,
+      "kept": 9,
+      "caught": [
+        "GTA 6 only sells pork sandwiches (10+ clippers, 1.1-1.5K each)",
+        "pork arc: tries to put the sandwich down, beats up a grandma instead",
+        "truck jumps the broken bridge (2.7K, 5.7K) - 30 s before our 'goes limp' flop"
+      ],
+      "moments": [
+        {
+          "t": 2558.0,
+          "start": 2535.0,
+          "score": 9.0,
+          "what": "Inside Chez Lovelie the menu only sells Great Pork Sandwiches. Boeshi buys one, walks to a table where an old woman in a yellow dress is sitting, tries to put the sandwich down, and instead punches he",
+          "why": "Instantly absurd funny situation a stranger gets with no context: trying to set down a sandwich and accidentally beating up a grandma, with Boeshi's genuine freak-out.",
+          "src": "watch"
+        },
+        {
+          "t": 2784.0,
+          "start": 2768.0,
+          "score": 8.0,
+          "what": "Jason walks into Aunt Zola's and the shop menu only offers pork sandwiches - two pork options and no normal sandwich. Boeshi spots it, loses it: 'Are you serious? Why is there two freaking pork sandwi",
+          "why": "Instantly visual absurd game design plus a Muslim streamer who can't eat pork - the menu proves it without context, and his escalating disbelief is quotable, relatable and shareable.",
+          "src": "watch"
+        },
+        {
+          "t": 3720.0,
+          "start": 3715.0,
+          "score": 5.0,
+          "what": "A man sneaks up behind Lucia on the elevated train platform, she turns and brawls with him by a bench before running off down the stairs",
+          "why": "Unexpected NPC ambush mid-mission that turns into a sudden platform fight",
+          "src": "watch"
+        },
+        {
+          "t": 3833.0,
+          "start": 3808.0,
+          "score": 7.0,
+          "what": "Lucia walks up to a man in a pineapple shirt on a moving metro, tackles him to the floor, pins him with her knee and a gun while other passengers just stand and watch, and steals his phone",
+          "why": "Absurd public-transport robbery - a woman pinning a grown man to the train floor while nobody reacts, with Boeshi yelling about how strong Lucia is",
+          "src": "watch"
+        },
+        {
+          "t": 4060.0,
+          "start": 4052.0,
+          "score": 8.0,
+          "what": "On a dirt bike Boeshi launches himself off the dock and lands mid-air on a moving boat, beats the driver and steals it, yelling he's so cool",
+          "why": "A flying bike-to-boat hijack looks like a movie stunt and his genuine hype makes it instantly shareable",
+          "src": "watch"
+        },
+        {
+          "t": 4097.0,
+          "start": 4093.0,
+          "score": 6.0,
+          "what": "While driving the stolen boat his character suddenly goes completely limp/paralyzed and stops steering for no reason, leaving Boeshi confused and shouting at it to drive",
+          "why": "A random physics glitch where the character just collapses in the boat is weird and funny, with a genuine confused reaction",
+          "src": "watch"
+        },
+        {
+          "t": 4125.0,
+          "start": 4119.0,
+          "score": 8.0,
+          "what": "During a speedboat chase he jumps from his own moving boat onto the enemy boat alongside it, fights the driver and takes over that boat",
+          "why": "Jumping between two moving boats is absurd and impossible-looking, a perfect loopable stunt for strangers",
+          "src": "watch"
+        },
+        {
+          "t": 4165.0,
+          "start": 4153.0,
+          "score": 7.0,
+          "what": "Inside a moving train carriage he beats up multiple passengers in a row, throwing and punching them to the floor while Boeshi reacts in disbelief at how strong the character is",
+          "why": "One character ragdolling a whole train car of people is wild, chaotic and funny out of context",
+          "src": "watch"
+        },
+        {
+          "t": 4241.0,
+          "start": 4227.0,
+          "score": 8.0,
+          "what": "Lucia opens the door of the moving train over the river, runs to the edge and leaps out into the water below, splashing down before Jason pulls her onto a speedboat.",
+          "why": "Absurd stunt unique to GTA 6 - jumping off a moving train into a river - built up by Boeshi shouting 'let's jump, come on!' repeatedly until she finally goes for it.",
+          "src": "watch"
+        },
+        {
+          "t": 4423.0,
+          "start": 4407.0,
+          "score": 9.0,
+          "what": "A Coast Guard helicopter hovers over their speeding boat and Boeshi unloads his assault rifle into it; it explodes in a fireball mid-air and crashes into the river.",
+          "why": "Instant GTA chaos payoff - shooting down a helicopter from a moving boat - with Boeshi screaming as it blows up, perfect loopable Short climax.",
+          "src": "watch"
+        },
+        {
+          "t": 4477.0,
+          "start": 4465.0,
+          "score": 7.0,
+          "what": "A pursuing minigun boat she is shooting flips over and sinks in the river, with wreckage and containers capsizing in their path.",
+          "why": "Wild physics crash in the middle of the chase - enemy boat flipping and sinking - gives a heist-going-wrong payoff strangers will rewatch.",
+          "src": "watch"
+        }
+      ]
+    },
+    "cheap:google/gemini-4-hydrogen": {
+      "model": "google/gemini-4-hydrogen",
+      "flagged": 10,
+      "kept": 0,
+      "caught": [],
+      "moments": [
+        {
+          "t": 2421.0,
+          "spot": 2405.0,
+          "signal": 5.88,
+          "score": 5.0,
+          "what": "Boeshi spends ten seconds figuring out how to crouch, sneaks up on a gang member, immediately gets spotted when trying to attack, and lets out a loud panic scream before getting overwhelmed in a shoot",
+          "src": "cheap"
+        },
+        {
+          "t": 2790.0,
+          "spot": 2800.0,
+          "signal": 4.14,
+          "score": 2.0,
+          "what": "Boeshi complains about the shop only selling pork sandwiches, buys a lemonade while joking with chat, drinks it, and walks outside.",
+          "src": "cheap"
+        },
+        {
+          "t": 3104.0,
+          "spot": 3129.0,
+          "signal": 6.42,
+          "score": 1.0,
+          "what": "Boeshi's character only walks around a dock area and briefly opens a menu while Boeshi chats with his stream chat.",
+          "src": "cheap"
+        },
+        {
+          "t": 3280.0,
+          "spot": 3305.0,
+          "signal": 3.78,
+          "score": 1.0,
+          "what": "The streamer eats chips and chats with viewers about food allergies while the character walks around and a cutscene plays; nothing unusual happens.",
+          "src": "cheap"
+        },
+        {
+          "t": 3600.0,
+          "spot": 3596.0,
+          "signal": 5.2,
+          "score": 3.0,
+          "what": "Boeshi plays through a mission with his webcam stuck on fullscreen until he fails the mission and switches back to the game scene after chat tells him.",
+          "src": "cheap"
+        },
+        {
+          "t": 3704.0,
+          "spot": 3700.0,
+          "signal": 3.77,
+          "score": 1.0,
+          "what": "Boeshi rides a motorcycle up to a dock, watches a mission cutscene while chatting with his viewers, and briefly walks down a train platform checking if his YouTube stream is live.",
+          "src": "cheap"
+        },
+        {
+          "t": 4331.0,
+          "spot": 4332.0,
+          "signal": 3.83,
+          "score": 4.0,
+          "what": "Boeshi shoots at pursuing police boats during a boat chase, lands a headshot kill on an officer that triggers a brief zoom-in, and yells excitedly while low on health.",
+          "src": "cheap"
+        },
+        {
+          "t": 4734.0,
+          "spot": 4736.0,
+          "signal": 5.3,
+          "score": 1.0,
+          "what": "Boeshi finishes an in-game dialogue, switches playable characters from Lucia to Jason, and stands around chatting with his viewers.",
+          "src": "cheap"
+        },
+        {
+          "t": 5246.0,
+          "spot": 5239.0,
+          "signal": 5.84,
+          "score": 2.0,
+          "what": "Boeshi finishes a routine stash sale cutscene, stands idle on the street, and spills a little of his drink on himself while chatting.",
+          "src": "cheap"
+        },
+        {
+          "t": 5344.0,
+          "spot": 5334.0,
+          "signal": 5.06,
+          "score": 1.0,
+          "what": "Boeshi sits parked in a car listening to the radio, reads chat, checks the map, and uses the in-game phone to call a contact before driving off.",
+          "src": "cheap"
+        }
+      ]
+    },
+    "at": "2026-12-04T13:07:24+00:00"
+  }
+]
