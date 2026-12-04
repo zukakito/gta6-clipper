@@ -13,7 +13,7 @@ import time
 import traceback
 
 from . import (curate, drive, highlights, llm, prefilter, publish, render, review, safety, scene, scout, screen, sources,
-               submit, transcript)
+               submit, transcript, vscout)
 from .common import OUT, campaigns, iso, load_state, log, now, parse_iso, save_state, settings, slug
 
 RUN_BUDGET_SEC = 50 * 60
@@ -70,6 +70,18 @@ def _scan(c: dict, v: dict, st: dict, start: float, end: float, candidates: list
     else:
         sdir = transcript.speech_dir(v["id"], start) if transcript.enabled_for(c) else None
         peaks = highlights.find_peaks(v["url"], start, end, v["id"], k=clip_cfg["highlights_per_vod"], speech_dir=sdir)
+        if peaks is not None and vscout.enabled_for(c, settings()):   # 4 Dec: a video model watches the stretch
+            try:
+                for m in vscout.scout(c, v, start, end, curate.streamer_name(c), settings()):
+                    near = next((p for p in peaks if abs(p["t"] - m["t"]) < 45), None)
+                    if near:
+                        ws, we = min(near["win_start"], m["win_start"]), max(near["win_end"], m["win_end"])
+                        near.update({k: m[k] for k in ("funny", "quote", "why", "src")}, t_funny=m["t"],
+                                    score=max(near["score"], m["score"]), win_start=ws, win_end=min(we, ws + 100))
+                    else:
+                        peaks.append(m)
+            except Exception as e:  # noqa: BLE001
+                log.warning("discover: video scout failed on %s: %s", v["id"], e)
         if peaks is not None and sdir is not None:   # also read what was said: quiet funny moments have no peak
             try:
                 for m in transcript.scout(c, v, start, end, sdir, curate.streamer_name(c)):
@@ -294,8 +306,14 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                     cand["status"], cand["reason"] = "rejected", f"already {len(recent)} clips from this stream today"
                     log.info("rejected %s: %s", name, cand["reason"])
                     continue
+                vid = None
+                if any(str(m).startswith("video:") for m in fj.get("models") or []):
+                    try:
+                        vid = vscout._encode(src, meta["start"], meta["end"] - meta["start"], fps=2, width=640)
+                    except Exception as e:  # noqa: BLE001
+                        log.warning("final judge: could not encode the cut (%s)", e)
                 fin = curate.final_judge(c, words, meta, curate.frames(src, meta["start"], meta["end"], n=4), fj,
-                                         hint=_hint(cand))
+                                         hint=_hint(cand), video=vid)
                 if fin is None:
                     cand["deferrals"] = cand.get("deferrals", 0) + 1
                     if cand["deferrals"] >= 6:
@@ -651,11 +669,14 @@ def bench(cfg: dict) -> None:
             if meta.get("start") is None or meta.get("end") is None or meta.get("end", 0) <= meta.get("start", 0):
                 meta["start"], meta["end"] = max(0.0, win_len * 0.6 - 15), min(win_len, win_len * 0.6 + 10)
             imgs = curate.frames(src, float(meta["start"]), float(meta["end"]), n=4)
+            vid = None
+            if any(str(m).startswith("video:") for m in models):
+                vid = vscout._encode(src, float(meta["start"]), float(meta["end"]) - float(meta["start"]), fps=2, width=640)
             for m in models:
                 if prev and m in (prev.get("final") or {}) and not it.get("redo"):
                     rec["final"][m] = prev["final"][m]
                     continue
-                fin = curate.final_judge(c, words, meta, imgs, fj, hint=it.get("hint", ""), models=[m])
+                fin = curate.final_judge(c, words, meta, imgs, fj, hint=it.get("hint", ""), models=[m], video=vid)
                 rec["final"][m] = {k: fin.get(k) for k in ("overall", "stop_scroll", "payoff", "clarity", "reason",
                                                            "hook", "title")} if fin else {"error": "no answer"}
         except Exception as e:  # noqa: BLE001
