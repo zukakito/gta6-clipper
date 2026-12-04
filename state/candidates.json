@@ -8597,8 +8597,9 @@
     "quote": "During a 3-star helicopter police chase his red sedan spins out on the highway, he sprints on foot to a white Porsche SUV, yanks the driver out while a police car pulls up behind him, and drives off s",
     "why": "Crash, on-foot carjacking and cops closing in all in one escalation - pure chase chaos with a clear escape payoff at the end.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8614,8 +8615,9 @@
     "quote": "He finds a shirtless NPC beaten on the ground, helps him up and poses as the good cop, zooms in on his weird face and body while the real cop walks away, then immediately shoots him point-blank and lo",
     "why": "Self-contained saviour-to-murderer payoff in seconds with Foltyn laughing at the NPC then robbing him - a stranger gets the whole joke instantly without any context.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "error",
+    "vscan": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*924.00-973.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-yennyutw3v8_948.mp4', 'https://www.youtube.com/watch?v=YeNnYuTw3v8']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8631,8 +8633,9 @@
     "quote": "After a long stretch obeying red lights and traffic, his pickup crashes into cars at a busy intersection with sparks, he gets out in the road, shoots at the drivers, carjacks a convertible and drives ",
     "why": "Sudden road-rage snap from his no-breaking-laws challenge - wild crash, shooting and carjacking chaos on screen with his genuine yelling reaction.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "error",
+    "vscan": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*711.00-755.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-9uvemu0z9ik_730.mp4', 'https://www.youtube.com/watch?v=9uVEMU0Z9ik']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8648,8 +8651,9 @@
     "quote": "A police officer confronts him at Jason's house over the stolen white Corvette that won't start, Foltyn shoots the officer point-blank and flees in the supercar with a 3-star wanted level",
     "why": "Heist going wrong escalating in real time - he just stole the car, cops show up, he shoots one and runs, clear setup and violent payoff a stranger gets instantly",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8665,8 +8669,9 @@
     "quote": "Flooring the stolen supercar on the highway, he clips something, the car launches into the air, barrel-rolls upside down and lands back on its wheels still driving, which he claims he meant to do.",
     "why": "Insane physics flip-and-land at full speed is instantly shareable and rewatchable, with his genuine 'I meant to do that' reaction as the punchline.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8682,8 +8687,9 @@
     "quote": "Trying to stalk NPCs by setting a destination on his phone, he gets into a car to drive to them and immediately hits the woman NPC, who calls the cops and he instantly gets a wanted star.",
     "why": "Ironic funny situation - he's trying to stalk people in GTA 6 and instantly commits a hit-and-run, his panicked 'I did not mean to hit you!' reaction is the joke.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8699,8 +8705,9 @@
     "quote": "He shoots the mansion owner, steals the red supercar from the garage, then immediately blocks himself in the driveway and has to smash through the gate to escape.",
     "why": "A heist going wrong - the clean supercar steal turns into a chaotic crash escape, a satisfying visual payoff.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8716,8 +8723,9 @@
     "quote": "Pulls over sheriff cars, shoots cops point-blank on the road, one cop tanks five bullets and won't die, leaving multiple bodies sprawled between the patrol cars while he keeps shooting.",
     "why": "Absurd NPC not dying and a roadside cop massacre is shocking/funny out of context, Foltyn's 'how is he not dead?' sells it.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8733,8 +8741,9 @@
     "quote": "He floors a stolen car toward the runway jump, the car launches, does a 360 flip in the air, lands upside down sparking on the tarmac, and he scrambles out under fire.",
     "why": "Wild crash physics - a full flip landing on its roof is a funny, shareable fail with his shocked reaction.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8750,8 +8759,9 @@
     "quote": "He drives an SUV onto the runway, jumps out and runs to a military fuel truck, climbs on as soldiers shoot it, sparks fly and he gets wasted",
     "why": "Heist going wrong in seconds - stealing a fuel truck under fire and dying instantly",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8767,8 +8777,9 @@
     "quote": "Foltyn enters photo mode and zooms on the barefoot NPC on a motorized scooter; the NPC turns and stares straight into the camera, then the zoom glitches and stretches his face horizontally across the ",
     "why": "Creepy fourth-wall weird NPC plus an absurd face-stretch glitch is instantly shareable without context, and Foltyn calls out that he knows he's being followed.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "error",
+    "vscan": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*59.00-99.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-sfsfmby7zkw_74.mp4', 'https://www.youtube.com/watch?v=sFSFMBy7zkw']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8784,8 +8795,9 @@
     "quote": "Foltyn steals a fighter jet from the military base, takes off vertical trying to fly to space/Mars, the jet stalls with a red X, nosedives and crashes into the ocean while barrel-rolling",
     "why": "Stealing a jet to fly to space in GTA 6 is a huge spectacle, and the stall-and-plunge into the sea is a clear visual payoff",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8801,8 +8813,9 @@
     "quote": "Foltyn tries to get into a green supercar, the NPC driver fights back in the middle of the road, and he punches/knocks her out cold as traffic stops around them.",
     "why": "A carjacking that turns into a street fight and ragdoll KO is chaotic GTA slapstick - the NPC fighting back is the unexpected payoff.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8818,8 +8831,9 @@
     "quote": "Biscuit trots down the sidewalk and straight into a bank/store entrance into the lobby past security guards, Foltyn jokes he's opening a bank account and getting a credit card",
     "why": "Absurd GTA NPC behavior - a dog acting like a human customer - is novel and funny with Foltyn's genuine reaction",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8835,8 +8849,9 @@
     "quote": "He robs a pawn shop at gunpoint, a female customer/granny tries to be a hero, he apologizes to her, then robs her and she only has $7 - 'Oh my gosh she's broke' - after robbing the register",
     "why": "Absurd NPC interaction with a pathetic $7 payoff after a dramatic armed robbery, Foltyn's broke reaction makes it funny and shareable without any context",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8852,8 +8867,9 @@
     "quote": "Foltyn drives up on a crashed motorcycle under an overpass during a police chase, the cop runs a red light, does a pointless U-turn and ends up sideways in the intersection while driving on.",
     "why": "Wild crash plus terrible cop driving is visual chaos; Foltyn yells 'finally some action, we're on a police chase' then 'why are you making a U-turn?' - a funny payoff strangers will rewatch.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "error",
+    "vscan": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*466.00-513.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-yennyutw3v8_488.mp4', 'https://www.youtube.com/watch?v=YeNnYuTw3v8']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8869,8 +8885,9 @@
     "quote": "After watching cops and paramedics stand around bodies doing nothing, he walks up to the group lined up on the sidewalk and mows them all down in a row, cops and paramedics ragdolling as he then loots",
     "why": "Visual chaos payoff to his rant that the cops do nothing, with his 'sorry, the cops just made me mad' reaction - a whole group dropping is shareable GTA rampage energy.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "error",
+    "vscan": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*1073.00-1113.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-yennyutw3v8_1088.mp4', 'https://www.youtube.com/watch?v=YeNnYuTw3v8']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8886,8 +8903,9 @@
     "quote": "While hiding and following cops around a building, one cop climbs a ladder to the roof then climbs straight back down for no reason, and another stands in the grass staring at a tree like he is peeing",
     "why": "Pure weird-NPC GTA 6 AI - cops with no objective doing random animations, exactly the kind of broken NPC clip GTA viewers share, framed by Foltyn asking 'is he taking a pee?'",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "error",
+    "vscan": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*1002.00-1043.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-yennyutw3v8_1018.mp4', 'https://www.youtube.com/watch?v=YeNnYuTw3v8']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8903,8 +8921,9 @@
     "quote": "He stops his stolen truck on a dirt road to make friends with two NPCs on an ATV, accidentally attacks them, and they jump him, beat him to near-death and chase him as he sprints away one-shot down th",
     "why": "Trying to be nice backfires into a panicked GTA NPC beatdown - absurd, funny fail with genuine screaming and a near-death escape strangers will watch to the end.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "error",
+    "vscan": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*64.00-122.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-9uvemu0z9ik_97.mp4', 'https://www.youtube.com/watch?v=9uVEMU0Z9ik']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8920,8 +8939,9 @@
     "quote": "Foltyn stops on the highway to 'help' a sheriff who pulled someone over, then refuses to leave and keeps trying to befriend the officer, saying his girlfriend left him and he has no friends. The offic",
     "why": "Funny situation with a clear hook - he gets wanted for trying to make a friend with a cop - and Foltyn's desperate, genuine pleading makes it shareable.",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "error",
+    "vscan": true,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*322.00-387.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-9uvemu0z9ik_362.mp4', 'https://www.youtube.com/watch?v=9uVEMU0Z9ik']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8937,8 +8957,9 @@
     "quote": "He stops his motorcycle on a bridge behind a white C8 Corvette supercar, walks up, pulls the driver out and steals the car",
     "why": "Satisfying carjacking payoff - the whole video is about stealing a supercar and this is the moment he actually takes it from the driver",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8954,8 +8975,9 @@
     "quote": "A motorcycle/quad launches into the air flipping directly over his red supercar as he drives through a residential intersection",
     "why": "Absurd physics moment happening right on screen with no warning",
     "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "foltyn-gta6",
