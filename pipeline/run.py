@@ -209,6 +209,10 @@ def _hint(cand: dict) -> str:
     if not cand.get("why"):
         return ""
     t = cand.get("t_funny", cand["t"])
+    if cand.get("src") == "video":   # 4 Dec audit: this is what a video model SAW, not something he said
+        return (f'a video model watching the stream saw this ON SCREEN around second {t - cand["win_start"]:.0f}: '
+                f'{cand.get("quote", "")} ({cand["why"]}). It is a visual event, so the transcript may not mention it - '
+                f'check it in the video/frames, and the cut must include that second.')
     return f'around second {t - cand["win_start"]:.0f}: "{cand.get("quote", "")}" - {cand["why"]}'
 
 
@@ -254,7 +258,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                 log.info("rejected %s: no speech", name)
                 continue
             win_len = render.probe_duration(src)
-            ok, why = safety.gameplay_ok(src, 0, win_len, max_dead=0.4)   # cheap: skip black/loading windows before the LLM
+            ok, why = safety.gameplay_ok(src, 0, win_len, max_dead=0.65)   # cheap: skip mostly-black windows; the cut itself is checked at 0.25 later (4 Dec: 0.4 dropped dark night moments)
             if not ok:
                 cand["status"], cand["reason"] = "rejected", why
                 log.info("rejected %s before curate: %s", name, why)
@@ -274,10 +278,16 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                 log.info("rejected %s by quick check: %s", name, why)
                 continue
             ocr = screen.screen_text(src, 0, win_len) if clip_cfg.get("ocr", True) else []
+            wvid = None
+            if clip_cfg.get("video_judges"):   # 4 Dec: the first judge watches the window instead of 4 stills
+                try:
+                    wvid = vscout._encode(src, 0, win_len, fps=1, width=480)
+                except Exception as e:  # noqa: BLE001
+                    log.warning("curate: could not encode the window for the video judge (%s)", e)
             meta = curate.curate(c, words, win_len, cand["t"] - cand["win_start"], clip_cfg,
                                  images=curate.frames(src, 0, win_len, n=4),
                                  require_llm=p_cfg.get("require_llm", True), screen_lines=screen.as_prompt(ocr),
-                                 scene_text=seen["text"], hint=_hint(cand))
+                                 scene_text=seen["text"], hint=_hint(cand), video=wvid)
             if meta.get("defer"):
                 cand["deferrals"] = cand.get("deferrals", 0) + 1
                 if cand["deferrals"] >= 6:
@@ -290,9 +300,22 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                 cand["judge"] = {k: meta.get(k) for k in ("score", "what_happens", "start", "end", "judged_by")
                                  if meta.get(k) is not None}
                 continue
+            if cand.get("src") == "video":   # 4 Dec audit: cuts missed the moment the scout saw - keep its peak inside
+                pk = cand.get("t_funny", cand["t"]) - cand["win_start"]
+                if not (meta["start"] + 1.0 <= pk <= meta["end"] - 1.5):
+                    ln = meta["end"] - meta["start"]
+                    s0 = max(0.0, min(win_len - ln, pk - 0.6 * ln))
+                    log.info("cut moved to include the scout's moment at %.0fs: %.1f-%.1f -> %.1f-%.1f", pk,
+                             meta["start"], meta["end"], s0, s0 + ln)
+                    meta["start"], meta["end"] = round(s0, 2), round(s0 + ln, 2)
+                    if meta.get("teaser") is not None and not (meta["start"] <= meta["teaser"] <= meta["end"]):
+                        meta["teaser"] = round(pk, 2)
             cut_said = " ".join(w["w"] for w in words if meta["start"] <= w["s"] <= meta["end"])
             cut_ocr = " | ".join(t for ts, t in ocr if meta["start"] - 2 <= ts <= meta["end"] + 2)
-            bad = curate.BANNED_TOPIC.search(cut_said) or curate.SPOILER_OCR.search(cut_ocr)
+            spoiler = curate.SPOILER_OCR.search(cut_ocr)
+            if spoiler and spoiler.group(0).lower() == "died" and re.search(r"\bfailed\b", cut_ocr, re.I):
+                spoiler = None   # "FAILED - MONTY DIED" is a mission-fail screen (a fail clip), not a story death
+            bad = curate.BANNED_TOPIC.search(cut_said) or spoiler
             if bad:   # said on stream / shown in game subtitles inside the cut: unsafe topic or a character death
                 cand["status"], cand["reason"] = "rejected", f"unsafe topic or story spoiler in the cut: {bad.group(0)!r}"
                 log.info("rejected %s: %s", name, cand["reason"])
@@ -300,8 +323,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             fj = cfg.get("final_judge") or {}
             if fj.get("enabled"):   # 3 Dec: a stronger model decides if the cut is worth posting and writes the hook
                 cap = int(fj.get("max_per_vod_day", 3))
-                recent = [p for p in posted if p.get("vod_url") == cand["vod_url"]
-                          and parse_iso(p["posted_at"]) > now() - dt.timedelta(hours=24)]
+                recent = [p for p in posted if p.get("vod_url") == cand["vod_url"] and p.get("privacy") != "dry_run"
+                          and parse_iso(p["posted_at"]) > now() - dt.timedelta(hours=24)]   # 4 Dec: unposted test renders don't count
                 if len(recent) >= cap:
                     cand["status"], cand["reason"] = "rejected", f"already {len(recent)} clips from this stream today"
                     log.info("rejected %s: %s", name, cand["reason"])
@@ -351,7 +374,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                                       min_len=clip_cfg["short_min_sec"],
                                       teaser_at=meta.get("teaser") if clip_cfg.get("cold_open", True) else None,
                                       facecam_box=c.get("facecam"),
-                                      setup=meta.get("setup_line") or "", ending=meta.get("end_line") or "")
+                                      setup=meta.get("setup_line") or "", ending=meta.get("end_line") or "",
+                                      blur_subs=bool(clip_cfg.get("blur_game_subs", True)))
             rv = review.review_clip(out, meta, words, curate.streamer_name(c), cfg.get("review", {}))
             if rv.get("verdict") == "reject":   # the vision reviewer saw the hook/picture doesn't hold up
                 cand["status"], cand["reason"] = "rejected", f"vision review: {str(rv.get('reason'))[:300]}"
