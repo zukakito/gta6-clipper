@@ -345,7 +345,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.7,
-    "budget_left_usd": 1002,
+    "budget_left_usd": 1.0,
     "platforms": [
       "youtube",
       "tiktok"
@@ -357,7 +357,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-04T22:35:38+00:00"
+    "last_seen": "2026-12-04T23:33:59+00:00"
   },
   "fr-4-000-bichou-miami-gta-6": {
     "name": "FR $4,000 BICHOU MIAMI GTA 6",
@@ -3522,7 +3522,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 846,
+    "budget_left_usd": 0.8,
     "platforms": [
       "tiktok",
       "youtube"
@@ -3534,7 +3534,7 @@
     "first_seen": "2026-11-26T14:26:12+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-04T22:35:38+00:00"
+    "last_seen": "2026-12-04T23:33:59+00:00"
   },
   "whop-com-experiences-exp-qgkfydnx5owf8u-campaigns-ec9a0d02-4ff0-4d0d-a85f-9b5bcf": {
     "name": "whop.com/experiences/exp_qgkfydNX5oWf8u/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
@@ -6521,18 +6521,18 @@
     "name": "AutoFeed GTA 6 Clipping Campaign",
     "host": null,
     "board": "content_rewards",
-    "type": "unknown",
+    "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": null,
+    "budget_left_usd": 0.45,
     "platforms": [],
     "apply_first": false,
     "streamer": null,
     "url": null,
-    "status": "unknown",
+    "status": "open",
     "first_seen": "2026-12-04T16:37:31+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-04T16:37:31+00:00"
+    "last_seen": "2026-12-04T23:33:59+00:00"
   },
   "hot-together": {
     "name": "Hot Together",
