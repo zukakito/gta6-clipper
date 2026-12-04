@@ -83,8 +83,14 @@ calibrate:                         # judges compared by `--calibrate` (workflow 
     - {name: or-deepseek-v4.1-flash, provider: openrouter, model: deepseek/deepseek-v4.1-flash, images: true}
     - {name: or-qwen3.8-flash, provider: openrouter, model: qwen/qwen3.8-flash, images: true}
 
+video_scout:                       # 4 Dec: a video model watches each scanned stretch (5-min pieces, 1 fps + audio)
+  enabled: true                    # vbench on 1 Dec 40-90 min: muse-ember caught 3/3 hits (pork, grandma, bridge jump),
+  campaigns: [boeshi-gta6]         # Gemini 4 Hydrogen 1/3, free motion/WASTED signals 0/3
+  model: meta/muse-ember           # ~$0.003 per 5 min = ~$0.04 per hour of stream
+  min_score: 7
+
 transcript_scout:                  # 3 Dec: read the whole stream's speech and pick quiet funny moments (no chat/audio peak)
-  enabled: true
+  enabled: false                   # off 4 Dec: owner found its picks weak (talk, not on-screen moments); the video scout hears audio too
   campaigns: [boeshi-gta6]         # Groq free Whisper = 8 h of audio a day, shared with the per-moment transcripts
   model: whisper-large-v3-turbo
   max_audio_sec_day: 18000         # 5 h of stream a day for the scout (leaves ~3 h for moments + captions)
@@ -97,7 +103,7 @@ transcript_scout:                  # 3 Dec: read the whole stream's speech and p
 final_judge:                       # 3 Dec: owner rejected the bumper clip ("not funny, hook not catchy"). A stronger model
   enabled: true                    # sees the chosen cut and decides post/skip, then rewrites hook/title/lines
   models: [deepseek/deepseek-v4.1-flash, google/gemini-4-hydrogen]   # 3 Dec bench: DeepSeek separated hits from misses best (hits 4.5 vs misses 3.1 avg) at ~$0.002; Gemini is the fallback
-  bench_models: [anthropic/claude-sonnet-5.5, google/gemini-4-hydrogen, openai/gpt-6.1-terra, anthropic/claude-haiku-5.5, deepseek/deepseek-v4.1-flash]
+  bench_models: [deepseek/deepseek-v4.1-flash, "video:meta/muse-ember", "video:google/gemini-4-hydrogen"]   # "video:" = watches the cut instead of 4 stills
   min_score: 5                     # 3 Dec bench (11 moments): at 5 DeepSeek passed 2/4 competitor hits (grandma/pork, bridge jump) and 0/7 of our flops; at 8 nothing passes, not even the pork sandwich
   max_per_vod_day: 3
   examples_hit:                    # other clippers' Shorts of our streamers (update at each competitor check)
