@@ -353,13 +353,30 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 # ---------------------------------------------------------------- ffmpeg compose
-def _filter_split(face: tuple[int, int, int, int], ass_path: Path, trim: str, overlay_img: Path | None) -> str:
+# 4 Dec: the game's own subtitles (bottom centre of the stream picture) print NPC swearing uncensored ("you're
+# fucking double dead") and got strong clips rejected; we add our own censored captions, so blur that strip.
+SUBS_BOX = (0.15, 0.835, 0.70, 0.135)   # x, y, w, h as fractions of the stream frame
+
+
+def _subs_blur(src_label: str, out_label: str) -> str:
+    x, y, w, h = SUBS_BOX
+    return (f"[{src_label}]split=2[{src_label}m][{src_label}s];"
+            f"[{src_label}s]crop=iw*{w}:ih*{h}:iw*{x}:ih*{y},boxblur=22:3[{src_label}z];"
+            f"[{src_label}m][{src_label}z]overlay=W*{x}:H*{y}[{out_label}]")
+
+
+def _filter_split(face: tuple[int, int, int, int], ass_path: Path, trim: str, overlay_img: Path | None,
+                  blur_subs: bool = False) -> str:
     """Facecam (top 1080x640) + gameplay centre crop (bottom 1080x1280)."""
     fontsdir = f":fontsdir={FONTS}" if FONTS.exists() else ""
     fx, fy, fw, fh = face
-    chain = (f"[0:v]{trim}split=2[a][b];"
-             f"[a]crop={fw}:{fh}:{fx}:{fy},scale={W}:640,setsar=1[top];"
-             f"[b]crop=ih*{W}/1280:ih:(iw-ow)/2:0,scale={W}:1280,setsar=1[bot];"
+    game = "b"
+    chain = f"[0:v]{trim}split=2[a][b];"
+    if blur_subs:
+        chain += _subs_blur("b", "bq") + ";"
+        game = "bq"
+    chain += (f"[a]crop={fw}:{fh}:{fx}:{fy},scale={W}:640,setsar=1[top];"
+              f"[{game}]crop=ih*{W}/1280:ih:(iw-ow)/2:0,scale={W}:1280,setsar=1[bot];"
              f"[top][bot]vstack=inputs=2[st]")
     if overlay_img:
         # y=760 keeps the campaign stamp clear of the 2-line hook box on the seam (about y 540-740)
@@ -392,7 +409,7 @@ def _filter_vertical(layout: str, ass_path: Path, overlay_img: Path | None = Non
 def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict], hook: str, tag: str,
                  disclosure: bool, layout: str, name: str, overlay_img: Path | None = None,
                  trim_silence: bool = True, min_len: float = 0.0, teaser_at: float | None = None,
-                 setup: str = "", ending: str = "", facecam_box=None) -> Path:
+                 setup: str = "", ending: str = "", facecam_box=None, blur_subs: bool = False) -> Path:
     """teaser_at: moment (seconds in the source window) shown as a 1.6 s cold open before the clip, with the hook.
     setup / ending: short storytelling lines shown at the start / end of the clip."""
     out = OUT / f"{name}.mp4"
@@ -444,7 +461,7 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
                                   setup=setup if teaser_t is not None or not face else "", ending=ending, quiet=quiet),
                         encoding="utf-8")
     if face:
-        fc = _filter_split(face, ass_path, vtrim, overlay_img)
+        fc = _filter_split(face, ass_path, vtrim, overlay_img, blur_subs)
     else:
         lay = "zoom_blur" if layout == "auto" else layout
         fc = _filter_vertical(lay, ass_path, overlay_img).replace("[0:v]", f"[0:v]{vtrim}", 1)
