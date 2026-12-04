@@ -223,3 +223,27 @@ def bench(vod: str, start: float, end: float, hits: list[dict], cfg: dict) -> di
                  cfg.get("min_score", 7), len(caught), len(hits), caught)
     src.unlink(missing_ok=True)
     return res
+
+
+def enabled_for(campaign: dict, cfg: dict) -> bool:
+    c = cfg.get("video_scout") or {}
+    return bool(c.get("enabled")) and campaign["id"] in (c.get("campaigns") or [])
+
+
+def scout(campaign: dict, vod: dict, start: float, end: float, streamer: str, cfg: dict) -> list[dict]:
+    """Discovery: a video model watches [start, end] of the VOD and returns candidate moments (stream seconds)."""
+    c = cfg.get("video_scout") or {}
+    src = download_lowres(vod["url"], start, end, f"vscout_{abs(hash(vod['id'])) % 10**8}_{int(start)}")
+    try:
+        found = watch(src, start, streamer, c.get("model", "meta/muse-ember"))
+    finally:
+        src.unlink(missing_ok=True)
+    out = []
+    for m in found:
+        if m["score"] < float(c.get("min_score", 7)):
+            continue
+        ws = max(0.0, min(m["start"], m["t"] - 5) - 8)
+        we = max(ws + 75, m["t"] + 20)
+        out.append({"t": m["t"], "score": m["score"], "win_start": ws, "win_end": min(we, ws + 100), "src": "video",
+                    "funny": m["score"], "quote": m["what"], "why": m["why"]})
+    return out
