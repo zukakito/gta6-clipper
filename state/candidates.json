@@ -6867,8 +6867,29 @@
     "quote": "While fleeing with 3 wanted stars, the safe bouncing behind his truck swings into a police SUV, sending it spinning out smoking as he punches through a fence.",
     "why": "Wild crash payoff: the stolen safe itself takes out the cops chasing him, a shareable physics-glitch moment with no context needed.",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "come on big African stones this is so horrible I mean hey they already dead and we we ain't killing them damn and we got them with the safe bro I'm gonna like a freaking cow we're gonna bring you like what is it what is that one thing was one thing called like uh the thing with the gosh dude my cars this car is horrible right now what's that one thing called the the spike ball thing cannonball chain thing i don't even know what is it called do you know do you guys know is it called catapult it's called catapult right damn you call me that What? Shit. Shit. Hard right, hard right. right, hard right. Let's go, Dubs. Click, Click, right here. there, look. You got this, look. Damn, damn! Reset. ",
+    "seen": {
+      "summary": "The player drives a pickup truck through a rural area at dusk, passing a crashed car and a burning truck while a police chase ensues.",
+      "events": [
+        "Player drives a pickup truck",
+        "A car crashes into a roadside dumpster",
+        "A truck is seen on fire with sparks",
+        "Police wanted level increases to 3 stars"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "The flagged payoff is not there: no frame or transcript line shows the safe striking a police SUV, sending it spinning, or the truck punching through a fence. The frames only show the safe dragging and sparking behind the truck with three stars at night. The audio is largely incoherent rambling about what to call the object, and the clip is mostly night driving with no clear reaction to the moment, so a stranger has no setup-and-payoff to follow.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Boeshi drives through the night with three wanted stars while a stolen safe chained to the back of his truck bounces along the road, throwing sparks. Most of the clip is him trying to remember what the swinging object is called, finally settling on 'catapult'.",
+      "start": 17.3,
+      "end": 42.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -6884,8 +6905,17 @@
     "quote": "After looting jewelry in the warehouse heist, he runs to an orange getaway car, it explodes and catches fire, he drives the smoking wreck down an alley, launches it over a gate/fence, then gets out an",
     "why": "Total heist fail - his own getaway car is on fire, flies over the fence, and he dies seconds after escaping, with Boeshi raging about the car not driving",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Alright, I got that. Alright, quick. Alright, let's go. Oh, shoot. Shoot, no! I'm low, I'm low, I'm low, I'm low. Frick, I'm low. Oh, oh, let's go! Okay. Take the adrenaline. Let's go. Alright. Let's take the bag really quick. Let's take this. 74 on tape Come on, why is it such a bad car? Holy moly Jeez Can I not open the freaking door? Oh wait, I have to Man, this sucks Frick this bro Open, I don't know, I'm gonna die I'm gonna die before anything Bruh Get up the stairs for better aim Bro, Bro, I",
+    "reason": "The scout's description (warehouse heist, jewelry, getaway car exploding and catching fire, launching over a gate, dying after escaping) is not supported by the transcript or the frames. The frames show an intact orange Benefactor Nightshade Schafter next to the character and a fence with blue bins, plus one near-black screen where the official overlay is not visible. The talk is fragmented and needs outside context, there is no clear setup and payoff, and the claimed event cannot be verified.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Boeshi is mid-mission in GTA 6, low on health, grabs adrenaline and loots a bag, then complains that the getaway car is bad and that he can't open the door, saying he's going to die. No explosion, fire, heist loot or fence jump is shown or said in the window.",
+      "start": 25.6,
+      "end": 50.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -6901,8 +6931,10 @@
     "quote": "Small plane with critical engine damage and destroyed engine glides over the city at night trailing sparks, then skids across a dark field toward water and slams to a stop tilted in trees",
     "why": "Heist plane going wrong - will he land it or crash into the water? Boeshi is tense concentrating, then relieved shouting zero deaths when it stops",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "We're good! We're good! Doves. Doves. We're not banned, Singaporean government just hates me. Shit, I ain't gonna buy it yet. heh heh. Come Come on. Now. Arrgh. Ow! How's the bear? Ah, nothing like a hot bath and a handjob won't fix. Ah, yeah. should split up. What a man. What a man. You got a nice little dance teacher with a condo and a capri. Her Her husband don't know about me, so I'm hoping the IAA don't know about me. go. Yeah facts go to mission for that mission. We're gonna hit chapter 4 bruh Goated we did it He told me to handle it. Hey, Hey, hold this. Look, he's gonna want to know this stuff is here. Someone tried to bust a deal, and we were lucky to get out with all of it. Yeah, s",
+    "reason": "gameplay is black/loading for 42% of the clip"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -6918,8 +6950,17 @@
     "quote": "Boeshi takes the lowrider during the music video shoot, donuts through the purple-smoke crowd, the car flips/rolls over and dancers climb on the roof and dance on the moving car while he is laughing i",
     "why": "Insane vehicle physics on a music video set - a car flipping through dancers who then dance on the moving car is instantly shareable, and Boeshi's reaction sells it.",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "you guys still hear it when I when I move that live 3k man I get more live on that that right yeah do it accelerate why we get what holy music video let's go alright we did it we did it dogs I feel like I'd be sleeping can't but I can't yo bo shit can you read me a bedtime story man just listen to this or something You broke crazy speedy facts We're We're doing it I love hope I just hung ah don't look Cliff, chill out. Nah, I'm gonna be hard. I'm gonna be hard.",
+    "reason": "The transcript is scattered and incoherent (bedtime story jokes, half-sentences), there is no clear setup and payoff, and the scout's claimed car flip/rollover is not shown by the transcript, the on-screen text or the attached frames. The window is mostly a mission music-video scene with a mild 'we did it' line, which a stranger scrolling Shorts cannot follow.",
+    "judge": {
+      "score": 3,
+      "what_happens": "During a GTA 6 music video shoot scene, Boeshi drives a car through a purple-smoke set full of dancers while the on-screen dialogue jokes about needing a stunt driver. His own commentary is mostly mumbled and no clear payoff or reaction lands inside the window.",
+      "start": 8.9,
+      "end": 30.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -6935,8 +6976,27 @@
     "quote": "After crashing/stopping his car, Boeshi gets out, finds a dead iguana on the road he just hit, picks up the corpse - the game labels it ADULT GREEN IGUANA - and carries it in his hand while apologizin",
     "why": "Absurd GTA 6 animal interaction you can't do in other games, with Boeshi's genuine guilt ('I'm so sorry, rest in peace') - cute, funny and instantly shareable for strangers.",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "I'll draw LL person let's go did I just hit iguana no I'm so sorry hey rest in peace I don't believe in the corner let go on right now I know um i'll put i'll put him here put him here right right here and then can i can i pick up the traffic cone cone oh man i wanted to pick up the traffic cone and use it as like his like his like r.i.p stone i think i see it no that's not it what do I do okay looking for a car ours is red Randy what are we looking for how we how we look how we find oh",
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 6,
+      "clarity": 6,
+      "reason": "The guilt bit (apologising to a roadkill iguana, then carrying the labelled corpse) is a proven absurd-animal moment for this streamer, and 'did I just hit iguana' lands early. But the footage is very dark, the iguana is barely visible, and the apology only arrives at ~16s, so the payoff is late and the visual has to be carried by text.",
+      "hook": "He apologized to the iguana he hit",
+      "title": "Boeshi hit an iguana and apologized to its body 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "While driving in GTA 6, Boeshi realises he just hit an iguana, gets out and apologises to it ('I'm so sorry, rest in peace'). He then picks up the body — the HUD labels it ADULT GREEN IGUANA with THROW/DROP prompts — and carries it around while deciding where to put it.",
+      "start": 2.0,
+      "end": 26.0,
+      "judged_by": "deepseek-v4.1-flash"
+    },
+    "reason": "vision review: All five panels are GTA 6 gameplay (night street, car, HUD 'PICK UP' prompt), so the game check passes, and nothing here is graphic gore, nudity or a spoiler death — the streamer is remorseful rather than mocking, so brand safety is fine. The problem is the picture and the payoff: panels 2, 3 and 4 "
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -6952,8 +7012,10 @@
     "quote": "Jason chases Halifax through a salon and out the front door, Halifax turns and pepper-sprays him point-blank, the screen warps red/green and Jason stumbles around blind clutching his face",
     "why": "The chase ends in an instant humiliating fail - protagonist blinded by the NPC he's chasing - visual, funny and rewatchable for strangers",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Where is he? Stupid freaking Halifax bro Come on Are you still on them? Where'd he get to? I can't fucking see. Shit. Hold up. Right here. On him. Alright. Now we're chasing him. Get him, motherfucker. Come on. Come on, quick, quick. Get him, get him, get I'm I'm gonna fuck you up, man. Stop being a little fucking bitch about this. Damn, why are you fast as hell, bro? Jeez. Jeez. Jay, where are you? Not far. Good. Hurry, because he's one slippery motherfucker. It's like a little freaking weasel. Literally, like, like... Oh, shit. Come on. Oh, Oh, my God. was in the freaking roof.",
+    "reason": "already 3 clips from this stream today"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -6969,8 +7031,17 @@
     "quote": "Chasing Jason in the red sports car, Boeshi T-bones another car at a night intersection, spins 180 degrees with a smashed front, then drives off",
     "why": "Instant crash payoff right after 'time to let em rip' - clean wild crash and Boeshi covers his mouth laughing",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Yeah, you have to quick tap the drift. That's what you do Guys Guys your mouth big Mike don't say anything Where did you get that car from the dealership? Go shut up Be quiet require your mouth Damn why the embassy driver so good? How did change it pull that off? I was gonna say some Mike took all the words run on be quiet for rest Get out of here Even Jason made me a bro, but I",
+    "reason": "The streamer's own audio is incoherent mumbling ('Guys Guys your mouth big Mike don't say anything') with no quotable reaction, the frames only clearly show tyre smoke at a night junction rather than a confirmed wreck, and the window is mostly mission dialogue while driving. There is no followable streamer line or clear payoff, so the moment is too weak and ambiguous for a campaign that rejects weak clips.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Boeshi drives a red sports car through a night intersection during a mission with Jason and Lucia; the car spins out in a cloud of tyre smoke at the junction while he covers his mouth, then he drives on as the mission dialogue tells him not to worry about the car.",
+      "start": 5.0,
+      "end": 22.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -6986,8 +7057,10 @@
     "quote": "He gets out of his wrecked white car and walks into a parking lot mid-shootout: a woman in a red shirt is aiming a pistol over two bodies on the ground by a station wagon. He runs up, punches/ragdolls",
     "why": "He stumbles into a murder in progress and instead of helping, he knocks out the shooter and robs the dead bodies for $3k - absurd NPC violence with an instant cash payoff and genuine confused reaction",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "What is happening? What happened? Oh Let's not kill him well, I just take this money down three thousand let's go Come on let's go back to the ATM I guess Alright, dubs, we just got an easy 3000. Damn, why am I so low in health with the flip? Let's Let's see if there's any Oh Dubs, only 200 feet.",
+    "reason": "already 3 clips from this stream today"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7003,8 +7076,10 @@
     "quote": "In the bank lobby an NPC is shot and ragdolls over the circular SNB desk, landing upside-down on the floor logo with his legs kicking in the air while Boeshi keeps his gun on him and laughs in the web",
     "why": "Absurd ragdoll physics is instantly visual and funny out of context, and Boeshi's genuine laugh sells it as a loopable Short.",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "slick he thought it was he thought it was cool huh everyone in the middle everyone in the freaking middle oh what happened to the freaking yo uh we got it we got a casualty we got a little casualty He kinda was- Oh, he's back. How's that happen? 15 years- 13 years? Yeah, 13 years, by the way. There was one. There was one. Didn't took him to the fort. Facts, bro. Enter the elevator. Enter the elevator. Let's go. Alright, let's go. Enter the elevator. Enter the elevator. Let's go. let's go let's go let's go he's got an attitude a bad one copy that we shoot him trying to get you made knocked out the retard I'm stupid to let in our driver we're gonna die I'm gonna die",
+    "reason": "already 3 clips from this stream today"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7020,8 +7095,10 @@
     "quote": "Boeshi unloads an assault rifle into enemies across the yard by the green cars and they keep getting back up after falling, refusing to die",
     "why": "Absurd tank NPCs that won't die - strangers watch to see if they ever go down while Boeshi loses it comparing them to Hulk and Captain America",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "zombies all right all right how are you surviving assault rifle twin how you surviving an assault rifle oh done you dead you dead my aim on point right now How are you getting up? Who is this? The Hulk, bro? I have no more. God. Freaking Captain America by Mexican, bro. Holy moly. There you go. Oh, God. God. Got you. What? How are they standing up? Whoa, shoot him! Allah, thank you. What? What? Oh my god, he got a shotgun. Oh, come on. Got it! Where are you?",
+    "reason": "already 3 clips from this stream today"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7037,8 +7114,17 @@
     "quote": "A completely naked man sprints across the parking lot in the background while Lucia walks back toward the orange Ryder truck. Boeshi spots him: 'Oh is he naked? Yeah he's definitely naked.'",
     "why": "A naked NPC running in broad daylight is classic weird-NPC GTA gold a stranger will stop for, and Boeshi's shocked reaction sells it.",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "disintegrated a plastic cup what the heck was that we didn't even go did break okay oh is he naked he's definitely naked the freak too much is happening right now let's act like that never happened man all right let's call the statue guy bro my boss said I can take two days off, so we'll be able to watch your stream. Bet! Spruce! Spruce, he knew you were watching Boshi, that's why. That's why you got a day off. I told him, I'm like, hey, if you don't let Spruce off these days of work, I'm gonna bomb you. They be, they be, arg, where, be, yeah, Fetty? What are you talking about, Omnivore? Love your content, love you too, Twent. Ha, there's a naked guy. yes there wasn't a naked all right that ",
+    "reason": "The flagged moment is a naked NPC running through the parking lot, which is nudity and an automatic reject under the campaign rules regardless of how funny the reaction is. The rest of the window is mumbled chat talk about a viewer's days off and unrelated topics with no clear setup or payoff, so there is no usable alternative cut.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Boeshi is walking Lucia back toward the orange Ryder truck in a parking lot when a naked NPC sprints past in the background; Boeshi notices and reacts, then the clip turns into chat talk about a viewer's days off and other unrelated chatter.",
+      "start": 5.0,
+      "end": 22.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7054,8 +7140,9 @@
     "quote": "His damaged SUV veers off the highway onto a beach and crashes, he abandons it with his loot bag, runs into the lake and dives underwater swimming away from the 3-star police chase while Boeshi puts h",
     "why": "Unexpected payoff to the bank robbery - instead of a car getaway he escapes by diving into murky water, viewers stay to see if he gets away",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7071,8 +7158,17 @@
     "quote": "Jason parkours across rooftops after planting explosives, tries to climb down a red ladder/stairwell, misses it and tumbles down the stairs triggering the red WASTED screen",
     "why": "Classic heist-gone-wrong fail - a minute of careful rooftop parkour ends with him faceplanting down the exact stairs he was meant to climb, Boeshi yelling he was supposed to go down the freaking ladde",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Why did that happen? They got just infinite phone glitch, bro. You could have gone down the same way you came. They didn't have your description. Yeah, they did. It said Caucasian mail. I did all the cell towers, though. We're all good. Okay, now... I guess, do we call Karim or something? Heist planning. Okay, we're done. uh all done planted now now what karim peacock estate gable drive i don't know why i said it in that races are lame pete all right we're done with that so front up good now get out of here okay we got out all right um what else what else is there hey this kid's a little worse than we thought bruh It's all over Vice City. They saying, they saying it's out where the N-Words b",
+    "reason": "The window is heist-menu/phone-reading downtime, not a gameplay moment with a setup and payoff — Boeshi is scrolling mission texts and reading them out. Worse, the in-game message he reads aloud contains a racial slur and crude ethnic phrasing, which breaks the campaign rules (slurs/hate) and would put the channel at risk. The scout's description of rooftop parkour, a missed red ladder and a WASTED screen is not supported by the transcript or any attached frame, so it cannot be used.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Boeshi finishes the GTA 6 heist prep (cell towers rigged, 'Races are lame' mission done) and then scrolls through in-game phone messages, reading a text from Doak, Tyronne and Jason aloud — the message is written with a racial slur and crude ethnic phrasing. No rooftop parkour, ladder or WASTED screen appears anywhere in the window; the frames show Jason walking on a street and holding the phone.",
+      "start": 20.5,
+      "end": 43.1,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7088,8 +7184,10 @@
     "quote": "Jason and Lucia burst into a candlelit apartment during the escape and an elderly resident confronts them, yelling 'You got motherfuckers running up in my house! You ain't the police, bitch! Get out!'",
     "why": "Armed GTA robbers getting told off by an angry grandma in her own home flips the power dynamic - it's a weird NPC, quotable, and instantly shareable for GTA fans.",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "I gotta go back through here. Alright, I gotta go through here, I guess. Okay. Oh my god, I'm a shot, bro. Oh, it's the grandma! Oh Oh my god, this is a normal apartment, too! that annoys me about this game is the force of listening to how you gotta cater to Lucia for the freaking like if I was Jason I'd be pissed because you're my kid be careful behind you there's probably a helicopter yo mama it's Ben Michael Banks please bomb him oh oh we had to Oh yeah, we have to get out of here. My bad, I'm so sorry, Lucia. Easy. Easy. Shit. Dubbs. Dubbs. Dubbs, Dubbs, Lucia. Truck, Lou. Get the truck. in the truck.",
+    "reason": "gameplay is black/loading for 50% of the clip"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7105,8 +7203,10 @@
     "quote": "Inside the warehouse party a sandy pit is surrounded by a cheering crowd throwing money while two roosters fight. Boeshi bets on the purple rooster, watches it lose, and shouts 'I lost! Damn it!'",
     "why": "An illegal rooster-fighting ring in GTA 6 is absurd and novel, and the streamer betting and instantly losing is a clear payoff strangers will watch to the end for.",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "right yeah I'll be dressed Yeah, Yeah, we should have just worn our regular clothes is a freaking chicken fight, bruh Freaking chicken fight Where are we, bruh? What are we doing? Who is this, by the way? What are we doing? What are we doing, man? You should bet on it. No! Bet on which rooster? I guess in the game I could. The one that's more purple is going to win, bro. Trust. Trust. I'm going to focus on... Purple one winning. Trust. Trust. Trust. one winning. This is so sad. No. No. No. it. Damn it. I Damn Damn it. You know what I just remember of the South Park episode. the name unfortunately I understand I could I could assume what the name that that is oh my god it just reminds me it's",
+    "reason": "already 3 clips from this stream today"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7122,8 +7222,10 @@
     "quote": "Lucia walks into a warehouse cockfighting pit where roosters fight in a dirt ring while drunk NPCs crowd around tables cheering, and Boeshi keeps asking how to bet on a rooster and imitating the chick",
     "why": "Illegal cockfighting is a wild new GTA6 activity strangers have not seen, with a chaotic pit that reads in two seconds and Boeshi's confused betting reaction",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "I almost beat someone up. Because you didn't bet on the... Is that why? How do you bet? How do you bet on this? You ain't going to follow you. You know how many people I have asking me that? How do I bet on it? Bet on a rooster. How do you bet on a rooster? use that rooster as dinner put two homes I might take a look around how do I how do I bow on this rooster it's it's up it's up check in with Andrea where is she all right man you lying bro I didn't even I didn't even need a I need to check on Andrea liar you guys liars it's because I didn't go in Andrea that's that's why",
+    "reason": "already 3 clips from this stream today"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7139,8 +7241,10 @@
     "quote": "In the delivery bay Jason unloads a shotgun into a police NPC at close range and the NPC keeps standing back up, Boeshi yelling 'How are you still standing? Stay down!'",
     "why": "Absurd bullet-sponge NPC that won't die is instantly funny and relatable to any stranger, with Boeshi genuinely raging at it",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "I might die. Alright, open. I need this. Open! Come on. Create the zombies. Dubs. Alright, let me take... Good. Come on. Alright. How are you still standing? You bro, why can't these freaking NPCs take shotguns to the- HOW ARE YOU STILL UP? GET DOWN! STAY DOWN! Jeez, bro. Oh my god. That's over. No way you're getting up. No! I have no freaking- This is why I really like Jay. I'm under pressure. No, facts! Can you just- Can you put funk songs, King? No, not right now. Gosh darn it. Alright, it's our ride right there. You can drive in? Stick with me.",
+    "reason": "already 3 clips from this stream today"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7156,8 +7260,10 @@
     "quote": "A blast rips through the inside of the bus, sparks and shattered glass fill the cabin and debris flies past the windshield while Boeshi grabs his head in shock",
     "why": "Sudden unexpected explosion inside the vehicle plus his genuine shocked reaction is a shareable, loopable moment",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "come on there's getting so freaking intense oh oh shoot go all right with dubs hell yeah hell yeah shoot, my light is... My bad, normal civilians. Damn, their poderpotties destroyed. Dubs. Dubs. Dubs. Damn! Come on, come on, SWAT! Get the SWAT! Get the SWAT! Come on, come on! RELOADING!",
+    "reason": "already 3 clips from this stream today"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7173,8 +7279,17 @@
     "quote": "During the armored-vehicle police chase on the highway, a vehicle ahead explodes in a huge fireball and flips through the air as Boeshi yells 'Bam! Oh you're so done!'",
     "why": "Instant, story-free explosion payoff in the middle of a chase that a stranger gets in seconds",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "catch up catch up there you go there you go smart armored vehicle brick yeah damn I'm on my way brace for impact brace for impact I am oh it's done oh you're so done this is my kind of car this is me this guy guy was made for me this guy was made for me this guy was made for me oh let's go this guy was made for me Damn, Damn, that sign didn't even ever exist. sign never existed. Come on! Come on, jump, jump. Come on, Nicole. Come on, jump. Go through the door. W, W, me and my boys, we phase through the atoms,",
+    "reason": "The scout's flagged payoff is fabricated: there is no explosion, fireball or 'Bam!' anywhere in the transcript, and the attached frames show only a dark night highway chase with police cars and a five-star wanted level. What actually remains is repetitive night driving with a repeated line and no clear payoff event, and the on-screen mission text ('Pull alongside the bus', 'climb over and hang tight') reads as mid-mission driving rather than a self-contained moment. Dark, hard-to-read footage plus no payoff keeps it below the bar.",
+    "judge": {
+      "score": 6,
+      "what_happens": "Boeshi is in a five-star police chase at night in an armored vehicle, repeatedly declaring 'this guy was made for me' about the car while cops close in from every side.",
+      "start": 26.5,
+      "end": 43.4,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7190,8 +7305,9 @@
     "quote": "The motorcycle T-bones a car at an intersection, catapulting Jason and Lucia off the bike in a ragdoll flip and roll across the road before Jason gets up and walks it off",
     "why": "Instant wild crash/ragdoll chaos with Boeshi's genuine 'Damn! Damn!' reaction - slapstick GTA physics that hooks in the first seconds",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "reason": "too close to an existing clip from this VOD (<360s)"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7207,8 +7323,17 @@
     "quote": "On the night highway exit ramp in the white Bravado Buffalo he clips the concrete barrier, sparks fly, the car spins sideways and the whole left side is crumpled as he recovers and keeps driving damag",
     "why": "Randy had just texted 'DON'T DAMAGE THE CAR! That's less $$$' and he immediately wrecks it, then jokes to his clipper MJ 'you didn't see anything' - instant setup/payoff irony a stranger gets with no ",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "buck me don't worry buck we go keep getting go to that hold the gold shoot we need reverse reverse time Oh, maneuvered. God damn it. Maneuvered. Be Loki maneuvered. You know what I'm best for? This is Tommy Guy from New Fresh Bird. Stop, Tommy! Stop! Stop, MJ Cliffs. You didn't see anything. Gosh darn it. You aren't... None of this happened. MJ... MJ... Stop! It's in heaven. you acting like driving a GTA easy bro no no sound like toad",
+    "reason": "The crash described in the scout note is not visible in the attached frames, and the transcript is too incoherent and scattered to establish a clear setup and payoff. A stranger scrolling Shorts would not understand what happened without outside context.",
+    "judge": {
+      "score": 3,
+      "what_happens": "The streamer drives a white car at night, says \"God damn it,\" then later tells MJ \"You didn't see anything\" and \"None of this happened.\" The transcript is too scattered and the frames do not clearly show a crash or specific event to confirm what he is reacting to.",
+      "start": 0,
+      "end": 0,
+      "judged_by": "nemotron-vl-free"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7224,8 +7349,17 @@
     "quote": "He finds a remote on the desk and turns on a painting that is secretly a TV, then panics and scrambles to turn it off because it shows haram content he refuses to show.",
     "why": "Funny streamer-brand situation - his loyal-man panic to kill the TV is a genuine, relatable reaction strangers would share.",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "scared of this game bro i just wanna i just wanna like be safe as hell oh there's a real remote remote time time the painting what was the painting i didn't see wait what is the painting oh that okay we're we're not watching ah can we like lot watch this open the window okay okay open. W-W- Open, open quick. Oh, funny. W-W-W. Let's go. Let's go, let's go. Come on, come on, secure. Attach, let's go. Let's go, quick, quick, quick, quick. Let's go, let's go, let's go. Let's go, quick, quick. Let's go, get the save. What if it is stream is already recorded? What do you mean? It's not pre-recorded. I do answer, bro. I'm just trying to play the game.",
+    "reason": "The flagged moment is mumbled and incoherent: the scout's 'haram content' detail appears nowhere in the transcript, the on-screen text or the frames, so the setup cannot be told to a stranger without inventing it. The only clear visuals are a wall screen and a vault door, and the second half is repetitive 'let's go, quick, quick' mission urgency with no payoff, ending on chat meta about the stream being pre-recorded. No clear setup and payoff, no quotable reaction.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Boeshi is inside a GTA 6 house, spots a remote and switches on a wall screen hidden behind a painting; he mumbles about the painting, says 'we're not watching' and asks to open the window. The rest of the window is him rushing a winch/safe mission ('let's go, quick, quick') and then chatting with chat about whether the stream is pre-recorded.",
+      "start": 4.0,
+      "end": 28.0,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7241,8 +7375,17 @@
     "quote": "Jason runs off the sidewalk into the street and a passing sedan clips him, ragdolling him across the road before he gets up and keeps running",
     "why": "Instant GTA ragdoll payoff - the protagonist gets taken out by traffic mid-run, a visual fail strangers will rewatch",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Give you a lemonade that is very that has that has no sugar Okay, they're matching I don't want to mess them up. That's too cute. I deserve that Alright, let's find like a let's find like a motorcycle we need a motorcycle somewhere I literally useless yeah yeah yeah was your account being user the Singaporean government government asked that man okay we're gonna find but I'm about to sneeze again heh. Ha ha ha. Come on, come on, come on. Ah, which car should we get? Hmm.",
+    "reason": "The window has no streamer reaction to the collision - Boeshi keeps talking about lemonade, cute matching things and finding a motorcycle while the fall happens, and the scout's 'passing sedan' does not match the frames (a van, and the fall could be a trip near the construction site). The rest of the transcript is incoherent ('was your account being user the Singaporean government government asked that man'), so a stranger would hear unrelated chatter over a fall with no payoff line to land it.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Jason sprints off the sidewalk into the road while Boeshi is mid-conversation about lemonade and finding a motorcycle; the attached frames show a van right on top of him and then Jason sprawled forward on the ground near a construction site sign. Boeshi never reacts to the collision on the mic.",
+      "start": 9.7,
+      "end": 24.7,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7258,8 +7401,27 @@
     "quote": "After clearing the Casa Guardia guards inside and out, Boeshi runs out the back gate with a 2-star wanted level, jumps in an orange sports car to escape, reverses straight into a fence, gets stuck sid",
     "why": "Ironic heist fail: he wins the whole shootout then loses everything because the getaway car won't move, and Boeshi rages at the car for swerving instead of going straight",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Come on, come on, gimme something, come on zombies, alright, we don't have enough time, we have no time, we have no time, we have no time, let's get the car, let's get the car, quick, quick, quick, let's get the car, quick, quick, alright. Why is this car horrible? Why is this car horrible? Okay, bro. It's over. Why is this? Why did it do that? Why did it do that? Why? Why? Why did it move to the side? It's supposed to go straight. Sorry. Sorry. If I had shotgun or sliders, why is shotgun or silencers frying you, huh? It sounds cool. I spat on my monitor, I friggin got angry. Dude, Dude, your face red? I couldn't tell. Press out there in R3 as you're aiming, very helpful. Yeah, Yeah, I shoul",
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 5,
+      "payoff": 5,
+      "clarity": 7,
+      "reason": "The ironic beat (wins the shootout, then loses to a getaway car that slides sideways) is real and the webcam rage sells it, but the first 3 seconds are just 'quick, quick, quick' with no hook, and the back half is the same 'why is this car horrible' line repeated, so it reads as a mild 'same' rather than a laugh.",
+      "hook": "He won the shootout. The car won.",
+      "title": "Boeshi survived the shootout but not the getaway car 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 7,
+      "what_happens": "With a two-star wanted level on screen, Boeshi grabs a car to make his exit, but the car slides sideways instead of going straight. He argues with the car out loud and admits he got so angry he spat on his monitor.",
+      "start": 12.3,
+      "end": 37.2,
+      "judged_by": "deepseek-v4.1-flash"
+    },
+    "reason": "vision review: The hook 'He won the shootout' is misleading because the clip ends with a 'Wasted' screen, indicating the character died. The title 'survived the shootout' is also factually incorrect based on the visual evidence of the death screen. This creates a misleading narrative for the viewer. [failed: hook_"
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7275,8 +7437,17 @@
     "quote": "His smoking, engine-damaged sedan loses control on the highway, smashes the guardrail and flips off the road onto grass under the overpass with the engine destroyed",
     "why": "Abrupt, spectacular mission-ending crash in GTA 6 leaves him stranded on a busy highway - viewers stay to see how he gets out of it",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Uh-huh. Baby, I got mine. I got mine. Uh-huh. Baby, I got mine. Who's calling? Raoul. Yo, Raoul. Any good car? Hey, you're getting along with a hard one. This thing's on its way out. Alright, I guess we're taking this car. Yeah, well, since I got to know I'm safe, Cracker. I'm thinking we need to go. You think this guy had a tracker? Let's see. I do got a tracker. Damn it. Dubs. We did it. Uh. Hmm. Maybe this car. Maybe this car. Let's take this car. Yeah. I'm a sovereign citizen. My bad. I'm sorry. Wait. We're getting in the car. Let's go. Alright. Dubs. Alright. Alright. Didn't kill anybody. a little Grand Theft Auto. Yeah, man.",
+    "reason": "The scout's description (smoking sedan smashes the guardrail, flips off the road, engine destroyed) is not shown by the transcript or by any attached frame - the frames show ordinary night driving, a character running past traffic and a character opening a car door, no crash. What is left is a mission phone call about a safecracker and a vault that needs outside context, plus a car swap, with no clear setup and payoff for a stranger scrolling Shorts.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Boeshi drives a car at night while on a group call with Raul about the vault job, finds out the car has a tracker, ditches it and picks another one, joking 'I'm a sovereign citizen' as he gets in. No crash, guardrail hit or flip appears in the transcript or in the attached frames.",
+      "start": 36.0,
+      "end": 60.4,
+      "judged_by": "deepseek-v4.1-flash"
+    }
   },
   {
     "campaign_id": "boeshi-gta6",
@@ -7292,7 +7463,26 @@
     "quote": "From the bed of a moving pickup at night, Boeshi sprays a police SUV with a machine gun, sparks fly and the SUV flips/rolls off the muddy road into water as more cruisers pile in behind",
     "why": "Wild police-car flip from truck-bed gunfire in a chaotic chase, with Boeshi shouting about blowing out engines",
     "found_at": "2026-12-04T15:30:33+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "entire damn car how are you how's this monk still driving his car bruh hell yeah we blew out that engine we blew out that engine we're too good we're too good There you go, head shots, ahhhhhhhhh! There There you go, blew up that engine, ahhhhhhhhh! AHHHHH! HAHA! Alright, we got him. There you go, blew out the engine. Got him. Come on. He's Oh, Oh, let's go! The truck! Truck seat! Holy Holy",
+    "final": {
+      "overall": 4.0,
+      "stop_scroll": 4,
+      "payoff": 5,
+      "clarity": 6,
+      "reason": "The flipped cruiser is a real visual, but the opening frames are dark night footage with no readable subject, and this streamer's hits are character/comedy moments (fries, creepy character, speech) while his action-chaos cuts sit at 270-280 views. Solid clip, wrong lane.",
+      "hook": "He blew the engine. Then the car flipped",
+      "title": "Boeshi blew out the engine, then the police car flipped 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Boeshi is in the bed of a moving pickup at night with a four-star wanted level, firing at the police cars chasing him. He shouts that they blew out an engine and that they're 'too good', then screams as more shots land.",
+      "start": 13.0,
+      "end": 31.0,
+      "judged_by": "deepseek-v4.1-flash"
+    },
+    "reason": "final judge 4: The flipped cruiser is a real visual, but the opening frames are dark night footage with no readable subject, and this streamer's hits are character/comedy moments (fries, creepy character, speech) while his action-chaos cuts sit at 270-280 views. So"
   }
 ]
