@@ -1,123 +1,6 @@
 [
   {
     "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "t": 35254.433,
-    "score": 2.279747485349476,
-    "win_start": 35209.433,
-    "win_end": 35284.433,
-    "found_at": "2026-12-01T20:46:33+00:00",
-    "status": "error",
-    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*35209.43-35284.43', '-o', '/tmp/clipper/src_dasgasd3m-ruckus_kickvod-01a22fea-fcb_35254.mp4', 'https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D']' returned non-zero exit status 1."
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "t": 37699.433,
-    "score": 2.094132092456729,
-    "win_start": 37654.433,
-    "win_end": 37724.767,
-    "found_at": "2026-12-01T20:46:33+00:00",
-    "status": "rejected",
-    "heard": "You're useless. You're useless, bitch. No, I do not. Nigga say you want to bite at this prom rave. The fuck am I listening to? I'm selling too many drugs. I'm selling too many drugs. Bitch, I ain't selling no love. You better run me the door. Okay, okay, okay, okay. Get like white girls like them OJ. I I got that juice. me today's a good day. Oh, shit. I've been trapping, trapping, trapping all day. All day. I got that. Might get off. Oh, man, I might get off. I'm getting tired. I'm getting tired. I'll be back when I wake up, y'all. Lay out, sexy ass niggas, man.",
-    "seen": {
-      "summary": "The player navigates through a dark, neon-lit nightclub interior before opening the pause menu to exit the mission.",
-      "events": [
-        "Player walks through a crowded club",
-        "Mission menu appears on screen",
-        "Player exits the mission"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: Only chat, no game action or reaction"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "t": 36259.433,
-    "score": 2.091993364698769,
-    "win_start": 36214.433,
-    "win_end": 36289.433,
-    "found_at": "2026-12-01T20:46:33+00:00",
-    "status": "rejected",
-    "heard": "No, I'm out of there. Like my nigga, you fucking shitty driver. Dude, that's why you crash. Stupid dumb bitch. Not happening. Not happening. I don't press brakes. I don't press brakes. I don't press brakes, fuck nigga. I'm nasty. You're not catching up. I shit on you niggas by a landslide, boy. Shitty ass, nigga. Easy. Easy. Easy. I have a speaker at my drive. I have a speaker. I have you on speaker at DriveThru at Starbucks. Shush. Fuck your speech. Fuck you. Bitch. Yo! That was great! Oh, Iago! You should start to get drunk again! That's right, you did well! Me? Me? Yeah, like you could really drive, bro.",
-    "reason": "prefilter: 4 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "t": 35999.433,
-    "score": 1.8495592841082553,
-    "win_start": 35954.433,
-    "win_end": 36029.433,
-    "found_at": "2026-12-01T20:46:33+00:00",
-    "status": "rejected",
-    "heard": "wait can I use my bike on this yeah I am winning this shit I'm winning this shit niggas is getting killed I feel like the bike is the cheapest thing to upgrade on this fucking game. I gotta repi- Like, come the fuck on, nigga! Yo, GTA, update your fuck- No, I'll kill you, I'll kill- I I will fucking rape you. fuck that. You You wanna hit my- ass, nigga. Alright. Alright. Alright. Alright. Fuck this. Alright. Now you can't go home to your family. Fucking Fucking faggot. my god nigga kill yo self.",
-    "reason": "prefilter: 5 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "t": 37074.433,
-    "score": 1.620499727503125,
-    "win_start": 37029.433,
-    "win_end": 37104.433,
-    "found_at": "2026-12-01T20:46:33+00:00",
-    "status": "rejected",
-    "heard": "Shit. Unit to be advised, still trying to get a description of our suspect. Alright we got some About shit. five Some bands. light shit. We're out this hell. Any unit in the area, respond as available. Any unit in the area, respond as available. Any unit in the area, copy arrival. Easy money. easy money easy money oh oh my fucking god I did not know oh my fucking god wrong road dude fuck I'm just fucking myself over a better way nigga how fast am i going",
-    "seen": {
-      "summary": "The streamer is seen in a gun store before riding a motorcycle through city streets at night.",
-      "events": [
-        "Player character inside a gun store",
-        "Player riding a motorcycle on a highway",
-        "Player passes a yellow van"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: Only chat, no game action"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a22fea-fcb8-72a7-9bb1-4fdc0738f05b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
-    "t": 37389.433,
-    "score": 1.5588967210068911,
-    "win_start": 37344.433,
-    "win_end": 37419.433,
-    "found_at": "2026-12-01T20:46:33+00:00",
-    "status": "rejected",
-    "heard": "Oh yeah. Oh shit booty. Booty booty booty nigga booty. Booty Booty everywhere nigga booty. What's up? Listen, she said D's in the changing room Let's go To To my motorcycle Like a arm like 50,000 Down Down Down Down Hey, come on through. The down's just about to go. Down. Put Put the label now, huh? Get used to it. been done with you. Here's to that, bitch. Right. Girls, y'all got everything Water, bourgeois, Water, water. water.",
-    "seen": {
-      "summary": "The player character enters a nightclub, watches a performance, and interacts with NPCs in a changing room.",
-      "events": [
-        "Character walks from street into club",
-        "Dancer performs on stage",
-        "Character enters changing room",
-        "Character talks to another woman"
-      ],
-      "action": 1,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No game action or funny line detected"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
     "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
     "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
@@ -9086,5 +8969,149 @@
       "end": 38.3,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a23fc5-a070-772b-8931-29dd231ba74b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a23fc5-a070-772b-8931-29dd231ba74b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a23fc5-a070-772b-8931-29dd231ba74b",
+    "t": 15706.336,
+    "score": 1.7126085612653492,
+    "win_start": 15661.336,
+    "win_end": 15736.336,
+    "found_at": "2026-12-04T21:31:30+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I prefer to buy China, lechosa, melon, pineapple, banana in a tricycle. foreign CALLATE, CALLATE, NO SABES LO CUTO PASER, SABES LO QUE NO PASA MA QUE ALLEGAR CALLATE, TÉCALLE SUERTA, TÉCALO PARA, CALLATE, CALLATE, NO SABES LO CUTO PASER, SABES LO QUE NO PASA MA QUE ALLEGAR Me too.",
+    "seen": {
+      "summary": "The player rides a motorcycle at night, crashes at an intersection, and then enters a convenience store.",
+      "events": [
+        "Player rides motorcycle on a dark road",
+        "Motorcycle crashes and rider falls",
+        "Player enters a convenience store",
+        "Player stands near a counter"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No clear streamer reaction or quotable line; transcript is scattered song lyrics, most of the window is plain night driving with sparks and a brief fall, and the bike-inside-store moment has no setup and reaction a stranger can follow. Weak per campaign rules.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Dom rides a sparking motorcycle at night, falls in an intersection, then rides into the Leonida Truck Stop store and maneuvers near the counter, with no clear spoken reaction in the transcript.",
+      "start": 48,
+      "end": 70,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a23fc5-a070-772b-8931-29dd231ba74b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a23fc5-a070-772b-8931-29dd231ba74b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a23fc5-a070-772b-8931-29dd231ba74b",
+    "t": 15301.336,
+    "score": 1.5278534405690831,
+    "win_start": 15256.336,
+    "win_end": 15331.336,
+    "found_at": "2026-12-04T21:31:30+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "I foreign the world the the producer m 47 the world with the 46 that comes from capotillo, from the Republican Republic, where no one is, and your real Kikeyan is the real Kikeyan. papi. Diablo.",
+    "seen": {
+      "summary": "A player rides a motorcycle through city streets and along a highway, passing under overpasses and other cars.",
+      "events": [
+        "Player rides a motorcycle along a highway",
+        "Player passes under an overpass",
+        "Player rides alongside other vehicles"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Only plain motorcycle driving with no setup, payoff, or streamer reaction; transcript is mumbled, incoherent and mostly music/other audio, so there is no stranger-followable moment.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom rides a motorcycle along highways and bridges following the GPS route. There is no crash, NPC interaction, funny line, or clear reaction from the streamer in the window.",
+      "start": 0,
+      "end": 20,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a23fc5-a070-772b-8931-29dd231ba74b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a23fc5-a070-772b-8931-29dd231ba74b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a23fc5-a070-772b-8931-29dd231ba74b",
+    "t": 15501.336,
+    "score": 1.497638288822653,
+    "win_start": 15456.336,
+    "win_end": 15531.336,
+    "found_at": "2026-12-04T21:31:30+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "oh I'm gonna get you. foreign I",
+    "reason": "too little speech (7 words)"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a23fc5-a070-772b-8931-29dd231ba74b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a23fc5-a070-772b-8931-29dd231ba74b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a23fc5-a070-772b-8931-29dd231ba74b",
+    "t": 13951.336,
+    "score": 1.3728726034731351,
+    "win_start": 13906.336,
+    "win_end": 13981.336,
+    "found_at": "2026-12-04T21:31:30+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "This a solo race or what? Yeah, it's a solo race. Solo race. Solo race. Solo race. Solo race. This a fucking solo race. You niggas, this fucking tartar sauce. You niggas, this fucking shit. Easy, nigga. Easy. Easy, nigga. You niggas, easy. What kind of engine you got in that beater bro? Nigga this ain't no fucking beater you dumbass bitch What the fuck wrong with you? It's your fucking mouth pussy Easy Easy Easy Easy Easy Easy bitch you niggas is not fucking like me easy I'm gonna get sucked where are you at",
+    "reason": "prefilter: 7 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a23fc5-a070-772b-8931-29dd231ba74b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a23fc5-a070-772b-8931-29dd231ba74b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a23fc5-a070-772b-8931-29dd231ba74b",
+    "t": 14206.336,
+    "score": 1.289795327292502,
+    "win_start": 14161.336,
+    "win_end": 14236.336,
+    "found_at": "2026-12-04T21:31:30+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Motherfucker, I'm ill They say I'm rappin' like H.J.S. Big Mac Andre 3000 Where is Erica Baidu at? Who dat? Who dat? Said Said it won't be Lil Wayne My name ain't Dick, but I keep that flame who dat wanna? Who Who dat wanna? dat for that parlor? And I be the shit like you got loose vows And I don't owe you like two pounds But I rather be full of the powers Than to be in the pen sharing showers Tony Tony this girl was ours And the bible told me every girl was sour Don't pay the guard and I don't pay the flowers Call me Mr. Carter, Mr. Long Mower Boy I got so many bitches like I'm Mike Lowry Even Gwen Stefani said she couldn't doubt me Motherfucker I say life ain't shit without me Phone beds f",
+    "seen": {
+      "summary": "A streamer drives a purple sports car through sunny city streets, passing various buildings and traffic.",
+      "events": [
+        "Player drives a purple sports car through city streets",
+        "Car passes traffic cones and other vehicles"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Plain driving only with no setup, payoff or streamer reaction; transcript is song lyrics, not commentary, and frames show no interesting event, so a stranger has nothing to follow.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom drives a purple car through city streets while a rap song plays; he shows no reaction and no crash, glitch or other event occurs in the frames.",
+      "start": 8.5,
+      "end": 28.5,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a23fc5-a070-772b-8931-29dd231ba74b",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a23fc5-a070-772b-8931-29dd231ba74b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a23fc5-a070-772b-8931-29dd231ba74b",
+    "t": 13821.336,
+    "score": 1.2426127841276309,
+    "win_start": 13776.336,
+    "win_end": 13851.336,
+    "found_at": "2026-12-04T21:31:30+00:00",
+    "status": "rejected",
+    "backfill": true,
+    "heard": "Watch the breakdown. Watch the breakdown, pussy nigga. Watch the breakdown. Locked in. Fuck! Let's go. Dumbass nigga flipped over. Retarded ass nigga. fuck that bitch ass nigga easy easy fuck his niggas talking about I ain't even looking back get the fuck out my way bitch get the fuck out my way bitch killing niggas next race let's go let's go next race let's go tell you bro watch the breakdown Online is gonna be over, yo. Nigga said keep up. Precease the fucking crash. What a dork. The fuck I'm...",
+    "reason": "prefilter: 8 slurs in the window"
   }
 ]
