@@ -8767,39 +8767,41 @@
     "funny": 8.0,
     "quote": "Quietly looting a dresser upstairs in the modern mansion, the homeowner in a towel walks into the bedroom and Foltyn shoots him point-blank in the chest, then tries to loot the body and designer bags ",
     "why": "Stealth robbery instantly becomes a heist-gone-wrong shooting of a towel-clad homeowner, with his shocked 'right in the heart' reaction - absurd GTA payoff a stranger gets in seconds.",
-    "found_at": "2026-12-05T15:01:23+00:00",
+    "found_at": "2026-12-05T15:32:21+00:00",
     "status": "rejected",
     "vscan": true,
     "heard": "Okay, let's go upstairs upstairs. Oh, who's that? Who's that? He doesn't notice me though. He doesn't notice me though. Okay, okay, okay. Safe, safe, safe. Break in. Oh my gosh. Hurry up, hurry up, hurry up, hurry up. The cops are here. The cops are here. Break in! Ow! Oh my gosh. Okay, right in the heart. I don't care. I'm sorry, bro. I'm sorry, old guy. How much money you got? How much money you got? Oh, he's got. Wait, he's got the goods. How do I steal? Let's not let me steal. Guys, I'm pressing triangles. Let's not let me steal. Look at this. I'm pressing triangles. They got designer bags everywhere, by the way, so we should be able to steal something. Oh, they have a lot of clothes in ",
     "seen": {
-      "summary": "A character explores a modern apartment, moving from a seating area to a desk and opening a drawer before a red screen flash occurs.",
+      "summary": "A character explores a modern apartment, moving between a desk, kitchen, and seating area while a streamer watches.",
       "events": [
         "Character moves from seating area to desk",
-        "Character opens a drawer",
-        "Screen flashes red indicating damage or death"
+        "Character opens a kitchen drawer",
+        "Screen displays a black and white image of a person",
+        "Red screen flash effect occurs"
       ],
-      "action": 2,
+      "action": 1,
       "gameplay": true,
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 8.0,
-      "stop_scroll": 7,
-      "payoff": 8,
-      "clarity": 8,
-      "reason": "The towel-clad homeowner shooting and instant apology are an absurd no-way beat; a strong text hook can carry the slow first seconds. Likely beats 2k views.",
-      "hook": "He shot the towel guy, then apologized",
-      "title": "Foltyn shot a towel-clad homeowner, then apologized 💀",
+      "overall": 6.0,
+      "stop_scroll": 5,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The shooting of the towel-clad homeowner plus the instant 'I'm sorry, old guy' apology and body-looting is a genuine absurd GTA moment, but the first 3 seconds are just quiet sneaking and the shot doesn't land until ~10s in, so the hook is soft for Shorts.",
+      "hook": "Shot the towel guy, then apologized",
+      "title": "Foltyn robs a mansion and apologizes to the man he shot 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
+    "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn sneaks upstairs to loot a safe in a mansion, the homeowner walks in and Foltyn shoots him in the chest, then apologises and tries to loot the body and designer bags.",
-      "start": 0.0,
-      "end": 24.0,
+      "what_happens": "Foltyn sneaks upstairs to loot a house, then shoots the towel-clad homeowner point-blank when he walks in, apologizes, and tries to loot the body and designer bags.",
+      "start": 3.8,
+      "end": 26.9,
       "judged_by": "video:meta/muse-ember"
     },
-    "reason": "vision review: Shot then apologized is shown, but gameplay is GTA V RP not GTA 6, the safe-breaking middle is dark grey/unreadable with a green flash, and the shooting payoff is unclear as the NPC keeps walking and body-looting is not shown. [failed: gta_gameplay, clear_picture] [score 4 < 6]"
+    "reason": "vision review: Towel guy appears in doorway and player aims, but he never falls, is hit visibly, or is looted - he remains standing after 'RIGHT IN THE HEART' and player returns to the safe. Apology is captioned but the shooting payoff claimed in hook/title is not visible, making it misleading. Safe-breaking segme"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9003,16 +9005,16 @@
     "funny": 7.0,
     "quote": "Inside a mansion he whistles to lure two security guards over one by one and chokes them out stealthily, says 'we're doing this perfectly', then a third guard instantly spots him and he panics and run",
     "why": "Perfect stealth setup to instant heist-gone-wrong payoff, with tension and Foltyn's genuine reaction when it falls apart",
-    "found_at": "2026-12-05T15:01:23+00:00",
-    "status": "rejected",
+    "found_at": "2026-12-05T15:32:21+00:00",
+    "status": "rendered",
     "vscan": true,
     "heard": "oh my gosh he's coming this way oh oh my gosh i'm so smart i'm so smart i'm so smart he's he's coming this way he's coming this way wait is he stopping i'm starting yes he stopped oh yes it was nothing grabbing him come here come here oh yes yes yes yes yes choked him out oh my gosh okay now we're gonna we're gonna call him over here can i call him over here come here come here come here grab him grab him grab him grab him let's go let's go let's go guys we're doing this perfectly no they see me never mind we did not do this perfectly okay here's what we're gonna do we're just gonna run upstairs and take money oh my gosh oh my gosh excuse me excuse me sorry oh my gosh i said we're gonna do t",
     "seen": {
-      "summary": "The player character walks through a modern house interior, moving from the living area towards a window and doorway.",
+      "summary": "The player character walks through the interior of a modern house, moving from the living area towards a doorway.",
       "events": [
         "Player character walks through the house",
-        "Player character approaches a doorway",
-        "Player character looks out a window at a person outside"
+        "Character approaches a doorway",
+        "Character stands near a wall"
       ],
       "action": 1,
       "gameplay": true,
@@ -9023,19 +9025,19 @@
       "stop_scroll": 7,
       "payoff": 7,
       "clarity": 7,
-      "reason": "The choke is on screen and the self-own lands fast: 'we're doing this perfectly' flips to 'we did not do this perfectly' plus 'this is not silent quick' — a real ironic payoff with his genuine panic, not just talk. Slightly weaker hook than the top clips since the first seconds are just luring a guard, but it's tight at 24s and the fall-apart is visible.",
-      "hook": "Perfect stealth. Then a third guard appears",
-      "title": "Foltyn's perfect stealth run lasted 4 seconds 💀",
+      "reason": "The stealth setup and instant spotted panic are clear and funny, but the first seconds are just luring and Foltyn's clips have low view history.",
+      "hook": "He said perfect, then got spotted",
+      "title": "Foltyn said perfect, then got spotted 😭",
       "model": "deepseek/deepseek-v4.1-flash"
     },
+    "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn lures a guard over and chokes him out, saying they're doing this perfectly, then another guard spots him and he panics and runs upstairs. He admits his silent and quick plan is neither silent nor quick.",
+      "what_happens": "Foltyn calls a guard over and grabs him, saying they're doing it perfectly, then gets spotted. He panics, abandons the silent plan, and runs upstairs to take money.",
       "start": 22.9,
       "end": 46.7,
       "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Stealth-fail hook is supported - he lures and grabs guards, claims perfectly, then is spotted and runs upstairs - and picture is clear with no brand issues, but this is GTA 5 RP gameplay, not GTA 6: GTA V-era models/UI, weapon wheel and house interior. Wrong game for a GTA 6 campaign, plus a brief w"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
