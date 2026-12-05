@@ -189,6 +189,62 @@ def detect_facecam(src: Path, start: float, end: float) -> tuple[int, int, int, 
     return bx, by, bw, bh
 
 
+def detect_border_cam(src, start, end, color="cyan"):
+    """Find a webcam drawn inside a coloured frame (Foltyn: bright cyan border, top-left). Returns the crop box for
+    the top panel (same shape rules as detect_facecam) or None. 5 Dec: his cam is small (~23% of the width), so the
+    face detector called it "too small to split" and those clips lost the webcam."""
+    try:
+        import cv2
+        import numpy as np
+    except ImportError:
+        return None
+    ranges = {"cyan": ((85, 120, 140), (112, 255, 255))}
+    lo, hi = ranges.get(color, ranges["cyan"])
+    cap = cv2.VideoCapture(str(src))
+    W0 = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)) or 1920
+    H0 = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT)) or 1080
+    boxes, looked = [], 0
+    for i in range(9):
+        cap.set(cv2.CAP_PROP_POS_MSEC, 1000 * (start + (end - start) * (i + 0.5) / 9))
+        ok, frame = cap.read()
+        if not ok:
+            continue
+        looked += 1
+        hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
+        mask = cv2.inRange(hsv, np.array(lo, np.uint8), np.array(hi, np.uint8))
+        mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8))
+        cs, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        best = None
+        for c in cs:
+            x, y, w, h = cv2.boundingRect(c)
+            if not (0.10 * W0 <= w <= 0.50 * W0 and 0.12 * H0 <= h <= 0.60 * H0):
+                continue
+            near_x = x < 0.06 * W0 or x + w > 0.94 * W0
+            near_y = y < 0.08 * H0 or y + h > 0.92 * H0
+            if not (near_x and near_y):
+                continue
+            # a frame, not a blob: its edges are coloured, its middle mostly isn't
+            t = max(6, int(0.012 * W0))   # his border is ragged and ~9 px thick: look at a band, not a line
+            edge = np.concatenate([mask[y:y + h, x:x + t].ravel(), mask[y:y + h, x + w - t:x + w].ravel(),
+                                   mask[y:y + t, x:x + w].ravel(), mask[y + h - t:y + h, x:x + w].ravel()])
+            inner = mask[y + h // 4:y + 3 * h // 4, x + w // 4:x + 3 * w // 4]
+            if edge.mean() < 0.30 * 255 or inner.mean() > 0.10 * 255:
+                continue
+            if best is None or w * h > best[2] * best[3]:
+                best = (x, y, w, h)
+        if best:
+            boxes.append(best)
+    cap.release()
+    if looked < 4 or len(boxes) < 0.5 * looked:
+        return None
+    x, y, w, h = (int(np.median([b[k] for b in boxes])) for k in range(4))
+    bw = min(W0, max(w, int(W0 * 0.30)))          # same look as the clips the owner approved (min 30% of the width)
+    bh = min(H0, int(bw * 640 / 1080))
+    bx = max(0, min(W0 - bw, int(x + w / 2 - bw / 2)))
+    by = max(0, min(H0 - bh, int(y + h / 2 - bh / 2)))
+    return bx, by, bw, bh
+
+
 def _probe_size(src: Path) -> tuple[int, int]:
     r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                         "-of", "csv=p=0", str(src)], capture_output=True, text=True, timeout=60)
@@ -412,7 +468,8 @@ def _filter_vertical(layout: str, ass_path: Path, overlay_img: Path | None = Non
 def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict], hook: str, tag: str,
                  disclosure: bool, layout: str, name: str, overlay_img: Path | None = None,
                  trim_silence: bool = True, min_len: float = 0.0, teaser_at: float | None = None,
-                 setup: str = "", ending: str = "", facecam_box=None, blur_subs: bool = False) -> Path:
+                 setup: str = "", ending: str = "", facecam_box=None, blur_subs: bool = False,
+                 facecam_border: str | None = None) -> Path:
     """teaser_at: moment (seconds in the source window) shown as a 1.6 s cold open before the clip, with the hook.
     setup / ending: short storytelling lines shown at the start / end of the clip."""
     out = OUT / f"{name}.mp4"
@@ -421,7 +478,9 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
     extra = ["-i", str(overlay_img)] if overlay_img else []
     face = None
     if layout in ("auto", "split"):
-        face = (fixed_facecam(src, facecam_box) if facecam_box else None) or detect_facecam(src, rel_start, rel_end)
+        face = ((fixed_facecam(src, facecam_box) if facecam_box else None)
+                or (detect_border_cam(src, rel_start, rel_end, facecam_border) if facecam_border else None)
+                or detect_facecam(src, rel_start, rel_end))
     segs = speech_segments(words, rel_start, rel_end) if trim_silence else [(0.0, rel_end - rel_start)]
     vtrim = atrim = ""
     orig_len = rel_end - rel_start
