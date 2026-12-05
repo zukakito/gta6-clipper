@@ -12,7 +12,8 @@ import yt_dlp
 from .common import log, now
 
 YDL_BASE = {"quiet": True, "no_warnings": True, "skip_download": True, "ignoreerrors": True,
-            "ignore_no_formats_error": True}   # listing only needs title/date/duration, not playable formats
+            "ignore_no_formats_error": True,   # listing only needs title/date/duration, not playable formats
+            "sleep_interval_requests": 1.5}    # 5 Dec: be gentle with YouTube (it blocked the runner after heavy use)
 if os.environ.get("YTDLP_COOKIES_FILE"):          # optional: helps when YouTube asks "confirm you're not a bot"
     YDL_BASE["cookiefile"] = os.environ["YTDLP_COOKIES_FILE"]
 
