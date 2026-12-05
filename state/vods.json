@@ -970,5 +970,13 @@
     "url": "https://www.youtube.com/watch?v=_6Rml9PNbFA",
     "title": "I Followed A DOG In GTA 6 For 24 Hours..",
     "scanned_until": null
+  },
+  "youtube:Sz1Dx4h2ldg": {
+    "url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "title": "Robbing MILLIONAIRE MANSIONS In GTA 6..",
+    "scanned_until": null,
+    "fails": {
+      "0": 1
+    }
   }
 }
