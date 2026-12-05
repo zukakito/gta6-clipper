@@ -91,7 +91,7 @@ jobs:
               open(sys.argv[2], "w").write(raw + "\n")
               print("cookies: Netscape format")
           PY
-          mkdir -p ~/.config/yt-dlp && echo "--cookies $RUNNER_TEMP/cookies.txt" > ~/.config/yt-dlp/config
+          mkdir -p ~/.config/yt-dlp && printf '%s\n' "--cookies $RUNNER_TEMP/cookies.txt" "--sleep-requests 1.5" "--sleep-interval 3" "--max-sleep-interval 8" > ~/.config/yt-dlp/config
           echo "YTDLP_COOKIES_FILE=$RUNNER_TEMP/cookies.txt" >> "$GITHUB_ENV"
 
       - name: Cache Whisper model
