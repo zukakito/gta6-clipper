@@ -3522,10 +3522,13 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 626,
+    "budget_left_usd": 600.0,
     "platforms": [
+      "youtube",
       "tiktok",
-      "youtube"
+      "instagram",
+      "x",
+      "facebook"
     ],
     "apply_first": false,
     "streamer": "Foltyn",
@@ -3534,7 +3537,7 @@
     "first_seen": "2026-11-26T14:26:12+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-05T13:07:02+00:00"
+    "last_seen": "2026-12-05T16:29:00+00:00"
   },
   "whop-com-experiences-exp-qgkfydnx5owf8u-campaigns-ec9a0d02-4ff0-4d0d-a85f-9b5bcf": {
     "name": "whop.com/experiences/exp_qgkfydNX5oWf8u/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
@@ -6520,10 +6523,16 @@
     "name": "AutoFeed GTA 6 Clipping Campaign",
     "host": "AutoFeed",
     "board": "content_rewards",
-    "type": "unknown",
-    "cpm": 1,
-    "budget_left_usd": 551,
-    "platforms": [],
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 449.0,
+    "platforms": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "x",
+      "facebook"
+    ],
     "apply_first": false,
     "streamer": null,
     "url": null,
@@ -6531,7 +6540,7 @@
     "first_seen": "2026-12-04T16:37:31+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-05T10:00:10+00:00"
+    "last_seen": "2026-12-05T16:29:00+00:00"
   },
   "hot-together": {
     "name": "Hot Together",
@@ -6699,8 +6708,14 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 762,
-    "platforms": [],
+    "budget_left_usd": 400.0,
+    "platforms": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "x",
+      "facebook"
+    ],
     "apply_first": false,
     "streamer": null,
     "url": "https://whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11",
@@ -6708,7 +6723,7 @@
     "first_seen": "2026-12-05T03:41:56+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-05T13:07:02+00:00"
+    "last_seen": "2026-12-05T16:29:00+00:00"
   },
   "gta-vi-vampira-music-campaign": {
     "name": "GTA VI \"Vampira\" Music Campaign",
