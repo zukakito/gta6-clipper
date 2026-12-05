@@ -9271,5 +9271,33 @@
       "end": 74.1,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
+    "t": 2003.433,
+    "score": 1.7417808564749233,
+    "win_start": 1963.433,
+    "win_end": 2033.433,
+    "found_at": "2026-12-05T20:30:03+00:00",
+    "status": "rejected",
+    "heard": "I am Fortnite. Nigga, it says it on his shirt. I am Fortnite. I am Fortnite. I am Fortnite. Fuck. Oh, this nigga funny. Holy shit. No comment. Dang it, mate. What the fuck is going on? Yo, stop shaking your jewels, my nigga. Stop shaking your jewels. All right, how do we feel about comparing the Drake concert to all the concerts that we've seen. Is it better than Travis Scott's or Kid Cudi's? Yeah, Kid Cudi had one like years ago. Didn't Kid Cudi have one? And they played their actual songs all the way through. I don't think Kid Cudi had one. Kid Cudi had one, or was it ASAP? He would have got a skin. Maybe it was ASAP. Travis, bro, Travis Scott's shit was peak. But like, you were like, how ",
+    "reason": "prefilter: 3 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
+    "t": 2533.433,
+    "score": 1.0798411871149625,
+    "win_start": 2488.433,
+    "win_end": 2563.433,
+    "found_at": "2026-12-05T20:30:03+00:00",
+    "status": "new",
+    "deferrals": 1,
+    "error": "download failed, will retry (1/4)"
   }
 ]
