@@ -432,6 +432,13 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             save_state("posted.json", posted)
             log.info("DONE %s -> %s (%s)", meta["title"], rec.get("url"), sub)
         except Exception as e:  # noqa: BLE001
+            if "yt-dlp" in str(e) and cand.get("deferrals", 0) < 4:
+                # 5 Dec: YouTube sometimes answers the runner with "Sign in to confirm you're not a bot" for a while
+                # even with valid cookies; that is temporary, so try the moment again in a later run.
+                cand["deferrals"] = cand.get("deferrals", 0) + 1
+                cand["error"] = f"download failed, will retry ({cand['deferrals']}/4)"
+                log.warning("download failed for %s (attempt %d), will retry next run", name, cand["deferrals"])
+                continue
             cand["status"] = "error"
             cand["error"] = f"{type(e).__name__}: {e}"[:500]
             log.error("produce failed for %s: %s\n%s", name, e, traceback.format_exc())
@@ -494,7 +501,7 @@ def rerun(spec: str, candidates: list[dict], posted: list[dict]) -> int:
     "-<file name>" leaves that clip out.
     The old records move to state/superseded.json (their Drive folders stay as they are)."""
     parts = [x.strip() for x in spec.split(",") if x.strip()]
-    files = {x for x in parts if not x.startswith(("since:", "-")) and "@" not in x and x != "dedupe"}
+    files = {x for x in parts if not x.startswith(("since:", "-")) and "@" not in x and x not in ("dedupe", "errors")}
     skip = {x[1:] for x in parts if x.startswith("-")}   # "-name.mp4" keeps that clip out (e.g. one already published)
     since = next((parse_iso(x[6:]) for x in parts if x.startswith("since:")), None)
     pick = [p for p in posted if p.get("privacy") == "dry_run" and p.get("vod_url") and p.get("file") not in skip
@@ -514,10 +521,13 @@ def rerun(spec: str, candidates: list[dict], posted: list[dict]) -> int:
         posted.remove(p)
         superseded.append({**p, "superseded_at": iso()})
         n += 1
-    if "dedupe" in parts:   # 5 Dec: re-open YouTube-video moments thrown away by the 6-min same-stream gap
+    if "dedupe" in parts or "errors" in parts:   # 5 Dec: re-open YouTube-video moments lost to the 6-min gap / downloads
         for cand in candidates:
-            if cand.get("status") == "rejected" and str(cand.get("vod_id", "")).startswith("youtube:") \
-                    and str(cand.get("reason", "")).startswith("too close to an existing clip"):
+            if not str(cand.get("vod_id", "")).startswith("youtube:"):
+                continue
+            if ("dedupe" in parts and cand.get("status") == "rejected"
+                    and str(cand.get("reason", "")).startswith("too close to an existing clip")) \
+                    or ("errors" in parts and cand.get("status") == "error" and "yt-dlp" in str(cand.get("error", ""))):
                 cand.update({"status": "new", "found_at": iso(), "rerun": True})
                 for k in ("reason", "error", "deferrals", "judge"):
                     cand.pop(k, None)
