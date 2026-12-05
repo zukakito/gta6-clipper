@@ -558,20 +558,20 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.35,
-    "budget_left_usd": 7766.0,
+    "budget_left_usd": 7651,
     "platforms": [
       "instagram",
       "tiktok",
       "x"
     ],
     "apply_first": false,
-    "streamer": "GATTOUZ",
-    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/ff463a98-3b5b-476d-a789-529b4a7120bd",
+    "streamer": "GATTOUZ0",
+    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11",
     "status": "open",
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:00:00+00:00"
+    "last_seen": "2026-12-05T14:17:21+00:00"
   },
   "yourrage-5-000-gta-6-pool-campaign": {
     "name": "YourRAGE $5,000 GTA 6 Pool Campaign",
@@ -1799,7 +1799,7 @@
     "first_seen": "2026-11-22T05:38:49+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "ritmo-salsa": {
     "name": "RITMO SALSA",
@@ -2173,17 +2173,17 @@
     "cpm": 0.7,
     "budget_left_usd": 1000,
     "platforms": [
-      "tiktok",
-      "youtube"
+      "youtube",
+      "tiktok"
     ],
     "apply_first": false,
     "streamer": "GTA Clipper",
-    "url": "https://whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
     "status": "open",
     "first_seen": "2026-11-22T20:49:54+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-05T13:07:02+00:00"
+    "last_seen": "2026-12-05T14:17:21+00:00"
   },
   "gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "GTA VI Lucia vs Fanvue AI Lucia",
@@ -2469,7 +2469,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
@@ -2641,7 +2641,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "newsdaddy": {
     "name": "NewsDaddy",
@@ -2682,7 +2682,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "rexxlife-raj-handful-of-diamond-rings-gta-6": {
     "name": "RexxLife Raj \"Handful of Diamond Rings\" GTA 6",
@@ -3122,7 +3122,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "the-clip-ship": {
     "name": "The Clip Ship",
@@ -3141,7 +3141,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "phonknight": {
     "name": "Phonknight",
@@ -3693,12 +3693,12 @@
     ],
     "apply_first": false,
     "streamer": "CORE",
-    "url": "https://whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/2886f500-f062-48dd-a9b4-9de5725f8186",
+    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/2886f500-f062-48dd-a9b4-9de5725f8186",
     "status": "open",
     "first_seen": "2026-11-27T08:03:51+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-05T13:07:02+00:00"
+    "last_seen": "2026-12-05T14:17:21+00:00"
   },
   "2-500-skiimasktimmy-streamer-campaign": {
     "name": "$2,500 SkiiMaskTimmy Streamer Campaign",
@@ -3755,7 +3755,7 @@
     "first_seen": "2026-11-27T14:00:14+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "droma": {
     "name": "DROMA",
@@ -3789,12 +3789,12 @@
     ],
     "apply_first": false,
     "streamer": "CORE",
-    "url": "https://whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
+    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
     "status": "open",
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-05T13:07:02+00:00"
+    "last_seen": "2026-12-05T14:17:21+00:00"
   },
   "5-000-clix-pool-campaign": {
     "name": "$5,000 Clix Pool Campaign",
@@ -3833,12 +3833,12 @@
     ],
     "apply_first": false,
     "streamer": "Lacy",
-    "url": "https://whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/2064cdb1-4357-4380-b99c-119c5b320d31",
+    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/2064cdb1-4357-4380-b99c-119c5b320d31",
     "status": "open",
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-05T13:07:02+00:00"
+    "last_seen": "2026-12-05T14:17:21+00:00"
   },
   "7-500-silky-pool-campaign": {
     "name": "$7,500 Silky Pool Campaign",
@@ -4189,7 +4189,7 @@
     "first_seen": "2026-11-27T15:00:45+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "7-500-expedia-x-ishowspeed-campaign": {
     "name": "$7,500 Expedia x IShowSpeed Campaign",
@@ -4393,7 +4393,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "rayhaan-perfumes": {
     "name": "Rayhaan Perfumes",
@@ -4440,7 +4440,7 @@
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 2200,
+    "budget_left_usd": 2300,
     "platforms": [
       "tiktok"
     ],
@@ -4451,7 +4451,7 @@
     "first_seen": "2026-11-28T17:50:37+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T08:58:03+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "clippedin-8lanco-every-little-thing-sound-campaign": {
     "name": "ClippedIn - 8lanco 'Every Little Thing' Sound Campaign",
@@ -4976,7 +4976,7 @@
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 2300,
+    "budget_left_usd": 2600,
     "platforms": [
       "tiktok"
     ],
@@ -4987,7 +4987,7 @@
     "first_seen": "2026-11-29T09:31:09+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "whop-com-experiences-exp-6z7xkoy9esnz2i-campaigns-7b7d6465-ff3e-4562-9ee7-8eee9c": {
     "name": "whop.com/experiences/exp_6z7XkoY9ESnz2i/campaigns/7b7d6465-ff3e-4562-9ee7-8eee9c935f32",
@@ -5814,7 +5814,7 @@
     "first_seen": "2026-12-02T22:01:55+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "pucho": {
     "name": "Pucho",
@@ -6060,19 +6060,19 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.65,
-    "budget_left_usd": 93405,
+    "budget_left_usd": 93376,
     "platforms": [
       "youtube",
       "tiktok"
     ],
     "apply_first": false,
     "streamer": "TJR",
-    "url": "https://whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/afeca1a0-f44c-46ad-8194-09d62b56589e",
+    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
     "status": "open",
     "first_seen": "2026-12-03T02:24:59+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-05T13:07:02+00:00"
+    "last_seen": "2026-12-05T14:17:21+00:00"
   },
   "gta-vi-what-city-music-campaign": {
     "name": "GTA VI \"What City\" Music Campaign",
@@ -6087,12 +6087,12 @@
     ],
     "apply_first": false,
     "streamer": "Music",
-    "url": "https://whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/5f4ea63d-3c36-4d91-884b-bdde38e64220",
+    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/5f4ea63d-3c36-4d91-884b-bdde38e64220",
     "status": "open",
     "first_seen": "2026-12-03T04:51:55+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-05T13:07:02+00:00"
+    "last_seen": "2026-12-05T14:17:21+00:00"
   },
   "the-clip-ship-gta-vi-clips-memes-310babii-audio-campaign": {
     "name": "The Clip Ship GTA VI - Clips/Memes - 310babii | Audio Campaign",
@@ -6217,7 +6217,7 @@
     "first_seen": "2026-12-03T15:35:33+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-05T09:59:48+00:00"
+    "last_seen": "2026-12-05T14:16:50+00:00"
   },
   "grailbet": {
     "name": "Grailbet",
