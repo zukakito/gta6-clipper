@@ -7381,7 +7381,7 @@
     "funny": 10.0,
     "quote": "Jason opens a parked sedan's trunk in a parking lot and a huge snake lunges out with its mouth open; he grabs it, stabs it and wrestles it on the ground as it coils around him.",
     "why": "A live snake hiding in a car trunk is absurd and shocking - viewers stay for the jumpscare and his panicked 'it's actually real' reaction, and will share it as a crazy GTA detail.",
-    "found_at": "2026-12-05T05:05:06+00:00",
+    "found_at": "2026-12-05T05:59:31+00:00",
     "status": "rejected",
     "vscan": true,
     "heard": "I don't know. I feel like this might be fake. There's no way a snake comes out. No, don't need that. Bro, this guy's just watching me breaking cars. Look at him. Hey, buddy, you better not say nothing. Yeah, that's right. You better run away. I'm trying to find a snake. Come on, is there a snake in here? No, no snake. Oh, Oh, there's a snake. Oh, my gosh, it actually is real. It's actually real. Get this off me. this off me. Square, square. Oh, my gosh, I just stabbed it. What the heck? Why does someone have a snake in their trunk? I I did not think that was gonna be real. Die, buddy! Don't you ever try to bite me. Stop that junk. right, misconfirmed.",
@@ -7399,24 +7399,24 @@
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 3.0,
-      "stop_scroll": 5,
-      "payoff": 2,
-      "clarity": 4,
-      "reason": "The flagged snake moment isn't in this cut: the transcript ends on 'No, no snake' and no frame shows a snake, so it's all setup with no payoff. The hook line is decent but the visuals are just walking around a parking lot.",
-      "hook": "There's no way a snake comes out",
-      "title": "Foltyn searched every trunk for a snake and found nothing 💀",
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "A real jumpscare with a visible payoff: snake lunges out of the trunk, coils on him, he stabs it and yells 'it actually is real' — the frames confirm the snake, the open mouth and the knife, so it reads instantly with no context. Only weakness is the first ~3 seconds are him searching ('I'm trying to find a snake') before the lunge at ~5.7s, so the hook text has to carry the opening.",
+      "hook": "There's a snake in the trunk",
+      "title": "Foltyn found a snake in a GTA 6 trunk and it was real 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
     "judge": {
       "score": 9,
-      "what_happens": "Foltyn says there's no way a snake comes out, searches parked cars, then finds a snake in a trunk, panics, stabs it and asks why someone had it in their trunk.",
-      "start": 1.5,
-      "end": 14.02,
+      "what_happens": "Foltyn searches parked cars for a snake, then one lunges from a sedan trunk and coils around Jason. He panics that it's real, wrestles it off and stabs it, asking why it was in the trunk.",
+      "start": 9.8,
+      "end": 39.62,
       "judged_by": "video:meta/muse-ember"
     },
-    "reason": "final judge 3: The flagged snake moment isn't in this cut: the transcript ends on 'No, no snake' and no frame shows a snake, so it's all setup with no payoff. The hook line is decent but the visuals are just walking around a parking lot."
+    "reason": "vision review: Snake coiled in trunk and lunging at Jason clearly matches hook/title and gameplay is clear GTA 6, but final seconds show stabbing/shooting the snake with visible blood splatter/pool on the ground, which is graphic gore not advertiser-safe. [failed: brand_safe]"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -7644,8 +7644,8 @@
     "funny": 9.0,
     "quote": "Foltyn stands motionless directly in front of a stopped sheriff's car staring at the officer; the cop gets out, warns 'last chance, pal' and shoots him dead, triggering WASTED just for staring.",
     "why": "Absurd GTA 6 cop AI that executes you for eye contact, with Foltyn's shocked reaction - instantly understandable and shareable to strangers.",
-    "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "rejected",
+    "found_at": "2026-12-05T05:59:31+00:00",
+    "status": "rendered",
     "vscan": true,
     "rerun": true,
     "heard": "find a cop oh there's a cop right there perfect okay perfect right here okay we're just gonna get out out and stare right at him we're gonna stare at him hey hey cop we're just gonna sit and stare right in front of his car so he can't move uh-oh uh-oh i'm not moving buddy now you ain't on no business i'm on i'm standing on business right now what's he gonna do about it or what what are you gonna do about it uh-oh he's getting mad he's getting mad oh see look at him that's a chance pal I'm just gonna stare at him. Look, we're just staring at each other. Enough, pal. Oh my gosh! I got shot for staring at a cop. Wow, wow. The cops in GTA 6 do not play around. Okay, we only got three more left. ",
@@ -7662,23 +7662,22 @@
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 7.0,
+      "overall": 8.0,
       "stop_scroll": 7,
-      "payoff": 7,
+      "payoff": 8,
       "clarity": 9,
-      "reason": "The 'cop executes you for eye contact' premise is instantly clear and genuinely shareable, and the frames show the officer out of the car plus Foltyn's reaction overlay, so the payoff is on screen. But the cut spends ~20s standing and talking before the shot, and his best line ('I got shot for staring at a cop') sits after the cut ends, so the funniest beat is left on the table.",
-      "hook": "He stared at a cop. Got shot.",
-      "title": "Foltyn stood on business and got shot for staring at a cop 💀",
+      "reason": "The absurd 'executed for eye contact' beat is fully on screen (cop car, 'Move it.', WASTED) and Foltyn's 'I got shot for staring at a cop' lands the punchline; only the first seconds are slow talk before the cop reacts.",
+      "hook": "GTA 6 cops shoot you for staring",
+      "title": "Foltyn stared at a GTA 6 cop and got shot for it 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "judge": {
       "score": 9,
-      "what_happens": "Foltyn stands motionless in front of a stopped cop car and stares at the officer, refusing to move despite warnings. The officer gets out, says 'Enough, pal,' and shoots him, and Foltyn reacts: 'I got shot for staring at a cop.'",
-      "start": 8.6,
-      "end": 32.82,
+      "what_happens": "Foltyn stands in front of a stopped cop car staring at the officer and refusing to move. The cop warns him, then shoots him, and Foltyn reacts that he was shot just for staring.",
+      "start": 17.7,
+      "end": 43.48,
       "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Clip shows Foltyn standing in front of the cop car and staring as the officer gets out, but it ends at 'we're just staring at each other' with no shot fired, no 'Enough, pal,' and no reaction. The promised payoff in the hook/title - he got shot for staring - never appears, making it misleading and i"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8810,9 +8809,28 @@
     "quote": "Foltyn punches the dog's owner to the ground next to a black truck so he can follow the dog alone, accidentally kicks the dog, the dog cries and bolts terrified, and he chases it while having to finis",
     "why": "Darkly funny GTA logic - murdering an owner to stalk her pet - plus his genuine guilty reaction as the dog flees from him.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "She's pretending to work out. See, this is what some people think working out is. Okay, we're around the corner now. It's go time. Okay, we gotta make sure we punch the girl, though, not the dog. Bop! Come on, come on. Let's go, let's go. Let's go? Okay, we- Oh, doggy, no! Doggy, no! Okay, let's run away. Run away from the dog. Oh, there's another dog right there. Hey, dog, stop! I'm supposed to be following you! Okay, I'm gonna run away, I'm gonna run away, I'm gonna run away. Okay, now we follow the dog. What's the dog gonna be doing? Oh, he's looking at me. Doggy, Doggy, stop! wasn't me! Oh my gosh, oh my gosh, oh my gosh, oh my gosh. Wait, she's not dead? I might have to finish the job. ",
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "The 'she's not dead, I have to finish the job' line lands in the first 3 seconds and the accidental dog kick plus his genuine guilt is a real darkly-funny beat with a visible reaction on cam; only the setup needs a second of context.",
+      "hook": "He killed her just to follow her dog",
+      "title": "Foltyn finished the job just to follow the dog 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn realizes the dog's owner isn't dead and goes back to finish the job so he can follow the dog. He accidentally kicks the dog, then feels guilty and says he feels bad because the dog is crying.",
+      "start": 29.3,
+      "end": 54.21,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook, GTA 6 gameplay and clear picture are supported - he goes back, attacks the woman by the truck, then follows the dog across the street - but the joke is hitting/killing as the punchline: he kills her just to follow the dog and kicks the dog, which he says is crying. That is unsafe for advertise"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8828,9 +8846,18 @@
     "quote": "Biscuit the stray dog finally runs straight into busy traffic causing cars and a taxi to brake around him while Foltyn screams, then Biscuit is run over and the video cuts to rain and his gravestone '",
     "why": "Cute stray dog in mortal danger creates watch-to-end suspense, and the shocking sad death payoff is highly shareable",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "I fell in love with him. Oh, he's running. He's running. That's the first time I ever seen him run in so long. Oh my gosh, Biscuit. Please do not get ran over. Biscuit, Biscuit, do not get ran over. my gosh, bro. Taxi, you better not do it. Whoever runs over Biscuit is getting shot. I'm not even kidding. Bro, he's causing traffic. Do it. Do it now. Shoot you, taxi driver. Okay, all right. The taxi driver went around him. Good, good, good. Okay, guys, we've been following Biscuit for a while now. He's not really doing much. So I'm sad to say it's time to find the next dog. I'm actually going to miss him. I'm actually going to miss him. Goodbye, Biscuit. The wait is finally over. The new Fulto",
+    "reason": "No run-over or death is shown or stated. Transcript shows the taxi went around Biscuit and Foltyn calmly says goodbye, with no scream or impact at second 31. Rain and gravestone are an overlay edit after the goodbye, not gameplay proof of a death, so claiming Biscuit was run over would be invented and misleading. The real segment is a distant dog being followed with no incident or strong payoff, which the streamer himself calls not doing much, so it is below the keep threshold.",
+    "judge": {
+      "score": 6,
+      "what_happens": "Foltyn follows a stray dog named Biscuit running through traffic and worries it will be hit. A taxi goes around Biscuit, and Foltyn later says goodbye and moves on because the dog is not doing much.",
+      "start": 0.4,
+      "end": 20.7,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8917,9 +8944,28 @@
     "quote": "During a 3-star helicopter police chase his red sedan spins out on the highway, he sprints on foot to a white Porsche SUV, yanks the driver out while a police car pulls up behind him, and drives off s",
     "why": "Crash, on-foot carjacking and cops closing in all in one escalation - pure chase chaos with a clear escape payoff at the end.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "We have a helicopter on us. We have a helicopter on us. Oh, no. We have three stars. I've only robbed 27 gas stations, five pawn shops, and 30 people. It's not that bad, right? Bro, how do we outrun a helicopter? Do I shoot it down? Can I even shoot down a helicopter? Look at this dude. Look at this dude. Pop. Oh, my gosh. I missed. I I missed. was so dumb. Oh, he hit the tires. He hit the tires. Not good. Not good. Not good. You'll never take me alive. Aha, that cop crashed, dummy. Oh, wait. That's That's a Porsche car. That's a Porsche truck right there. That car is actually really fast. we're gonna get out. Oh my gosh, that cop is coming. Whoa. Wow, there's so many people in this car. Get",
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "Crash, on-foot carjack of a Porsche and a cop rolling up are all on screen early, and 'I've escaped cops in real life before, so I'm a professional' is a real quotable payoff. 26s is on the long side and the opening audio ('he hit the tires' x2) is weak, so it's a solid post rather than a guaranteed 2K+.",
+      "hook": "Cop behind him. He takes the Porsche.",
+      "title": "Foltyn steals a Porsche with a cop right behind him 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is in a 3-star police chase when his red car is damaged and spins out on the highway. He runs to a white Porsche, pulls the driver out while a cop closes in, and drives off, saying he thinks they can escape.",
+      "start": 19.4,
+      "end": 45.3,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook is supported - police car is behind him and he pulls occupants from the white Porsche SUV and drives off, and picture is clear. However footage is GTA 5 RP/FiveM, not GTA 6 gameplay, based on GTA V graphics, models, map and HUD/stream overlays, so it is mislabeled for a GTA 6 campaign. [failed:"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8935,9 +8981,28 @@
     "quote": "He finds a shirtless NPC beaten on the ground, helps him up and poses as the good cop, zooms in on his weird face and body while the real cop walks away, then immediately shoots him point-blank and lo",
     "why": "Self-contained saviour-to-murderer payoff in seconds with Foltyn laughing at the NPC then robbing him - a stranger gets the whole joke instantly without any context.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "sir here i'll help you i'll help you help up see look i'm a better cop than the cop i saved you bro bro look at his face oh my gosh hold on look at his face he got whooped look at his body oh my gosh and the cop literally watched and walked away bro all right um you know what maybe you deserved it okay all right let's take his money uh there we go and let's find another cop to follow hopefully we get something more interesting because so far we've got nothing the only thing we got is a cop tasing somebody, a cop running over a dog, and a cop driving crazy. That's it. So you know what? We're gonna go to Vice City. Maybe the cops are a lot better over here. So let's drive over here. Oh no, hop",
+    "final": {
+      "overall": 3.0,
+      "stop_scroll": 3,
+      "payoff": 3,
+      "clarity": 3,
+      "reason": "The cut opens on the reaction ('body oh my gosh and the cop literally watched and walked away') and the transcript never contains the point-blank shot or the mocking - only looting and talk about finding another cop, so the saviour-to-murderer beat the scout described isn't actually in these 22 seconds. A stranger sees a body and a streamer laughing with no setup, and the last 10 seconds are him listing clips he didn't get.",
+      "hook": "He helped him up, then robbed him",
+      "title": "Foltyn helps a beaten stranger, then takes his money 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn finds a shirtless NPC beaten on the ground, helps him up and jokes he's a better cop while mocking the NPC's face and body. He then shoots the NPC point-blank and loots his money.",
+      "start": 10.8,
+      "end": 32.91,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "final judge 3: The cut opens on the reaction ('body oh my gosh and the cop literally watched and walked away') and the transcript never contains the point-blank shot or the mocking - only looting and talk about finding another cop, so the saviour-to-murderer beat t"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8953,9 +9018,27 @@
     "quote": "After a long stretch obeying red lights and traffic, his pickup crashes into cars at a busy intersection with sparks, he gets out in the road, shoots at the drivers, carjacks a convertible and drives ",
     "why": "Sudden road-rage snap from his no-breaking-laws challenge - wild crash, shooting and carjacking chaos on screen with his genuine yelling reaction.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rendered",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "And then now it's my turn. Yes, we got a green light. Blinker. Turn the blinker on. Go! It's yellow! Oh my gosh. Did I just run around? These people can't drive! I'm sorry. I'm sorry. I can't. I can't. Die. Die. Die. You guys are so annoying, bro. So annoying. I'm sorry. I'm sorry. No! I broke a lock! You know, I don't care. I don't care. I'm having a bad day. People are cutting me off. This is gonna make me feel better, right? Alright, no more breaking the laws. I'm just trying to have a good time, alright? Just trying to have a good time. Okay, let's talk to these girls right here. How are you ladies doing? My name is Fulton. What'd you call me? Can I get your number? Okay.",
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 5,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "Strong road-rage payoff with crash, shooting, carjack and genuine yelling, but the first seconds are just traffic-law setup and the crash comes late; hook text is needed.",
+      "hook": "He obeyed every traffic law until",
+      "title": "Foltyn obeys every traffic law, then carjacks someone 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is carefully obeying traffic lights and using his blinker, then snaps after other drivers cut him off, crashes, shoots at drivers and carjacks another car. He yells during the moment and says he's having a bad day.",
+      "start": 3.1,
+      "end": 27.5,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8971,9 +9054,18 @@
     "quote": "A police officer confronts him at Jason's house over the stolen white Corvette that won't start, Foltyn shoots the officer point-blank and flees in the supercar with a 3-star wanted level",
     "why": "Heist going wrong escalating in real time - he just stole the car, cops show up, he shoots one and runs, clear setup and violent payoff a stranger gets instantly",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "I mean, it might not be the most legal way, but come on, man. Go, go, go. And by the way, guys, the next supercar we're going to try and steal is this one. Look how sick that looks, okay? And this car, you don't need like keyless entry. You You can literally just get in the car and drive it. hopefully we can actually steal this car because this would be so sick. Look how good I am at driving. Look at this. Watch. I bet I drive the whole way without crashing. Watch this. Watch this. I'm so good. Dodge. Perfect. Perfect. Nice. Watch out for this car. Nice. And And by the way, guys, if you're still watching the video right now, you're not subscribed. Come on. Hit that subscribe button. trying t",
+    "reason": "Flagged event at ~15s is not in frames or transcript - frames show highway/bridge driving, no house, officer, shooting or confrontation. Actual window is mostly driving while talking about a future steal and subscribing, with only a brief 'We crashed' line and no clear visual crash or strong reaction. No setup/payoff scoring 7+ for a stranger, so strict reject.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Foltyn drives a silver supercar on a highway while bragging he can drive the whole way without crashing, then says they crashed near the end. The flagged police confrontation and shooting around second 15 are not visible in the frames or transcript, which show highway driving.",
+      "start": 17.0,
+      "end": 34.7,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -8989,9 +9081,28 @@
     "quote": "Flooring the stolen supercar on the highway, he clips something, the car launches into the air, barrel-rolls upside down and lands back on its wheels still driving, which he claims he meant to do.",
     "why": "Insane physics flip-and-land at full speed is instantly shareable and rewatchable, with his genuine 'I meant to do that' reaction as the punchline.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "one driver. Oh my gosh. I wish I could see how fast I was going. Like what's the miles per hour? Is this it? Is this it? No, I'm not crashing. I'm not crashing. I'm not crashing. I'm not crashing. Let's go. I know how to drive, bro. Look at this. Look at this for the front. Oh my gosh. Oh, Oh, drifting. I'm drifting. I meant to do that. Perfect landing. I literally meant to do that. Not even kidding. Comment down below W. All right. Comment W right now. But guys, look at the front. how sick that looks. Oh, wait, the start exit. Look at that. Not even crashing. Engine damage now! Come Come on, man, you gotta keep pushing for me. Oh my gosh. Bro, why are you getting out the car? I'm just tryin",
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 5,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The flip-and-land is a genuine rewatchable visual with a perfect punchline ('I meant to do that / Perfect landing'), but the first 3 seconds are just highway driving and him wondering about his speed — the event doesn't hit until ~10s in, so the hook is soft. Strong moment, mid hook.",
+      "hook": "I know how to drive, bro",
+      "title": "Foltyn flipped his supercar and says he meant to do that 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is flooring a red supercar on the highway and says he knows how to drive, then the car flips through the air and lands back on its wheels. He immediately claims he meant to do that and calls it a perfect landing.",
+      "start": 1.5,
+      "end": 18.1,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Flip, 'I know how to drive' and 'I meant to do that / perfect landing' are shown and picture is clear and safe, but gameplay is GTA 5 Los Santos highway/cars, not GTA 6, so it is mislabeled for the GTA 6 campaign. [failed: gta_gameplay] [score 4 < 6]"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9007,9 +9118,28 @@
     "quote": "Trying to stalk NPCs by setting a destination on his phone, he gets into a car to drive to them and immediately hits the woman NPC, who calls the cops and he instantly gets a wanted star.",
     "why": "Ironic funny situation - he's trying to stalk people in GTA 6 and instantly commits a hit-and-run, his panicked 'I did not mean to hit you!' reaction is the joke.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "And then you go to Snapmatic. And then say you want to scroll and you want to meet some of these people, okay? So let's keep scrolling. And, ooh, this girl. We want to meet her, okay? All you got to do is hit options. And then, oh, wait, we can't with this girl. Because, guys, it should have an option that says set destination. So we can't do it with this girl. What about this place? Oh, look, set destination. Boom. And then, guys, now we can go there and possibly see those two guys or even that car there. So that's what we're going to do, okay? We set the destination. So now let's get a car and drive there. And basically, we're going to stalk them. Alright. I know. It's kind of weird. No! I",
+    "final": {
+      "overall": 3.0,
+      "stop_scroll": 4,
+      "payoff": 2,
+      "clarity": 4,
+      "reason": "The 15s cut is all setup: the transcript ends at 13.9s with him just tapping 'Set Destination', and every frame shows only the in-game phone menu — no car, no NPC being hit, no wanted star. The claimed hit-and-run payoff happens at/after the cut's end, so a stranger gets a guy scrolling a phone and nothing lands.",
+      "hook": "Stalking an NPC, instantly a hit-and-run",
+      "title": "Foltyn tried to stalk an NPC and instantly hit her 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn sets a destination to stalk NPCs and gets in a car to drive to them, but immediately hits a woman NPC. She calls the cops, he gets a wanted star, and he panics saying he didn't mean to hit her.",
+      "start": 5.88,
+      "end": 21.08,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "final judge 3: The 15s cut is all setup: the transcript ends at 13.9s with him just tapping 'Set Destination', and every frame shows only the in-game phone menu — no car, no NPC being hit, no wanted star. The claimed hit-and-run payoff happens at/after the cut's en"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9025,9 +9155,28 @@
     "quote": "He shoots the mansion owner, steals the red supercar from the garage, then immediately blocks himself in the driveway and has to smash through the gate to escape.",
     "why": "A heist going wrong - the clean supercar steal turns into a chaotic crash escape, a satisfying visual payoff.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "Okay, perfect. All right, we are not gonna make this silent. I'm not gonna lie. And we're gonna jump. Here we go. Okay, we're gonna shoot him. There we go. Unlock the garage. We're going with the supercar. I'm not gonna lie, guys. This is the best supercar in GTA. I love this car. All right, we out, we out, we out, we out. Oh, no, I blocked myself on accident. Fulton. Oh my gosh, this is not a clean getaway. This is not a clean getaway, but let's go. We did it. We have officially stole a supercar. Woo, we're out of here. Oh my gosh, we're actually zooming. Why is that car backing up? What What the heck? Why is that guy in front of us driving crazy? my gosh. Okay. That That NPC is going crazy",
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 5,
+      "payoff": 5,
+      "clarity": 8,
+      "reason": "Relatable 19-second moment where Foltyn accidentally blocks his own supercar escape, though the slow start and mild scrape past the truck make it more mid-tier than a breakout hit.",
+      "hook": "Clean getaway until he blocked himself",
+      "title": "Foltyn steals a supercar, then blocks his own exit 😭",
+      "model": "google/gemini-4-hydrogen"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn shoots the mansion owner, unlocks the garage and steals the red supercar, then immediately blocks himself in the driveway. He admits it's not a clean getaway but smashes out and celebrates officially stealing the supercar.",
+      "start": 8.0,
+      "end": 27.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook/title are supported - he steals the red supercar and blocks himself behind the truck in the driveway, then escapes. Picture is clear and there is no graphic gore, nudity or spoiler. However the gameplay is GTA V/FiveM, not GTA 6 - GTA V vehicles, Los Santos mansion setting and character models "
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9043,9 +9192,28 @@
     "quote": "Pulls over sheriff cars, shoots cops point-blank on the road, one cop tanks five bullets and won't die, leaving multiple bodies sprawled between the patrol cars while he keeps shooting.",
     "why": "Absurd NPC not dying and a roadside cop massacre is shocking/funny out of context, Foltyn's 'how is he not dead?' sells it.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "Mission accomplished, Bob. There There we go. killed him. You know what? Just to make sure we complete the mission. Let's kill another one. Okay. How is he not dead? Bro Bro just took like five Okay. bullets. still alive. He's still alive. All right. He's dead. Headshot. He's dead. He's dead. Nice. Okay. Yes, he died. All right. We We got him. go. Mission accomplished. All right. Here we go. What is the next one? We are doing some bad stuff. The next one is punch an NPC. Okay, I can definitely do that. But first, we need to lose these cops. We need to fight an NPC and just punch them. And the perfect spot is all the way up in Vice City. So we have a long drive.",
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "The bullet-sponge cop is a genuine 'no way' moment and Foltyn's 'how is he not dead?' sells it, with bodies between the patrol cars reading instantly even on mute. The hook line only lands at ~4s and the first seconds are near-silent, so the on-screen text has to carry the opening.",
+      "hook": "Five bullets. Still not dead.",
+      "title": "Foltyn shot this cop five times and he just wouldn't die 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn declares the mission accomplished, then shoots another cop on the road between sheriff cars just to be sure. The cop survives five bullets and stays alive, until Foltyn lands a headshot and confirms he's finally dead.",
+      "start": 6.26,
+      "end": 24.88,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook payoff is visible - cop down between sheriff cars is shot repeatedly, stays down, then is confirmed dead with 'mission accomplished' - and picture is bright and clear. However footage is GTA 5/FiveM RP, not GTA 6: low-poly GTA V character/car models, GTA V sheriff liveries and aiming crosshair,"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9061,9 +9229,28 @@
     "quote": "He floors a stolen car toward the runway jump, the car launches, does a 360 flip in the air, lands upside down sparking on the tarmac, and he scrambles out under fire.",
     "why": "Wild crash physics - a full flip landing on its roof is a funny, shareable fail with his shocked reaction.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "the tank. Watch out, boys. Excuse me. I'm back again. Okay, here we go. Here we go. No, no, no, no, no. They're hitting their shots. They're hitting their shots. All right, it's go time. Floor it, Bolton! Floor it! This car is so slow! There we go. We get it. Oh my gosh, 360. 360. No way way we land that. Oh my gosh. Land it, land it, land it. Bolton. Oh, we are so dead. Get out the Oh no. I surrender. I surrender. Just kidding. I'm not stopping so I get that tank. Go, go, let's go, go, let's go. Dodge and weave. Dodge and weave. Can't touch it. Oh my gosh, my health, my health, my health, my health! Don't you leave? Oh, Oh, we're... they're throwing balls at me? Okay, all right. All right, ",
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The flip-to-roof landing is fully on screen with 'Stunt Jump failed' and a real 'I surrender' reaction, so it reads instantly. But the first 3 seconds are a dark night drive-up to the ramp, so the crash isn't the first thing you see - the same setup problem that killed the earlier crash cuts, just shorter here.",
+      "hook": "Called the 360. Landed on his roof",
+      "title": "Foltyn called a 360 mid-air and landed on his roof 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn floors the car toward a jump, calls out a 360 as it flips through the air, then lands upside down sparking on the tarmac and gets out saying he surrenders.",
+      "start": 6.3,
+      "end": 22.83,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Car does flip and land on its roof as hooked, but footage is GTA 5 RP (Los Santos airport, GTA V car and character models), not GTA 6, and much of the night driving and flip is near-black with only taillights/silhouette visible, making it misleading and hard to follow for a GTA 6 campaign. [failed: "
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9079,9 +9266,27 @@
     "quote": "He drives an SUV onto the runway, jumps out and runs to a military fuel truck, climbs on as soldiers shoot it, sparks fly and he gets wasted",
     "why": "Heist going wrong in seconds - stealing a fuel truck under fire and dying instantly",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rendered",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "to see you guys we're going for this plane again we're going for this plane again i don't care i don't don't care i don't care how do i can i even go for this plane that's risky now i ain't going for that i ain't going for that there's gotta be another thing i can steal i mean i can steal this gas truck yeah sure let's oh my gosh i'm just trying to get gas get in jason we stole it oh my gosh we're so dead oh it's impossible now it's impossible oh my gosh all right well i'm not gonna We did pretty good. stole almost every single vehicle in GTA 6. So yeah, guys, that's going to be it for today. If you enjoyed this channel, like the subscribe button. Like always, I love every single one of you.",
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 4,
+      "payoff": 6,
+      "clarity": 7,
+      "reason": "The death under fire is a real visual payoff, but it lands at second ~20 of 22 and the first 3 seconds are him deliberating about the plane — no action on screen to stop a scroll. Foltyn's last cut did 69 views, so this needs a stronger opening than talk.",
+      "hook": "He just wanted gas. They shot him",
+      "title": "Foltyn skipped the plane and stole a fuel truck instead 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn decides the plane is too risky and steals a gas truck instead, saying he's just trying to get gas. After getting in with Jason and stealing it, he gets shot at, says they're so dead and it's impossible now, and gets wasted.",
+      "start": 4.0,
+      "end": 25.6,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9097,9 +9302,27 @@
     "quote": "Foltyn enters photo mode and zooms on the barefoot NPC on a motorized scooter; the NPC turns and stares straight into the camera, then the zoom glitches and stretches his face horizontally across the ",
     "why": "Creepy fourth-wall weird NPC plus an absurd face-stretch glitch is instantly shareable without context, and Foltyn calls out that he knows he's being followed.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rendered",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "to get out right here. I'm going to get out right here. He doesn't know I'm following him. We're going going to stay a little bit far back. Okay. We're watching him. We're stalking him. Oh, wait a Let's, let's actually scan him a little bit. We go to photo studio. Look, we can do this. Okay. So this is our victim. This is what he looks like. He's literally looking at the camera. It's like, he knows we're following him. Look, he's on his little scooter. All right. He's got no no shoes on. He's got the dogs out. Um, yeah, this is him. Oh, he's on the move. He's on the He's on the move. Okay. Where's he going? Where's he going? Where's he going? Wait, is he going into a car dealership? Oh, he's",
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The barefoot scooter NPC turning to stare straight into photo mode is a proven creepy-NPC format for this streamer (their 'creepiest GTA 6 character' did 7.3K), and the face-stretch glitch adds a second beat; the only drag is that the stare lands ~15s in, so the hook text has to carry the first seconds.",
+      "hook": "He knows he's being followed",
+      "title": "Foltyn followed a barefoot NPC... then he stared back 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn follows a barefoot NPC on a scooter and zooms in with photo mode, stretching his face as he stares into the camera. Foltyn jokes the NPC knows he's being followed.",
+      "start": 1.3,
+      "end": 24.05,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9115,9 +9338,28 @@
     "quote": "Foltyn steals a fighter jet from the military base, takes off vertical trying to fly to space/Mars, the jet stalls with a red X, nosedives and crashes into the ocean while barrel-rolling",
     "why": "Stealing a jet to fly to space in GTA 6 is a huge spectacle, and the stall-and-plunge into the sea is a clear visual payoff",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "This myth is true because I kind of want to see what space looks like at GTA 6. So, here we go. Come on. Keep flying. Keep flying. No! Wait, it's not letting me fly up. Guys, look. I'm literally playing. Wait! No! Let me fly into space. It's actually not letting me fly. I'm holding it down. Okay, this is good. But now, it brings me straight down, bro. All right. Never mind. Myth busted. You actually can't fly a plane in space. And now, I'm doing barrels into the sea. Woo! This is actually making me dizzy. Oh, Oh, my gosh. This is actually making me dizzy. All right. Um, yeah, time for the next myth. Okay. So this next myth, I don't know if it's real or not But apparently there's an npc in gt",
+    "final": {
+      "overall": 3.0,
+      "stop_scroll": 3,
+      "payoff": 2,
+      "clarity": 3,
+      "reason": "The stall-and-plunge the scout flagged is not in this cut - it opens on the jet already sitting in the sea with a distant, small-on-screen shot, and the last 20 s is setup for a different myth (the unkillable NPC tower) that never pays off. This is the same shape as the failed 'Foltyn Steals a Jet' (69 views): long setup, payoff off-screen.",
+      "hook": "GTA 6 won't let him reach space",
+      "title": "Foltyn tried to fly a jet to space and the game said no 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tries to fly a jet up to space to see what it looks like, but the game will not let him fly up and brings him straight down. He calls it myth busted while doing barrels into the sea and says it is making him dizzy.",
+      "start": 22.66,
+      "end": 52.02,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "final judge 3: The stall-and-plunge the scout flagged is not in this cut - it opens on the jet already sitting in the sea with a distant, small-on-screen shot, and the last 20 s is setup for a different myth (the unkillable NPC tower) that never pays off. This is t"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9133,9 +9375,28 @@
     "quote": "Foltyn tries to get into a green supercar, the NPC driver fights back in the middle of the road, and he punches/knocks her out cold as traffic stops around them.",
     "why": "A carjacking that turns into a street fight and ragdoll KO is chaotic GTA slapstick - the NPC fighting back is the unexpected payoff.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "I mean, we did hide from the cops, and we lost a star, so misconfirmed. Car, bro! Wrong car! Yeah! Woo! Let's go! What in the world? Oh my gosh! What was that? Guys, I'm trying to go into the next miss and drive there, but I just got into the weirdest cutscene ever. Oh, I actually want this car, though. Give me this car. This This car's fire. All right guys, so for this next myth, apparently alligators can fight car tires. I don't know if I believe this, but as you can see, we have a sick car. Okay, this is the perfect car to test this. tires have not been popped, so let's see",
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "Real ragdoll KO after an NPC driver fights back over a green supercar - clear GTA slapstick a stranger gets instantly, and his 'weirdest cutscene ever' line lands as the button. The first 3 s are just a guy walking up to a car though, so the hook needs text to carry it.",
+      "hook": "Wrong car. Right hook.",
+      "title": "Foltyn got the weirdest cutscene stealing a green car 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tries to get into a green supercar, the NPC driver fights back in the middle of the road, and he knocks her out before driving off. He reacts in disbelief, calling it the weirdest cutscene ever.",
+      "start": 3.9,
+      "end": 27.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Green car steal, NPC fight and knock-out match the title and are followable GTA gameplay, but the punchline is punching/knocking out the NPC, which is hitting as the punchline and not brand-safe. [failed: brand_safe]"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9151,9 +9412,28 @@
     "quote": "Biscuit trots down the sidewalk and straight into a bank/store entrance into the lobby past security guards, Foltyn jokes he's opening a bank account and getting a credit card",
     "why": "Absurd GTA NPC behavior - a dog acting like a human customer - is novel and funny with Foltyn's genuine reaction",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "chilling right now. Okay, he's walking now. Where's he going? Biscuit! Biscuit, please, don't run over the the dog. Come on. Okay, thank you. Thankfully, the car stopped. Wait, why doesn't the dog have like a dirt trail when he walks? You see that? It's kind of like a dirt trail. Oh, he's running. He's running. He's running. Where's he going? I want to see if anybody pets him, right? Like, come on. You see a poor dog by himself. Anybody get to pet him? Come on, someone pet him. Show him some love. Oh, he's going in the store. What the? He's going in the store? Wait, where'd he go? The dog is going in the bank. Uh, Biscuit, are you opening a bank account? Are you gonna open a credit card? Wha",
+    "final": {
+      "overall": 4.0,
+      "stop_scroll": 4,
+      "payoff": 5,
+      "clarity": 4,
+      "reason": "The joke lands ('are you opening a bank account?') but the first 3 seconds are just 'he's running' repeated with no dog clearly on screen, and the frames show Foltyn walking into the building rather than the dog doing anything absurd — a stranger may not even see the dog enter. Mildly funny, not a bet-beater.",
+      "hook": "My dog just walked into the bank",
+      "title": "Foltyn's dog walked into a bank alone and nobody stopped him 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Biscuit the dog runs off and walks straight into a bank/store entrance while Foltyn follows him. Foltyn jokes Biscuit is opening a bank account and getting a credit card.",
+      "start": 12.2,
+      "end": 31.73,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "final judge 4: The joke lands ('are you opening a bank account?') but the first 3 seconds are just 'he's running' repeated with no dog clearly on screen, and the frames show Foltyn walking into the building rather than the dog doing anything absurd — a stranger may"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9169,9 +9449,28 @@
     "quote": "He robs a pawn shop at gunpoint, a female customer/granny tries to be a hero, he apologizes to her, then robs her and she only has $7 - 'Oh my gosh she's broke' - after robbing the register",
     "why": "Absurd NPC interaction with a pathetic $7 payoff after a dramatic armed robbery, Foltyn's broke reaction makes it funny and shareable without any context",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "Oh, wait, this gas station's... This is nasty. Can I go in here? Oh, I think I can. I think I can. What's happening in here? All right, give me money. Cash is in the thing. Just take it. All right. Okay, how much money's in there? Oh, oh, don't try to be a hero, Granny. Do not try to be a hero, Granny. I'm sorry, Granny. Okay, how do I get the money? How do I get the money? Come on, come on, come on. How much money is it? Come on. Oh, Oh, yes, we're getting money now. Okay, we need to rob more pawn shops. Okay, I'm robbing you now. Give me money. Seven bucks. Oh my gosh, he's broke. Hey, what is this? This armed security system? Okay, nice, nice, nice, nice. Give me money. Give me money. Giv",
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "Armed robbery that ends with an apology to Granny and a $7 payout is a clean, self-contained absurd-NPC beat with a visible broke reaction. Hook is a generic 'give me money' for the first 3s, so the text has to carry the granny twist, but the payoff lands and needs zero context.",
+      "hook": "He robbed Granny and she had $7",
+      "title": "Foltyn apologized to Granny, then robbed her for $7 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn robs a pawn shop, warns Granny not to be a hero, then robs her and gets only seven bucks.",
+      "start": 6.5,
+      "end": 27.2,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Robbery and $7 payoff are visible/audible and captions are clear, but gameplay is GTA V/FiveM RP, not GTA 6: GTA V-era pawn shop interior, models, ROB/CASH prompts and green cash script are visible throughout. [failed: gta_gameplay]"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9187,9 +9486,18 @@
     "quote": "Foltyn drives up on a crashed motorcycle under an overpass during a police chase, the cop runs a red light, does a pointless U-turn and ends up sideways in the intersection while driving on.",
     "why": "Wild crash plus terrible cop driving is visual chaos; Foltyn yells 'finally some action, we're on a police chase' then 'why are you making a U-turn?' - a funny payoff strangers will rewatch.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "follow them because they get mad when I do that. Wait, you told me to leave. Okay, fine. I'll leave. I'll leave. Just kidding. All right, we're going to find another spot to watch. Okay, I'm leaving. I'm leaving. Bro, this cop is following me. Okay, I'm just going to wait right here. I'm going to watch watch them. Okay, so what are they doing? All right, come on. Move. Keep it going. Okay, I'll keep driving. Leave me alone. I'm just trying to... Look, I'm going to park. I'm just going to park. I work here. Okay, you can't. This is where I work. I'm just going to walk away. I'm going to walk away, but I'm going to keep watching them. What are they even doing? Oh my gosh. Okay. I'm moving. I'm",
+    "reason": "No clear setup and payoff - mostly driving, parking and walking while watching NPCs. The scout's claimed crashed motorcycle, police chase, red light, U-turn, sideways cop and lines 'finally some action, we're on a police chase' / 'why are you making a U-turn?' do not appear in the transcript or frames around second 22, where the car parks in a lot. Using them would be misleading and risk campaign rejection.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Foltyn drives near a police car, parks, gets out and stands on the sidewalk watching officers, joking that he is stalking the cops. No crash, motorcycle, chase or U-turn is shown or said in the transcript or frames.",
+      "start": 29.3,
+      "end": 45.4,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9205,9 +9513,28 @@
     "quote": "After watching cops and paramedics stand around bodies doing nothing, he walks up to the group lined up on the sidewalk and mows them all down in a row, cops and paramedics ragdolling as he then loots",
     "why": "Visual chaos payoff to his rant that the cops do nothing, with his 'sorry, the cops just made me mad' reaction - a whole group dropping is shareable GTA rampage energy.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "rejected",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "heard": "Bye. That's right. Respect the badge. Now leave me alone. I'm not even doing nothing to you. I'm done with this. I'm done with this. I'm done with this. Yeah. Hey, Hey, hey, hey. Sorry. You guys are done too. cops just made me mad. Sorry. I'm going crazy now. I wanted to follow you guys to see what you do, but you do nothing. Nothing. Alright, give me your pistol. Buddy, what are you doing? Don't try to save the day. You You guys didn't even help that one guy jumped. Get out of here. Get out of here. What are you doing? Bop. All right, guys. We switched it up, okay? We We were following the cops, but now the cops are following us. But, yeah, they're not going to find me. Guys, the cops are b",
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 6,
+      "payoff": 5,
+      "clarity": 6,
+      "reason": "Starts mid-action with fast 15s pacing and funny 'sorry, cops made me mad' commentary, but the cut skips the setup of the cops idling and shooting NPCs alone is a bit standard for GTA.",
+      "hook": "Cops did nothing, paramedics took the blame",
+      "title": "Foltyn blamed the paramedics for useless GTA 6 cops 💀",
+      "model": "google/gemini-4-hydrogen"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn complains the cops and paramedics do nothing while standing around, then shoots the group lined up on the sidewalk and loots a pistol from a body, saying the cops made him mad.",
+      "start": 6.7,
+      "end": 21.56,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook/title claim paramedics took the blame for useless cops, but no paramedics are identified or blamed on screen; Foltyn blames cops, shoots a sidewalk group and loots a pistol. Gameplay is GTA 5 RP-style, not GTA 6, with a brief weapon-wheel screen. Shooting/killing NPCs as the punchline with bodi"
   },
   {
     "campaign_id": "foltyn-gta6",
