@@ -8716,5 +8716,362 @@
       "end": 15,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Sz1Dx4h2ldg",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_title": "Foltyn video Sz1Dx4h2ldg",
+    "t": 1014.0,
+    "score": 9.0,
+    "win_start": 998.0,
+    "win_end": 1039.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "She breaks into a black supercar's trunk to grab a revolver and vape, a man walking his dog confronts her, she punches the owner to the ground and the dog immediately tackles her onto the brick drivew",
+    "why": "Absurd mid-heist dog takedown with a clear visual payoff and Foltyn's shocked laughing reaction - exactly the shareable fail people rewatch.",
+    "found_at": "2026-12-05T15:01:23+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "doggy. I'm sorry, doggy. Ow, no. I'm trying to run the... He's biting my boob. Hey, get off me. Can Can I break in this house? No, I can't. Oh my gosh. I'm sorry, doggy. I'm sorry. Okay, so I'm sure this house right here, we should be able to run. We should be able to go inside. Whoa. Okay, this house looks nice. Guys, some of these houses are like my dream houses. Oh, they're hugging. Aw. Little do they know. They're coming. They don't know I'm right here. Okay, Okay, so it looks like he's leaving. He's about to leave his girl, which is perfect for me. Maybe I can cut through the back. I wish I had a better angle. I wish I could see better. It's perfect. Yes. Okay, we're in. We're in. We're",
+    "seen": {
+      "summary": "A character is seen lying on the ground, then standing near a hedge, and finally walking toward a building entrance.",
+      "events": [
+        "Character lying on the ground",
+        "Character standing near a hedge",
+        "Character walking towards a building entrance"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Scout's flagged event at second 16 is not shown in frames or transcript - no supercar trunk, revolver, vape or punch occurs, the character is walking toward a house. The actual dog tackle at 0-5s starts mid-action with no setup and includes the sexual line 'He's biting my boob', and the rest is walking/sneaking through bushes with no clear payoff before 'Break it open. Oh, no.'",
+    "judge": {
+      "score": 5,
+      "what_happens": "A dog is on top of the player character on a brick driveway at the start while Foltyn reacts, then the character gets up and walks and sneaks through bushes toward a house. At second 16 the character is walking on a road toward a house, with no car trunk, dog confrontation or punch visible.",
+      "start": 0.0,
+      "end": 15.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Sz1Dx4h2ldg",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_title": "Foltyn video Sz1Dx4h2ldg",
+    "t": 183.0,
+    "score": 8.0,
+    "win_start": 167.0,
+    "win_end": 208.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Quietly looting a dresser upstairs in the modern mansion, the homeowner in a towel walks into the bedroom and Foltyn shoots him point-blank in the chest, then tries to loot the body and designer bags ",
+    "why": "Stealth robbery instantly becomes a heist-gone-wrong shooting of a towel-clad homeowner, with his shocked 'right in the heart' reaction - absurd GTA payoff a stranger gets in seconds.",
+    "found_at": "2026-12-05T15:01:23+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Okay, let's go upstairs upstairs. Oh, who's that? Who's that? He doesn't notice me though. He doesn't notice me though. Okay, okay, okay. Safe, safe, safe. Break in. Oh my gosh. Hurry up, hurry up, hurry up, hurry up. The cops are here. The cops are here. Break in! Ow! Oh my gosh. Okay, right in the heart. I don't care. I'm sorry, bro. I'm sorry, old guy. How much money you got? How much money you got? Oh, he's got. Wait, he's got the goods. How do I steal? Let's not let me steal. Guys, I'm pressing triangles. Let's not let me steal. Look at this. I'm pressing triangles. They got designer bags everywhere, by the way, so we should be able to steal something. Oh, they have a lot of clothes in ",
+    "seen": {
+      "summary": "A character explores a modern apartment, moving from a seating area to a desk and opening a drawer before a red screen flash occurs.",
+      "events": [
+        "Character moves from seating area to desk",
+        "Character opens a drawer",
+        "Screen flashes red indicating damage or death"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The towel-clad homeowner shooting and instant apology are an absurd no-way beat; a strong text hook can carry the slow first seconds. Likely beats 2k views.",
+      "hook": "He shot the towel guy, then apologized",
+      "title": "Foltyn shot a towel-clad homeowner, then apologized 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn sneaks upstairs to loot a safe in a mansion, the homeowner walks in and Foltyn shoots him in the chest, then apologises and tries to loot the body and designer bags.",
+      "start": 0.0,
+      "end": 24.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Shot then apologized is shown, but gameplay is GTA V RP not GTA 6, the safe-breaking middle is dark grey/unreadable with a green flash, and the shooting payoff is unclear as the NPC keeps walking and body-looting is not shown. [failed: gta_gameplay, clear_picture] [score 4 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Sz1Dx4h2ldg",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_title": "Foltyn video Sz1Dx4h2ldg",
+    "t": 465.0,
+    "score": 8.0,
+    "win_start": 444.0,
+    "win_end": 490.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He sneaks up on two women sunbathing by a mansion pool, beats and drags them into the pool to drown them while apologizing and saying 'don't call the cops', then loots them for only $14",
+    "why": "Absurd payoff: he commits a chaotic pool murder at a rich mansion for pocket change, with Foltyn's panicked apologies making the contrast funny and shareable",
+    "found_at": "2026-12-05T15:01:23+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "people right here. Oh, wait. She's looking over here. Did she see me? You see that? Oh, no. Okay. We're We're going to try and come from behind and just knock them out really quick. I need a pistol with a silencer, but guys, I don't have enough money for that. All right, we're going. We're going. We're going. We're going. Where are you going? No, you're not going nowhere. You're not going I'm sorry. I'm sorry. I'm sorry. I'm sorry. Don't call the cops. Don't call the cops. Okay, we got a drowner. I'm not letting you get to the phone. No, you're not going nowhere. I'm I'm sorry. Okay. Okay. They're good. They're good. They're good. Okay. So now, can I get in house no whatever let me just rob ",
+    "seen": {
+      "summary": "Player character is seen near a pool with two bodies on the ground, followed by a SpongeBob meme overlay.",
+      "events": [
+        "Player character crouches by the pool",
+        "Two bodies lying on the ground",
+        "SpongeBob meme overlay appears",
+        "Player walks away from the scene"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "Absurd contrast: apologetic pool attack, then only $14 in a mansion. Frames make the dark punchline readable, though the first seconds lean on hook text.",
+      "hook": "He drowned them for $14",
+      "title": "Foltyn drowned them, apologized, then got $14 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn sneaks up on women sunbathing by a pool, knocks them out and drags one into the pool while apologizing, then loots them and finds only $14 in a big house.",
+      "start": 11.6,
+      "end": 36.71,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook is shown - he drags women into the pool apologizing and loots $14 - and picture is mostly clear, but gameplay is GTA V/FiveM RP not GTA 6 (RP loot/pick-up prompts and models), and the punchline is knocking out and drowning women, which is brand unsafe. [failed: gta_gameplay, brand_safe] [score "
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Sz1Dx4h2ldg",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_title": "Foltyn video Sz1Dx4h2ldg",
+    "t": 697.0,
+    "score": 8.0,
+    "win_start": 682.0,
+    "win_end": 722.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Lucia climbs onto a docked yacht to escape the mansion, slips off the side into the harbor, swims underwater in murky green water, then hauls herself back onto the deck",
+    "why": "Instant physical fail - the getaway plan collapses in seconds and Foltyn panics 'No! That's not what I wanted to do, Lucia!'",
+    "found_at": "2026-12-05T15:01:23+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Oh my gosh. Okay. Okay, we got him. We got him. We We got him. Get on the boat. on the boat. Please tell me I can drive this boat. Let me drive the boat. I know how to drive. No, that's not what I wanted to do, Lucia. Not what I wanted to do. Okay, so far we've robbed two mansions, which is good. Okay, we gotta drive the boat. We gotta drive the boat. We gotta get the heck out of here. Go, Go, go, go, go, go, go. and we're out of here. Yes. Yes. Oh my gosh. you know what we're gonna do, guys? Now, honestly, we're gonna use this boat to go all the way. Oh my gosh, this is gonna take a while. We're gonna go to Capri. Capri Island, right here. Oh my gosh, that was a good getaway. Hopefully the ",
+    "seen": {
+      "summary": "The player climbs onto a boat, dives underwater, and drives a speedboat through the city waterways.",
+      "events": [
+        "player climbs onto a boat",
+        "player dives underwater",
+        "player drives a speedboat",
+        "map screen is displayed"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The slip into the harbor and the streamer's instant 'No! That's not what I wanted to do, Lucia!' are both on screen early and read instantly, but it's a small stumble rather than a big laugh and the payoff moment is quick; a solid mid-tier Short, not a week-topper.",
+      "hook": "The getaway starts with a swim",
+      "title": "Foltyn told Lucia to get on the boat. She fell in 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tells Lucia to get on the boat and insists he can drive it, but she slips off the side into the harbor and swims back on. He then drives the boat and they escape.",
+      "start": 8.0,
+      "end": 25.63,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Sz1Dx4h2ldg",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_title": "Foltyn video Sz1Dx4h2ldg",
+    "t": 1098.0,
+    "score": 8.0,
+    "win_start": 1080.0,
+    "win_end": 1123.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "After looting the modern mansion she stands on the roof planning a clean escape, jumps off into the bushes below, takes massive fall damage with a red damage vignette and nearly dies, then limps out t",
+    "why": "Heist-gone-wrong instant karma: confident clean escape turns into a near-death fall, a funny fail payoff strangers get in seconds.",
+    "found_at": "2026-12-05T15:01:23+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Bro, this is a nice view. Are they still here? I don't think so. Okay, we broke into this house. Let's try and go for this house next. Go for this house. All right, so we're gonna jump in the bushes, and we're out. Clean robbery. Oh my gosh, never mind. Bro, my health is about to die. Okay, maybe not the cleanest robbery, but it was pretty good, I guess. How much money did we steal from them? 124 bucks. Not that good. They got that big old house, but the fake is changed. Doesn't make sense. Private property. Trespass Trespass is solicited and low loitering. is private property. State! If you guys get it, you know good humor. Whoa, this guy's got a jet ski, a muscle car. Okay, can we go insid",
+    "seen": {
+      "summary": "The character walks on a rooftop, falls to the ground, aims a weapon at a street, and then walks along a wall.",
+      "events": [
+        "Character walks on a rooftop",
+        "Character falls from the roof to the ground",
+        "Character aims a weapon at a street with parked cars",
+        "Character walks along a wall"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 4,
+      "payoff": 6,
+      "clarity": 7,
+      "reason": "The 'clean robbery' → near-death fall → $124 punchline is a real ironic beat and the red vignette/limp is visible, but the first 3 seconds are a map screen with flat setup talk, so the actual moment lands at ~8s and the hook is dead on arrival.",
+      "hook": "Clean robbery. $124. Almost died.",
+      "title": "Foltyn's clean robbery: $124 and a near-death fall 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn plans to jump from the roof into the bushes for a clean escape after breaking into a house, but takes heavy fall damage and nearly dies. He then reveals they only stole $124.",
+      "start": 3.8,
+      "end": 21.7,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Fall, low health bar and $124 reveal are shown, but no actual break-in/robbery is visible - opening is map planning for about a quarter of the Short, payoff is a brief jump into dark bushes, and rest is walking/talking. Map segment penalises score by 2, leaving a weak, filler-heavy clip below 6. [sc"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Sz1Dx4h2ldg",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_title": "Foltyn video Sz1Dx4h2ldg",
+    "t": 255.0,
+    "score": 7.0,
+    "win_start": 226.0,
+    "win_end": 280.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He breaks into a mansion garage, finds a pink Rolls Royce, loots only $86 and cigarettes from the workbench, then hides behind the car as a cop walks right past the open garage doorway.",
+    "why": "Billionaire mansion robbery ends with $86 and a cop almost catching him hiding behind a pink Rolls Royce - funny anticlimax plus a tense close call.",
+    "found_at": "2026-12-05T15:01:23+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "job gets done, we don't care. Where's the entry? Where's the entryway? Oh, wait. I can break it into the garage. Come on. Come on. Come on. Come on. Come on. Get in. Get in. Yes. Okay. Oh, Rolls Royce. Oh my gosh. This car looks fire. Okay. They got to have money somewhere. Okay. Yes. Cash. We got cash. Let's go. How much money was that? $86. Okay. We got some cigarettes. Nice. Who is that? It's a cop right there. Oh my gosh. It's a cop right there. Oh my gosh. Oh my gosh. gosh. my gosh, oh my gosh, oh my gosh. I I can search for a while. I'm already getting OT for this. Oh my gosh, he just passed us. we go in here? Can we walk in here? No, we can't. How How do I get in this house? we stole ",
+    "seen": {
+      "summary": "The player character climbs a pink SUV, walks through a building, and then drives a pickup truck on a sunny street.",
+      "events": [
+        "Character climbs onto the roof of a pink SUV",
+        "Character walks through a green-walled room",
+        "Character drives a pickup truck down a street"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "Strong visual anticlimax: pink Rolls, $86 and cigarettes, then a cop close call. The cop pass is more audio-led than clearly on-screen, but the low payout and hiding beat are obvious.",
+      "hook": "He robbed a mansion for $86",
+      "title": "Foltyn loots a mansion for $86 and cigarettes 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn finds a Rolls Royce in a mansion garage and loots $86 and cigarettes from the workbench. He then hides behind the car as a cop walks past the open garage doorway.",
+      "start": 7.1,
+      "end": 31.73,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Sz1Dx4h2ldg",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_title": "Foltyn video Sz1Dx4h2ldg",
+    "t": 584.0,
+    "score": 7.0,
+    "win_start": 546.0,
+    "win_end": 609.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Inside a mansion he whistles to lure two security guards over one by one and chokes them out stealthily, says 'we're doing this perfectly', then a third guard instantly spots him and he panics and run",
+    "why": "Perfect stealth setup to instant heist-gone-wrong payoff, with tension and Foltyn's genuine reaction when it falls apart",
+    "found_at": "2026-12-05T15:01:23+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "oh my gosh he's coming this way oh oh my gosh i'm so smart i'm so smart i'm so smart he's he's coming this way he's coming this way wait is he stopping i'm starting yes he stopped oh yes it was nothing grabbing him come here come here oh yes yes yes yes yes choked him out oh my gosh okay now we're gonna we're gonna call him over here can i call him over here come here come here come here grab him grab him grab him grab him let's go let's go let's go guys we're doing this perfectly no they see me never mind we did not do this perfectly okay here's what we're gonna do we're just gonna run upstairs and take money oh my gosh oh my gosh excuse me excuse me sorry oh my gosh i said we're gonna do t",
+    "seen": {
+      "summary": "The player character walks through a modern house interior, moving from the living area towards a window and doorway.",
+      "events": [
+        "Player character walks through the house",
+        "Player character approaches a doorway",
+        "Player character looks out a window at a person outside"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The choke is on screen and the self-own lands fast: 'we're doing this perfectly' flips to 'we did not do this perfectly' plus 'this is not silent quick' — a real ironic payoff with his genuine panic, not just talk. Slightly weaker hook than the top clips since the first seconds are just luring a guard, but it's tight at 24s and the fall-apart is visible.",
+      "hook": "Perfect stealth. Then a third guard appears",
+      "title": "Foltyn's perfect stealth run lasted 4 seconds 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn lures a guard over and chokes him out, saying they're doing this perfectly, then another guard spots him and he panics and runs upstairs. He admits his silent and quick plan is neither silent nor quick.",
+      "start": 22.9,
+      "end": 46.7,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Stealth-fail hook is supported - he lures and grabs guards, claims perfectly, then is spotted and runs upstairs - and picture is clear with no brand issues, but this is GTA 5 RP gameplay, not GTA 6: GTA V-era models/UI, weapon wheel and house interior. Wrong game for a GTA 6 campaign, plus a brief w"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Sz1Dx4h2ldg",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_title": "Foltyn video Sz1Dx4h2ldg",
+    "t": 794.0,
+    "score": 7.0,
+    "win_start": 779.0,
+    "win_end": 819.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "In the liquor store Lucia threatens the clerk at gunpoint, the clerk replies 'You think you have a choice?', Lucia shoots him point-blank, blood pools on the floor, then loots the register",
+    "why": "NPC talks back with a meme line and instantly gets shot - funny brutal heist payoff with Foltyn's shocked reaction",
+    "found_at": "2026-12-05T15:01:23+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "maximum boom let's go hey no while we're here one dumb move friend what call the police call the you're you're gonna start with the police give me your money right now no that won't fly you think you have a choice oh he tried to shoot me he tried to shoot me oh no oh no oh no okay how much money you got how much money you got buddy oh my gosh he had a lot of money okay yes we are definitely putting that straight in the atm let's put that in atm hurry up hurry up wait can i not put it ATM? Oh, it's not letting me. I think it's I just shot him. Okay, whatever. Time to make our way to Capri Island. Oh, what's this guy aiming a gun at me? Oh my gosh, I don't want to do this. I don't want to do t",
+    "seen": {
+      "summary": "Streamer plays a character inside a convenience store holding a rifle before running out to the street.",
+      "events": [
+        "Player character stands at the store counter",
+        "Player character holds a rifle inside the store",
+        "Player character runs outside past parked cars"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Graphic gore: point-blank shooting with blood pooling around the clerk's body visible while looting violates the no graphic gore rule, so rejected despite a clear setup and payoff.",
+    "judge": {
+      "score": 8,
+      "what_happens": "In a liquor store the clerk threatens to call the police and says 'You think you have a choice?' Foltyn shoots him point-blank, then loots the register and reacts to how much money he got.",
+      "start": 6.3,
+      "end": 24.2,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]

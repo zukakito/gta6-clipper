@@ -1744,5 +1744,31 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-sz1dx4h2ldg_697.mp4",
+    "title": "Foltyn told Lucia to get on the boat. She fell in 💀 @FoltynFamily #shorts",
+    "posted_at": "2026-12-05T15:10:27+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_offset": 690.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1aoSGSJy2UfO_TWsNAJKzzLFa84lt2h_W",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-sz1dx4h2ldg_255.mp4",
+    "title": "Foltyn loots a mansion for $86 and cigarettes 😭 @FoltynFamily #shorts",
+    "posted_at": "2026-12-05T15:15:40+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_offset": 233.1,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1kX6oToHTIMq-tPJ4f2IiRL3O5UnLPBvu",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
