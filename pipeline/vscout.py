@@ -52,6 +52,9 @@ def download_lowres(url: str, start: float, end: float, name: str) -> Path:
     out = WORK / f"{name}.mp4"
     if out.exists():
         out.unlink()
+    from . import localsrc
+    if localsrc.cut(url, start, end, out, height=360):   # 5 Dec: owner-uploaded Drive copy
+        return out
     fmt = ("b[height<=360]/bv*[height<=360]+ba/b[height<=480]/worst" if "youtube.com/" in url or "youtu.be/" in url
            else "360p30/360p/480p30/worst")   # Twitch names its formats "360p30"; YouTube needs a height filter
     subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", fmt, "--download-sections",
