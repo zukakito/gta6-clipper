@@ -4,112 +4,6 @@
     "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
     "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "t": 2120.0,
-    "score": 1.5634071431991547,
-    "win_start": 2075.0,
-    "win_end": 2150.0,
-    "found_at": "2026-12-02T05:50:18+00:00",
-    "status": "rejected",
-    "heard": "man. Fuck, dude. What the fuck? I did not know he died. Wait. Robert Duvall as in Jason Duvall's dad? No fucking way. What? Mm-mm. I gotta look, baby. Wait. I kind of see the resemblance. This nigga's from Godfather. No. This nigga played the accountant on Godfather, bro. Dude, he was Jason Duvall's dad? What the fuck? I see the resemblance, though. I see the resemblance though damn that's crazy who this bald ass nigga Tim Curry died this year I don't know the fuck",
-    "reason": "prefilter: 3 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "t": 1550.0,
-    "score": 1.5484611285229384,
-    "win_start": 1505.0,
-    "win_end": 1580.0,
-    "found_at": "2026-12-02T05:50:18+00:00",
-    "status": "rejected",
-    "heard": "I'm not gonna lie, bro. I'm not gonna lie, bro. This shit is buns. beat is tough but this shit is fucking buns nigga nothing compared to yb what does yb have to do with this just dick rocking I'm saying it's okay, nothing compared to YB. Nigga, bro, YB obviously, like, literally is way too bad.",
-    "seen": {
-      "summary": "A player character in a fur coat engages in a physical altercation inside a convenience store, kicking another character.",
-      "events": [
-        "Player character in fur coat confronts store clerk",
-        "Player character kicks another character",
-        "Character in leather jacket is struck and falls"
-      ],
-      "action": 3,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: Only chatter, no reaction to action"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "t": 2540.0,
-    "score": 1.4978706100913644,
-    "win_start": 2495.0,
-    "win_end": 2570.0,
-    "found_at": "2026-12-02T05:50:18+00:00",
-    "status": "rejected",
-    "heard": "yeah that's awesome that's awesome as fuck that's fucking awesome bro 22 year old dominican businessman is sexually tortured to death cocaine and amphetamines forced into the mouth vagina and anus wait what Eliezer Salvador accused of chemically facilitated rape and murder after Melissa Medina died from acute COVID. Oh, Dominican, even fucking worse. Honestly, bro, South America doesn't surprise me when it comes to surgeries. Wait. GTA Online.",
-    "seen": {
-      "summary": "The streamer is browsing Facebook and Discord on their desktop, showing no active gameplay.",
-      "events": [
-        "Streamer switches between Discord and a web browser",
-        "Streamer scrolls through a Facebook feed",
-        "Streamer views a GTA Online 2027 image in Discord"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "prefilter: No gameplay action or game commentary"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "t": 2355.0,
-    "score": 1.437432301766371,
-    "win_start": 2310.0,
-    "win_end": 2385.0,
-    "found_at": "2026-12-02T05:50:18+00:00",
-    "status": "rejected",
-    "heard": "an anomaly. Yeah, he was in old movies. Rip my nigga, rip my nigga, rip my nigga, Bud Bud Court, heard? Uh, Damon Wilson, don't know what that is. James Van Der Beek, don't know what that is. Damn, bro. Oh! Are you ready? Are you satisfied? Got Got you hanging on the edge your feet. ACX6 Knocked out of his hand The The n-word And rage baiting people I wouldn't say that front of any one of you folks I ain't gonna beat you No You wanna get beat up? You wanna get beat up? Yeah Oh my god You're a fucking African American Wait You're You're an American native And I took your leg And we raped and pillaged your family Oh my god Oh my god We raped and pillaged your family We put your head on sick no",
-    "reason": "prefilter: 3 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "t": 1685.0,
-    "score": 1.3686950728680787,
-    "win_start": 1640.0,
-    "win_end": 1715.0,
-    "found_at": "2026-12-02T05:50:18+00:00",
-    "status": "rejected",
-    "heard": "What do you mean you got J-Shock mixing this? What the fuck does that mean? J-Shock previews his new song, Shock O'Clock. What's this hoe talking about? Like, look at this nigga's face, bro. There's no reason you should be making this face for this shitty ass stank music, bro. You You need to be making an um face, nigga. shit ass. The fuck? This is terrible gang and every nigga in that studio that that that is Dancing to this shit knows this shit's terrible Okay",
-    "reason": "prefilter: 3 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "t": 105.0,
-    "score": 1.2178862284563947,
-    "win_start": 60.0,
-    "win_end": 135.0,
-    "found_at": "2026-12-02T05:50:18+00:00",
-    "status": "rejected",
-    "heard": "First comment. A nigga say, I'm horny as fuck. Like, dude. Really, dude? What up, chap? Oh, I started. That's the first comment. Eh. Eh. Perfect timing. What up, though, nigga? Keep moaning fuck yes. Bro, I have a video of me just butt-ass naked in my old kitchen. The fuck? what is wrong with me my body because i was smoking yo trey what do you do nigga what's good with all your niggas though what's good with all your your niggas how are we doing yo chat pandora pandora finally has a fucking yearly rap for music let's fucking talk about it i'm so fucking lit pandora finally had y'all get to see what music i actually listen to because i have the greatest music of all time let's talk about it ",
-    "reason": "prefilter: 5 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a234f0-7aa8-7c8b-a12c-7206138d751a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a234f0-7aa8-7c8b-a12c-7206138d751a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a234f0-7aa8-7c8b-a12c-7206138d751a",
     "t": 13445.5,
     "score": 1.793338498050811,
     "win_start": 13400.5,
@@ -9552,7 +9446,9 @@
     "found_at": "2026-12-05T05:05:06+00:00",
     "status": "new",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "deferrals": 2,
+    "error": "download failed, will retry (2/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9570,7 +9466,9 @@
     "found_at": "2026-12-05T05:05:06+00:00",
     "status": "new",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "deferrals": 2,
+    "error": "download failed, will retry (2/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9588,7 +9486,9 @@
     "found_at": "2026-12-05T05:05:06+00:00",
     "status": "new",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "deferrals": 2,
+    "error": "download failed, will retry (2/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9606,7 +9506,9 @@
     "found_at": "2026-12-05T05:05:06+00:00",
     "status": "new",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "deferrals": 2,
+    "error": "download failed, will retry (2/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9624,7 +9526,9 @@
     "found_at": "2026-12-05T05:05:06+00:00",
     "status": "new",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "deferrals": 2,
+    "error": "download failed, will retry (2/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
