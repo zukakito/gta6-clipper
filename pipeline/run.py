@@ -290,7 +290,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             made += produce_long(c, candidates, posted, cfg)
             continue
         name = f'{c["id"]}_{slug(cand["vod_id"], 20)}_{int(cand["t"])}'
-        is_yt = str(cand.get("vod_id", "")).startswith("youtube:")
+        from . import localsrc
+        is_yt = str(cand.get("vod_id", "")).startswith("youtube:") and not localsrc.has(cand["vod_url"])
         if is_yt and (yt_blocked or yt_downloads >= yt_cap):
             continue
         yt_downloads += is_yt
@@ -873,9 +874,15 @@ def main() -> None:
         for part in [x for x in args.calibrate[6:].split(";") if x.strip()]:
             vod, rng = part.strip().rsplit("@", 1)
             a, b = (float(x) for x in rng.split("-"))
+            fid = None
+            if "=gdrive:" in vod:   # "yt:<id>=gdrive:<file id>": the owner's Drive copy of the video (5 Dec)
+                vod, fid = vod.split("=gdrive:", 1)
             if vod.startswith("yt:"):
                 c = camp["foltyn-gta6"]
                 url = f"https://www.youtube.com/watch?v={vod[3:]}"
+                if fid:
+                    from . import localsrc
+                    localsrc.register(url, fid)
                 v = {"id": f"youtube:{vod[3:]}", "url": url, "title": f"Foltyn video {vod[3:]}", "c": c}
             else:
                 c = camp["boeshi-gta6"]
