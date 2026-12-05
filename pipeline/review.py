@@ -39,8 +39,10 @@ Transcript of the cut: {transcript}
 Check:
 1. Does what you see support the hook and title? (e.g. a hook about a tank, a heist, an explosion or a win needs
    that to be visible or clearly happening; walking or driving around does not support it.)
-2. Is it GTA 6 gameplay (not another game, not a map, menu, inventory/weapon wheel, phone screen, loading or black
-   screen)? If 2 or more frames show such a screen, gta_gameplay is false; if 1 does, lower the score by 2.
+2. Is it gameplay (not a map, menu, inventory/weapon wheel, phone screen, loading or black screen)? If 2 or more
+   frames show such a screen, gta_gameplay is false; if 1 does, lower the score by 2. The footage comes from the
+   campaign's own GTA 6 stream or video, so do not judge which GTA game it looks like: never reject or mark down a
+   clip because it "looks like GTA V / GTA Online / RP".
 3. Is the picture clear enough to follow on a phone (not too dark, tiny or blurry)?
 4. Anything unsafe for advertisers (nudity, graphic gore or blood pools, drug references, hitting or insulting
    someone as the punchline)? Does it reveal a story character's death (a spoiler)? Either makes brand_safe false.
