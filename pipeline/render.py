@@ -16,6 +16,9 @@ def download_section(url: str, start: float, end: float, name: str) -> Path:
     out = WORK / f"src_{name}.mp4"
     if out.exists():
         return out
+    from . import localsrc
+    if localsrc.cut(url, start, end, out):   # 5 Dec: owner-uploaded Drive copy when YouTube blocks the runner
+        return out
     subprocess.run([
         "yt-dlp", "-q", "--no-warnings",
         "-f", "bv*[height<=1080]+ba/b[height<=1080]/best", "-S", "res:1080,fps,br",
