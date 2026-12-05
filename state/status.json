@@ -1,6 +1,6 @@
 {
   "scout": {
-    "checked_at": "2026-12-05T22:25:02+00:00",
+    "checked_at": "2026-12-05T23:22:25+00:00",
     "new": 0,
     "known": 383,
     "youtube_open": 138,
@@ -88,9 +88,9 @@
       "CORE Pool Campaign (YouTube)"
     ]
   },
-  "last_scout": "2026-12-05T22:25:02+00:00",
-  "last_run": "2026-12-05T22:25:38+00:00",
-  "run_seconds": 41,
+  "last_scout": "2026-12-05T23:22:25+00:00",
+  "last_run": "2026-12-05T23:23:00+00:00",
+  "run_seconds": 39,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [

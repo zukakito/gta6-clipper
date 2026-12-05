@@ -3522,7 +3522,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 435,
+    "budget_left_usd": 0.4,
     "platforms": [
       "youtube",
       "tiktok",
@@ -3537,7 +3537,7 @@
     "first_seen": "2026-11-26T14:26:12+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-05T22:25:02+00:00"
+    "last_seen": "2026-12-05T23:22:25+00:00"
   },
   "whop-com-experiences-exp-qgkfydnx5owf8u-campaigns-ec9a0d02-4ff0-4d0d-a85f-9b5bcf": {
     "name": "whop.com/experiences/exp_qgkfydNX5oWf8u/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
@@ -6525,7 +6525,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 449.0,
+    "budget_left_usd": 0.449,
     "platforms": [
       "youtube",
       "tiktok",
@@ -6540,7 +6540,7 @@
     "first_seen": "2026-12-04T16:37:31+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-05T16:29:00+00:00"
+    "last_seen": "2026-12-05T23:22:25+00:00"
   },
   "hot-together": {
     "name": "Hot Together",
@@ -6708,7 +6708,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 402,
+    "budget_left_usd": 0.4,
     "platforms": [
       "youtube",
       "tiktok",
@@ -6723,7 +6723,7 @@
     "first_seen": "2026-12-05T03:41:56+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-05T21:27:14+00:00"
+    "last_seen": "2026-12-05T23:22:25+00:00"
   },
   "gta-vi-vampira-music-campaign": {
     "name": "GTA VI \"Vampira\" Music Campaign",
