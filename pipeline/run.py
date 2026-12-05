@@ -257,6 +257,11 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
     queue = [x for x in candidates if x["status"] == "new" and x["campaign_id"] in camp]
     # Freshest + strongest first; stale moments (>36 h) are dropped - launch-week clips age fast.
     queue.sort(key=lambda x: (-parse_iso(x["found_at"]).timestamp() // 3600, -x["score"]))
+    # 5 Dec: YouTube blocked the runner ("confirm you're not a bot" / "content isn't available") after a day of heavy
+    # re-runs. Be gentle: at most N YouTube downloads per run, and stop touching YouTube for the rest of the run as
+    # soon as one download is refused (the moments stay queued for a later run).
+    yt_blocked, yt_downloads = False, 0
+    yt_cap = int(clip_cfg.get("max_youtube_downloads_per_run", 6))
     for cand in queue:
         if time.time() > deadline or made >= p_cfg["max_uploads_per_run"]:
             break
@@ -285,6 +290,10 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             made += produce_long(c, candidates, posted, cfg)
             continue
         name = f'{c["id"]}_{slug(cand["vod_id"], 20)}_{int(cand["t"])}'
+        is_yt = str(cand.get("vod_id", "")).startswith("youtube:")
+        if is_yt and (yt_blocked or yt_downloads >= yt_cap):
+            continue
+        yt_downloads += is_yt
         try:
             src = render.download_section(cand["vod_url"], cand["win_start"], cand["win_end"], name)
             words = render.transcribe(src, clip_cfg["whisper_model"], fallback=clip_cfg.get("whisper_fallback", "small"))
@@ -442,6 +451,9 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             save_state("posted.json", posted)
             log.info("DONE %s -> %s (%s)", meta["title"], rec.get("url"), sub)
         except Exception as e:  # noqa: BLE001
+            if "yt-dlp" in str(e) and is_yt:
+                yt_blocked = True
+                log.warning("YouTube refused a download - no more YouTube downloads this run")
             if "yt-dlp" in str(e) and cand.get("deferrals", 0) < 4:
                 # 5 Dec: YouTube sometimes answers the runner with "Sign in to confirm you're not a bot" for a while
                 # even with valid cookies; that is temporary, so try the moment again in a later run.
