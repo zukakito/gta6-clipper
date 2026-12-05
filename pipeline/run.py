@@ -270,6 +270,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
 
         c = camp[cand["campaign_id"]]
         gap = clip_cfg.get("min_gap_same_vod_sec", 360)   # no near-duplicate clips from the same part of a stream
+        if str(cand.get("vod_id", "")).startswith("youtube:"):   # 5 Dec: 15-20 min edited videos, dense with moments
+            gap = clip_cfg.get("min_gap_same_video_sec", 45)
         if any(p.get("vod_url") == cand["vod_url"] and abs(float(p.get("vod_offset") or -1e9) - cand["t"]) < gap for p in posted):
             cand["status"], cand["reason"] = "rejected", f"too close to an existing clip from this VOD (<{gap}s)"
             continue
@@ -492,7 +494,7 @@ def rerun(spec: str, candidates: list[dict], posted: list[dict]) -> int:
     "-<file name>" leaves that clip out.
     The old records move to state/superseded.json (their Drive folders stay as they are)."""
     parts = [x.strip() for x in spec.split(",") if x.strip()]
-    files = {x for x in parts if not x.startswith(("since:", "-")) and "@" not in x}
+    files = {x for x in parts if not x.startswith(("since:", "-")) and "@" not in x and x != "dedupe"}
     skip = {x[1:] for x in parts if x.startswith("-")}   # "-name.mp4" keeps that clip out (e.g. one already published)
     since = next((parse_iso(x[6:]) for x in parts if x.startswith("since:")), None)
     pick = [p for p in posted if p.get("privacy") == "dry_run" and p.get("vod_url") and p.get("file") not in skip
@@ -512,6 +514,14 @@ def rerun(spec: str, candidates: list[dict], posted: list[dict]) -> int:
         posted.remove(p)
         superseded.append({**p, "superseded_at": iso()})
         n += 1
+    if "dedupe" in parts:   # 5 Dec: re-open YouTube-video moments thrown away by the 6-min same-stream gap
+        for cand in candidates:
+            if cand.get("status") == "rejected" and str(cand.get("vod_id", "")).startswith("youtube:") \
+                    and str(cand.get("reason", "")).startswith("too close to an existing clip"):
+                cand.update({"status": "new", "found_at": iso(), "rerun": True})
+                for k in ("reason", "error", "deferrals", "judge"):
+                    cand.pop(k, None)
+                n += 1
     for x in [x for x in parts if re.fullmatch(r"\d+@\d+(?:\.\d+)?", x)]:   # "<twitch vod id>@<moment second>"
         vid, t = x.split("@")
         cand = next((c for c in candidates if c.get("vod_url", "").rstrip("/").endswith(vid)
