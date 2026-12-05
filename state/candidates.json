@@ -9018,11 +9018,11 @@
     "quote": "While hiding and following cops around a building, one cop climbs a ladder to the roof then climbs straight back down for no reason, and another stands in the grass staring at a tree like he is peeing",
     "why": "Pure weird-NPC GTA 6 AI - cops with no objective doing random animations, exactly the kind of broken NPC clip GTA viewers share, framed by Foltyn asking 'is he taking a pee?'",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "error",
     "vscan": true,
     "rerun": true,
     "deferrals": 4,
-    "error": "download failed, will retry (4/4)"
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*1002.00-1043.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-yennyutw3v8_1018.mp4', 'https://www.youtube.com/watch?v=YeNnYuTw3v8']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9038,11 +9038,11 @@
     "quote": "He stops his stolen truck on a dirt road to make friends with two NPCs on an ATV, accidentally attacks them, and they jump him, beat him to near-death and chase him as he sprints away one-shot down th",
     "why": "Trying to be nice backfires into a panicked GTA NPC beatdown - absurd, funny fail with genuine screaming and a near-death escape strangers will watch to the end.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "error",
     "vscan": true,
     "rerun": true,
     "deferrals": 4,
-    "error": "download failed, will retry (4/4)"
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*64.00-122.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-9uvemu0z9ik_97.mp4', 'https://www.youtube.com/watch?v=9uVEMU0Z9ik']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9058,11 +9058,11 @@
     "quote": "Foltyn stops on the highway to 'help' a sheriff who pulled someone over, then refuses to leave and keeps trying to befriend the officer, saying his girlfriend left him and he has no friends. The offic",
     "why": "Funny situation with a clear hook - he gets wanted for trying to make a friend with a cop - and Foltyn's desperate, genuine pleading makes it shareable.",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "error",
     "vscan": true,
     "rerun": true,
     "deferrals": 4,
-    "error": "download failed, will retry (4/4)"
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*322.00-387.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-9uvemu0z9ik_362.mp4', 'https://www.youtube.com/watch?v=9uVEMU0Z9ik']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9078,11 +9078,11 @@
     "quote": "He stops his motorcycle on a bridge behind a white C8 Corvette supercar, walks up, pulls the driver out and steals the car",
     "why": "Satisfying carjacking payoff - the whole video is about stealing a supercar and this is the moment he actually takes it from the driver",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "error",
     "vscan": true,
     "rerun": true,
     "deferrals": 4,
-    "error": "download failed, will retry (4/4)"
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*123.00-163.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-nul1fdc5k34_138.mp4', 'https://www.youtube.com/watch?v=nUl1fdc5k34']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -9098,11 +9098,11 @@
     "quote": "A motorcycle/quad launches into the air flipping directly over his red supercar as he drives through a residential intersection",
     "why": "Absurd physics moment happening right on screen with no warning",
     "found_at": "2026-12-05T05:05:06+00:00",
-    "status": "new",
+    "status": "error",
     "vscan": true,
     "rerun": true,
     "deferrals": 4,
-    "error": "download failed, will retry (4/4)"
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*645.00-685.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-nul1fdc5k34_660.mp4', 'https://www.youtube.com/watch?v=nUl1fdc5k34']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
