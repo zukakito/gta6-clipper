@@ -364,6 +364,7 @@ campaigns:
       Clips need 0.75%+ engagement to be approved. Good audio and video quality only.
     verified_brief: true
     joined: true      # joined 28 Nov 2026; new YouTube campaign joined 4 Dec
+    facecam_border: cyan   # 5 Dec: his webcam sits in a cyan frame, top-left; the face detector called it too small
     enabled: true    # 4 Dec: re-enabled for the new $3,000 YouTube campaign; YouTube cookies refreshed 4 Dec (test download OK)
 
   - id: brettliftsxp-gta6
