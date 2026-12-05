@@ -427,7 +427,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                                       overlay_img=render.fetch_overlay(c.get("overlay_image_url"), c["id"]),
                                       min_len=clip_cfg["short_min_sec"],
                                       teaser_at=meta.get("teaser") if clip_cfg.get("cold_open", True) else None,
-                                      facecam_box=c.get("facecam"),
+                                      facecam_box=c.get("facecam"), facecam_border=c.get("facecam_border"),
                                       setup=meta.get("setup_line") or "", ending=meta.get("end_line") or "",
                                       blur_subs=bool(clip_cfg.get("blur_game_subs", True)))
             rv = review.review_clip(out, meta, words, curate.streamer_name(c), cfg.get("review", {}))
