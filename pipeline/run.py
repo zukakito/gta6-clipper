@@ -216,16 +216,18 @@ def _hint(cand: dict) -> str:
     return f'around second {t - cand["win_start"]:.0f}: "{cand.get("quote", "")}" - {cand["why"]}'
 
 
-def _snap_end(words: list[dict], start: float, end: float, win_len: float, hard_max: float) -> float:
-    """Don't end a cut in the middle of a sentence (4 Dec: the Foltyn snake clip stopped on "in their-" and the
-    captions showed "IN THEIR OH!"). If speech runs across the end, extend to the next pause (gap >= 0.45 s) when
-    that is at most 4 s away and keeps the Short within hard_max; otherwise pull back to the last pause."""
+def _snap_end(words: list[dict], start: float, end: float, win_len: float, hard_max: float,
+              floor: float | None = None) -> float:
+    """Don't end a cut in the middle of a sentence (4 Dec: the Foltyn snake clip stopped on "in their-").
+    If speech runs across the end, extend to the next pause (gap >= 0.45 s) when that is at most 4 s away and keeps
+    the Short within hard_max. Otherwise only nudge: back to a pause no earlier than "floor" (default end - 1.5 s),
+    or forward to the end of the word being spoken. 5 Dec: the first version pulled cuts back up to 17 s when the
+    streamer talked non-stop and cut off the payoff (snake 31.2 -> 14.0 s, cop shot 38.4 -> 32.8 s)."""
+    floor = end - 1.5 if floor is None else max(floor, end - 1.5)
     ws = sorted((w for w in words if w["e"] > start), key=lambda w: w["s"])
     if not ws:
         return end
-    def talking_at(t: float) -> bool:
-        return any(w["s"] - 0.35 < t < w["e"] + 0.35 for w in ws)
-    if not talking_at(end):
+    if not any(w["s"] - 0.35 < end < w["e"] + 0.35 for w in ws):
         return end
     i = next((k for k, w in enumerate(ws) if w["e"] + 0.35 > end), None)
     if i is None:
@@ -236,11 +238,15 @@ def _snap_end(words: list[dict], start: float, end: float, win_len: float, hard_
     new_end = ws[k]["e"] + 0.3
     if new_end - end <= 4.0 and new_end - start <= hard_max and new_end <= win_len:
         return round(new_end, 2)
-    back = [w for w in ws[:i] if w["e"] < end]
-    for j in range(len(back) - 1, -1, -1):
-        nxt = ws[j + 1]["s"] if j + 1 < len(ws) else 1e9
-        if nxt - back[j]["e"] >= 0.45 and back[j]["e"] + 0.3 - start >= 12:
-            return round(back[j]["e"] + 0.3, 2)
+    for j in range(i - 1, -1, -1):
+        e = ws[j]["e"] + 0.3
+        if e < floor:
+            break
+        if ws[j + 1]["s"] - ws[j]["e"] >= 0.45 and e - start >= 12:
+            return round(e, 2)
+    w_end = ws[i]["e"] + 0.15   # finish the word being spoken
+    if w_end - end <= 1.5 and w_end - start <= hard_max and w_end <= win_len:
+        return round(max(end, w_end), 2)
     return end
 
 
@@ -340,7 +346,11 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                     meta["start"], meta["end"] = round(s0, 2), round(s0 + ln, 2)
                     if meta.get("teaser") is not None and not (meta["start"] <= meta["teaser"] <= meta["end"]):
                         meta["teaser"] = round(pk, 2)
-            snapped = _snap_end(words, meta["start"], meta["end"], win_len, float(clip_cfg.get("short_max_sec", 30)) + 2)
+            floor = None
+            if cand.get("src") == "video":   # never end before the moment the scout saw
+                floor = cand.get("t_funny", cand["t"]) - cand["win_start"] + 2.0
+            snapped = _snap_end(words, meta["start"], meta["end"], win_len, float(clip_cfg.get("short_max_sec", 30)) + 2,
+                                floor)
             if snapped != meta["end"]:
                 log.info("cut end moved to a pause: %.1f -> %.1f", meta["end"], snapped)
                 meta["end"] = snapped
@@ -532,7 +542,7 @@ def rerun(spec: str, candidates: list[dict], posted: list[dict]) -> int:
                 for k in ("reason", "error", "deferrals", "judge"):
                     cand.pop(k, None)
                 n += 1
-    for x in [x for x in parts if re.fullmatch(r"\d+@\d+(?:\.\d+)?", x)]:   # "<twitch vod id>@<moment second>"
+    for x in [x for x in parts if re.fullmatch(r"[\w-]+@\d+(?:\.\d+)?", x)]:   # "<twitch vod id or youtube id>@<second>"
         vid, t = x.split("@")
         cand = next((c for c in candidates if c.get("vod_url", "").rstrip("/").endswith(vid)
                      and abs(float(c.get("t", -1e9)) - float(t)) < 5), None)
