@@ -67,7 +67,30 @@ jobs:
       - name: Optional yt-dlp cookies
         if: env.YTDLP_COOKIES != ''
         run: |
-          printf '%s' "$YTDLP_COOKIES" > "$RUNNER_TEMP/cookies.txt"
+          printf '%s' "$YTDLP_COOKIES" > "$RUNNER_TEMP/cookies.raw"
+          # 5 Dec: accept a JSON export (Cookie-Editor / EditThisCookie) as well as Netscape cookies.txt
+          python3 - "$RUNNER_TEMP/cookies.raw" "$RUNNER_TEMP/cookies.txt" <<'PY'
+          import json, sys
+          raw = open(sys.argv[1], encoding="utf-8").read().strip()
+          if raw[:1] in "[{":
+              data = json.loads(raw)
+              if isinstance(data, dict):
+                  data = data.get("cookies", [])
+              lines = ["# Netscape HTTP Cookie File"]
+              for c in data:
+                  dom = c.get("domain", "")
+                  if not c.get("hostOnly", False) and not dom.startswith("."):
+                      dom = "." + dom
+                  exp = c.get("expirationDate", c.get("expires", 0)) or 0
+                  lines.append("\t".join([dom, "TRUE" if dom.startswith(".") else "FALSE", c.get("path", "/"),
+                                          "TRUE" if c.get("secure") else "FALSE", str(int(float(exp))),
+                                          c.get("name", ""), c.get("value", "")]))
+              open(sys.argv[2], "w").write("\n".join(lines) + "\n")
+              print(f"cookies: converted {len(data)} JSON cookies to Netscape format")
+          else:
+              open(sys.argv[2], "w").write(raw + "\n")
+              print("cookies: Netscape format")
+          PY
           mkdir -p ~/.config/yt-dlp && echo "--cookies $RUNNER_TEMP/cookies.txt" > ~/.config/yt-dlp/config
           echo "YTDLP_COOKIES_FILE=$RUNNER_TEMP/cookies.txt" >> "$GITHUB_ENV"
 
