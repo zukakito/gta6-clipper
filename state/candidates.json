@@ -9075,5 +9075,201 @@
       "end": 24.2,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
+    "t": 865.0,
+    "score": 1.778216468369755,
+    "win_start": 820.0,
+    "win_end": 895.0,
+    "found_at": "2026-12-05T19:37:59+00:00",
+    "status": "rejected",
+    "heard": "All thawed out. Save it Jones. It's still ice cold. You once told me you can get me to Jettel. Time to make good on that. You got it partner. We've gotta run the sliver to the zero point. X-Fill is just up ahead. We've gotta bus to We've gotta bus to catch. We gotta bus to catch. I'm about to bus. I'm about to bus. Where's Drake at? Wait what the fuck? Oh Tactical nuke and tell me why are we standing here nigga run? everybody run The world is a day oh my god The fortnight bus oh What it's drink dude holy shit sprite oh my days is he reversing time the sprite can reverse time",
+    "seen": {
+      "summary": "Streamer plays a sci-fi game featuring a large explosion and alien characters in a red landscape.",
+      "events": [
+        "Large explosion occurs in the center of the screen",
+        "Player character stands near a robed figure",
+        "A large armored character appears in the foreground"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Streamer is playing Fortnite, not GTA 6 - Jones, The Foundation, Geno, Hope, Battle Bus and sprite confirm Fortnite. Moment is mainly a story cutscene/event, not GTA 6 gameplay, and transcript contains a slur at 30s. Campaign requires GTA 6 only, so rejected.",
+    "judge": {
+      "score": 5,
+      "what_happens": "During a Fortnite cutscene event, the Battle Bus crashes in an explosion and a sprite appears to freeze time. Dasgas Dom reacts in confusion, asking if the sprite is reversing time.",
+      "start": 42,
+      "end": 65,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
+    "t": 1220.0,
+    "score": 1.6531690792756941,
+    "win_start": 1175.0,
+    "win_end": 1250.0,
+    "found_at": "2026-12-05T19:37:59+00:00",
+    "status": "rejected",
+    "heard": "Fortnite. We're going to have to make a run for it. Oh, we're going to have to make a run for it. Let's go. Eat, sleep, Fortnite, repeat. Eat, sleep. No, Tfue. Oh, he saved him. Dude, Foundation, you're the best. Dude, Foundation, please let me suck it. Yo, Foundation, no. No, Foundation. No! Oh! No! No! Oh, fuck! Oh! No! Oh, no! Foundation! Foundation! Fuck! Foundation! Foundation! OH MY GOD! Foundation! What the fuck?!",
+    "seen": {
+      "summary": "The streamer watches a cinematic cutscene featuring characters running through a collapsing building and standing in a city street.",
+      "events": [
+        "Characters run through a destroyed building",
+        "A large building collapses",
+        "Camera focuses on a red glowing mask",
+        "Characters stand in a blue-lit street"
+      ],
+      "action": 2,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Streamer is playing Fortnite, not GTA 6, and the moment is mainly a Fortnite story cutscene. It also contains an explicit sexual line at 21.9s and a racial slur in the audio spike near 45s, breaking campaign rules on sexual content, slurs/hate, and GTA 6-only footage.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Dasgas Dom is watching a Fortnite story cutscene with Jones and The Foundation escaping, reacting loudly as The Foundation is injured and says 'Go... Legend'. It is not GTA 6 gameplay.",
+      "start": 3.7,
+      "end": 18.7,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
+    "t": 450.0,
+    "score": 1.6021342710541373,
+    "win_start": 405.0,
+    "win_end": 480.0,
+    "found_at": "2026-12-05T19:37:59+00:00",
+    "status": "rejected",
+    "heard": "My god it's Drake! It's Drake! No way! No fucking way it's Drake! No way! Holy shit it's Drake! That That doesn't even sound like Drake! the fuck is this nigga? our plan no no way it's fucking Drake yo it's Drake oh my god it's Drake duuuude holy shiit's grabbing ore from the sky no fucking way Maneisha to beat shebang all of my ops are dead oh oh my god we're here! It's so fucking pink! Holy shit, it's Drake! It's fucking Drake! Dude, I can't see shit! Where the fuck am I at?",
+    "seen": {
+      "summary": "Streamer plays a GTA 6 character performing on a stage at night, switching between different masked personas and a dancing character.",
+      "events": [
+        "Character in blue mask sings into microphone",
+        "Character in purple mask appears with green aura",
+        "Character in long coat gestures with microphone",
+        "Character in gold dress dances in front of treasure chest"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Not GTA 6 gameplay - footage is a Fortnite Drake event cutscene (subtitle 'Fortnite!', on-screen 'Scott x drake event'), streamer is watching a cutscene not playing GTA 6, and transcript contains a slur at 28.7s. Breaks GTA 6-only campaign rules, so rejected.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Dasgas Dom repeatedly shouts that it's Drake during a Fortnite event cutscene where a masked singer performs, grabs a glowing key from the sky and opens a treasure chest.",
+      "start": 0.2,
+      "end": 18.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
+    "t": 1470.0,
+    "score": 1.4635125851926376,
+    "win_start": 1425.0,
+    "win_end": 1500.0,
+    "found_at": "2026-12-05T19:37:59+00:00",
+    "status": "rejected",
+    "heard": "Foolish stupid girl do you really think I would survive this no I did it what the fuck oh shit oh hope you're crazy bitch you're a crazy bitch you're a fucking crazy bitch oh fuck me hope no no no no this is for this is for now oh shit oh shit thank you Gino dying imagine Drake just comes out of nowhere but booty naked and start shaking and shit what is wrong with you nigga says shaking his little",
+    "seen": {
+      "summary": "The stream shows a Fortnite cutscene followed by a spaceship exploding and a meteor crashing into the map.",
+      "events": [
+        "Cutscene shows character with gun to another's head",
+        "Spaceship explodes in the sky",
+        "Meteor crashes into the ground creating a pink explosion"
+      ],
+      "action": 3,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Playing Fortnite, not GTA 6; moment is mainly a story cutscene/event, not his GTA 6 gameplay; includes sexual/explicit adult joke about Drake booty naked and a slur in transcript; breaks campaign rules requiring GTA 6 footage only and skipping explicit adult jokes/slurs.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Dasgas Dom watches a Fortnite cutscene featuring Geno and Hope and reacts, then watches characters skydiving over an island. The footage is Fortnite, not GTA 6, and later includes an explicit joke and a slur.",
+      "start": 0.0,
+      "end": 18.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
+    "t": 325.0,
+    "score": 1.4029782956916619,
+    "win_start": 280.0,
+    "win_end": 355.0,
+    "found_at": "2026-12-05T19:37:59+00:00",
+    "status": "rejected",
+    "heard": "I'm not mad reference no way he bites is that Drake is that Drake is that is Is that Six God Island? No way. No way. That's a Drake song. No way. We're so fucking ready. Move the fuck out my way, bitch. Ah, shit, nigga, fuck. Hey, wait, wait, wait, wait, wait, wait, wait. Wait, wait, wait, wait, wait, wait, wait, wait. How the fuck can I get back on this bitch? Hey, wait up. Wait up, wait up, wait up, wait up, wait up. I can return a ship don't get up there get up there you're missing out peak you're you're missing on peak what the fuck why is everybody standing like a G mod we",
+    "seen": {
+      "summary": "Streamer navigates a pirate ship, diving underwater and swimming back to the deck.",
+      "events": [
+        "Character walks on ship deck",
+        "Character dives underwater",
+        "Character swims near ship hull",
+        "Character climbs back onto deck stairs"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Gameplay is Fortnite, not GTA 6, and the transcript contains slurs. Campaign requires GTA 6 only, so this breaks campaign rules and must be rejected.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Dasgas Dom hears music on a pirate ship and thinks it is a Drake song, then his character falls into the water and he shouts for it to wait while trying to get back on board.",
+      "start": 37.3,
+      "end": 53.2,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
+    "t": 570.0,
+    "score": 1.297122962715881,
+    "win_start": 525.0,
+    "win_end": 600.0,
+    "found_at": "2026-12-05T19:37:59+00:00",
+    "status": "rejected",
+    "heard": "I'm sorry. Fortnite, I know you've been looking for this. What the fuck? I know the Iceman got you. Is that the Iceman sprite? I didn't know those things were edible. Uh-oh. Uh-oh. Uh-oh. Uh-oh, chat. Uh oh Call me on my cell phone Hold on Nah this is tough Call me on my cell phone Nah Lay that when you need My love Drake This is for me and you Drake Lay Lay that when you need love Yo Drake Drake Drake Drake so tough Is that a banana twerking in the corner nigga No, why is that banana twerking home no way Do the Ranga",
+    "seen": {
+      "summary": "Streamer plays a colorful, abstract section of the game featuring floating cubes and a character in a red jacket.",
+      "events": [
+        "Streamer's facecam overlay changes expression and position",
+        "Game character stands in a colorful room with floating icons",
+        "Text subtitles appear on screen",
+        "A blue creature overlay is visible"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Streamer is playing Fortnite, not GTA 6, so no GTA 6 gameplay and breaks campaign rules; clip also contains a slur and twerking sexual content.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Dasgas Dom is playing Fortnite, not GTA 6, watching an Iceman sprite animation and dancing emotes while reacting to a banana character twerking in the corner.",
+      "start": 51.2,
+      "end": 74.1,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]
