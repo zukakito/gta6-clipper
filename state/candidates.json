@@ -9296,8 +9296,27 @@
     "win_start": 2488.433,
     "win_end": 2563.433,
     "found_at": "2026-12-05T20:30:03+00:00",
-    "status": "new",
+    "status": "rejected",
     "deferrals": 1,
-    "error": "download failed, will retry (1/4)"
+    "error": "download failed, will retry (1/4)",
+    "heard": "I need a little Kuga like mom. I need to find a little Kuga mom. Go on the Swinger website. Yo, why is it not letting me log into Fortnite, bro? What happened? Server's down? I think we all got bad. There's a black hole with it. Man, it's some fucking bullshit, I I wanted to buy that Drake skin, bro. Fortnite, damn. They're talking about something. We'll be back tonight. Well, alright, chat. Y'all go watch Venzos. I'm out this bitch. I'll be back, uh... Never. Fuck yeah, niggas. I'll rape people. Alright, Venzos. They're all yours, daddy. I gotta go watch my dick and boss. Oh, shit. Here they go, Moody Moody.",
+    "seen": {
+      "summary": "The screen shows a Fortnite login interface while the streamer switches to a Discord video call.",
+      "events": [
+        "Fortnite login screen displays 'LOGGING IN'",
+        "Streamer switches from game view to a Discord call window"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay - streamer is on Fortnite LOGGING IN screen and later watching Venzos, playing a different game breaks campaign rules. Contains sexual content and slurs, including Swinger website talk and explicit lines, and explicit adult jokes the campaign says to skip. No GTA 6 setup/payoff for a stranger to follow.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom is stuck on Fortnite's logging-in screen complaining he cannot log in and wanted the Drake skin, then quits Fortnite and tells chat to watch Venzos instead. No GTA 6 gameplay occurs.",
+      "start": 0,
+      "end": 0,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]
