@@ -284,7 +284,7 @@ campaigns:
       gameplay. Meme-style relatable captions are welcome but must stay accurate. 40%+ Tier 1 audience; 0.8%+ engagement.
     verified_brief: true
     joined: true
-    enabled: true
+    enabled: false   # 5 Dec: budget almost full ($1,723/$1,750, $27 left). Owner: off until Boeshi starts a new campaign - watch Content Rewards for it
 
   - id: bobby-vanriper-gta6
     streamer: "Bobby Vanriper"
