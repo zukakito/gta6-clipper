@@ -665,7 +665,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 4317,
+    "budget_left_usd": 4315,
     "platforms": [
       "youtube",
       "tiktok",
@@ -673,14 +673,14 @@
       "x",
       "facebook"
     ],
-    "apply_first": true,
+    "apply_first": false,
     "streamer": "Lauren Hamden",
     "url": "whop.com/experiences/exp_KZckYGtrnbujDg/campaigns/6d896f33-152f-42a9-92f4-662199228349",
     "status": "open",
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-06T06:33:13+00:00"
+    "last_seen": "2026-12-06T20:55:02+00:00"
   },
   "gta-6": {
     "name": "GTA 6",
@@ -3699,7 +3699,7 @@
     "name": "$20,000 CORE Pool Campaign",
     "host": "Reach",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "pool",
     "cpm": 3.0,
     "budget_left_usd": 20000,
     "platforms": [
@@ -3716,7 +3716,7 @@
     "first_seen": "2026-11-27T08:03:51+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-06T18:56:17+00:00"
+    "last_seen": "2026-12-06T20:55:02+00:00"
   },
   "2-500-skiimasktimmy-streamer-campaign": {
     "name": "$2,500 SkiiMaskTimmy Streamer Campaign",
@@ -3799,7 +3799,7 @@
     "name": "$5,000 CORE Pool Campaign (YouTube)",
     "host": "Reach",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "pool",
     "cpm": 3.0,
     "budget_left_usd": 5000,
     "platforms": [
@@ -3812,7 +3812,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-06T18:56:17+00:00"
+    "last_seen": "2026-12-06T20:55:02+00:00"
   },
   "5-000-clix-pool-campaign": {
     "name": "$5,000 Clix Pool Campaign",
@@ -3858,7 +3858,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-06T15:52:42+00:00"
+    "last_seen": "2026-12-06T20:55:02+00:00"
   },
   "7-500-silky-pool-campaign": {
     "name": "$7,500 Silky Pool Campaign",
@@ -4207,7 +4207,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 2.0,
-    "budget_left_usd": 934,
+    "budget_left_usd": 932,
     "platforms": [
       "youtube",
       "tiktok",
@@ -4222,7 +4222,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-06T18:56:17+00:00"
+    "last_seen": "2026-12-06T20:55:02+00:00"
   },
   "clipping-hall-of-fame": {
     "name": "Clipping Hall of Fame",
@@ -6123,7 +6123,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.65,
-    "budget_left_usd": 82428,
+    "budget_left_usd": 80931,
     "platforms": [
       "youtube",
       "tiktok",
@@ -6138,7 +6138,7 @@
     "first_seen": "2026-12-03T02:24:59+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-06T18:56:17+00:00"
+    "last_seen": "2026-12-06T20:55:02+00:00"
   },
   "gta-vi-what-city-music-campaign": {
     "name": "GTA VI \"What City\" Music Campaign",
@@ -6161,7 +6161,7 @@
     "first_seen": "2026-12-03T04:51:55+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-06T18:56:17+00:00"
+    "last_seen": "2026-12-06T20:55:02+00:00"
   },
   "the-clip-ship-gta-vi-clips-memes-310babii-audio-campaign": {
     "name": "The Clip Ship GTA VI - Clips/Memes - 310babii | Audio Campaign",
