@@ -8759,5 +8759,144 @@
     "status": "rejected",
     "heard": "Why the fuck is cryptic cameraman? Why a nigga cryptic actually cameraman? What the fuck is going on, yo? Absolutely not. That's fucked up. You got my nigga as a cameraman. It's crazy. What are these AIs, bro? Niggas was boring. Got this nigga Beast rapping. Got Cryptic with a I'm a Fortnite shirt. Got me sleeping. I'm like what the fuck?",
     "reason": "prefilter: 4 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24a3c-eec8-7219-9272-09c7d941cef3#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "t": 1983.467,
+    "score": 1.8346589596316099,
+    "win_start": 1938.467,
+    "win_end": 2013.467,
+    "found_at": "2026-12-06T10:01:03+00:00",
+    "status": "rejected",
+    "heard": "Tracks. I'm not gonna lie, bro. I'm not gonna lie, bro. This nigga is LARPing his poo shiesty and hangs out with Drake every day. I'm not hearing none of this shit, bro. This This nigga has Drake as a ghostwriter, bro. shit do not count. Shit do not count. Absolutely the fuck not, nigga. Nigga acting like, bro. Nigga be, I know the nigga from Ephraim's, but nigga just be LARPing, bro. Like, nigga just be LARPing. Why this nigga trying to sound like Push Ice TV, bro? You not 1017, bro. Like, Like, just because you from Memphis don't mean that you got to rap on a Push Ice TV, bro. ass.",
+    "reason": "prefilter: 9 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24a3c-eec8-7219-9272-09c7d941cef3#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "t": 3913.467,
+    "score": 1.534434957054697,
+    "win_start": 3868.467,
+    "win_end": 3943.467,
+    "found_at": "2026-12-06T10:01:03+00:00",
+    "status": "rejected",
+    "heard": "Oh we're good. What's in here? Nice, she got some cash. What else she got? She got anything? Myron, why the fuck did I just save her? Myron why the fuck did I just save her dude fuck you dude fuck you dude for no fucking reason Myron damn it damn it Myron you're a fucking piece of shit kid Units are implementing roof blocks on and around both. Need a fucking airplane. You're out of control. Check Check the police, sir. I'm in the Jaguops. Update Update on our suspect. They're now driving in military transport. 691, we're placing air security.",
+    "seen": {
+      "summary": "The streamer plays a character engaging in a shootout near a van and later driving an armored truck.",
+      "events": [
+        "Player character shoots at enemies near a white van",
+        "Player character stands in a kitchen holding a rifle",
+        "Player drives a large black armored truck down a road"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Rant needs outside context for who Myron and her are, profanity-heavy blame makes streamer look bad, and the rest is silent military-truck driving with police radio and no streamer reaction, so no clear setup and payoff for a stranger.",
+    "judge": {
+      "score": 6,
+      "what_happens": "Dasgas Dom loots cash in a shed, then rants at Myron for making him save her, before driving off in a military transport as police radio reports it.",
+      "start": 18,
+      "end": 38,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24a3c-eec8-7219-9272-09c7d941cef3#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "t": 1853.467,
+    "score": 1.5240936510688876,
+    "win_start": 1838.467,
+    "win_end": 1883.467,
+    "found_at": "2026-12-06T10:01:03+00:00",
+    "status": "rejected",
+    "heard": "What the fuck is Chilata's? And she said all this ass? Nigga, my ass is fatter than hers. Next. Next. Get ahead from your favorite player with my seat back. I be in a diamond district, you be in the meat pack. You let all these producers hit and they ain't send no beat pack. I'm the type to go up, blow a bag and then I restack. All the cars in my name and know I didn't like that.",
+    "seen": {
+      "summary": "A music performance video featuring a male and female artist singing outdoors at sunset, with a streamer's webcam overlay.",
+      "events": [
+        "Male performer in brown jacket gestures with microphone",
+        "Female performer in black leather jacket sings into microphone",
+        "Streamer in white hoodie visible in webcam corner"
+      ],
+      "action": 1,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay - main screen is a music cypher video with streamer only in an inset. Contains sexual/explicit adult joke about ass and a slur, breaking campaign rules and reject criteria. No GTA 6 setup, moment or payoff for a stranger to follow.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom is watching an 'Underground Sound Streamer Cypher' music video, not playing GTA 6. He comments on a performer, says 'Next' twice, and the video's lyrics play while he watches in a small inset.",
+      "start": 0,
+      "end": 0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24a3c-eec8-7219-9272-09c7d941cef3#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "t": 4303.467000000001,
+    "score": 1.4883774984143692,
+    "win_start": 4258.467000000001,
+    "win_end": 4333.467000000001,
+    "found_at": "2026-12-06T10:01:03+00:00",
+    "status": "rejected",
+    "heard": "We're getting pretty deep. I will find an airplane. Fuck. Fuck. I don't know how the fuck this car is not fucked, yeah. She's driving into the trees. Holy fuck nigga this shit might as well be a boat Nigga this shit might as well be a fucking boat Reads a comment to shoot police and instantly does it zero IQ Dude this is a fucking Cop chase nigga Yeah. This truck is crazy. Oh, keep your hands before you see them.",
+    "reason": "prefilter: 3 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24a3c-eec8-7219-9272-09c7d941cef3#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "t": 2838.467,
+    "score": 1.4635404532934062,
+    "win_start": 2793.467,
+    "win_end": 2868.467,
+    "found_at": "2026-12-06T10:01:03+00:00",
+    "status": "rejected",
+    "heard": "He didn't keep any- Last second clutch, bro, come on. Money for himself. Oh, it's his brother. Is him looking for trouble? Cousin. A 12-year-old boy, a 15-year-old girl, and the 17-year-old boy are now charged in connection with Liang's death. I want to assure all New Yorkers, and especially the Asian community, that this office will prosecute this case. The Asian community? What the actual fuck does that have to do with anything? Niggas trying to make this a race thing Fuck is that fat dumbass motherfucker talking about Nigga what the fuck The Asian community like you give a fuck about the Asian community nigga This nigga retarded Bro Bro out in his mind liang was trying to defend him yeah ",
+    "reason": "prefilter: 6 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24a3c-eec8-7219-9272-09c7d941cef3#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24a3c-eec8-7219-9272-09c7d941cef3",
+    "t": 3233.467,
+    "score": 1.445754211545098,
+    "win_start": 3188.467,
+    "win_end": 3263.467,
+    "found_at": "2026-12-06T10:01:03+00:00",
+    "status": "rejected",
+    "heard": "You niggas are gay. Me and So has got to recreate that. If a Muslim bastard starts to hassle you, just let me know. You'll take care of him. I am the Jew. What show is this? The album show is lower accurate? Not at all. Alright, guess that's all y'all got. Fuck, I thought y'all had more. I need a girlfriend who can take me to see any Orlando Magic games and I'm a huge fan of Magic and Go Magic.",
+    "seen": {
+      "summary": "The streamer is not playing a game but instead watching various clips and browsing Discord on his desktop.",
+      "events": [
+        "Streamer reacts to a video of a man in a red bandana",
+        "Streamer watches a clip from the movie Pulp Fiction",
+        "Streamer browses a Discord server interface",
+        "Streamer watches a video of a man in an Orlando Magic shirt"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening - streamer is watching other videos, Discord and social media, not his GTA 6 playthrough. Transcript contains slurs/hate, which breaks campaign rules. No GTA 6 setup, moment or payoff for a stranger to follow.",
+    "judge": {
+      "score": 1,
+      "what_happens": "Dasgas Dom is not playing GTA 6 in this window. He is watching a TikTok-style clip, then Discord and social media clips including a TV show clip, Fortnite content, and an Orlando Magic video, with no GTA 6 gameplay, mission, or game reaction.",
+      "start": 0,
+      "end": 15,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]

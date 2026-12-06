@@ -1011,14 +1011,14 @@
   "kickvod:01a24a3c-eec8-7219-9272-09c7d941cef3": {
     "url": "https://kick.com/dasgasd3m/videos/01a24a3c-eec8-7219-9272-09c7d941cef3#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "title": "kick-vod video #01a24a3c-eec8-7219-9272-09c7d941cef3",
-    "scanned_until": 1838.467,
+    "scanned_until": 5438.467000000001,
     "scanned": [
       [
         0.0,
-        1838.467
+        5438.467000000001
       ]
     ],
-    "last_scan": "2026-12-06T07:56:17+00:00",
+    "last_scan": "2026-12-06T10:01:03+00:00",
     "fails": {
       "1838": 1
     }

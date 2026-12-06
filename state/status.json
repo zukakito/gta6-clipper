@@ -1,6 +1,6 @@
 {
   "scout": {
-    "checked_at": "2026-12-06T08:57:11+00:00",
+    "checked_at": "2026-12-06T09:58:27+00:00",
     "new": 0,
     "known": 388,
     "youtube_open": 153,
@@ -90,9 +90,9 @@
       "$10,000 TapCaps Clipping Campaign"
     ]
   },
-  "last_scout": "2026-12-06T08:57:11+00:00",
-  "last_run": "2026-12-06T08:59:25+00:00",
-  "run_seconds": 139,
+  "last_scout": "2026-12-06T09:58:27+00:00",
+  "last_run": "2026-12-06T10:08:58+00:00",
+  "run_seconds": 632,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
