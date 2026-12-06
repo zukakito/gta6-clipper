@@ -6670,8 +6670,8 @@
     "funny": 9.0,
     "quote": "Right after a robbery his red supercar breaks down mid-escape, starts smoking and catches fire, crashes to a stop at an intersection, and he has to abandon it and steal a delivery moped at gunpoint.",
     "why": "Million-dollar getaway car dying and burning up is an instant heist-gone-wrong payoff a stranger understands in two seconds, with his panicked reaction.",
-    "found_at": "2026-12-04T18:26:20+00:00",
-    "status": "rendered",
+    "found_at": "2026-12-06T04:28:24+00:00",
+    "status": "rejected",
     "vscan": true,
     "heard": "Oh, no, there's a cop there. There's a cop there. Excuse me! Oh, my gosh. At least I said excuse me. You know, I'm a polite criminal. I'm not a thug, you know? If I'm gonna rob you, I'm gonna say please and thank you. You know what? The next robbery I do, I'm gonna be a little bit more polite. Oh, Oh, my gosh. Our car's breaking down. No. No, we can't be getting broken right now. Not good. No! We just ruined the car. Engine destroyed it. No. Oh, my gosh. It's on fire. No, look at at it. Dang it. Alright, whatever. Hey, buddy, gonna need this. Thank you. I'm so sorry. Oh Oh wait, what is this? Oh wait, this is a store. We accept food stamps. I don't know how much money they're gonna have, but",
     "final": {
@@ -6684,13 +6684,8 @@
       "title": "Foltyn's getaway car caught fire, so he politely stole a moped 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn's car breaks down, its engine is destroyed and it catches fire. He abandons it and takes a rider's moped, saying thank you and sorry as he steals it.",
-      "start": 12.4,
-      "end": 28.5,
-      "judged_by": "video:meta/muse-ember"
-    }
+    "rerun": true,
+    "reason": "too close to an existing clip from this VOD (<45s)"
   },
   {
     "campaign_id": "foltyn-gta6",
