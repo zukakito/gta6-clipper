@@ -121,6 +121,8 @@ def save(clip: Path, meta: dict, campaign: dict, source: dict, root_name: str = 
             f"SOURCE: {source.get('vod_url', '')} at {source.get('offset', 0):.0f}s",
             f"HOOK: {meta.get('hook', '')}",
             f"TEST: {meta.get('ab_test') or '-'}",
+            # 7 Dec: clips that pass only because of the weapon-wheel/HUD rule; note it in data/tracking.csv
+            f"HUD_ALLOWED: {'yes - ' + str((meta.get('review') or {}).get('hud_reason')) if (meta.get('review') or {}).get('hud_allowed') else 'no'}",
             f"MADE: {t:%Y-%m-%d %H:%M} IST",
         ]), folder["id"])
         log.info("drive: stored %s -> %s", clip.name, folder.get("webViewLink"))

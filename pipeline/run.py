@@ -448,17 +448,29 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                                         fallback=clip_cfg.get("caption_fallback", "medium"))
             if ccfg.get("title_tag_first"):
                 meta["title"] = curate.tag_first(meta["title"], c)
-            out = render.render_short(src, meta["start"], meta["end"], words, meta["hook"],
-                                      c.get("overlay_text") or "", bool(c.get("paid_disclosure")),
-                                      c.get("layout") or clip_cfg["layout"], name,
-                                      overlay_img=render.fetch_overlay(c.get("overlay_image_url"), c["id"]),
-                                      min_len=ccfg["short_min_sec"],
-                                      teaser_at=meta.get("teaser") if clip_cfg.get("cold_open", True) else None,
-                                      facecam_box=c.get("facecam"), facecam_border=c.get("facecam_border"),
-                                      setup=meta.get("setup_line") or "", ending=meta.get("end_line") or "",
-                                      blur_subs=bool(clip_cfg.get("blur_game_subs", True)),
-                                      headline=bool(ccfg.get("headline_bar")), streamer=curate.streamer_name(c))
-            rv = review.review_clip(out, meta, words, curate.streamer_name(c), cfg.get("review", {}))
+            for hud_try in range(2):   # 7 Dec: at most one re-render that trims a weapon wheel / HUD stretch out
+                out = render.render_short(src, meta["start"], meta["end"], words, meta["hook"],
+                                          c.get("overlay_text") or "", bool(c.get("paid_disclosure")),
+                                          c.get("layout") or clip_cfg["layout"], name,
+                                          overlay_img=render.fetch_overlay(c.get("overlay_image_url"), c["id"]),
+                                          min_len=ccfg["short_min_sec"],
+                                          teaser_at=meta.get("teaser") if clip_cfg.get("cold_open", True) else None,
+                                          facecam_box=c.get("facecam"), facecam_border=c.get("facecam_border"),
+                                          setup=meta.get("setup_line") or "", ending=meta.get("end_line") or "",
+                                          blur_subs=bool(clip_cfg.get("blur_game_subs", True)),
+                                          headline=bool(ccfg.get("headline_bar")), streamer=curate.streamer_name(c))
+                rv = review.review_clip(out, meta, words, curate.streamer_name(c), cfg.get("review", {}))
+                fix = None
+                if hud_try == 0 and rv.get("verdict") == "reject" and rv.get("hud_allowed") is False:
+                    fix = _hud_trim(meta, rv, float(ccfg["short_min_sec"]),
+                                    1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0)
+                if not fix:
+                    break
+                log.info("HUD in the cut (%s): re-rendering %.1f-%.1f as %.1f-%.1f%s", rv.get("hud_reason"),
+                         meta["start"], meta["end"], fix[0], fix[1], " without the cold open" if fix[2] else "")
+                meta["start"], meta["end"] = fix[0], fix[1]
+                if fix[2] or meta.get("teaser") is None or not meta["start"] <= meta["teaser"] <= meta["end"]:
+                    meta["teaser"] = None
             if rv.get("verdict") == "reject":   # the vision reviewer saw the hook/picture doesn't hold up
                 cand["status"], cand["reason"] = "rejected", f"vision review: {str(rv.get('reason'))[:300]}"
                 log.info("vision review rejected %s: %s", name, rv.get("reason"))
@@ -499,6 +511,35 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             save_state("candidates.json", candidates)
     return made
 
+
+
+def _hud_trim(meta: dict, rv: dict, min_len: float, cold: float) -> tuple[float, float, bool] | None:
+    """7 Dec owner rule: when the vision review rejects a Short only because of a weapon wheel / HUD stretch, try once
+    to cut around it instead. Short time t maps to source time ~ start + (t - cold) (silence trims make it approximate;
+    the re-rendered Short is reviewed again). Returns (start, end, drop_cold_open) or None when it can't be avoided."""
+    spans, pay = rv.get("hud_spans") or [], rv.get("payoff_at")
+    if not spans or pay is None or rv.get("hud_covers_payoff"):
+        return None
+    failed = re.findall(r"\[failed: ([^\]]*)\]", str(rv.get("reason") or ""))
+    if failed and set(x.strip() for x in failed[-1].split(",")) - {"hud"}:
+        return None   # something else failed too: trimming can't save it
+    if rv.get("score") is not None and float(rv["score"]) < 6:
+        return None
+    s0, e0 = float(meta["start"]), float(meta["end"])
+    s, e, drop = s0, e0, False
+    for a, b in spans:
+        if b <= cold:                      # only in the cold-open teaser
+            drop = True
+        elif a >= pay:                     # after the payoff: end the cut before it
+            e = min(e, s0 + (a - cold) - 0.3)
+        elif b <= pay:                     # before the payoff: start the cut after it
+            s = max(s, s0 + (b - cold) + 0.3)
+        else:
+            return None
+    pay_src = s0 + (pay - cold)
+    if e - s < min_len or not s <= pay_src <= e or (s, e, drop) == (s0, e0, False):
+        return None
+    return round(s, 2), round(e, 2), drop
 
 def produce_long(c: dict, candidates: list[dict], posted: list[dict], cfg: dict) -> int:
     """Long-form campaigns: compile the best ~8-12 queued moments into one 16:9 video."""

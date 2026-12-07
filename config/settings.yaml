@@ -143,6 +143,10 @@ review:
   openrouter_models: [deepseek/deepseek-v4.1-flash]   # fallback when Groq errors or is out of quota (~$0.002/clip)
   video_models: [meta/muse-ember]  # 4 Dec audit: watches the whole finished Short (stills missed a man falling from the sky, a character on fire)
   min_score: 6
+  hud:                             # 7 Dec owner decision: weapon wheel / inventory / game HUD is allowed when brief
+    max_seconds: 1.5               # video review: on screen 3 frames at 2 fps or less
+    first_seconds: 2.0             # still rejected in the first 2 s (cold open + hook) or over the payoff
+    max_still_frames: 1            # stills fallback (5 frames spread over the Short): only 1 frame may show it
 
 scout:
   # Boards the scout reads to discover new GTA 6 campaigns.

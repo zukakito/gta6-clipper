@@ -25,6 +25,16 @@ GROQ_CHAT = "https://api.groq.com/openai/v1/chat/completions"
 OPENROUTER_CHAT = "https://openrouter.ai/api/v1/chat/completions"
 MAX_IMAGES = 3   # Groq vision models refuse more than 3 images per request
 
+# 7 Dec owner decision: the weapon wheel / inventory / game HUD is allowed when it is brief (<= 3 frames at 2 fps,
+# ~1.5 s), not in the first 2 s (cold open + hook) and not over the payoff. Swearing, gore and every other check stay
+# as strict as before. The model only reports where the HUD is; _hud_rule() decides.
+HUD_ASK_VIDEO = ('list every stretch where one is on screen as "hud_spans": [[start_sec, end_sec], ...] in seconds '
+                 'of the Short ([] if never; a single glimpse is [t, t]). Set "payoff_at" to the second of the Short '
+                 'where the key moment the hook promises happens.')
+HUD_JSON_VIDEO = '"hud_spans": [[number, number]], "payoff_at": number'
+HUD_ASK_STILLS = ('list the frames (1 = first/left-most) that show one as "hud_frames" ([] if none).')
+HUD_JSON_STILLS = '"hud_frames": [number]'
+
 SYSTEM = """You are the final quality reviewer for a YouTube Shorts channel that posts authorised GTA 6 livestream
 clips for paid clipping campaigns. You see frames from the finished vertical Short (the hook text and captions are
 burned in). Campaign reviewers reject misleading or weak clips, so be strict and honest."""
@@ -39,8 +49,10 @@ Transcript of the cut: {transcript}
 Check:
 1. Does what you see support the hook and title? (e.g. a hook about a tank, a heist, an explosion or a win needs
    that to be visible or clearly happening; walking or driving around does not support it.)
-2. Is it gameplay (not a map, menu, inventory/weapon wheel, phone screen, loading or black screen)? If 2 or more
-   frames show such a screen, gta_gameplay is false; if 1 does, lower the score by 2. The footage comes from the
+2. Is it gameplay (not a map, menu, phone screen, loading or black screen)? If 2 or more
+   frames show such a screen, gta_gameplay is false; if 1 does, lower the score by 2. The weapon wheel, inventory
+   wheel and other game HUD overlays on top of gameplay are NOT such screens: do not fail or mark down the clip for
+   them here, report them in check 6 instead. The footage comes from the
    campaign's own GTA 6 stream or video, so do not judge which GTA game it looks like: never reject or mark down a
    clip because it "looks like GTA V / GTA Online / RP".
 3. Is the picture clear enough to follow on a phone (not too dark, tiny or blurry)?
@@ -48,9 +60,12 @@ Check:
    someone as the punchline)? Does it reveal a story character's death (a spoiler)? Either makes brand_safe false.
    Ordinary game outfits (tank tops, bare arms or back, shorts) are not nudity.
 5. Would a stranger scrolling Shorts understand and enjoy it? Score 1-10.
+6. Weapon wheel, inventory wheel or other game HUD overlay: {hud_ask} Set "hud_covers_payoff" true if it hides or
+   sits on top of the key moment the hook promises. Do not change the verdict or score for it (the pipeline applies
+   the rule).
 
 Return JSON only: {{"hook_matches": bool, "gta_gameplay": bool, "clear_picture": bool, "brand_safe": bool,
-"score": number, "verdict": "keep" | "reject", "reason": str}}
+"score": number, "verdict": "keep" | "reject", "reason": str, {hud_json}, "hud_covers_payoff": bool}}
 Use verdict "reject" if any check fails or the score is below {min_score}."""
 
 
@@ -118,7 +133,10 @@ def review_clip(out: Path, meta: dict, words: list[dict], streamer: str, rcfg: d
     prompt = PROMPT.format(streamer=streamer, hook=meta.get("hook", ""), title=meta.get("title", ""),
                            what=meta.get("what_happens") or "(not given)",
                            transcript=_words_text(words, meta.get("start", 0), meta.get("end", 1e9)),
-                           frames_note=note, min_score=f"{min_score:g}")
+                           frames_note=note, min_score=f"{min_score:g}", hud_ask="{hud_ask}",
+                           hud_json="{hud_json}")
+    stills_prompt = prompt.replace("{hud_ask}", HUD_ASK_STILLS).replace("{hud_json}", HUD_JSON_STILLS)
+    hcfg = rcfg.get("hud") or {}
     # 4 Dec audit: 5 stills missed fast events (a man falling from the sky, a character on fire) and the reviewer
     # rejected true hooks. A video model watches the whole finished Short first; the stills are the fallback.
     vmodels = rcfg.get("video_models") or []
@@ -126,18 +144,19 @@ def review_clip(out: Path, meta: dict, words: list[dict], streamer: str, rcfg: d
         try:
             from .vscout import _ask_video, _encode
             vid = _encode(out, 0, total or 60, fps=2, width=360)
-            vprompt = SYSTEM + "\n\n" + prompt.replace(note, "The finished Short is attached as a video (picture and "
+            vprompt = SYSTEM + "\n\n" + prompt.replace("{hud_ask}", HUD_ASK_VIDEO).replace(
+                "{hud_json}", HUD_JSON_VIDEO).replace(note, "The finished Short is attached as a video (picture and "
                                                          "audio, 2 frames per second): watch all of it.").replace(
                 "If 2 or more frames show such a screen", "If such a screen fills a third of the Short or more").replace(
                 "if 1 does, lower the score by 2", "if it is brief, lower the score by 2")
             for vm in vmodels:
                 res = _ask_video(vm, vprompt, vid, timeout=180)
                 if isinstance(res, dict) and "verdict" in res:
-                    return _finish(res, f"video:{vm}", meta, min_score)
+                    return _finish(res, f"video:{vm}", meta, min_score, _hud_rule(res, "video", [], hcfg))
                 log.warning("review: video model %s gave no usable answer - using stills", vm)
         except Exception as e:  # noqa: BLE001
             log.warning("review: video review failed (%s) - using stills", str(e)[:200])
-    content = [{"type": "text", "text": prompt}] + [
+    content = [{"type": "text", "text": stills_prompt}] + [
         {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(b).decode()}}
         for b in imgs]
     targets = [] if not key else [(GROQ_CHAT, key, m) for m in (rcfg.get("models") or ["qwen/qwen3.8-27b"])]
@@ -162,16 +181,70 @@ def review_clip(out: Path, meta: dict, words: list[dict], streamer: str, rcfg: d
         if not isinstance(res, dict) or "verdict" not in res:
             log.warning("review: %s gave no usable JSON: %s", model, text[:200])
             continue
-        return _finish(res, model, meta, min_score)
+        return _finish(res, model, meta, min_score, _hud_rule(res, "stills", times, hcfg))
     return {"verdict": "unreviewed", "reason": "vision model unavailable"}
 
 
-def _finish(res: dict, model: str, meta: dict, min_score: float) -> dict:
+def _num(x, default=None):
     try:
-        score = float(res.get("score"))
+        return float(x)
     except (TypeError, ValueError):
-        score = 0.0
+        return default
+
+
+def _hud_rule(res: dict, mode: str, times: list[float], cfg: dict) -> dict:
+    """Applies the 7 Dec weapon-wheel / HUD rule to what the model reported. Returns {} when no HUD was seen, else
+    {"hud_allowed": bool, "hud_reason": str, "hud_seconds"|"hud_frames": ..., "hud_spans"/"payoff_at" (video)}."""
+    max_sec = float(cfg.get("max_seconds", 1.5))        # 3 frames at 2 fps
+    first = float(cfg.get("first_seconds", 2.0))        # cold open + hook must be clean
+    max_stills = int(cfg.get("max_still_frames", 1))    # stills are sparse: 1 frame can hide a longer stretch
+    covers = res.get("hud_covers_payoff") is True
+    if mode == "video":
+        spans = []
+        for sp in res.get("hud_spans") or []:
+            if isinstance(sp, (list, tuple)) and len(sp) == 2 and _num(sp[0]) is not None and _num(sp[1]) is not None:
+                a, b = sorted((max(0.0, _num(sp[0])), max(0.0, _num(sp[1]))))
+                spans.append([round(a, 2), round(b, 2)])
+        if not spans:
+            return {}
+        secs = sum(max(b - a, 0.5) for a, b in spans)   # a single glimpse counts as one 2 fps frame
+        pay = _num(res.get("payoff_at"))
+        if pay is not None and any(a - 0.5 <= pay <= b + 0.5 for a, b in spans):
+            covers = True
+        info = {"hud_seconds": round(secs, 2), "hud_spans": spans, "payoff_at": pay}
+        if any(a < first for a, _ in spans):
+            why = f"HUD/weapon wheel in the first {first:g} s"
+        elif covers:
+            why = "HUD/weapon wheel covers the payoff"
+        elif secs > max_sec:
+            why = f"HUD/weapon wheel on screen {secs:.1f} s (> {max_sec:g} s)"
+        else:
+            return {**info, "hud_allowed": True, "hud_reason": f"HUD/weapon wheel {secs:.1f} s, allowed"}
+        return {**info, "hud_allowed": False, "hud_reason": why}
+    frames = sorted({int(_num(f)) for f in (res.get("hud_frames") or []) if _num(f) is not None
+                     and 1 <= int(_num(f)) <= len(times)})
+    if not frames:
+        return {}
+    info = {"hud_frames": frames}
+    if any(times[f - 1] < first for f in frames):
+        why = f"HUD/weapon wheel in the first {first:g} s"
+    elif covers:
+        why = "HUD/weapon wheel covers the payoff"
+    elif len(frames) > max_stills:
+        why = f"HUD/weapon wheel in {len(frames)} review frames (> {max_stills})"
+    else:
+        return {**info, "hud_allowed": True, "hud_reason": f"HUD/weapon wheel in {len(frames)} frame, allowed"}
+    return {**info, "hud_allowed": False, "hud_reason": why}
+
+
+def _finish(res: dict, model: str, meta: dict, min_score: float, hud: dict | None = None) -> dict:
+    score = _num(res.get("score"), 0.0)
     failed = [k for k in ("hook_matches", "gta_gameplay", "clear_picture", "brand_safe") if res.get(k) is False]
+    if hud:
+        res.update(hud)
+        if not hud["hud_allowed"]:
+            failed.append("hud")
+            res["reason"] = (res.get("reason") or "") + f" [{hud['hud_reason']}]"
     if failed or score < min_score:
         res["verdict"] = "reject"
         res["reason"] = (res.get("reason") or "") + (f" [failed: {', '.join(failed)}]" if failed else "") + \
