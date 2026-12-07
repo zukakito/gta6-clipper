@@ -352,6 +352,7 @@ campaigns:
     # Source per brief: only NEW GTA 6 videos on Foltyn's YouTube (edited videos, not streams). No GTA 5.
     # YouTube source: may hit yt-dlp's bot check on GitHub runners (no YTDLP_COOKIES secret yet).
     sources: [https://www.youtube.com/@FoltynGaming3]
+    youtube_channel_id: UCMgx8Z7DmuurzslRjYgVqrw   # Drive inbox (Source Downloader on the owner's Mac) maps uploads to this campaign
     source_since: "2026-11-18"   # 4 Dec brief: "Any GTA 6 content from Foltyn can be used"
     format: short
     must_include: ["@FoltynFamily"]
