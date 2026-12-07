@@ -26,7 +26,6 @@ def pending() -> list[dict]:
     q = f"name = '{FOLDER}' and mimeType = '{drive.FOLDER_MIME}' and trashed = false"
     folders = svc.files().list(q=q, fields="files(id)", spaces="drive", pageSize=10).execute().get("files", [])
     done = load_state("inbox.json", {})
-    scanned = load_state("drive_sources.json", {})   # videos already scanned from a hand-uploaded Drive copy
     out = []
     for fo in folders:
         res = svc.files().list(
@@ -40,10 +39,6 @@ def pending() -> list[dict]:
             ap = f.get("appProperties") or {}
             yt = ap.get("zk_yt_id") or (re.search(r"\[([\w-]{11})\]", f["name"]) or [None, None])[1]
             if not yt:
-                continue
-            if f"https://www.youtube.com/watch?v={yt}" in scanned:
-                mark({"file_id": f["id"], "yt_id": yt, "name": f["name"], "channel": ap.get("zk_channel", "")},
-                     "skipped: already scanned")
                 continue
             dur = float(ap.get("zk_duration") or 0) or int((f.get("videoMediaMetadata") or {}).get("durationMillis") or 0) / 1000
             out.append({"file_id": f["id"], "name": f["name"], "yt_id": yt, "duration": dur,
