@@ -3784,7 +3784,9 @@
     "found_at": "2026-12-07T08:32:49+00:00",
     "status": "new",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "deferrals": 1,
+    "error": "download failed, will retry (1/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -6537,6 +6539,175 @@
       "what_happens": "Dasgas Dom is inside a bus during a 'Defend the bus' mission, shooting at bikers and police vehicles while reacting with confusion to a police truck blocking them and joking about going to prison. The window also contains slurs and repeated sexual jokes that cannot be used in a campaign clip.",
       "start": 10.1,
       "end": 32.9,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:fznITeFkaUk",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_title": "Foltyn video fznITeFkaUk",
+    "t": 207.0,
+    "score": 9.0,
+    "win_start": 167.0,
+    "win_end": 232.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Lucia walks through foggy woods toward a light, a UFO hovers with a beam, she approaches the naked stranger under it, goes to retrieve the stranger's car, the car vanishes and the beam hits Lucia in a",
+    "why": "A real alien abduction happening in GTA 6 is insane and unexpected, and Foltyn's shocked reaction sells it - strangers will watch to see if she actually gets taken",
+    "found_at": "2026-12-07T13:29:19+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "okay? You okay? Oh, she's grabbing me! Hey, let's get your dirty hands off me. I'll shoot you right now. Where are you? You're in the woods. You... Did you see them? See who? The aliens? I saw them. I did. Where are they? Okay, let's offer her help. Is there anything I can do? You know what? Yeah, bring me my car. Bring me her car? Okay. Just wait here. Okay, wait here. I got you. Okay, I got you. Don't worry. But guys, we're not gonna be able to get her car, okay? Because I think once we go to the car, we're gonna get abducted by aliens or something oh my gosh bro oh wait her car's gone wait her car's car's gone oh no no we're getting abducted oh my gosh oh my gosh okay so we just got abduc",
+    "seen": {
+      "summary": "A character walks through a dark field, approaches a body, and witnesses a bright explosion before the scene shifts to daytime.",
+      "events": [
+        "Character walks through a dark field",
+        "Character approaches a body lying on the ground",
+        "A bright explosion occurs in the distance",
+        "Scene transitions to daytime"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Scout and frames show a naked stranger in the setup, with a cap censor graphic over her, which is an automatic reject for nudity even when censored. The abduction beam and white-out are also a scripted story cutscene. Reaction is strong but the clip cannot be posted under campaign rules.",
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is sent to retrieve the stranger's car and predicts they will be abducted. The car is gone, a bright beam hits Lucia, and Foltyn reacts that they just got abducted.",
+      "start": 24.9,
+      "end": 47.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:fznITeFkaUk",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_title": "Foltyn video fznITeFkaUk",
+    "t": 835.0,
+    "score": 9.0,
+    "win_start": 806.0,
+    "win_end": 860.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "In the secret Area 51 lab he puts a bottle of milk into a machine and a fat grey alien slides out on a table, then he picks the limp alien up",
+    "why": "Real GTA 6 alien easter-egg payoff after the absurd 'why milk?' setup - a weird creature actually appearing on screen with Foltyn's shocked reaction about its belly, veins and naming it Ronald",
+    "found_at": "2026-12-07T13:29:19+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "skeletons. Still no alien. Wait, ooh, milk. Should I drink this? I'm gonna throw it on the ground. Actually, he shot. Okay, so we got milk, but what are we supposed to do with the milk? Do I go in the other door? Oh, wait, I think I go in this door, maybe. Okay, go in here, and then what? Oh, I put the milk in here. Okay, put the milk in. Milk it up. Whoa. Wait, oh, wait, that's where the alien comes out of. Oh, my gosh, he's fat. It's because of all that dang milk. Oh, my gosh. Look at his little belly Oh, I can pick him up He's pretty heavy Alright, let's pick him up Hey, buddy, I love you He's He's got veins coming out of his head at him, his big old head Oh, that is not good at all We go",
+    "seen": {
+      "summary": "Streamer explores a dark lab, discovers an alien body on a table, and reacts to on-screen warnings about a containment breach.",
+      "events": [
+        "Player character walks through a dark corridor",
+        "Player approaches a table with a green alien body",
+        "Text overlays appear warning of containment breach",
+        "Streamer reacts with shock in webcam"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 6,
+      "payoff": 9,
+      "clarity": 8,
+      "reason": "The first 3 seconds are just milk going into a machine in a dark lab, so the hook relies on the text, but the payoff is a real on-screen alien sliding out and getting picked up — a genuine 'no way' easter-egg moment that clips itself. Visual, self-explanatory, and short enough to hold.",
+      "hook": "Milk goes in, alien comes out",
+      "title": "Foltyn fed a machine milk and it made a fat alien 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn puts a bottle of milk into a machine in a secret lab. A fat grey alien slides out on a table, and he reacts to its little belly and says he can pick it up.",
+      "start": 13.8,
+      "end": 33.38,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:fznITeFkaUk",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_title": "Foltyn video fznITeFkaUk",
+    "t": 948.0,
+    "score": 9.0,
+    "win_start": 927.0,
+    "win_end": 973.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Men in a black SUV confront Lucia at night and say she's not permitted to be there, then a UFO appears overhead, shoots/beams the SUV and it explodes in flames while she shoots back",
+    "why": "Aliens suddenly intervene to protect the player and blow up the SUV hunting her - instant absurd payoff a stranger gets with no context, sold by Foltyn screaming that the aliens are protecting him",
+    "found_at": "2026-12-07T13:29:19+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "That was crazy. So now I'm pretty sure we should be able to get the dream. Whoa, what is this? What is this? You're not permitted to be here. People in black SUVs. Whoa. Oh. What is happening right now? Whoa. Oh my gosh. The aliens are protecting me. Okay. Okay. Okay. I did not ask for that. You did not have to do that for me. Thank you. I I appreciate you. die. Okay. Why did I think I could shoot down an alien tower? Buddy, you're done for. Actually, we'll shoot him in the kneecap. Sorry, bro. Oh, the aliens left me! Wait, who am I getting shot by? Bro, come on. Get off me. We're literally one shot. We're one shot. Okay, we gotta get the heck out of here. But guys, that was awesome. We actu",
+    "seen": {
+      "summary": "Player engages in a nighttime firefight, shooting a car into a massive explosion before taking damage.",
+      "events": [
+        "Player shoots at a car causing it to explode",
+        "Player aims a weapon at a bright light source",
+        "Player takes damage and screen turns red"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "Dark night-road opener with a black SUV and 'You're not permitted to be here' is a decent mystery but visually dim; the UFO beaming the SUV into flames plus 'The aliens are protecting me... I did not ask for that' is a real no-way visual payoff a stranger gets instantly.",
+      "hook": "UFO blows up the SUV hunting Lucia",
+      "title": "Foltyn didn't ask for help, the aliens blew up the SUV anyway 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Men in black SUVs confront Lucia at night and tell her she is not permitted to be there, then a UFO appears overhead and blows up the SUV. Foltyn reacts that the aliens are protecting him and thanks them even though he did not ask for help.",
+      "start": 3.1,
+      "end": 25.56,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: UFO appears and blows up the SUV as hooked, with clear streamer reaction, but the weapons/inventory wheel overlay appears in at least 2 frames, so gta_gameplay fails per the 2-frame rule. [failed: gta_gameplay]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:fznITeFkaUk",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_title": "Foltyn video fznITeFkaUk",
+    "t": 140.0,
+    "score": 8.0,
+    "win_start": 100.0,
+    "win_end": 165.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Following a trail in the dark woods Lucia finds a woman's shoes, clothes, panties and a giant bra discarded on the ground, leading to a naked woman standing under the UFO beam",
+    "why": "Absurd weird-NPC discovery - a clothes trail to a naked woman under a UFO is bizarre, funny and curiosity-driven, with Foltyn freaking out at the giant bra",
+    "found_at": "2026-12-07T13:29:19+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "My gosh, that is a giant bra. All right, anyways, let's keep moving on. Okay, so I think this is like a backpack or her jacket or something. Okay, let's keep walking. Am I supposed to be seeing something? Oh, there's a light. There's a light right there. Is that where the aliens are? Oh my gosh, let's run over there. Bro, guys, what would you do if you saw this in real life? Seriously, what would you do? I'm not gonna lie. I'm I'm not going over there. running away. But all right, let's get a little bit closer. Oh my gosh, this is actually so creepy, bro. You can actually get abducted at GTA 6. Look at the ufo. Oh, there's a lady. There's a lady. Okay. We're gonna blur out a little bit becau",
+    "seen": {
+      "summary": "A player character in a red hoodie aims a handgun at objects in a dark, foggy forest while the streamer reacts.",
+      "events": [
+        "Player character aims a handgun at a white object on the ground",
+        "Player character aims a handgun into the fog",
+        "Streamer reacts with a smile in the webcam"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Contains nudity/sexual content: streamer explicitly says the woman under the UFO beam is butt naked and the scout confirms a naked woman, and campaign rules reject nudity even if blurred or censored.",
+    "judge": {
+      "score": 8,
+      "what_happens": "Lucia follows a light in the dark woods to a UFO beam where a woman is standing, then the UFO leaves and the woman is left on the ground. The streamer reacts with shock and says she is naked, which disqualifies the clip under campaign rules.",
+      "start": 24.1,
+      "end": 50.3,
       "judged_by": "video:meta/muse-ember"
     }
   }

@@ -1783,5 +1783,18 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-fznitefkauk_835.mp4",
+    "title": "Foltyn fed a machine milk and it made a fat alien 💀 @FoltynFamily #shorts",
+    "posted_at": "2026-12-07T13:34:15+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_offset": 819.8,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1LhqJ2iM_ah2Vn2dD_72s-o4stNM4vZ7s",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
