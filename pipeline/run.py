@@ -250,6 +250,29 @@ def _snap_end(words: list[dict], start: float, end: float, win_len: float, hard_
     return end
 
 
+def _ab_pick(clip_cfg: dict) -> tuple[str, dict]:
+    """7 Dec test plan: the running A/B test (settings clipping.ab_test). The variant with fewer finished clips goes
+    next, so A and B alternate; its settings override the clipping defaults for that clip."""
+    ab = clip_cfg.get("ab_test") or {}
+    variants = ab.get("variants") or {}
+    if not variants:
+        return "", {}
+    name = str(ab.get("name") or "test")
+    counts = load_state("abtest.json", {}).get(name, {})
+    v = min(sorted(variants), key=lambda k: counts.get(k, 0))
+    return f"{name}:{v}", dict(variants.get(v) or {})
+
+
+def _ab_count(label: str) -> None:
+    if not label:
+        return
+    name, v = label.split(":", 1)
+    st = load_state("abtest.json", {})
+    st.setdefault(name, {})
+    st[name][v] = st[name].get(v, 0) + 1
+    save_state("abtest.json", st)
+
+
 def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: float) -> int:
     camp = {c["id"]: c for c in campaigns()}
     p_cfg, clip_cfg = cfg["posting"], cfg["clipping"]
@@ -295,6 +318,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
         if is_yt and (yt_blocked or yt_downloads >= yt_cap):
             continue
         yt_downloads += is_yt
+        ab_label, ab_over = _ab_pick(clip_cfg)
+        ccfg = {**clip_cfg, **ab_over}   # this clip's settings (the A/B variant's length, headline, ...)
         try:
             src = render.download_section(cand["vod_url"], cand["win_start"], cand["win_end"], name)
             words = render.transcribe(src, clip_cfg["whisper_model"], fallback=clip_cfg.get("whisper_fallback", "small"))
@@ -330,7 +355,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                     wvid = vscout._encode(src, 0, win_len, fps=1, width=480)
                 except Exception as e:  # noqa: BLE001
                     log.warning("curate: could not encode the window for the video judge (%s)", e)
-            meta = curate.curate(c, words, win_len, cand["t"] - cand["win_start"], clip_cfg,
+            meta = curate.curate(c, words, win_len, cand["t"] - cand["win_start"], ccfg,
                                  images=curate.frames(src, 0, win_len, n=4),
                                  require_llm=p_cfg.get("require_llm", True), screen_lines=screen.as_prompt(ocr),
                                  scene_text=seen["text"], hint=_hint(cand), video=wvid)
@@ -359,7 +384,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             floor = None
             if cand.get("src") == "video":   # never end before the moment the scout saw
                 floor = cand.get("t_funny", cand["t"]) - cand["win_start"] + 2.0
-            snapped = _snap_end(words, meta["start"], meta["end"], win_len, float(clip_cfg.get("short_max_sec", 30)) + 2,
+            snapped = _snap_end(words, meta["start"], meta["end"], win_len, float(ccfg.get("short_max_sec", 30)) + 2,
                                 floor)
             if snapped != meta["end"]:
                 log.info("cut end moved to a pause: %.1f -> %.1f", meta["end"], snapped)
@@ -421,15 +446,18 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             words = render.refine_words(src, words, meta["start"], meta["end"], clip_cfg.get("caption_model", "medium"),
                                         prompt=f"{curate.streamer_name(c)} playing GTA 6.",
                                         fallback=clip_cfg.get("caption_fallback", "medium"))
+            if ccfg.get("title_tag_first"):
+                meta["title"] = curate.tag_first(meta["title"], c)
             out = render.render_short(src, meta["start"], meta["end"], words, meta["hook"],
                                       c.get("overlay_text") or "", bool(c.get("paid_disclosure")),
                                       c.get("layout") or clip_cfg["layout"], name,
                                       overlay_img=render.fetch_overlay(c.get("overlay_image_url"), c["id"]),
-                                      min_len=clip_cfg["short_min_sec"],
+                                      min_len=ccfg["short_min_sec"],
                                       teaser_at=meta.get("teaser") if clip_cfg.get("cold_open", True) else None,
                                       facecam_box=c.get("facecam"), facecam_border=c.get("facecam_border"),
                                       setup=meta.get("setup_line") or "", ending=meta.get("end_line") or "",
-                                      blur_subs=bool(clip_cfg.get("blur_game_subs", True)))
+                                      blur_subs=bool(clip_cfg.get("blur_game_subs", True)),
+                                      headline=bool(ccfg.get("headline_bar")), streamer=curate.streamer_name(c))
             rv = review.review_clip(out, meta, words, curate.streamer_name(c), cfg.get("review", {}))
             if rv.get("verdict") == "reject":   # the vision reviewer saw the hook/picture doesn't hold up
                 cand["status"], cand["reason"] = "rejected", f"vision review: {str(rv.get('reason'))[:300]}"
@@ -439,14 +467,16 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             meta["paid"] = bool(c.get("paid_disclosure"))
             meta["playlist"] = f"{curate.streamer_name(c)} GTA 6 Moments"
             meta["streamer"] = curate.streamer_name(c)
+            meta["ab_test"] = ab_label
             stored = drive.save(out, meta, c, {"vod_url": cand["vod_url"], "offset": cand["win_start"] + meta["start"]},
                                 cfg.get("storage", {}).get("drive_folder", "Zukakito Clips"))
             res = publish.publish(out, meta, cfg)
             sub = submit.submit(c, res or {})
             rec = {"campaign_id": c["id"], "file": out.name, "title": meta["title"], "posted_at": iso(),
                    "vod_url": cand["vod_url"], "vod_offset": cand["win_start"] + meta["start"],
-                   "submission": sub, "drive": stored, **(res or {})}
+                   "submission": sub, "drive": stored, "ab_test": ab_label, **(res or {})}
             posted.append(rec)
+            _ab_count(ab_label)
             cand["status"] = "posted" if res and res.get("privacy") != "dry_run" else "rendered"
             made += 1
             save_state("posted.json", posted)
