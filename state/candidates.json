@@ -2239,8 +2239,8 @@
     "status": "new",
     "vscan": true,
     "rerun": true,
-    "deferrals": 2,
-    "error": "download failed, will retry (2/4)"
+    "deferrals": 3,
+    "error": "download failed, will retry (3/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -5076,8 +5076,8 @@
     "funny": 9.0,
     "quote": "Men in a black SUV confront Lucia at night and say she's not permitted to be there, then a UFO appears overhead, shoots/beams the SUV and it explodes in flames while she shoots back",
     "why": "Aliens suddenly intervene to protect the player and blow up the SUV hunting her - instant absurd payoff a stranger gets with no context, sold by Foltyn screaming that the aliens are protecting him",
-    "found_at": "2026-12-07T14:11:12+00:00",
-    "status": "rendered",
+    "found_at": "2026-12-07T16:22:16+00:00",
+    "status": "rejected",
     "vscan": true,
     "heard": "That was crazy. So now I'm pretty sure we should be able to get the dream. Whoa, what is this? What is this? You're not permitted to be here. People in black SUVs. Whoa. Oh. What is happening right now? Whoa. Oh my gosh. The aliens are protecting me. Okay. Okay. Okay. I did not ask for that. You did not have to do that for me. Thank you. I I appreciate you. die. Okay. Why did I think I could shoot down an alien tower? Buddy, you're done for. Actually, we'll shoot him in the kneecap. Sorry, bro. Oh, the aliens left me! Wait, who am I getting shot by? Bro, come on. Get off me. We're literally one shot. We're one shot. Okay, we gotta get the heck out of here. But guys, that was awesome. We actu",
     "seen": {
@@ -5103,13 +5103,7 @@
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
-    "judge": {
-      "score": 9,
-      "what_happens": "Men in black SUVs confront Lucia at night, then a UFO appears overhead and blows up the SUV in flames. Foltyn reacts that the aliens are protecting him and thanks them.",
-      "start": 14.04,
-      "end": 25.64,
-      "judged_by": "video:meta/muse-ember"
-    }
+    "reason": "too close to an existing clip from this VOD (<45s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -5161,41 +5155,41 @@
     "funny": 9.0,
     "quote": "In the Fleeca bank he tries a quiet robbery, finds only $300-$400 in the drawers, then blows the vault with a sticky bomb, alarms blare, and he stomps/kills staff - ending with 4 dead for about $9k to",
     "why": "Heist-gone-wrong payoff a stranger instantly gets: a 'smooth' robbery turns loud and murderous for pocket change, and his friend calls it out - he says he'd kill people for less.",
-    "found_at": "2026-12-07T14:35:52+00:00",
+    "found_at": "2026-12-07T16:22:16+00:00",
     "status": "rejected",
     "vscan": true,
     "heard": "It's all right. It's all right. We did enough killing for today. Open this up real quick. Okay, break it in the door. Yep. Wait, why are you going in? She gave you the money. Oh my gosh. Job's not finished. All right. Oh, that's the bank code. All right. Yeah, we're going to have to go loud. So I'm going to grab the cash first. Okay, $400. Great, I guess. Grab all this. We We need bags now. How much money is that? 400 bucks. Okay, we're at 3,200. Now it's going to get a little loud all right bomb this must be quiet and smooth bro this is the only way to get in this one okay all right now everything goes off it's all right though knock this dude out stomp him out maybe since everything's alre",
     "seen": {
-      "summary": "The player character moves through an office, crouches behind a desk, and picks up a bag of money, triggering a robbery notification.",
+      "summary": "The player character moves through an office, enters a back room, and picks up a bag of money, triggering a robbery notification.",
       "events": [
         "Player character approaches a counter",
         "Player character enters a back room",
-        "Player character crouches behind a desk",
         "Player character picks up a bag of money",
-        "'MONEY ROBBED' notification appears on screen"
+        "Money Robbed notification appears"
       ],
       "action": 2,
       "gameplay": true,
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 6.0,
+      "overall": 4.0,
       "stop_scroll": 6,
-      "payoff": 7,
-      "clarity": 7,
-      "reason": "The irony lands: he promises 'quiet and smooth', then bombs the vault, stomps a staffer, and his friend calls out 4 dead for ~$9k. Hook is talky for the first 3 seconds and the stomp only arrives mid-cut, so it's a solid but not certain 2K+ performer.",
-      "hook": "Quiet and smooth: four dead, nine grand",
-      "title": "Foltyn tried a quiet Fleeca robbery and left with $9k and 4 bodies 💀",
+      "payoff": 4,
+      "clarity": 6,
+      "reason": "The 'quiet and smooth' vs 'it's going to get loud' irony plus the bomb plant is a decent hook, but the cut ends on 'now everything' — the frames only show the plant and walking into the Fleeca, so the blast, alarms and body count the scout flagged never land on screen. A stranger gets the setup but not the punchline.",
+      "hook": "Supposed to be quiet and smooth",
+      "title": "Foltyn promised a quiet robbery. Then he set the bomb 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
+    "rerun": true,
     "judge": {
-      "score": 8,
-      "what_happens": "Foltyn tries to keep a bank robbery quiet and smooth, then bombs it to go loud, stomps a staff member, and his friend calls out that he got about nine grand for four people.",
+      "score": 7,
+      "what_happens": "Foltyn warns the bank job is about to get loud and sets a bomb, while his friend protests that it was supposed to be quiet and smooth. Everything goes off anyway.",
       "start": 25.8,
-      "end": 50.85,
+      "end": 35.83,
       "judged_by": "video:meta/muse-ember"
     },
-    "reason": "vision review: Fleeca heist, explosion, safe looting and nine-grand payoff support the hook, and picture is clear with no gore/nudity, but weapon-wheel/inventory screen appears in at least 3 frames, so gta_gameplay fails per 2+ frame rule. [failed: gta_gameplay]"
+    "reason": "final judge 4: The 'quiet and smooth' vs 'it's going to get loud' irony plus the bomb plant is a decent hook, but the cut ends on 'now everything' — the frames only show the plant and walking into the Fleeca, so the blast, alarms and body count the scout flagged ne"
   },
   {
     "campaign_id": "foltyn-gta6",
