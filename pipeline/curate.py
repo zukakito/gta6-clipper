@@ -220,7 +220,19 @@ def tag_first(title: str, campaign: dict) -> str:
     for t in tags:
         body = re.sub(re.escape(t), " ", body, flags=re.I)
     body = re.sub(r"\s+", " ", body).strip(" -|,")
-    return f"{' '.join(tags)} {body}"[:90].strip() + " #shorts"
+    full = f"{' '.join(tags)} {body}"[:90].strip()
+    return full if len(full) + 8 >= 60 else full + " #shorts"   # 7 Dec checklist: titles under 60 characters
+
+
+def first_line(description: str, campaign: dict) -> str:
+    """Brief rule (Foltyn): a given line, e.g. "@FoltynFamily", must be the FIRST line of the description."""
+    line = (campaign.get("description_first_line") or "").strip()
+    if not line:
+        return description
+    rest = [ln for ln in (description or "").splitlines()]
+    while rest and rest[0].strip() == line:
+        rest.pop(0)
+    return "\n".join([line] + rest)
 
 
 def streamer_name(campaign: dict) -> str:

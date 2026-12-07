@@ -356,6 +356,7 @@ campaigns:
     source_since: "2026-11-18"   # 4 Dec brief: "Any GTA 6 content from Foltyn can be used"
     format: short
     must_include: ["@FoltynFamily"]
+    description_first_line: "@FoltynFamily"   # 7 Dec: brief requires the tag as the FIRST line (was line 2 after the paid line)
     overlay_text: "FOLTYN"
     rules: >
       GTA 6 content only, cut from Foltyn's own new GTA 6 YouTube videos (not GTA 5, not other creators).

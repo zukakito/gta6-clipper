@@ -448,6 +448,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                                         fallback=clip_cfg.get("caption_fallback", "medium"))
             if ccfg.get("title_tag_first"):
                 meta["title"] = curate.tag_first(meta["title"], c)
+            meta["description"] = curate.first_line(meta.get("description") or "", c)
             for hud_try in range(2):   # 7 Dec: at most one re-render that trims a weapon wheel / HUD stretch out
                 out = render.render_short(src, meta["start"], meta["end"], words, meta["hook"],
                                           c.get("overlay_text") or "", bool(c.get("paid_disclosure")),
