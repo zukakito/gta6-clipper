@@ -3,498 +3,6 @@
     "campaign_id": "boeshi-gta6",
     "vod_id": "twitchvod:v2948712868",
     "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 13643.0,
-    "score": 2.4019424138313097,
-    "win_start": 13598.0,
-    "win_end": 13673.0,
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "All right, spam it right now. Everybody in the chat. I know you guys are here. I know you guys aren't bots. Come on outro outro I I want to see this flying flying flying. Come on. Come on. This is the last part is the last part. It's outro time. Come on It's outro time It's outro time. All right, let's do it. Come on Come on. Come on All right, have babies Come on, come on All right, today we played more guitar, more guitar, and as you can see, it's freaking outro time. And And Preg was good actually too, first time chatter, don't know why you came at the last but it's outro time. We did, we gave the hard drive to Kareem, we gave, we took the statue back from Halifix, Halifix wasn't even a B",
-    "seen": {
-      "summary": "The streamer is shown in a webcam view, gesturing with his hands and talking into a microphone without any game footage visible.",
-      "events": [
-        "Streamer raises right hand with index finger pointing up",
-        "Streamer lowers hand and clasps fingers together",
-        "Streamer looks down and to the side"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "This is a stream outro: the streamer is talking to chat and recapping the session with no GTA 6 gameplay visible in the frames or described in the transcript. There is no setup/payoff moment, it needs outside context to follow, and the recap touches on story events (hard drive, statue, bank job) that risk spoilers. Campaign rules require actual GTA 6 gameplay with a clear moment.",
-    "judge": {
-      "score": 2,
-      "what_happens": "Boeshi is wrapping up his stream, telling chat to spam 'outro' and recapping the session (giving a hard drive to Kareem, taking a statue back from Halifix, trying to rob a bank and dying a few times). No GTA 6 gameplay is on screen in the window — the frames show only his face cam and chat.",
-      "start": 32.3,
-      "end": 58.0,
-      "judged_by": "deepseek-v4.1-flash"
-    }
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 13123.0,
-    "score": 1.957964278166316,
-    "win_start": 13078.0,
-    "win_end": 13153.0,
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "to drive this car. Really? Just left the dealership. Bro, it's hard to drive these cars, bro. You better not be thinking about moving back here. Sorry, behind me. Okay, I'm kind of starting to get the idea of what you have to quick tap it. Yeah, you have to quick tap the drift. That's what you do. Yeah Guys Guys your mouth big Mike don't say anything Where did you get that car from the dealership? Go shut up big one. Shut up big one. This thing is fucking awesome. You having a moment? Be quiet. Be quiet your mouth. Oh please I got it. Damn why the FTC driver so good? How did Jason pull that off? Hey, reach back to the water. Oh it's so fucked.",
-    "seen": {
-      "summary": "A red sports car drives through city streets at dusk and night, passing under overpasses and on a bridge.",
-      "events": [
-        "Red sports car driving through city traffic",
-        "Car passing under an elevated highway",
-        "Car driving on a bridge with barriers",
-        "Chat text overlay appears on screen"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "The window is a night drive with in-game mission dialogue and only a mild 'how do I drift' comment from Boeshi. There is no setup and payoff, no crash, chase or unexpected encounter, and the frames show nothing but the car on a road. The strongest lines are the game's own subtitles, not the streamer's reaction, so a stranger scrolling Shorts has no reason to stop.",
-    "judge": {
-      "score": 4,
-      "what_happens": "Boeshi drives a newly bought red sports car away from the dealership at night and works out the drift controls, saying you have to quick tap the drift, while in-game dialogue plays over the drive. Nothing else happens in the window: no crash, no chase, no payoff.",
-      "start": 6.2,
-      "end": 30.0,
-      "judged_by": "deepseek-v4.1-flash"
-    }
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 13298.0,
-    "score": 8.0,
-    "win_start": 13253.0,
-    "win_end": 13353.0,
-    "funny": 8.0,
-    "quote": "I'm good at driving I'm telling you.",
-    "why": "He just crashed and immediately claims he's a good driver.",
-    "t_funny": 13306.0,
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "Oh Fat play it safe Yeah, Yeah, oh, yeah, but I was driving today some guy was cutting up on the freeway thought he was feeling crash the whole freeway. Freeway IRL? Aw, damn. Let me send you clips. Have you got enough? Man, Perez, I believe you, okay? I just be trying to re-chat. Take heritage to the hospital. No, no, no. You just need practice. Bro! Just be re-chat. That's why, alright? I'm good at driving, I'm telling you. I'm decent at driving in this game now. Okay, you're not crazy good, but... Or, that's where shit really get popping, you know what I'm saying? What's in the bag? Oh, man, that's y'all stuff. Boobies at the crib. Said y'all left it over there. Yeah, I thought we packed ",
-    "seen": {
-      "summary": "The video shows a mix of driving and indoor cutscenes with dialogue, indicating a narrative sequence rather than active gameplay.",
-      "events": [
-        "Character drives a car at night",
-        "Character stands at a door",
-        "Character holds a bag in a living room",
-        "Characters talk on a couch"
-      ],
-      "action": 1,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "This is chat conversation about real-life driving layered over a story/dialogue scene, not a gameplay moment with a setup and payoff - the rules exclude chatting with chat about other things, and the moment is mainly an in-game cutscene. The scout's claim that he 'just crashed' is not supported by the transcript or the frames: the only crash talk is about a freeway incident IRL ('some guy was cutting up on the freeway thought he was feeling crash the whole freeway'), and no wrecked car, chase or police appear in any frame. The window also carries crude in-game TV dialogue ('Whose Dick's Whose', 'spot their ding-dongs in a lineup'), which risks the no-sexual-content rule, and the streamer is eating on cam rather than reacting to gameplay.",
-    "judge": {
-      "score": 3,
-      "what_happens": "Boeshi chats with chat while a GTA 6 interior scene plays, telling them about a driver who nearly crashed on the freeway IRL; chat tells him he needs practice and he insists he is good at driving in the game now. No crash, chase or gameplay action is shown in the window.",
-      "start": 44.4,
-      "end": 60.0,
-      "judged_by": "deepseek-v4.1-flash"
-    }
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 12388.0,
-    "score": 8.0,
-    "win_start": 12343.0,
-    "win_end": 12434.0,
-    "funny": 8.0,
-    "quote": "Why is everything burning?!",
-    "why": "He's singing a love song, then suddenly everything is on fire — genuine shock and absurd chaos.",
-    "t_funny": 12389.0,
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "Hey, you're having them I listen right then it looks like I got lipstick on bro But she knows me my lips red as uh Oh good Damn what's going on here? What's going on? Why is everything burning? burning? burning it's okay or what I'm driving away with the song you tell you know pressure you know why you would be what do you mean why I'm a be Why are we getting shot at?",
-    "seen": {
-      "summary": "A player drives a car on a highway at night, passing a large fire before colliding with another vehicle.",
-      "events": [
-        "Player drives a car on a highway at night",
-        "A large fire burns in the distance",
-        "Player's car collides with a black SUV"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 4.0,
-      "stop_scroll": 5,
-      "payoff": 3,
-      "clarity": 5,
-      "reason": "The burning roadside at night is a genuinely striking frame and 'Why is everything burning?' is a real line, but it lands at ~4s and the remaining 13s is just driving with garbled audio and no second beat — the shooting moment the editor mentions isn't in the transcript or the frames.",
-      "hook": "Why is everything on fire?",
-      "title": "Boeshi asks why everything is burning on a quiet drive 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Boeshi is on a quiet night drive in GTA 6 when a huge fire is burning along the whole roadside; he asks why everything is burning, then asks why he is getting shot at.",
-      "start": 42.0,
-      "end": 60.5,
-      "judged_by": "deepseek-v4.1-flash"
-    },
-    "reason": "final judge 4: The burning roadside at night is a genuinely striking frame and 'Why is everything burning?' is a real line, but it lands at ~4s and the remaining 13s is just driving with garbled audio and no second beat — the shooting moment the editor mentions isn"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 12088.0,
-    "score": 1.5799624247829536,
-    "win_start": 12043.0,
-    "win_end": 12118.0,
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "What's good Zion? What's up, happy days? Oh yeah, finally go Pretty good hall. Huh, Jay? Yeah, not bad. Huh. Wait, wait, wait, wait. That's right, this shit's ours. You fucked with us and we told you. What did we... What did we tell him, Jay? We told him. We told him. All right. That was it. You broke the golden rule. We're not gonna trust him. I'm not gonna lie. Kill Jim here. Kill me. you never even have to be done back I smashed you",
-    "reason": "gameplay is black/loading for 67% of the clip"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 11938.0,
-    "score": 8.0,
-    "win_start": 11884.0,
-    "win_end": 11968.0,
-    "funny": 8.0,
-    "quote": "There are people falling from the sky.",
-    "why": "Classic GTA glitch: random NPCs raining from the sky, absurd and instantly shareable.",
-    "t_funny": 11899.0,
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "Give it up man How's he did he not hit his head or something They help their people falling from the sky I'm sorry we need it Come on, where he at? Oh my god. Benedict Halifax, everybody. Yes. Trash, trash. Ha ha. I'm gonna take this car, bro. Fuck you! Take the car! Can I not take the car? I'M NOT ALLOWED?! God, oh my god. Alright, whatever. Are you back? Are you gonna be back? Alright, I'll see you. This dude?",
-    "seen": {
-      "summary": "A character runs through a nighttime city street, passing a red van and a motorcycle, while a streamer watches via webcam.",
-      "events": [
-        "Character falls onto a patio",
-        "Character runs down a street",
-        "Character approaches a red van",
-        "Character runs past a motorcycle"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 4.0,
-      "stop_scroll": 3,
-      "payoff": 5,
-      "clarity": 6,
-      "reason": "The first 3 seconds are just Boeshi walking to a car saying he'll take it; the actual beat (\"I'M NOT ALLOWED?!\") only lands at 12.8s. The scout's \"people falling from the sky\" never appears in the transcript, and the frames only show a ragdolled NPC on the ground at the end, so the flagged glitch isn't visibly there. The reaction itself is decent disbelief, but it's a shout over a denial, not a visual gag.",
-      "hook": "GTA 6 says no to car theft",
-      "title": "GTA 6 wouldn't let Boeshi steal a parked car 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 7,
-      "what_happens": "During a night ride in GTA 6, Boeshi decides to take a parked car, but the game refuses to let him — he reacts with disbelief, shouting 'I'M NOT ALLOWED?!'",
-      "start": 46.5,
-      "end": 65.5,
-      "judged_by": "deepseek-v4.1-flash"
-    },
-    "reason": "final judge 4: The first 3 seconds are just Boeshi walking to a car saying he'll take it; the actual beat (\"I'M NOT ALLOWED?!\") only lands at 12.8s. The scout's \"people falling from the sky\" never appears in the transcript, and the frames only show a ragdolled NPC "
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 11807.0,
-    "score": 8.0,
-    "win_start": 11790.0,
-    "win_end": 11865.0,
-    "src": "transcript",
-    "funny": 8.0,
-    "quote": "He pepper sprayed me.",
-    "why": "He asks if the guy is okay, then gets pepper sprayed – instant karma.",
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "Where is he? Stupid freaking Halifax, bro. Come on. alright now we chasing him yeah come on come on quick quick get him get him get then then why you fast as hell bro geez How are you? Not for. Good. Hurry. Cause he's one slippery motherfucker. Looks like a little freaking weasel. Literally. Like, like. Oh, shit. Come on. on. Come on. Oh my god. How is he in the freaking roof? My My goodness. Look. just didn't know that. But what the hell is happening? What the heck is he?",
-    "seen": {
-      "summary": "A character moves from an interior to a nighttime street, makes a call, and runs across the road.",
-      "events": [
-        "Character exits a building",
-        "Character makes a phone call",
-        "Character runs across a street",
-        "Character climbs a staircase"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 4.0,
-      "stop_scroll": 5,
-      "payoff": 4,
-      "clarity": 6,
-      "reason": "The chase and 'slippery weasel' line are mildly funny and the roof reveal is a small 'no way', but the flagged payoff (asking if the guy is okay, then getting pepper sprayed) never appears in the 18s transcript or frames - the cut ends on 'But what the hell' with no karma beat. Dark night footage plus a missing punchline makes this a below-average bet.",
-      "hook": "He called an NPC a slippery weasel",
-      "title": "Boeshi chased a 'slippery weasel' NPC onto the roof 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 7,
-      "what_happens": "Boeshi chases an NPC through the streets, calling him 'one slippery motherfucker' and 'a little freaking weasel', then reacts when the guy turns up on a roof.",
-      "start": 52.4,
-      "end": 70.0,
-      "judged_by": "deepseek-v4.1-flash"
-    },
-    "reason": "final judge 4: The chase and 'slippery weasel' line are mildly funny and the roof reveal is a small 'no way', but the flagged payoff (asking if the guy is okay, then getting pepper sprayed) never appears in the 18s transcript or frames - the cut ends on 'But what t"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 11498.0,
-    "score": 7.0,
-    "win_start": 11483.0,
-    "win_end": 11558.0,
-    "src": "transcript",
-    "funny": 7.0,
-    "quote": "Three stars for just a little slide sweep.",
-    "why": "Relatable GTA frustration – minor action, max wanted level.",
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "Alright, let's go. This way. Time to go this way. Went the wrong way. Alright, let's go. Okay. Stupid freaking cop. Calling all the cops on me. Three stars for just a little slide sweep. Ugh. This mulef, man. This mulef. Let's not hit any more cops. while on the way why is this why is this make my appearance have that red sign still I thought I'm covering my face no Okay, let's just take it off. Alright, Alright, appearance heat cleared, let's go. Come on, we're so close. My My apologies. and their mother mad.",
-    "seen": {
-      "summary": "The player drives a pickup truck through a city at night, briefly opening the weapon menu while navigating the roads.",
-      "events": [
-        "Player drives a pickup truck through city streets",
-        "Weapon wheel menu is opened and closed",
-        "On-screen notification 'Appearance heat cleared' appears"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "The window is dark night driving with a mumbled complaint and no visible chase, crash or payoff; the three-star HUD is the only concrete event, and the back half is the streamer fumbling through the mask/appearance menu. The reaction ('Ugh. This mulef, man.') is flat and partly incoherent, so a stranger scrolling Shorts has nothing to latch onto.",
-    "judge": {
-      "score": 5,
-      "what_happens": "Boeshi drives through GTA 6 at night and complains that a small slide earned him a three-star wanted level, then opens the appearance menu to fiddle with his mask.",
-      "start": 12.2,
-      "end": 29.5,
-      "judged_by": "deepseek-v4.1-flash"
-    }
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 11310.0,
-    "score": 7.0,
-    "win_start": 11288.0,
-    "win_end": 11363.0,
-    "src": "transcript",
-    "funny": 7.0,
-    "quote": "Damn why there's so many deers?",
-    "why": "He hits a deer, says it's fine, then a whole herd appears.",
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "grab your car nearby oh shoot I did not want to eat the deer bro these years clamour fly I think that you should be fine though I didn't hit it too hard Why is this way up? Damn! Why there's so many deers? Alright. Get out of this car. Let's go and... I know what is this for? is there anything around? nope nothing really we can just dig I guess or use a shovel to hit people. no we're gonna take this car. it's not a great",
-    "seen": {
-      "summary": "The streamer drives a sedan through a rural area at dusk, then exits the vehicle to walk toward a parked pickup truck.",
-      "events": [
-        "Player drives a dark sedan through tall grass",
-        "Player exits the vehicle and walks on foot",
-        "Player approaches a parked pickup truck"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 5.0,
-      "stop_scroll": 5,
-      "payoff": 6,
-      "clarity": 7,
-      "reason": "The 'I didn't hit it too hard' → herd reveal is a genuine escalation and reads instantly, but the frames are a dark night field with no visible deer, so the punch is audio-only and the first seconds look like plain night driving.",
-      "hook": "He didn't hit it too hard",
-      "title": "Boeshi barely hit one deer, then the whole family showed up 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Boeshi hits a deer with his car, claims he did not hit it too hard, then reacts with confusion as a whole herd of deer appears around him.",
-      "start": 2.0,
-      "end": 24.0,
-      "judged_by": "nemotron-vl-free"
-    },
-    "reason": "vision review: The visual evidence does not support the hook or title. The frames show the car driving through a field at night, but the deer mentioned in the title ('barely hit one deer, then the whole family showed up') are not visible in any of the provided frames. The punchline relies on seeing the herd of dee"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 12473.0,
-    "score": 8.0,
-    "win_start": 12457.0,
-    "win_end": 12532.0,
-    "src": "transcript",
-    "funny": 8.0,
-    "quote": "Why your lips red? Cause I was eating Cheetos.",
-    "why": "Absurd non-sequitur after a chaotic chase—instant punchline a stranger gets in 3 seconds.",
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "Can't even... Where am I going? What the hell? Why were they chasing me? I don't understand. Why are your lips red? Because I was eating Cheetos. The frick why did I just get chased? Where they even at? They all leave, bruh? Oh well, I don't know what that was. What was that even about? They're bandits? Ah, okay, okay.",
-    "seen": {
-      "summary": "A character navigates a flooded tunnel at night, climbs a barrier, and walks along a path.",
-      "events": [
-        "Character wades through deep water in a tunnel",
-        "Character climbs over a concrete barrier",
-        "Character walks along a grassy path"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "The moment is a chat interaction about red lips/Cheetos while walking around, not a reaction to a clear game event. The chase is only mentioned in dialogue, not shown in the frames, so there is no visual payoff and the clip fails the rule that chatting with chat while walking around is not a moment.",
-    "judge": {
-      "score": 4,
-      "what_happens": "Boeshi's character swims through a dark canal after apparently being chased, then walks across grass with a duffel bag. He says he doesn't understand why he was chased and later answers a random question about his red lips by saying he was eating Cheetos.",
-      "start": 0.2,
-      "end": 16.3,
-      "judged_by": "deepseek-v4.1-flash"
-    }
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 12543.0,
-    "score": 7.0,
-    "win_start": 12525.0,
-    "win_end": 12600.0,
-    "src": "transcript",
-    "funny": 7.0,
-    "quote": "Sorry, I'm gonna have to take your car. I apologize. I just want to go back. I I hate you!",
-    "why": "Polite carjacking apology instantly flips to rage—classic GTA logic, quick story with a punch.",
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "Oh well, I don't know what that was. What was it was even about their bandits ah Sorry, I'm gonna have to take your car I apologize Get out Come on, come on! My god now! Let's open this. Alright, let's go. Got the classical music playing. What the- Okay, Okay, it was not like that hard. bro. Sometimes these phases be ridiculous. What are you going to stream once you finish GTA? I gotta finish Resident Evil, twin.",
-    "seen": {
-      "summary": "The player runs on a roadside, opens the in-game radio menu, and then drives a car on a highway at night.",
-      "events": [
-        "Player character runs on grass",
-        "Radio menu is opened and navigated",
-        "Player drives a car on a highway"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 3.0,
-      "stop_scroll": 3,
-      "payoff": 4,
-      "clarity": 5,
-      "reason": "The cut's own transcript ends at 'take your car I apologize' (~8s) — the 'I hate you!' flip the scout quoted isn't in this 15s cut, so the punch is missing. First 3s are dark night footage plus mumbled 'what was it even about their bandits', which gives a stranger nothing to grab.",
-      "hook": "He apologized to the guy he carjacked",
-      "title": "Boeshi apologizes while stealing a car in GTA 6 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 7,
-      "what_happens": "Boeshi carjacks an NPC in GTA 6, politely apologizing to the driver before immediately snapping at them to get out of the car.",
-      "start": 2.7,
-      "end": 18.0,
-      "judged_by": "deepseek-v4.1-flash"
-    },
-    "reason": "final judge 3: The cut's own transcript ends at 'take your car I apologize' (~8s) — the 'I hate you!' flip the scout quoted isn't in this 15s cut, so the punch is missing. First 3s are dark night footage plus mumbled 'what was it even about their bandits', which gi"
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 13454.0,
-    "score": 8.0,
-    "win_start": 13439.0,
-    "win_end": 13514.0,
-    "src": "transcript",
-    "funny": 8.0,
-    "quote": "Damn, I look so red as hell from the Cheetos. Looks like I got lipstick on.",
-    "why": "Relatable self-deprecating fail: Cheeto fingers look like lipstick.",
-    "found_at": "2026-12-04T11:27:16+00:00",
-    "status": "rejected",
-    "heard": "Do you play football or volleyball? I do not. All right, habibis. I might hype off, too. Call it a wrap. W-twin. Getting up with me. All right. Damn, I look red as hell from the Cheetos. Looks like I got lipstick on. All right. No, no, no, Perez. Today's, today's, James, you should bomb yourself. All right, James. You should bomb yourself. You're an ignorant man You know that, James You're an ignorant man Ayo chill, what do you mean? What do you mean, Ayo chill? James, tell me how much research you've actually done Alright Tell me how much research you've actually done how many how many how many um sections of the quran are there what are the steps to ablation you know you don't even know ba",
-    "seen": {
-      "summary": "The streamer is talking into his microphone while a blue screen with the word 'TRACKING' is visible in the background.",
-      "events": [
-        "Streamer talks into microphone",
-        "Streamer looks down at screen"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "No GTA 6 gameplay is happening: every attached frame shows only the streamer's face cam and the chat overlay, no game footage at all, which breaks the campaign rule that only GTA 6 content counts. The Cheeto-lipstick line is a 6-second aside with no setup or payoff, and the rest of the window is a heated religious argument with James that would make the streamer look bad and needs outside context to follow.",
-    "judge": {
-      "score": 3,
-      "what_happens": "Boeshi is on face cam only — no GTA 6 gameplay is visible in any frame — and jokes that his fingers are stained red from Cheetos, saying it looks like he's wearing lipstick. The window then turns into a heated argument with someone called James about religion.",
-      "start": 11.0,
-      "end": 17.0,
-      "judged_by": "deepseek-v4.1-flash"
-    }
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
-    "vod_title": "Streaming GTA 6 (gone wrong)",
-    "t": 300.0,
-    "score": 7.0,
-    "win_start": 210.0,
-    "win_end": 310.0,
-    "funny": 7.0,
-    "quote": "Why can't it stay? Stay!",
-    "why": "He pokes his own face, a dent stays in it, then he begs his face to keep the dent - a stranger sees a guy fighting his own cheek and stays for the payoff.",
-    "t_funny": 265.0,
-    "found_at": "2026-12-04T11:27:41+00:00",
-    "status": "rejected",
-    "backfill": true,
-    "heard": "Oh my god, do you guys see that? Look at this. Oh my god, oh my god, look at this, look at this. You see, this is when I'm like, look how much water is in my face. Look at this, look at this. Let's hold it there for a few seconds. Oh my god. Where? Come back. It goes away. Do you guys see that? I don't know, everyone, like, that's popular. Yeah, yeah, happy tomorrow in two. Boshi, why Boshi last sound like Mickey? Alright, guys. Alright. Why were you already insulting me? I mean, Mickey Mouse is pretty cool, I guess. Mickey Mouse is pretty cool. He low-key ran Disney. Run the... Do the face. Alright, guys. Look Look at this. Look at this. at this. Look how bloated I am. Look at this. Look. H",
-    "seen": {
-      "summary": "The streamer is shown in a webcam view, adjusting his headphones, rubbing his face, and holding a cup of food.",
-      "events": [
-        "Streamer adjusts headphones",
-        "Streamer rubs face with hands",
-        "Streamer holds a cup of food"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "The frames show only the streamer's face cam and Twitch chat overlay - no GTA 6 gameplay is on screen, and the transcript is entirely face-cam banter and eating mac and cheese. Chat is even asking him to play GTA 6 ('Play gta 6', 'Boeshi we play gta'), which confirms the game isn't running. This is a chat/face-cam bit with no gameplay setup or payoff, so it breaks the campaign's GTA 6 requirement.",
-    "judge": {
-      "score": 3,
-      "what_happens": "Boeshi sits in front of his face cam, poking his cheeks and complaining that his face is bloated and that the mark he presses into it won't stay, then eats mac and cheese from a bowl while chatting with viewers. No GTA 6 gameplay is visible in the frames and none is described in the transcript.",
-      "start": 42.1,
-      "end": 65.9,
-      "judged_by": "deepseek-v4.1-flash"
-    }
-  },
-  {
-    "campaign_id": "boeshi-gta6",
-    "vod_id": "twitchvod:v2948712868",
-    "vod_url": "https://www.twitch.tv/videos/2948712868",
     "vod_title": "Boeshi stream 2948712868",
     "t": 11695.0,
     "score": 9.0,
@@ -4257,8 +3765,8 @@
     "status": "new",
     "vscan": true,
     "rerun": true,
-    "deferrals": 1,
-    "error": "download failed, will retry (1/4)"
+    "deferrals": 3,
+    "error": "download failed, will retry (3/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -6674,5 +6182,163 @@
       "end": 38.9,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 29791.183,
+    "score": 2.2224715549257463,
+    "win_start": 29746.183,
+    "win_end": 29821.183,
+    "found_at": "2026-12-07T12:08:13+00:00",
+    "status": "rejected",
+    "heard": "I've come at Binga. You're trying to kill the grandpa for what? Let's see who's that bitch. Who or you? No fucking way they have sober in here. Nimbus so. Trying to only complicate you. Yo Yo nigga what the fuck? is a banger song. Trust me. Trust me. Trust me. trust me why can't we not be sober just want to start this over I can't win the fall ever. Just want to start this over. Toilas asses fuck. They're alright. They're alright. Trust me. Trust me. What I was, I wanted. What I want",
+    "seen": {
+      "summary": "Streamer is in a garage menu, viewing and customizing a green sports car, with no active gameplay.",
+      "events": [
+        "Player views green car from various angles",
+        "Interior view of car dashboard shown",
+        "Car stats and purchase options displayed"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Only menu shopping/customization and singing along with scattered, incoherent transcript and no clear setup, moment or payoff for a stranger. Contains a slur at 21.1s. Weak clip that campaign reviewers would reject.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Dasgas Dom browses the GTA 6 vehicle customization menu for a teal car, buying tires, paint and a roof scoop while singing along to music. No mission, action or clear setup and payoff happens in the window.",
+      "start": 9,
+      "end": 30,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 30566.183,
+    "score": 1.9049458032903732,
+    "win_start": 30521.183,
+    "win_end": 30596.183,
+    "found_at": "2026-12-07T12:08:13+00:00",
+    "status": "rejected",
+    "heard": "you're still there yeah i'm still here man oh yeah listen i'm sorry for this inconvenience just for now cooperate and tomorrow we negotiate this way is wow y'all know this ain't how shit ever go down don't don't be like this come on i've always been there for you oh shit oh fuck they just shooting black people oh fuck damn damn they just showing black people only fucking shit police brutality geez dude what the They shoot mad black niggas! They ain't even shoot back! Time to start busting shots when you fought niggas. Stupid bitch! You got a shotgun? Go to hell, bitch! Go to hell, fat ass! Oh yeah, motherfucker. Oh yeah. Oh, that's hot.",
+    "seen": {
+      "summary": "The player is in a gunfight with police inside an apartment, crouching and shooting while a female character is present.",
+      "events": [
+        "Female character talks to player",
+        "Male character holds gun at door",
+        "Player crouches and shoots at police",
+        "Muzzle flashes visible in room"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Rejected for slurs/hate and racial rant that breaks campaign rules, and the moment is mainly a story cutscene with confusing context for a stranger.",
+    "judge": {
+      "score": 4,
+      "what_happens": "During a story cutscene that turns into an escape mission, in-game characters are shot and the streamer reacts with shock, repeatedly using racial slurs while commenting on who is being shot.",
+      "start": 24.1,
+      "end": 46.8,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 31226.183,
+    "score": 1.7956639344061536,
+    "win_start": 31181.183,
+    "win_end": 31256.183,
+    "found_at": "2026-12-07T12:08:13+00:00",
+    "status": "rejected",
+    "heard": "Like, what the fuck? I mean, we almost ran right into vendors. The fuck would we be right now if he saw us? Literally. Could've shot him. Should've shot him. Mm-hmm. You know he's gonna be expecting his bricks. Yeah, well, we should've thought about that before sending us right to a bust. Yeah, I hope he understands. I don't give a fuck if he doesn't. There he is. Fuck that nigga, Boobie. Hey. Damn, what the fuck happened back there? Fuck you, man. You didn't mention anything about cops. So, this shit happens. Where my bricks? Are you crazy? Bitch, the next fucking thing out your mouth better be I got them right here, daddy. I'm gonna kill this dumbass nigga. Who the fuck is this fat ass tal",
+    "seen": {
+      "summary": "Streamer drives a green car at night before the game transitions to a cutscene and a mission failed menu.",
+      "events": [
+        "Green car driving on street",
+        "Gameplay transitions to a cutscene inside a car",
+        "Mission failed menu appears",
+        "Character shown sitting in passenger seat"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Rejected: transcript contains racial slurs at 21.5 and 45.7, moment is mainly a story cutscene dialogue about bricks and cops that needs outside mission context to follow, and campaign rules bar slurs and explicit jokes.",
+    "judge": {
+      "score": 6,
+      "what_happens": "In a story cutscene outside Jack of Hearts, characters argue about missing bricks after cops arrived, and Dasgas Dom laughs at the 'daddy' reply while paused.",
+      "start": 30.1,
+      "end": 56.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 29481.183,
+    "score": 1.7386616319726156,
+    "win_start": 29436.183,
+    "win_end": 29511.183,
+    "found_at": "2026-12-07T12:08:13+00:00",
+    "status": "rejected",
+    "heard": "Now I'm really on your ass. Damn nigga move. Fuck no, I'm on your ass. Uh oh. Uh oh. I'm on your ass. No. No! Let's go, my ass. Fuck out the way, pussy. Fuck out the way, pussy. My shit, nigga. My shit, nigga. My shit, nigga. My shit, nigga. The fuck is you talking about? My shit, nigga. Let's go. my shit nigga nigga chin shut the fuck up bitch much a lot nigga got cooked I salami bacon nigga",
+    "reason": "prefilter: 10 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 28356.183,
+    "score": 1.6461458882723579,
+    "win_start": 28311.183,
+    "win_end": 28386.183,
+    "found_at": "2026-12-07T12:08:13+00:00",
+    "status": "rejected",
+    "heard": "oh Hello, I'm with me and Kareem right how you doing you've been on those charges right cops didn't give you no trouble I I know it. Oh, don't worry about it. Just this mama where I know shoot up half a city for fucking money wagon the old man there's a lot of police chatter but they put even more news on the streets after this we'll be okay we're almost there just gotta get it done dollar Jason later girls daddy dolly did it it it but let the mission day min boy boy boy in my new land and they mean they mean boy boy lie we rank up the drifts we run up that money we run it it is you we run it money we run it it is you we run it a money we suck in that dick and we fucking them honeys we fucki",
+    "seen": {
+      "summary": "A character walks across a high-rise rooftop, approaches a red elevator, and begins climbing a ladder up the building's exterior.",
+      "events": [
+        "Character walks across the rooftop",
+        "Character approaches a red elevator structure",
+        "Character climbs a ladder up the side of the building"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Reject: mainly a mission-briefing phone call while walking/climbing with no clear setup, payoff or streamer reaction, and the second half is explicit sexual singing which breaks campaign rules to skip explicit adult jokes and sexual content.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Jason walks from an elevator onto a rooftop and climbs a ladder while a phone call discusses charges, cops and a money wagon. The streamer gives no notable reaction or payoff, then sings explicit sexual lyrics.",
+      "start": 6.0,
+      "end": 24.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 28846.183,
+    "score": 1.6278246034433688,
+    "win_start": 28801.183,
+    "win_end": 28876.183,
+    "found_at": "2026-12-07T12:08:13+00:00",
+    "status": "rejected",
+    "heard": "You gotta go certain speed bro. Is that how real trackers work in real life? Fuck. Let me get my LG. This game fun, but doesn't be Elden Rings Elden Rings What about Elden Rings Be careful fuck you mean be careful pretty crazy. Oh, yeah, why buddy scat pack nigga My shit bitch niggas mad y'all got GTA plus trash ass nigga I'm pay to play nigga wide body skyline though. Can I upgrade this bitch? Can I upgrade this bitch though? I only got 21k. This bitch is so fucking mean. Worth every penny.",
+    "reason": "prefilter: 4 slurs in the window"
   }
 ]
