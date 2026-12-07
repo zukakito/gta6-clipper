@@ -7302,5 +7302,178 @@
     "status": "rejected",
     "heard": "Where's a Leviathan? How do I hunt for that? Oh shit, I'm about to get fucking tosseded. Tosseded, dude. I'm double fisting right now, yo. Dude, I'm fucking double fisting. This is nice. I'm on a boat, drunk with my boyfriend. Uh-oh. Uh-oh, this bitch is drunk. Here you go, baby. Check this. Can I talk to the nigga? Yeah, you just want to talk. I'm double fisting, daddy. You good. I'm fucking double fisting in the Jack Frostmobile, nigga. Absolutely not. I'm in the Jack Frostmobile, nigga. Oh, I'm drunk. I'm drunk as fuck. I'm in a Jack Cross mobile, nigga. The more I talk to him, this nigga, I just, like, don't say anything. Hi, Jay. Uh-oh. She might pass out. What percent you on? Nigga, I'",
     "reason": "prefilter: 6 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 2920.0,
+    "score": 3.4953975539998066,
+    "win_start": 2875.0,
+    "win_end": 2950.0,
+    "found_at": "2026-12-07T04:25:52+00:00",
+    "status": "rejected",
+    "heard": "I'm going to go down the silver bar. This big guy's a mess, but he's done. He's going to play the ditty, so I beat up all the time. I'm done with a bad buck, but I ain't done. My money's going to fail, but my bitch way a ton. I don't get no done, so I play all the time. I'm I'm going to say you want me to talk to you. the one, yeah. Thank you. Oh yeah! Oh yeah! Oh yeah! Hey! Hey! yeah! Oh yeah! See ya! Oh yeah! Oh yeah!",
+    "seen": {
+      "summary": "The streamer is in a gym performing cable exercises and adjusting his gear while interacting with chat requests.",
+      "events": [
+        "Streamer performs cable tricep pushdowns",
+        "Streamer adjusts wristbands and cap",
+        "Streamer walks around the gym"
+      ],
+      "action": 1,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening - footage is an IRL gym workout with music videos in the corner, not his GTA 6 playthrough, which breaks campaign rules. There is no GTA setup, moment or payoff, and the transcript is incoherent lyrics from the inset videos.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom is in a gym doing cable exercises while requested music videos play in a small inset; no GTA 6 gameplay or GTA-related reaction is shown.",
+      "start": 0,
+      "end": 15,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 4980.0,
+    "score": 1.7080345431679638,
+    "win_start": 4935.0,
+    "win_end": 5010.0,
+    "found_at": "2026-12-07T04:25:52+00:00",
+    "status": "rejected",
+    "heard": "and the odds and the odds You said five plates? Yeah, five plates. Five plates. I got a video too. Five plates for five. I'm",
+    "seen": {
+      "summary": "The streamer is shown in a gym setting, moving around and talking, while a small overlay displays a game clip.",
+      "events": [
+        "Streamer moves head and body",
+        "Streamer turns away from camera",
+        "Streamer leans back into frame"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay at all - IRL gym stream about weight plates, with no clear setup/payoff or GTA moment. On-screen chat also contains sexual text and slurs, breaking campaign rules.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom is in a gym in a tank top and cap, walking around equipment and talking with chat about 'five plates'. No GTA 6 gameplay is shown; a requested music video plays in a small inset.",
+      "start": 0,
+      "end": 0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 2740.0,
+    "score": 1.6914529380628154,
+    "win_start": 2695.0,
+    "win_end": 2770.0,
+    "found_at": "2026-12-07T04:25:52+00:00",
+    "status": "rejected",
+    "heard": "What's that? Yeah, this shit is dog shit. You have to skip this. Just trash that shit, y'all. Damn that shit loud as fuck. It's not even picking up my audio. Uh, how do you request a song? Through channel points. It's through media. Or through channel points. It's a potion of punch.",
+    "seen": {
+      "summary": "The streamer is in a gym, looking down and occasionally covering the camera, while music videos play in an overlay.",
+      "events": [
+        "Streamer covers camera lens with hand",
+        "Music video clips change in the corner overlay"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay at all - streamer is idle looking down listening to requested music videos and chatting about song requests/channel points, with no setup, moment or payoff. Breaks campaign rule requiring footage only from his GTA 6 playthrough.",
+    "judge": {
+      "score": 2,
+      "what_happens": "The streamer is looking down in a gym while requested music videos play in the corner, complaining about a song and asking how to request songs via channel points. No GTA 6 gameplay is shown.",
+      "start": 0,
+      "end": 15,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 2505.0,
+    "score": 1.6379714568940347,
+    "win_start": 2460.0,
+    "win_end": 2535.0,
+    "found_at": "2026-12-07T04:25:52+00:00",
+    "status": "rejected",
+    "heard": "Thank you. Thank you. Thank you.",
+    "reason": "too little speech (6 words)"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 3685.0,
+    "score": 1.3783995000851743,
+    "win_start": 3640.0,
+    "win_end": 3715.0,
+    "found_at": "2026-12-07T04:25:52+00:00",
+    "status": "rejected",
+    "heard": "And it's been a long time since I asked Blaine why you did hit me on the card or dial number So So the line ringer with my mind, bugger, flip the pesticide Now my name wasn't because it was Uncle Zondi Sparly gossip about me because I started to rhyme it over Pick a college started as a hobby, turn into an obsession Then I made it a profession Perfection, it festered my whole perception I'm accepted, it's just what it is You ask me to jump and I turn the defense card And do the rim in the purple and red Dedication on that it vacate Every waking moment I be dying to live I've seen them many summers I can't tell you how it's in the past I've been down to school I've been through a lot I'm not ",
+    "seen": {
+      "summary": "A character in a white tank top performs bench press exercises in a gym, briefly standing up to check a phone.",
+      "events": [
+        "Character performs bench press with a barbell",
+        "Character stands up and holds a phone",
+        "Character returns to the bench to lift again"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening - the streamer is working out in a real gym and the transcript is music video lyrics, not a GTA 6 reaction. There is no GTA 6 setup, moment or payoff, and publishing non-GTA footage breaks the campaign rules requiring GTA 6 playthrough footage only.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom is in a real gym doing incline dumbbell presses while a requested music video plays in a corner inset; no GTA 6 gameplay or reaction to GTA 6 is shown.",
+      "start": 0,
+      "end": 15,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 4185.0,
+    "score": 1.3659738229228342,
+    "win_start": 4140.0,
+    "win_end": 4215.0,
+    "found_at": "2026-12-07T04:25:52+00:00",
+    "status": "rejected",
+    "heard": "Let it go, just let it see go. Alright. What are you talking about? What What are you talking about? are you talking about? Bro, I know there's a music idiot after this. Just know there's a music idiot after this. Bro. This is a fast. This is a fast.",
+    "seen": {
+      "summary": "A streamer wearing a white tank top and camo hat is shown in a webcam overlay against a static gym background.",
+      "events": [
+        "Streamer appears in webcam overlay",
+        "Streamer tilts head down to look at camera",
+        "Streamer tilts head back up"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening - streamer is in a gym watching Trippie Redd/Juice WRLD music videos in an inset, transcript is incoherent with no setup or payoff, and it breaks the campaign rule requiring GTA 6 playthrough footage.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom sits in a gym watching a music video in a small inset screen and mumbles a few unclear lines about the music. No GTA 6 gameplay happens in the window.",
+      "start": 0,
+      "end": 15,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]
