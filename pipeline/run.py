@@ -814,6 +814,67 @@ def bench(cfg: dict) -> None:
     save_state("benchmark.json", {"summary": summary, "moments": rows})
 
 
+def vscan(spec: str, cfg: dict, deadline: float, yt_campaign: str | None = None) -> int:
+    # "vscan:<twitch vod id>@<start>-<end>;yt:<youtube id>@<a>-<b>;...": the video scout watches past streams or
+    # videos (1-hour chunks in parallel), adds what it finds as moments and renders the best ones (owner, 4 Dec).
+    # Twitch ids are Boeshi's streams; yt: ids are Foltyn's YouTube videos.
+    import concurrent.futures as cf
+    from . import vscout
+    candidates = load_state("candidates.json", [])
+    posted = load_state("posted.json", [])
+    camp = {x["id"]: x for x in campaigns()}
+    jobs = []
+    for part in [x for x in spec.split(";") if x.strip()]:
+        vod, rng = part.strip().rsplit("@", 1)
+        a, b = (float(x) for x in rng.split("-"))
+        fid = None
+        if "=gdrive:" in vod:   # "yt:<id>=gdrive:<file id>": the owner's Drive copy of the video (5 Dec)
+            vod, fid = vod.split("=gdrive:", 1)
+        if vod.startswith("yt:"):
+            c = camp[yt_campaign or "foltyn-gta6"]
+            url = f"https://www.youtube.com/watch?v={vod[3:]}"
+            if fid:
+                from . import localsrc
+                localsrc.register(url, fid)
+            v = {"id": f"youtube:{vod[3:]}", "url": url, "title": f"Foltyn video {vod[3:]}", "c": c}
+        else:
+            c = camp["boeshi-gta6"]
+            url = f"https://www.twitch.tv/videos/{vod}"
+            v = {"id": f"twitchvod:v{vod}", "url": url, "title": f"Boeshi stream {vod}", "c": c}
+        x = a
+        while x < b - 60:
+            jobs.append((v, x, min(b, x + 3600)))
+            x += 3600
+    found = []
+    with cf.ThreadPoolExecutor(max_workers=8) as ex:
+        futs = {ex.submit(vscout.scout, v["c"], v, s0, e0, curate.streamer_name(v["c"]), cfg): (v, s0, e0)
+                for v, s0, e0 in jobs}
+        for f in cf.as_completed(futs):
+            v, s0, e0 = futs[f]
+            try:
+                found += [(v, m) for m in f.result()]
+            except Exception as e:  # noqa: BLE001
+                log.warning("vscan: %s %.0f-%.0f failed: %s", v["id"], s0, e0, e)
+    added = 0
+    for v, m in sorted(found, key=lambda vm: -vm[1]["score"]):
+        if any(x.get("vod_id") == v["id"] and abs(x["t"] - m["t"]) < 60 and x.get("src") == "video" for x in candidates):
+            continue
+        if any(p.get("vod_url") == v["url"] and abs(float(p.get("vod_offset") or -1e9) - m["t"]) < 90 for p in posted):
+            continue
+        candidates.append({"campaign_id": v["c"]["id"], "vod_id": v["id"], "vod_url": v["url"], "vod_title": v["title"],
+                           **m, "found_at": iso(), "status": "new", "vscan": True})
+        added += 1
+    log.info("vscan: %d moments found, %d queued: %s", len(found), added,
+             "; ".join(f'{m["t"]:.0f}s {m["score"]:g} {m["quote"][:60]}' for _, m in sorted(found, key=lambda vm: -vm[1]["score"])[:15]))
+    save_state("candidates.json", candidates)
+    cfg["posting"]["max_uploads_per_run"] = max(cfg["posting"]["max_uploads_per_run"], 6)
+    cfg["posting"]["max_uploads_per_day"] = max(cfg["posting"]["max_uploads_per_day"], 12)
+    made = produce(cfg, candidates, posted, deadline - 3 * 60)
+    save_state("candidates.json", candidates)
+    log.info("vscan: rendered %d", made)
+    return made
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--scout-only", action="store_true")
@@ -839,6 +900,32 @@ def main() -> None:
         save_state("status.json", status)
         return
 
+    if not args.calibrate and not args.rerun:
+        # Drive inbox (7 Dec): the owner's Mac app (Source Downloader) downloads new uploads of watched channels into
+        # the "Zukakito Sources" Drive folder; this run scans the newest one instead of the normal run.
+        todo = []
+        try:
+            from . import inbox
+            todo = inbox.pending()
+        except Exception as e:  # noqa: BLE001
+            log.warning("inbox: could not check the Drive inbox: %s", e)
+        if todo:
+            item = todo[0]
+            by_channel = {str(c.get("youtube_channel_id")): c["id"] for c in campaigns() if c.get("youtube_channel_id")}
+            cid = by_channel.get(item["channel_id"])
+            if not cid:
+                inbox.mark(item, "skipped: no enabled campaign for this channel")
+            elif not item["duration"]:
+                log.info("inbox: %s has no duration yet, next run", item["name"])
+            else:
+                inbox.mark(item, "scanning")
+                made = vscan(f'yt:{item["yt_id"]}=gdrive:{item["file_id"]}@0-{int(item["duration"])}', cfg, deadline,
+                             yt_campaign=cid)
+                inbox.mark(item, "done", made=made)
+                status.update({"last_inbox": iso(), "inbox_made": made, "last_run": iso(),
+                               "run_seconds": int(time.time() - t0), "made_this_run": made})
+                save_state("status.json", status)
+                return
     if args.calibrate.startswith("locate:"):   # same workflow input, so the workflow file needs no change
         locate(args.calibrate[7:])
         return
@@ -862,63 +949,7 @@ def main() -> None:
         save_state("vbench.json", out)
         return
     if args.calibrate.startswith("vscan:"):
-        # "vscan:<twitch vod id>@<start>-<end>;yt:<youtube id>@<a>-<b>;...": the video scout watches past streams or
-        # videos (1-hour chunks in parallel), adds what it finds as moments and renders the best ones (owner, 4 Dec).
-        # Twitch ids are Boeshi's streams; yt: ids are Foltyn's YouTube videos.
-        import concurrent.futures as cf
-        from . import vscout
-        candidates = load_state("candidates.json", [])
-        posted = load_state("posted.json", [])
-        camp = {x["id"]: x for x in campaigns()}
-        jobs = []
-        for part in [x for x in args.calibrate[6:].split(";") if x.strip()]:
-            vod, rng = part.strip().rsplit("@", 1)
-            a, b = (float(x) for x in rng.split("-"))
-            fid = None
-            if "=gdrive:" in vod:   # "yt:<id>=gdrive:<file id>": the owner's Drive copy of the video (5 Dec)
-                vod, fid = vod.split("=gdrive:", 1)
-            if vod.startswith("yt:"):
-                c = camp["foltyn-gta6"]
-                url = f"https://www.youtube.com/watch?v={vod[3:]}"
-                if fid:
-                    from . import localsrc
-                    localsrc.register(url, fid)
-                v = {"id": f"youtube:{vod[3:]}", "url": url, "title": f"Foltyn video {vod[3:]}", "c": c}
-            else:
-                c = camp["boeshi-gta6"]
-                url = f"https://www.twitch.tv/videos/{vod}"
-                v = {"id": f"twitchvod:v{vod}", "url": url, "title": f"Boeshi stream {vod}", "c": c}
-            x = a
-            while x < b - 60:
-                jobs.append((v, x, min(b, x + 3600)))
-                x += 3600
-        found = []
-        with cf.ThreadPoolExecutor(max_workers=8) as ex:
-            futs = {ex.submit(vscout.scout, v["c"], v, s0, e0, curate.streamer_name(v["c"]), cfg): (v, s0, e0)
-                    for v, s0, e0 in jobs}
-            for f in cf.as_completed(futs):
-                v, s0, e0 = futs[f]
-                try:
-                    found += [(v, m) for m in f.result()]
-                except Exception as e:  # noqa: BLE001
-                    log.warning("vscan: %s %.0f-%.0f failed: %s", v["id"], s0, e0, e)
-        added = 0
-        for v, m in sorted(found, key=lambda vm: -vm[1]["score"]):
-            if any(x.get("vod_id") == v["id"] and abs(x["t"] - m["t"]) < 60 and x.get("src") == "video" for x in candidates):
-                continue
-            if any(p.get("vod_url") == v["url"] and abs(float(p.get("vod_offset") or -1e9) - m["t"]) < 90 for p in posted):
-                continue
-            candidates.append({"campaign_id": v["c"]["id"], "vod_id": v["id"], "vod_url": v["url"], "vod_title": v["title"],
-                               **m, "found_at": iso(), "status": "new", "vscan": True})
-            added += 1
-        log.info("vscan: %d moments found, %d queued: %s", len(found), added,
-                 "; ".join(f'{m["t"]:.0f}s {m["score"]:g} {m["quote"][:60]}' for _, m in sorted(found, key=lambda vm: -vm[1]["score"])[:15]))
-        save_state("candidates.json", candidates)
-        cfg["posting"]["max_uploads_per_run"] = max(cfg["posting"]["max_uploads_per_run"], 6)
-        cfg["posting"]["max_uploads_per_day"] = max(cfg["posting"]["max_uploads_per_day"], 12)
-        made = produce(cfg, candidates, posted, deadline - 3 * 60)
-        save_state("candidates.json", candidates)
-        log.info("vscan: rendered %d", made)
+        vscan(args.calibrate[6:], cfg, deadline)
         return
     if args.calibrate.startswith("match:"):
         match(args.calibrate[6:])
