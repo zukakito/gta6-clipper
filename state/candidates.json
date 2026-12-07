@@ -4256,7 +4256,9 @@
     "found_at": "2026-12-07T08:32:49+00:00",
     "status": "new",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "deferrals": 1,
+    "error": "download failed, will retry (1/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
