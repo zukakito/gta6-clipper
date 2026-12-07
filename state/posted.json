@@ -1810,5 +1810,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-th3jptu3ffw_916.mp4",
+    "title": "@FoltynFamily Foltyn said robbers need a truck. Then one flew over him 💀 #shorts",
+    "posted_at": "2026-12-07T14:41:09+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=TH3JptU3FFw",
+    "vod_offset": 911.3,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1RpJ8Gtvq3-lUajMrFbvDc-Y-fQdj--yT",
+    "ab_test": "length:B",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

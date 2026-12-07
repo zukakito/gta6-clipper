@@ -1,6 +1,6 @@
 {
   "scout": {
-    "checked_at": "2026-12-07T13:00:32+00:00",
+    "checked_at": "2026-12-07T14:29:22+00:00",
     "new": 0,
     "known": 398,
     "youtube_open": 154,
@@ -91,10 +91,10 @@
       "(Parasocial with) Don Benitez Clip Don's Raids (Twitch Raids but on YT)"
     ]
   },
-  "last_scout": "2026-12-07T13:00:32+00:00",
-  "last_run": "2026-12-07T13:09:28+00:00",
-  "run_seconds": 538,
-  "made_this_run": 0,
+  "last_scout": "2026-12-07T14:29:22+00:00",
+  "last_run": "2026-12-07T14:43:10+00:00",
+  "run_seconds": 910,
+  "made_this_run": 1,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "dasgasd3m-ruckus",
@@ -110,5 +110,7 @@
   "last_rerun": "2026-12-07T14:13:59+00:00",
   "rerun_made": 1,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
-  "rescan_audio_fail_v1": "2026-12-01T11:37:28+00:00"
+  "rescan_audio_fail_v1": "2026-12-01T11:37:28+00:00",
+  "last_inbox": "2026-12-07T14:43:10+00:00",
+  "inbox_made": 1
 }

@@ -3785,8 +3785,8 @@
     "status": "new",
     "vscan": true,
     "rerun": true,
-    "deferrals": 2,
-    "error": "download failed, will retry (2/4)"
+    "deferrals": 3,
+    "error": "download failed, will retry (3/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -6711,5 +6711,149 @@
       "end": 50.3,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:TH3JptU3FFw",
+    "vod_url": "https://www.youtube.com/watch?v=TH3JptU3FFw",
+    "vod_title": "Foltyn video TH3JptU3FFw",
+    "t": 1068.0,
+    "score": 9.0,
+    "win_start": 1041.0,
+    "win_end": 1093.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "In the Fleeca bank he tries a quiet robbery, finds only $300-$400 in the drawers, then blows the vault with a sticky bomb, alarms blare, and he stomps/kills staff - ending with 4 dead for about $9k to",
+    "why": "Heist-gone-wrong payoff a stranger instantly gets: a 'smooth' robbery turns loud and murderous for pocket change, and his friend calls it out - he says he'd kill people for less.",
+    "found_at": "2026-12-07T14:35:52+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "It's all right. It's all right. We did enough killing for today. Open this up real quick. Okay, break it in the door. Yep. Wait, why are you going in? She gave you the money. Oh my gosh. Job's not finished. All right. Oh, that's the bank code. All right. Yeah, we're going to have to go loud. So I'm going to grab the cash first. Okay, $400. Great, I guess. Grab all this. We We need bags now. How much money is that? 400 bucks. Okay, we're at 3,200. Now it's going to get a little loud all right bomb this must be quiet and smooth bro this is the only way to get in this one okay all right now everything goes off it's all right though knock this dude out stomp him out maybe since everything's alre",
+    "seen": {
+      "summary": "The player character moves through an office, crouches behind a desk, and picks up a bag of money, triggering a robbery notification.",
+      "events": [
+        "Player character approaches a counter",
+        "Player character enters a back room",
+        "Player character crouches behind a desk",
+        "Player character picks up a bag of money",
+        "'MONEY ROBBED' notification appears on screen"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The irony lands: he promises 'quiet and smooth', then bombs the vault, stomps a staffer, and his friend calls out 4 dead for ~$9k. Hook is talky for the first 3 seconds and the stomp only arrives mid-cut, so it's a solid but not certain 2K+ performer.",
+      "hook": "Quiet and smooth: four dead, nine grand",
+      "title": "Foltyn tried a quiet Fleeca robbery and left with $9k and 4 bodies 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tries to keep a bank robbery quiet and smooth, then bombs it to go loud, stomps a staff member, and his friend calls out that he got about nine grand for four people.",
+      "start": 25.8,
+      "end": 50.85,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Fleeca heist, explosion, safe looting and nine-grand payoff support the hook, and picture is clear with no gore/nudity, but weapon-wheel/inventory screen appears in at least 3 frames, so gta_gameplay fails per 2+ frame rule. [failed: gta_gameplay]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:TH3JptU3FFw",
+    "vod_url": "https://www.youtube.com/watch?v=TH3JptU3FFw",
+    "vod_title": "Foltyn video TH3JptU3FFw",
+    "t": 916.0,
+    "score": 8.0,
+    "win_start": 901.0,
+    "win_end": 941.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "On the highway at night a white pickup launches airborne into/over his red Range Rover and traffic piles up around him as he swerves through it.",
+    "why": "Instant visual chaos with no context needed - a truck flying through traffic is the kind of absurd GTA crash people share, with his panicked 'get out the way, trying to rob here' reaction.",
+    "found_at": "2026-12-07T14:35:52+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "but like it ain't no bugatti oh my gosh that's why the range rover is good so here's the thing with with the sports cars you can't carry a lot of bags in them bags of money you can't steal that much money yeah you can only carry like two bags so if you're a real bank robber you need a truck g-wagon range rover yeah something like that makes sense that makes sense oh my god oh my god to rob here is this how they drive in miami anyway this is not how they drive in miami Definitely not like this. Oh, my goodness. See how smooth that was. All right, we're pulling up to the spot. We We only got like a mile left. you only have six minutes left of the challenge, too. Okay, this is not looking good.",
+    "seen": {
+      "summary": "The player drives a red car along a nighttime highway, passing a white van before the screen turns red.",
+      "events": [
+        "Player drives a red car on a highway",
+        "A white van passes the player's vehicle",
+        "Screen turns red indicating damage or death"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 4,
+      "payoff": 5,
+      "clarity": 5,
+      "reason": "The first 3 s are pure setup talk ('two bags... you need a truck') over plain night driving, so nothing visual stops a stranger; the panicked 'is this how they drive in Miami' reaction is real, but the frames I was given show only ordinary highway traffic and cones - no airborne white pickup - so the claimed money shot is unverified and the cut leans on a reaction to something the viewer may never see.",
+      "hook": "He said robbers need a truck",
+      "title": "Foltyn said robbers need a truck. Then one flew over him 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn says a bank robber needs a truck or Range Rover to carry money, then a white pickup flies over his red Range Rover on the highway and traffic piles up as he swerves through it. He reacts panicked and asks if this is how they drive in Miami.",
+      "start": 10.3,
+      "end": 29.5,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:TH3JptU3FFw",
+    "vod_url": "https://www.youtube.com/watch?v=TH3JptU3FFw",
+    "vod_title": "Foltyn video TH3JptU3FFw",
+    "t": 746.0,
+    "score": 7.0,
+    "win_start": 708.0,
+    "win_end": 771.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Wanted after the bank robbery with duffel bags of money, he stops in a parking garage, changes out of his white shirt into a suit, smashes the window of a different silver sedan to steal it, and drive",
+    "why": "The disguise-escape payoff is the joke: a stranger expects a police chase and instead watches him change clothes and drive past cops unrecognized, with his friend's disbelief as the reaction",
+    "found_at": "2026-12-07T14:35:52+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "me, man. Okay, sorry, sorry. You're right, you're right. Let me not doubt Nate. Great. Thank you. Let me get up a little high. You're gonna park right here? Then what? Just watch. Oh, you're gonna change your outfit now, huh? Oh, yeah. You're catching on. Okay. Now, we got the suit on, and guess what? We just got away. You're carrying bags of money. The cops here aren't that smart. Really? So, you can walk past them, and they wouldn't detect you? Oh, yeah. We're out. No way you're you're gonna drive past the cops with that much money. That is how good I am, okay? They have this whole place surrounded. So one thing I got to make sure is I got to make sure I don't hit any cops on the way out. ",
+    "seen": {
+      "summary": "Streamer plays GTA 6, driving cars through a parking garage and city streets at night while confetti falls.",
+      "events": [
+        "Player character walks through a parking garage",
+        "Player drives a red car",
+        "Player drives a silver car",
+        "Confetti falls from the sky",
+        "'MONEY ROBBED' notification appears on screen"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 4.0,
+      "stop_scroll": 5,
+      "payoff": 4,
+      "clarity": 4,
+      "reason": "The spoken hook ('Do not hit a cop') is decent, but the cut is only the getaway aftermath — the disguise/window-smash payoff the scout flagged isn't in these frames, so a stranger just sees a car leaving a garage and the 'why is this funny' is missing. Reads like the rejected 'long setup, payoff barely on screen' pattern.",
+      "hook": "Do not hit a cop",
+      "title": "Foltyn escapes the cops and his friend can't believe it 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn drives the silver sedan out of the parking garage while wanted, trying not to hit cops. His friend can't believe he escapes past them, and Foltyn celebrates.",
+      "start": 36.4,
+      "end": 47.69,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "final judge 4: The spoken hook ('Do not hit a cop') is decent, but the cut is only the getaway aftermath — the disguise/window-smash payoff the scout flagged isn't in these frames, so a stranger just sees a car leaving a garage and the 'why is this funny' is missin"
   }
 ]
