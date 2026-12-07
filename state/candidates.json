@@ -2236,11 +2236,11 @@
     "quote": "He stops his motorcycle on a bridge behind a white C8 Corvette supercar, walks up, pulls the driver out and steals the car",
     "why": "Satisfying carjacking payoff - the whole video is about stealing a supercar and this is the moment he actually takes it from the driver",
     "found_at": "2026-12-07T08:32:49+00:00",
-    "status": "new",
+    "status": "error",
     "vscan": true,
     "rerun": true,
     "deferrals": 4,
-    "error": "download failed, will retry (4/4)"
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*123.00-163.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-nul1fdc5k34_138.mp4', 'https://www.youtube.com/watch?v=nUl1fdc5k34']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -2258,7 +2258,9 @@
     "found_at": "2026-12-07T08:32:49+00:00",
     "status": "new",
     "vscan": true,
-    "rerun": true
+    "rerun": true,
+    "deferrals": 1,
+    "error": "download failed, will retry (1/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
