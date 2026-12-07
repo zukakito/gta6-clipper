@@ -1563,42 +1563,11 @@
     "quote": "A motorcycle/quad launches into the air flipping directly over his red supercar as he drives through a residential intersection",
     "why": "Absurd physics moment happening right on screen with no warning",
     "found_at": "2026-12-07T08:32:49+00:00",
-    "status": "new",
+    "status": "error",
     "vscan": true,
     "rerun": true,
-    "deferrals": 3,
-    "error": "download failed, will retry (3/4)"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:D3MGZrX8MCM",
-    "vod_url": "https://www.youtube.com/watch?v=D3MGZrX8MCM",
-    "vod_title": "Busting 28 MYTHS In GTA 6!",
-    "t": 1030.0,
-    "score": 1.2386250684429136,
-    "win_start": 985.0,
-    "win_end": 1060.0,
-    "found_at": "2026-12-04T19:25:00+00:00",
-    "status": "rejected",
-    "heard": "be running away. Oh, there's a cop right there. Cop right there. Oh my gosh. Oh my gosh. Finally. Let's see if they care. Oh my gosh. There's nobody in the cop car. This person on my shoulders just died died and nobody is saving them. This is sad, man. This is sad. There's no cops to help them. Nobody the street has helped them. Nothing has happened. Wait, can I ride this with them on my back? No, I did not mean to do that. Okay. Let's pick them back up. Come here. Give me that cop. Oh, there's a cop right there. A cop right there. Yes. Okay. Let's see if he cares. Let's see if he cares. Let's see if he cares. Oh my gosh. Oh my gosh. It's our chance. Where's he at? Where's he at? Where's he ",
-    "final": {
-      "overall": 7.0,
-      "stop_scroll": 6,
-      "payoff": 7,
-      "clarity": 8,
-      "reason": "The body-on-back walk past a cop car is instantly readable and the payoff (cops doubled over, out of breath) is a real visual gag, not just talk. It's held back by a setup-y first line and a 25s runtime where the laugh lands at ~15s, longer than the 11-15s hits.",
-      "hook": "Carrying a dead body past GTA 6 cops",
-      "title": "Foltyn's dead body walk-by ended with the cops out of breath 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn carries a dead body on his back past GTA 6 cops, who chase him but run out of breath, prompting his laziest, fattest cops reaction.",
-      "start": 42.8,
-      "end": 67.98,
-      "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Carrying a limp body past cops who chase then fall behind is visible and readable, but the punchline is fat-shaming the cops as 'laziest, fattest, out-of-shape' / 'what a fatty', an insult joke that is not advertiser safe. [failed: brand_safe]"
+    "deferrals": 4,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*645.00-685.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-nul1fdc5k34_660.mp4', 'https://www.youtube.com/watch?v=nUl1fdc5k34']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -1648,66 +1617,6 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "final judge 4: The myth card and 'free guns in a cop trunk' premise are clear and curious, but the cut ends at 23s right as the trunk opens — the free assault rifle, body armor and 3 wanted stars (the whole reason to watch) never appear on screen. Classic 'setup to"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:D3MGZrX8MCM",
-    "vod_url": "https://www.youtube.com/watch?v=D3MGZrX8MCM",
-    "vod_title": "Busting 28 MYTHS In GTA 6!",
-    "t": 1088.0,
-    "score": 8.0,
-    "win_start": 1066.0,
-    "win_end": 1113.0,
-    "src": "video",
-    "funny": 8.0,
-    "quote": "While carrying a dead woman on his shoulders, a cop chases him, runs out of breath, and Foltyn throws the out-of-shape officer off him",
-    "why": "The laziest, fattest cop in GTA 6 running out of breath mid-chase is a funny ragdoll payoff, with Foltyn laughing at the cop",
-    "found_at": "2026-12-04T19:25:00+00:00",
-    "status": "rejected",
-    "heard": "I don't even know if I can even push a shopping cart. I've never done this before. So let's... What? Wait, wait. How do I... Wait, I actually grabbed it. Wait. Oh my gosh. What? I can control a shopping cart. Whoa. Whoa. This is actually cool. So now we got to find somebody to put in it. I I don't know if it's a dead body or an alive body, but let's test it out. And I think I found my first Okay. victim. do I let go? Hello. How's it going? Stop. Sorry, Granny. Putting you in the shopping cart. Let's buy one, get one free. Okay. Let's Let's pick her up. we're gonna put her in the shopping cart. Let's see how this goes. Here Here we go. put her in just like that. Oh, hold on. We We gotta move ",
-    "final": {
-      "overall": 4.0,
-      "stop_scroll": 5,
-      "payoff": 4,
-      "clarity": 6,
-      "reason": "The flagged cop-chase moment isn't in the frames at all (no cop on screen; second 22 is just 'Pick Granny back up'), so the cut is only the cart-loading bit — a slow 20s setup whose payoff (she actually gets in) lands on the last second and is cut off before any reaction can breathe.",
-      "hook": "Putting Granny in the shopping cart",
-      "title": "Foltyn tried to fit Granny in a shopping cart 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 7,
-      "what_happens": "Foltyn picks up Granny and tries to put her in a shopping cart, moves the cart to reposition it, picks her up again, and reacts in disbelief when she gets in.",
-      "start": 17.9,
-      "end": 45.66,
-      "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "final judge 4: The flagged cop-chase moment isn't in the frames at all (no cop on screen; second 22 is just 'Pick Granny back up'), so the cut is only the cart-loading bit — a slow 20s setup whose payoff (she actually gets in) lands on the last second and is cut of"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:D3MGZrX8MCM",
-    "vod_url": "https://www.youtube.com/watch?v=D3MGZrX8MCM",
-    "vod_title": "Busting 28 MYTHS In GTA 6!",
-    "t": 952.0,
-    "score": 7.0,
-    "win_start": 936.0,
-    "win_end": 977.0,
-    "src": "video",
-    "funny": 7.0,
-    "quote": "He drops the dead guy he's carrying and the NPC gets up, walks off and gets into a car like nothing happened",
-    "why": "A dead NPC reviving and walking away is a weird glitch, with Foltyn's genuine 'he came back from the dead' reaction",
-    "found_at": "2026-12-04T19:25:00+00:00",
-    "status": "rejected",
-    "heard": "We can kill and put it on our shoulders. Okay, we need to find someone alone. So this is perfect. This girl right here is alone. I'm sorry, baby. Oh my gosh. Okay, let's pick her up. Let's pick her up. Okay, now we're just gonna walk around in front of a cop and see if they care. Oh my gosh, we have a star again. Okay, Okay, I'm not going. far, it looks like the cops care because I've been getting stars left, right, up, and down center. Okay, so we lost the star. We just lost the star. Bro, I swear, when you're looking for the cops, it's hard to find them. But when you're not looking for the cops, they're everywhere. That's how it is in GTA 6 and in real life. Oh my gosh, but I'm getting a w",
-    "reason": "Scout-flagged drop/revival at ~16 is not in the frames or transcript: he is still carrying the body at 16, 18, 20 through 38, and there is no 'came back from the dead' line. The actual window is only walking with the body while talking about wanted stars, with no clear visual payoff, so it scores below 7 and is too weak to keep.",
-    "judge": {
-      "score": 5,
-      "what_happens": "Foltyn carries a woman's body on his shoulders around the city to test if cops care, gets a wanted star, loses it, and gets another star while still carrying her.",
-      "start": 10.7,
-      "end": 38.3,
-      "judged_by": "video:meta/muse-ember"
-    }
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
