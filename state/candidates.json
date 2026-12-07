@@ -3762,11 +3762,11 @@
     "quote": "He stops his stolen truck on a dirt road to make friends with two NPCs on an ATV, accidentally attacks them, and they jump him, beat him to near-death and chase him as he sprints away one-shot down th",
     "why": "Trying to be nice backfires into a panicked GTA NPC beatdown - absurd, funny fail with genuine screaming and a near-death escape strangers will watch to the end.",
     "found_at": "2026-12-07T08:32:49+00:00",
-    "status": "new",
+    "status": "error",
     "vscan": true,
     "rerun": true,
-    "deferrals": 3,
-    "error": "download failed, will retry (3/4)"
+    "deferrals": 4,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*64.00-122.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-9uvemu0z9ik_97.mp4', 'https://www.youtube.com/watch?v=9uVEMU0Z9ik']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -6340,5 +6340,204 @@
     "status": "rejected",
     "heard": "You gotta go certain speed bro. Is that how real trackers work in real life? Fuck. Let me get my LG. This game fun, but doesn't be Elden Rings Elden Rings What about Elden Rings Be careful fuck you mean be careful pretty crazy. Oh, yeah, why buddy scat pack nigga My shit bitch niggas mad y'all got GTA plus trash ass nigga I'm pay to play nigga wide body skyline though. Can I upgrade this bitch? Can I upgrade this bitch though? I only got 21k. This bitch is so fucking mean. Worth every penny.",
     "reason": "prefilter: 4 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 33086.183000000005,
+    "score": 1.955574813242577,
+    "win_start": 33041.183000000005,
+    "win_end": 33116.183000000005,
+    "found_at": "2026-12-07T13:01:32+00:00",
+    "status": "rejected",
+    "heard": "Ah, dude, dude, dude, I can't see shit in this motherfucker. Got one, though. Control, talk to me. What do you see? I don't have eyes right now. I'm working on the way out for you. Yeah, so I'm fucking believable. Yeah, only headshots. I'm coming in hot. I need some cover out front. There's the sweat truck. Only headshots. on it smoke grenade launcher okay give us a smoke cup out front if you get on one second maybe i'm really really locked in right now oh yeah give me that shit you got a and you got a grenade launcher oh it's over with oh it's over with oh it's over with yep keep eating them spark them up oh wait this ain't a grenade launch this is a flash this is some bullshit the fuck had",
+    "seen": {
+      "summary": "The player engages in a shootout with a SWAT team, then observes a police van from a balcony before being shown with masked hostages.",
+      "events": [
+        "Player shoots at SWAT team through a window",
+        "Player looks out from a balcony at a SWAT van",
+        "Player is inside a room with masked hostages"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "Clear bait-and-switch with an angry reaction, but the grenade launcher pickup isn't visually obvious, so it relies on the hook text to land.",
+      "hook": "Grenade launcher? It's a flashbang",
+      "title": "Dasgas Dom's grenade launcher is actually a flashbang 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "During a SWAT shootout, Dasgas Dom thinks he picks up a grenade launcher and celebrates, then realizes it is a flashbang and reacts angrily.",
+      "start": 39.7,
+      "end": 59.58,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: No grenade launcher or flashbang is ever clearly visible or used - gameplay only shows pistol fire from a window at SWAT/police vehicles, so the hook/title payoff exists only in captions/audio with no visual punchline. The misunderstanding is confusing for a stranger and the clip is weak despite the"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 32826.183000000005,
+    "score": 1.9520867839685594,
+    "win_start": 32781.183000000005,
+    "win_end": 32856.183000000005,
+    "found_at": "2026-12-07T13:01:32+00:00",
+    "status": "rejected",
+    "heard": "Okay, now find the end of the cable. Okay? Nice and easy. Don't hit anything. I got it. Remember, don't run into the cable. Yep. Careful! Perfect. Let's go. Hook onto that cable. That's the end. I see it. Let's go. We It's It's hooked. Shit, where is it? You good? Ready. Let's go. Come on. Come on. Come on down. Hold that motherfucker down. Hold that motherfucker down like it's the fucking last thing you got on earth, nigga. Hold that shit down, cuz. Yep. Yep. Yep. Ooh, this shit hurt my forearm like a bitch. Come on. Hurry the fuck up. Hurry the fuck up, bitch. Whoa, shit. Fuck yeah. Fuck yeah. Come on, man. Let's fucking do this. Oh, yeah. Big boy chicken. Let's fucking go. Let's go. Take ",
+    "seen": {
+      "summary": "The player navigates a vault sequence, interacting with a bomb trigger and a vault wheel before walking through the room.",
+      "events": [
+        "Player aims at a tunnel entrance",
+        "Close-up of a bomb trigger mechanism",
+        "Two characters interact with a vault wheel",
+        "A man with a beard and glasses appears in a close-up",
+        "Character walks through a vault room with a bag"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Rejected for a racial slur at ~41s and heavy profanity during the vault-holding moment, which breaks the slur/hate and campaign rules; the holding is also repetitive with a weak payoff for a stranger.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Two characters hook a cable and then hold the vault failsafe wheel while Dasgas Dom shouts to keep holding it and complains his forearm hurts, then the vault door opens.",
+      "start": 36,
+      "end": 62,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 33271.183000000005,
+    "score": 1.8952585063016991,
+    "win_start": 33226.183000000005,
+    "win_end": 33301.183000000005,
+    "found_at": "2026-12-07T13:01:32+00:00",
+    "status": "rejected",
+    "heard": "Absolutely not. You niggas retarded. Death did not. Death. No. Hell no. Death does not count. I would be paying that I did it flawless. Because on God I did it flawless. What are we talking about? And I put will I fuck this up? Yes. Fuck Fuck it. don't really give a fuck. That's That's bullshit though. You Niggas. niggas. Death does not count. Literally bullshit. You just sold 100k? How did I sell 100k? Nigga, no death doesn't count. What I meant fuck up is you nigga said fuck up the heist where you lose money. I ain't losing no fucking money in this bitch. What are we talking about? Dumb nigga. Literally did that shit for all this. What is this? Oh my god. This bitch is gonna fucking piss m",
+    "reason": "prefilter: 8 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 33726.183000000005,
+    "score": 1.7501630898382698,
+    "win_start": 33681.183000000005,
+    "win_end": 33756.183000000005,
+    "found_at": "2026-12-07T13:01:32+00:00",
+    "status": "rejected",
+    "heard": "But if you want to that's on you Yeah, Yeah, I mean that's what's happening he asks, don't go out your way to tell him I'm whipping this up this is a skate plan fuck what is this a bus I say nigga too much my bad bro I chill out oh shit oh shit damn what the fuck is my all doing what the fuck oh he's tweaking the fuck out okay people stay low grab the bags and let's go oh yeah yeah we can fuck out hurry up I'm not gonna lie we leaving Amanda okay well you then, let's go.",
+    "seen": {
+      "summary": "The player is inside a bus on a highway at night, where a man is lying on the floor while another character is outside.",
+      "events": [
+        "Player character is inside a bus",
+        "A man is seen lying on the bus floor",
+        "Another character is seen standing outside near a truck",
+        "Bus is driving on a highway"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Contains a racial slur at ~43s followed by an apology, which triggers the slurs/hate rejection rule and breaks campaign rules. The window is also cutscene-heavy inside the bus with weak, incoherent payoff beyond driving and a crash, so it is not a clean 7+ moment.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Dasgas Dom is driving a bus during an escape, loses a tire and swerves, then characters inside the bus grab bags and stay low. Much of the window is an in-bus story cutscene with confused driving reactions.",
+      "start": 37,
+      "end": 60,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 31751.183,
+    "score": 1.7294494576034543,
+    "win_start": 31706.183,
+    "win_end": 31781.183,
+    "found_at": "2026-12-07T13:01:32+00:00",
+    "status": "rejected",
+    "heard": "about his own up nigga about his own up as long as it slaps I woke up from the coma anyway though, just chill. That's some Wizard of the Eyes shit. Rise Rise and shine! the fuck? Wait, hold on, this is too hard as fuck! Fuck you, you're on scared shit! So I can subscribe this shit! Yo, where the fuck am I at? Wait, hold on, I can get to the heist way quicker now. I'm playing Fortnite, dude. what nice and I get to my mission way easier",
+    "seen": {
+      "summary": "A character in a red jumpsuit freefalls from a high altitude and deploys a parachute to descend.",
+      "events": [
+        "Character in red jumpsuit freefalls through clouds",
+        "Character deploys a parachute",
+        "Character descends towards city lights"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 4.0,
+      "stop_scroll": 5,
+      "payoff": 5,
+      "clarity": 5,
+      "reason": "The 'I'm playing Fortnite, dude' line is a mild, relatable gag and the fall is unusual, but the footage is dark clouds with a small character so the screen reads as murky nothing for the first seconds, and there's no big reaction or 'no way' beat — closer to the underwater/2.5K tier than his 11.5K map clip.",
+      "hook": "Dasgas Dom thinks this is Fortnite",
+      "title": "Dasgas Dom falls out of the sky and thinks he's in Fortnite 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 7,
+      "what_happens": "Dasgas Dom's character is falling through clouds after 'Rise and shine!' and he reacts with confusion, then realizes he can reach his mission easier and jokes he's playing Fortnite, before the parachute opens.",
+      "start": 40.5,
+      "end": 66.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "final judge 4: The 'I'm playing Fortnite, dude' line is a mild, relatable gag and the fall is unusual, but the footage is dark clouds with a small character so the screen reads as murky nothing for the first seconds, and there's no big reaction or 'no way' beat — c"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 33476.183000000005,
+    "score": 1.68219554362014,
+    "win_start": 33431.183000000005,
+    "win_end": 33506.183000000005,
+    "found_at": "2026-12-07T13:01:32+00:00",
+    "status": "rejected",
+    "heard": "Nigga, I guess. Like, gono, bro. These niggas is in full juggernaut outfits in bikes. What are we doing? What the fuck? Like, what? Oh, fuck. Oh, fuck. Oh, fuck. Fuck. We got a whaler. A whaler? Fuck me. That's a thing? Oh, we're going to prison. We're going to prison. Oh, shit. Oh, shit. Lucia's getting fucking railed. What is that? Oh, yeah. Oh, yeah, daddy. Oh, yeah, daddy. Cartel got a lot of cops in their pockets, huh? Oh, yeah, daddy. Oh yeah daddy, eat a dick! On the right! On the right? Over there, left side! You ever seen Poppuster?",
+    "seen": {
+      "summary": "The player defends a bus at night, shooting at approaching vehicles and motorcycles while interacting with passengers.",
+      "events": [
+        "Player character aims a rifle from inside a bus",
+        "Motorcycles and a truck are visible outside",
+        "Close-up of an older male character",
+        "Close-up of a female character in tactical gear",
+        "Sparks and muzzle flashes visible near the bus window"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Rejected for slurs/hate and sexual/explicit adult content, which break keep criteria and campaign rules, and no clean 15-30s segment scores 7+ with a clear setup and payoff for a stranger.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Dasgas Dom is inside a bus during a 'Defend the bus' mission, shooting at bikers and police vehicles while reacting with confusion to a police truck blocking them and joking about going to prison. The window also contains slurs and repeated sexual jokes that cannot be used in a campaign clip.",
+      "start": 10.1,
+      "end": 32.9,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]
