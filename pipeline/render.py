@@ -331,14 +331,36 @@ def _clean(s: str) -> str:
     return s.replace("{", "").replace("}", "").strip()
 
 
+HEADLINE_BAND = 200   # 7 Dec test plan: a permanent headline bar above the facecam, as on the top GTA 6 streamer Shorts
+_STOP = {"the", "and", "with", "from", "into", "that", "this", "then", "just", "when", "they", "them", "their", "your",
+         "what", "have", "been", "over", "only", "after", "before", "about", "every", "still"}
+
+
+def headline_text(text: str, streamer: str = "") -> str:
+    """Upper-case headline with 'GTA 6' in yellow and its one strongest word in red (the top clips colour 1-2 words)."""
+    t = _clean(text).upper()
+    pick = ""
+    for w in sorted(re.findall(r"[A-Z][A-Z']{3,}", t), key=len, reverse=True):
+        if w.lower() not in _STOP and w.lower() != streamer.lower() and w not in ("GTA", "GTAVI"):
+            pick = w
+            break
+    if pick:
+        t = re.sub(rf"\b{re.escape(pick)}\b", lambda m: "{\\c&H003C3CFF&}" + m.group(0) + "{\\c&H00FFFFFF&}", t, count=1)
+    return re.sub(r"\bGTA ?(6|VI)\b", lambda m: "{\\c&H0000E1FF&}" + m.group(0) + "{\\c&H00FFFFFF&}", t, count=1)
+
+
 def build_ass(words: list[dict], clip_start: float, clip_end: float, hook: str, tag: str,
               disclosure: bool, vertical: bool = True, split: bool = False, setup: str = "", ending: str = "",
-              quiet: tuple[float, float] | None = None) -> str:
+              quiet: tuple[float, float] | None = None, headline: str = "", band: int = 0) -> str:
     """quiet: a stretch of the clip reused as the cold-open teaser; the setup/end lines skip it, because the teaser
-    draws the hook in the same place and the two texts would overlap (30 Nov Boeshi clip)."""
+    draws the hook in the same place and the two texts would overlap (30 Nov Boeshi clip).
+    headline + band (split layout only): the hook stays on screen the whole clip in a black band of `band` px at the
+    top, above the facecam; everything below moves down by `band`."""
     pw, ph = (W, H) if vertical else (1920, 1080)
+    band = band if split else 0
+    seam = 640 + band
     cap_size = 84 if split else (78 if vertical else 64)
-    cap_y = 1180 if split else (int(ph * 0.70) if vertical else int(ph * 0.88))
+    cap_y = (1180 + band) if split else (int(ph * 0.70) if vertical else int(ph * 0.88))
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {pw}
@@ -351,19 +373,22 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
 Style: Hook,{FONT},{66 if vertical else 56},&H00FFFFFF,&H000000FF,&H00000000,&HC0000000,1,0,0,0,100,100,0,0,3,18,0,8,70,70,{150 if vertical else 40},1
 Style: Tag,{FONT},{54 if vertical else 44},&H0000E1FF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,1,0,1,5,2,2,60,60,{230 if vertical else 30},1
-Style: Disc,{FONT},34,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,3,8,0,7,30,30,30,1
+Style: Disc,{FONT},34,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,3,8,0,7,30,30,{30 + band},1
+Style: Head,{FONT},66,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,5,50,50,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     dur = clip_end - clip_start
     ev = []
-    if hook and split:   # split layout: hook sits on the seam between facecam and gameplay for the first 4 s
-        ev.append(f"Dialogue: 1,{_ts(0)},{_ts(min(4.0, dur))},Hook,,0,0,0,,{{\\an5\\pos({pw // 2},640)}}{_clean(hook).upper()}")
+    if headline and band:   # permanent headline in the top band, the whole clip
+        ev.append(f"Dialogue: 3,{_ts(0)},{_ts(dur)},Head,,0,0,0,,{{\\an5\\pos({pw // 2},{band // 2})}}{headline}")
+    elif hook and split:   # split layout: hook sits on the seam between facecam and gameplay for the first 4 s
+        ev.append(f"Dialogue: 1,{_ts(0)},{_ts(min(4.0, dur))},Hook,,0,0,0,,{{\\an5\\pos({pw // 2},{seam})}}{_clean(hook).upper()}")
     elif hook:
         ev.append(f"Dialogue: 1,{_ts(0)},{_ts(dur)},Hook,,0,0,0,,{_clean(hook).upper()}")
     # Our own storytelling: a setup line at the start and a closing line at the end (on the seam, or under the hook).
-    story_pos = f"{{\\an5\\pos({pw // 2},640)}}" if split else f"{{\\an8\\pos({pw // 2},300)}}"
+    story_pos = f"{{\\an5\\pos({pw // 2},{seam})}}" if split else f"{{\\an8\\pos({pw // 2},300)}}"
     def spans(a: float, b: float) -> list[tuple[float, float]]:
         if not quiet:
             return [(a, b)]
@@ -425,8 +450,10 @@ def _subs_blur(src_label: str, out_label: str) -> str:
 
 
 def _filter_split(face: tuple[int, int, int, int], ass_path: Path, trim: str, overlay_img: Path | None,
-                  blur_subs: bool = False) -> str:
-    """Facecam (top 1080x640) + gameplay centre crop (bottom 1080x1280)."""
+                  blur_subs: bool = False, band: int = 0) -> str:
+    """Facecam (top 1080x640) + gameplay centre crop (bottom 1080x1280). band > 0: a black headline band of that height
+    on top, the facecam under it and the gameplay panel shorter by the same amount."""
+    gh = 1280 - band
     fontsdir = f":fontsdir={FONTS}" if FONTS.exists() else ""
     fx, fy, fw, fh = face
     game = "b"
@@ -435,11 +462,13 @@ def _filter_split(face: tuple[int, int, int, int], ass_path: Path, trim: str, ov
         chain += _subs_blur("b", "bq") + ";"
         game = "bq"
     chain += (f"[a]crop={fw}:{fh}:{fx}:{fy},scale={W}:640,setsar=1[top];"
-              f"[{game}]crop=ih*{W}/1280:ih:(iw-ow)/2:0,scale={W}:1280,setsar=1[bot];"
+              f"[{game}]crop=ih*{W}/{gh}:ih:(iw-ow)/2:0,scale={W}:{gh},setsar=1[bot];"
              f"[top][bot]vstack=inputs=2[st]")
+    if band:
+        chain += f";[st]pad={W}:{H}:0:{band}:black[st]"
     if overlay_img:
         # y=760 keeps the campaign stamp clear of the 2-line hook box on the seam (about y 540-740)
-        chain += f";[1:v]scale={int(W * 0.30)}:-1[ov];[st][ov]overlay=W-w-24:760[st]"
+        chain += f";[1:v]scale={int(W * 0.30)}:-1[ov];[st][ov]overlay=W-w-24:{760 + band}[st]"
     return chain + f";[st]fps=30,ass={ass_path}{fontsdir}[v]"
 
 
@@ -469,7 +498,7 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
                  disclosure: bool, layout: str, name: str, overlay_img: Path | None = None,
                  trim_silence: bool = True, min_len: float = 0.0, teaser_at: float | None = None,
                  setup: str = "", ending: str = "", facecam_box=None, blur_subs: bool = False,
-                 facecam_border: str | None = None) -> Path:
+                 facecam_border: str | None = None, headline: bool = False, streamer: str = "") -> Path:
     """teaser_at: moment (seconds in the source window) shown as a 1.6 s cold open before the clip, with the hook.
     setup / ending: short storytelling lines shown at the start / end of the clip."""
     out = OUT / f"{name}.mp4"
@@ -519,16 +548,18 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
     if teaser_t is not None:   # same window _add_cold_open will cut: keep the story lines out of it
         qa = min(max(0.0, teaser_t - 0.4), max(0.0, total - 1.6))
         quiet = (qa - 0.1, qa + 1.7)
+    band = HEADLINE_BAND if (headline and face and hook) else 0
     ass_path.write_text(build_ass(cap_words, 0.0, total, main_hook, tag, disclosure, split=bool(face),
-                                  setup=setup if teaser_t is not None or not face else "", ending=ending, quiet=quiet),
+                                  setup=setup if teaser_t is not None or not face else "", ending=ending, quiet=quiet,
+                                  headline=headline_text(hook, streamer) if band else "", band=band),
                         encoding="utf-8")
     if face:
-        fc = _filter_split(face, ass_path, vtrim, overlay_img, blur_subs)
+        fc = _filter_split(face, ass_path, vtrim, overlay_img, blur_subs, band=band)
     else:
         lay = "zoom_blur" if layout == "auto" else layout
         fc = _filter_vertical(lay, ass_path, overlay_img).replace("[0:v]", f"[0:v]{vtrim}", 1)
-    log.info("render: %s layout=%s facecam=%s segments=%d (%.1fs -> %.1fs)", name,
-             "split" if face else layout, face, len(segs), orig_len, total)
+    log.info("render: %s layout=%s facecam=%s headline=%s segments=%d (%.1fs -> %.1fs)", name,
+             "split" if face else layout, face, bool(band), len(segs), orig_len, total)
     subprocess.run([
         "ffmpeg", "-y", "-v", "error", "-ss", f"{rel_start:.2f}", "-to", f"{rel_end:.2f}", "-i", str(src), *extra,
         "-filter_complex", fc, "-map", "[v]", "-map", "0:a?",
@@ -538,13 +569,13 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
     ], check=True, timeout=1800)
     if teaser_t is not None:
         try:
-            _add_cold_open(out, teaser_t, hook, bool(face))
+            _add_cold_open(out, teaser_t, hook, bool(face), plain=bool(band))
         except Exception as e:  # noqa: BLE001
             log.warning("render: cold open failed (%s) - keeping the clip without it", str(e)[:200])
     return out
 
 
-def _add_cold_open(out: Path, t: float, hook: str, split: bool, length: float = 1.6) -> None:
+def _add_cold_open(out: Path, t: float, hook: str, split: bool, length: float = 1.6, plain: bool = False) -> None:
     """Prepend the clip's strongest moment (a 1.6 s, slightly zoomed-in excerpt with the hook) so the first second
     shows the payoff instead of the setup - the swipe-or-watch decision happens in the first 1-2 s."""
     dur = probe_duration(out)
@@ -552,10 +583,14 @@ def _add_cold_open(out: Path, t: float, hook: str, split: bool, length: float = 
     fontsdir = f":fontsdir={FONTS}" if FONTS.exists() else ""
     hook_ass = WORK / f"{out.stem}_hook.ass"
     # split layout: the hook is drawn on the teaser; vertical layouts already show it for the whole clip
-    hook_ass.write_text(build_ass([], 0.0, length, hook if split else "", "", False, split=split), encoding="utf-8")
+    # plain: the headline band already carries the hook, so the teaser is neither zoomed (that would cut the band)
+    # nor given a second hook text
+    hook_ass.write_text(build_ass([], 0.0, length, hook if (split and not plain) else "", "", False, split=split),
+                        encoding="utf-8")
+    zoom = 1.0 if plain else 1.12
     teaser = WORK / f"{out.stem}_teaser.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a:.2f}", "-t", f"{length:.2f}", "-i", str(out),
-                    "-filter_complex", f"[0:v]scale=iw*1.12:-2,crop={W}:{H},setsar=1,ass={hook_ass}{fontsdir}[v]",
+                    "-filter_complex", f"[0:v]scale=iw*{zoom}:-2,crop={W}:{H},setsar=1,ass={hook_ass}{fontsdir}[v]",
                     "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                     "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", str(teaser)],
                    check=True, timeout=300)
