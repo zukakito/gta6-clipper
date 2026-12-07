@@ -85,7 +85,7 @@ Decide:
    gameplay and reaction must be the focus); or anything breaks
    the campaign rules. Otherwise true. Be strict - campaign reviewers reject weak clips.
 2. start, end: the best self-contained cut between {minlen} and {maxlen} seconds. Start right before the
-   setup (strong first 2 seconds), end right after the payoff/reaction. Prefer 15-25 s: short clips get watched to the end
+   setup (strong first 2 seconds), end right after the payoff/reaction. Prefer the short end: short clips get watched to the end
    and replayed. Keep just the setup line, the moment and the streamer's reaction; cut everything before and after.
    Use transcript times.
 3. hook: the text on screen for the first seconds, max 7 words. It decides whether people keep watching, so write it
@@ -208,6 +208,19 @@ def _ensure(text: str, required: list[str], limit: int) -> str:
             if len(candidate) <= limit:
                 text = candidate
     return text
+
+
+def tag_first(title: str, campaign: dict) -> str:
+    """7 Dec test plan: the campaign's @tag leads the title ("@FoltynFamily Foltyn did X in GTA 6 💀 #shorts"), as on
+    the best-performing campaign clips by other clippers."""
+    tags = [m for m in (campaign.get("must_include") or []) if m.startswith("@")]
+    if not tags:
+        return title
+    body = re.sub(r"\s*#shorts\s*", " ", title, flags=re.I)
+    for t in tags:
+        body = re.sub(re.escape(t), " ", body, flags=re.I)
+    body = re.sub(r"\s+", " ", body).strip(" -|,")
+    return f"{' '.join(tags)} {body}"[:90].strip() + " #shorts"
 
 
 def streamer_name(campaign: dict) -> str:
