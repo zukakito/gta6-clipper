@@ -463,7 +463,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                 fix = None
                 if hud_try == 0 and rv.get("verdict") == "reject" and rv.get("hud_allowed") is False:
                     fix = _hud_trim(meta, rv, float(ccfg["short_min_sec"]),
-                                    1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0)
+                                    1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0,
+                                    words)
                 if not fix:
                     break
                 log.info("HUD in the cut (%s): re-rendering %.1f-%.1f as %.1f-%.1f%s", rv.get("hud_reason"),
@@ -513,10 +514,12 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
 
 
 
-def _hud_trim(meta: dict, rv: dict, min_len: float, cold: float) -> tuple[float, float, bool] | None:
+def _hud_trim(meta: dict, rv: dict, min_len: float, cold: float, words: list[dict] | None = None
+              ) -> tuple[float, float, bool] | None:
     """7 Dec owner rule: when the vision review rejects a Short only because of a weapon wheel / HUD stretch, try once
     to cut around it instead. Short time t maps to source time ~ start + (t - cold) (silence trims make it approximate;
-    the re-rendered Short is reviewed again). Returns (start, end, drop_cold_open) or None when it can't be avoided."""
+    the re-rendered Short is reviewed again, hook and title included). A later start is only used when no speech is
+    cut away, so the setup line the title or headline points to stays in. Returns (start, end, drop_cold_open) or None when it can't be avoided."""
     spans, pay = rv.get("hud_spans") or [], rv.get("payoff_at")
     if not spans or pay is None or rv.get("hud_covers_payoff"):
         return None
@@ -536,6 +539,8 @@ def _hud_trim(meta: dict, rv: dict, min_len: float, cold: float) -> tuple[float,
             s = max(s, s0 + (b - cold) + 0.3)
         else:
             return None
+    if s > s0 and any(s0 - 0.2 <= w["s"] < s + 0.2 for w in words or []):
+        return None   # owner, 7 Dec: a later start must not cut speech the title or headline may refer to ("He said X...")
     pay_src = s0 + (pay - cold)
     if e - s < min_len or not s <= pay_src <= e or (s, e, drop) == (s0, e0, False):
         return None
