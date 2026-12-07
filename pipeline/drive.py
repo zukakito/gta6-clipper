@@ -120,6 +120,7 @@ def save(clip: Path, meta: dict, campaign: dict, source: dict, root_name: str = 
             f"SUBMIT AT: {campaign.get('join_url', '')}",
             f"SOURCE: {source.get('vod_url', '')} at {source.get('offset', 0):.0f}s",
             f"HOOK: {meta.get('hook', '')}",
+            f"TEST: {meta.get('ab_test') or '-'}",
             f"MADE: {t:%Y-%m-%d %H:%M} IST",
         ]), folder["id"])
         log.info("drive: stored %s -> %s", clip.name, folder.get("webViewLink"))
