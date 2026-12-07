@@ -1,95 +1,6 @@
 [
   {
     "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a23f57-6998-7459-8673-ad0d436f6a7a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "t": 2175.0,
-    "score": 1.4248455511363591,
-    "win_start": 2130.0,
-    "win_end": 2205.0,
-    "found_at": "2026-12-04T05:19:10+00:00",
-    "status": "rejected",
-    "heard": "This shit tough, bro. It's pretty cool, bro. Fuck with it. What, nigga? It's like futuristic music. I won't be there when you want me Why Why y'all dropping Hey Hey? Nigga, he snapped, bruh. Hey Hey, this shit is mid-mid. Nigga had a PBM flow. Yo. Yo. I won't be there when you want me around. Nitrous. This is a transition. Damn it, you sound crazy. Oh, pre-TikTok song, nigga.",
-    "reason": "prefilter: 4 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a23f57-6998-7459-8673-ad0d436f6a7a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "t": 1775.0,
-    "score": 1.3699087650437678,
-    "win_start": 1730.0,
-    "win_end": 1805.0,
-    "found_at": "2026-12-04T05:19:10+00:00",
-    "status": "rejected",
-    "heard": "Every time Beast talks, it sounds like he's reading a script. Do not put my name in that category. I hate when they put my name in the category. I don't want to hear that shit, bro. That shit's corny. I'm sorry, Beast. You're right. It's corny. Get my name out of your mouth, nigga. Yes, sir. Yeah, you better say I'm sorry, nigga. Fuck you, nigga. Yes, ma'am. All right, don't call me ma'am either. I'm not a fucking ma'am. Get ma'am, you fucking loser. All right, Beast. You ruined I I ruined it, right? Damn. I'm a loser bro What's What's iCarly doing nigga what do you got on your screen? Nigga iCarly holding that shit up nigga what you mean? got that one That nigga give you the back Nigga what",
-    "reason": "prefilter: 11 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a23f57-6998-7459-8673-ad0d436f6a7a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "t": 1335.0,
-    "score": 1.157293582562549,
-    "win_start": 1290.0,
-    "win_end": 1365.0,
-    "found_at": "2026-12-04T05:19:10+00:00",
-    "status": "rejected",
-    "heard": "Bitches get towed nigga get towed Damn and she got manly ass hands like nigga. She is literally a man How is she having kids she is quite literally a fucking man those are manly hands You're gay. You really punched on me, though. You're gay. Okay. Why are you fucking trans, dude? Well, you just committed a hate crime. You You just sucked on a gay nigga. okay. Okay. Yo, yo, you literally can't even say anything. Yo, you literally can't even say anything. Nigga said, well, you just committed a hate crime. You laid your hands on a gay nigga. Yo, I'm fucking dead. just cause you have problems ay bruh that's funny as fuck that nigga is funny what up though flaco sup nigga how do we feel do do we ",
-    "reason": "prefilter: 8 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a23f57-6998-7459-8673-ad0d436f6a7a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "t": 1045.0,
-    "score": 1.0653423940307762,
-    "win_start": 1000.0,
-    "win_end": 1075.0,
-    "found_at": "2026-12-04T05:19:10+00:00",
-    "status": "rejected",
-    "heard": "Not tomorrow. In Chicago, New York. Alright, so tell me when the fuck Iron Man was ever in Chicago. Besides him getting the hot dog, nigga. This shit ass. This shit ass. When did Iron Man ever take place in Chicago? Today. What is he, GD? You've gone rogue and you're gonna get yourself killed. That's a hard ass fit, though. Iron Man does look fireman. Just a bunch of action and no storyline, by the way. Bunch of action and no storyline, by the way. And they expect us to be like, oh my god! Oh my god! This is literally like a fucking malnourished brain fucking Jew would watch this and get excited, nigga. There's no way I'm getting excited watching this bullshit. Genuinely Like you gotta be sp",
-    "seen": {
-      "summary": "The stream is playing a Marvel Iron Man cinematic trailer featuring flight sequences and a logo, not GTA 6 gameplay.",
-      "events": [
-        "Iron Man helmet close-up",
-        "Iron Man flying through sky",
-        "Iron Man flying near a helicopter",
-        "Marvel Iron Man logo appears"
-      ],
-      "action": 2,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "Two hard fails: the footage is not GTA 6 (it is a Marvel superhero game with Iron Man, confirmed by the frames and the streamer's own words), which breaks the campaign's GTA 6-only rule; and the audio contains slurs and hate speech (an antisemitic line plus repeated slurs), which is an automatic reject. There is also no GTA 6 setup, moment or payoff to cut.",
-    "judge": {
-      "score": 2,
-      "what_happens": "Dasgas Dom watches a Marvel superhero game sequence (Iron Man flying over snowy terrain while a helicopter fires) and complains that it is 'just a bunch of action and no storyline' — no GTA 6 gameplay is on screen at any point in the window.",
-      "start": 0.8,
-      "end": 30.6,
-      "judged_by": "deepseek-v4.1-flash"
-    }
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a23f57-6998-7459-8673-ad0d436f6a7a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a23f57-6998-7459-8673-ad0d436f6a7a",
-    "t": 1645.0,
-    "score": 1.0351562123063343,
-    "win_start": 1600.0,
-    "win_end": 1675.0,
-    "found_at": "2026-12-04T05:19:10+00:00",
-    "status": "rejected",
-    "heard": "charges okay so boom boom boom we'll tell you straight up why bro this nigga's pushing p bro this this nigga been fucking yeah he pimp pushing p as in humans nigga yeah this nigga pimps cuz you didn't know that that's what that nigga known for bro it says child exploitation nigga he's pimping out little girls no okay it's not what it's not you think it is bro then why would it say child exploitation he's pimping bitches with kids bro and he's getting charged with some of the bullshit that they charging them for, bro. I don't know how to explain it, my nigga. Like, you know how some bitches be getting pimped, cuz, and it's like, you know, like, bad, That That nigga said pushing pee like he pu",
-    "reason": "prefilter: 16 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
     "vod_id": "kickvod:01a23fc5-a070-772b-8931-29dd231ba74b",
     "vod_url": "https://kick.com/dasgasd3m/videos/01a23fc5-a070-772b-8931-29dd231ba74b#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "vod_title": "kick-vod video #01a23fc5-a070-772b-8931-29dd231ba74b",
@@ -7471,6 +7382,179 @@
     "judge": {
       "score": 2,
       "what_happens": "Dasgas Dom sits in a gym watching a music video in a small inset screen and mumbles a few unclear lines about the music. No GTA 6 gameplay happens in the window.",
+      "start": 0,
+      "end": 15,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 6610.0,
+    "score": 2.6881119457521607,
+    "win_start": 6565.0,
+    "win_end": 6640.0,
+    "found_at": "2026-12-07T05:54:22+00:00",
+    "status": "rejected",
+    "heard": "in the morning. Yo, shorty. I don't really need to do cardio. I'm bulking right now. When I was cutting, I was doing cardio. I know. But they're just mad. I'm not mad. I know. Uh, I find it funny that, like, people could find a way to, like, people could find a way to, like, hate on me. Even when, like, all I'm trying to do is better myself. Bulking already? Yeah, the cut shit's kinda boring The cut shit's kinda boring I just think it's crazy, bro My max deadlift right now is $4.97 Got niggas in the chat talking about some ish genetics Like, bro, what? Like I ain't work for this shit bro Shit crazy Shit crazy Do I need to kill someone? Nah you good to him I'm about to head home I'm I'm glad ",
+    "seen": {
+      "summary": "The streamer is sitting in a car at night talking to the camera while requested video clips play in the corner.",
+      "events": [
+        "Streamer talks to camera",
+        "Requested video clips change in the corner",
+        "Chat messages scroll on the left"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening - streamer is IRL in a car chatting about fitness while watching a requested video in the corner. Chatting about other things is not a moment, there is no game setup or payoff, and the transcript contains a slur. Fails campaign rules.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom sits shirtless in a real car at night talking to chat about bulking, cardio and his deadlift while a requested music video plays in a small inset; no GTA 6 gameplay is shown.",
+      "start": 0,
+      "end": 20,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 6885.0,
+    "score": 2.0343374319716014,
+    "win_start": 6840.0,
+    "win_end": 6915.0,
+    "found_at": "2026-12-07T05:54:22+00:00",
+    "status": "rejected",
+    "heard": "My car about it. My car about it, guys. My car is about to run out of gas. Oh, you got 60% right now. Okay, good, good, good, good. I got like 40 left. That makes more sense. I was about to say. 2015? That's how much I got left? On God I use dark magic? Wait, how you gonna put it on God and then say you use magic? Those are two different correlations You got spirituality and then religious beliefs That doesn't even correlate Um, yo, Berserk Uh, now that I finished this shit I I don't think I'm gonna get a car rap with Berserk liked it, but I don't really like the fact that this nigga Griffith is a rapist That shit was really fucking weird, my nigga It was a good-ass anime But that nigga is a",
+    "reason": "prefilter: 3 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 9540.0,
+    "score": 1.9014832121613183,
+    "win_start": 9495.0,
+    "win_end": 9570.0,
+    "found_at": "2026-12-07T05:54:22+00:00",
+    "status": "rejected",
+    "heard": "Is it shrunk right now? My shit is as tiny as your fingers, nigga. Dead armies, guys. Ah, ah, ah. Why you skip that shit, bitch? Fucking asshole. Ah, ah, ah. Cello beats. Which finger? Uh, your thumb. Yeah, wrap your Johnny like a condom. Alright, so pretty much what he was saying is wrap the Johnny. Because he said you caught a body. And I don't know federal shit. So he gonna say something about a condom. To make the police think he's talking about fucking. So if it ever goes to a court case. He said you got. I can't answer that. He said you got to wrap the Johnny. I can't fucking answer that. Fuck, nigga. It's my girlfriend. Oh, fuck. It's my girlfriend. What you gonna do, bro? Drink alcoh",
+    "seen": {
+      "summary": "The streamer is standing in a bathroom under a shower head, interacting with the camera while video requests appear on screen.",
+      "events": [
+        "Streamer stands under a shower head",
+        "Streamer touches his head",
+        "YouTube video request overlay changes"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening; the streamer is in a shower watching requested videos, with sexual content and slurs, breaking campaign rules.",
+    "judge": {
+      "score": 1,
+      "what_happens": "Dasgas Dom is in a shower talking to chat and watching requested videos, with no GTA 6 gameplay shown in the window.",
+      "start": 0,
+      "end": 0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 6740.0,
+    "score": 1.8192270797538357,
+    "win_start": 6695.0,
+    "win_end": 6770.0,
+    "found_at": "2026-12-07T05:54:22+00:00",
+    "status": "rejected",
+    "heard": "Here's your steroid plug. I don't do steroids. You sound like a loser? Yeah, bro. God gives us a blessing every day and that makes me a loser. Type shit. What's up, brother? It doesn't make sense. It doesn't make sense. You do better for yourself and people will just find a way to hate. It's just that. We get it, bro. You blast gear. Type shit. You want to talk poop? This nigga said talk poop. Talk poop type shit. I got no words, bro. I'm ready to take a shower and start my desktop.",
+    "seen": {
+      "summary": "The streamer is shirtless and talking to the camera while music videos play in a small overlay window.",
+      "events": [
+        "Streamer talks to camera",
+        "Music video clips play in corner window"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening - streamer is in a real car chatting with chat about steroids/gym, with a music video inset. No game setup, moment or payoff, talk needs outside chat context, contains a slur, and breaks the GTA 6-only campaign rules.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom sits shirtless in a dark car talking to chat about steroids, gym genetics and 'talk poop', with a music video inset in the corner. No GTA 6 gameplay is shown in the frames or transcript.",
+      "start": 1.2,
+      "end": 16.2,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 9220.0,
+    "score": 1.4786915693843634,
+    "win_start": 9175.0,
+    "win_end": 9250.0,
+    "found_at": "2026-12-07T05:54:22+00:00",
+    "status": "rejected",
+    "heard": "I don't fucking know. What's next, bro? What is next, you know? What is next? I don't know what's next anymore. Nigga, I just drink in the shower. Okay And Real nigga's take Sean and watch a YouTube video 901 Shelby Drive Look a lot Wait that's what he said 901 Shelby Drive Wait is that like an address Is Shelby Drive an address or something Bitch come through You and you I'ma get the money Get the Of the car That song was a banger when it came out That's or not that",
+    "seen": {
+      "summary": "A shirtless, tattooed streamer stands in a bathroom shower, gesturing and talking to the camera.",
+      "events": [
+        "Streamer stands under a shower head",
+        "Streamer gestures with hands",
+        "Streamer touches his head and chest"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening - streamer is in a shower (nudity) watching a requested video and chatting incoherently about a song/address; transcript contains slurs, no clear setup/payoff or game moment, breaks campaign rules.",
+    "judge": {
+      "score": 2,
+      "what_happens": "Dasgas Dom is in a shower talking to chat while a requested music video plays in a small inset; no GTA 6 gameplay is shown and he discusses a song lyric/address.",
+      "start": 0,
+      "end": 0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 9100.0,
+    "score": 1.3399700116181767,
+    "win_start": 9055.0,
+    "win_end": 9130.0,
+    "found_at": "2026-12-07T05:54:22+00:00",
+    "status": "rejected",
+    "heard": "But I get stanky, nigga. Stanky, nigga. Cause I told him that we put that shit behind us, but I lied. Ay, ay, look who I'm around, man. If If I fuck up, I'ma beat down time, man. float down, man. That's if I get caught, man. Push me to that edge where they really ain't my motherfucking fault, man. I'm I'm not the same, man. fucking industry is cut. Bro, I just got a chapter 5 where I'm from T.O. to Stank J. Cash. How the fuck do you do that? I'm I'm only chasing after bags. I got a game plan. Oh my soul Put the camera lower You're gay You're gay",
+    "seen": {
+      "summary": "The streamer is in a bathroom, moving around and interacting with the camera while a music video plays in a small window.",
+      "events": [
+        "Streamer moves head in and out of frame",
+        "Streamer turns back to camera",
+        "Streamer leans close to lens"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "No GTA 6 gameplay is happening - the frames show an empty bathroom/shower and a requested music video inset, not his GTA 6 playthrough. The transcript is mostly song lyrics and chat reading, incoherent with no setup, moment or payoff a stranger can follow, and contains slurs. This breaks campaign rules and is idle/non-gameplay content.",
+    "judge": {
+      "score": 1,
+      "what_happens": "Dasgas Dom is in a tiled bathroom watching a requested music video in a small inset while the shower runs, reading chat about a chapter 5 cash change and camera position. No GTA 6 gameplay is shown.",
       "start": 0,
       "end": 15,
       "judged_by": "video:meta/muse-ember"
