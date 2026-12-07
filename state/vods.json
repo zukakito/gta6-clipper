@@ -1024,5 +1024,17 @@
       "9038": 3,
       "12638": 3
     }
+  },
+  "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f": {
+    "url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "scanned_until": 2440.0,
+    "scanned": [
+      [
+        0.0,
+        2440.0
+      ]
+    ],
+    "last_scan": "2026-12-07T02:44:50+00:00"
   }
 }
