@@ -6632,7 +6632,7 @@
     "name": "AutoFeed GTA 6 Clipping Campaign",
     "host": "AutoFeed",
     "board": "content_rewards",
-    "type": "unknown",
+    "type": "cpm",
     "cpm": 1,
     "budget_left_usd": 449,
     "platforms": [
@@ -6645,11 +6645,11 @@
     "apply_first": false,
     "streamer": "AutoFeed",
     "url": null,
-    "status": "unknown",
+    "status": "open",
     "first_seen": "2026-12-04T16:37:31+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-06T18:56:56+00:00"
+    "last_seen": "2026-12-07T01:17:32+00:00"
   },
   "hot-together": {
     "name": "Hot Together",
@@ -6823,7 +6823,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 723,
+    "budget_left_usd": 700,
     "platforms": [
       "youtube",
       "tiktok",
@@ -6838,7 +6838,7 @@
     "first_seen": "2026-12-05T03:41:56+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-06T23:50:41+00:00"
+    "last_seen": "2026-12-07T01:17:32+00:00"
   },
   "gta-vi-vampira-music-campaign": {
     "name": "GTA VI \"Vampira\" Music Campaign",
