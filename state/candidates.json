@@ -3782,11 +3782,11 @@
     "quote": "Foltyn stops on the highway to 'help' a sheriff who pulled someone over, then refuses to leave and keeps trying to befriend the officer, saying his girlfriend left him and he has no friends. The offic",
     "why": "Funny situation with a clear hook - he gets wanted for trying to make a friend with a cop - and Foltyn's desperate, genuine pleading makes it shareable.",
     "found_at": "2026-12-07T08:32:49+00:00",
-    "status": "new",
+    "status": "error",
     "vscan": true,
     "rerun": true,
-    "deferrals": 3,
-    "error": "download failed, will retry (3/4)"
+    "deferrals": 4,
+    "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*322.00-387.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-9uvemu0z9ik_362.mp4', 'https://www.youtube.com/watch?v=9uVEMU0Z9ik']' returned non-zero exit status 1."
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -6855,5 +6855,161 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "final judge 4: The spoken hook ('Do not hit a cop') is decent, but the cut is only the getaway aftermath — the disguise/window-smash payoff the scout flagged isn't in these frames, so a stranger just sees a car leaving a garage and the 'why is this funny' is missin"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 35271.183000000005,
+    "score": 2.1558327889484263,
+    "win_start": 35226.183000000005,
+    "win_end": 35301.183000000005,
+    "found_at": "2026-12-07T14:51:31+00:00",
+    "status": "rejected",
+    "heard": "Black bitch, I call her my teeter. Nigga, what? Nigga, that's a fucking baby toy, bro. What the fuck does that mean? They want that ding-dong King Kong all through their Lululemon thong. They want that ding-dong King Kong all through their Lululemon thong. Dude, what? Black bitch, my favorite eater. White bitch, my favorite cheater. Black bitch, my super eater. White White bitch, totter my teeter. Jungle fever. bitch white criminal Yeah I like that Bitch want this dick two times I'll call her Repeater Repeater she gonna spin the block Nigger snicker make her skeeter snicker Nigga say what Yo bitch like a nigga I'm confident I got that taboo She chose up on you cause you's a Lame foo foo foo ",
+    "reason": "prefilter: 7 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 35431.183000000005,
+    "score": 2.034108386160984,
+    "win_start": 35386.183000000005,
+    "win_end": 35461.183000000005,
+    "found_at": "2026-12-07T14:51:31+00:00",
+    "status": "rejected",
+    "heard": "Hey, little man! Look at them cheeks! Give me a room! What the fuck?! You mind? What the fuck this old-ass nigga talking about?! Is she Ubering or something? Miss, can you stop the baby crying, please? With the crying baby, can you stop it? Miss, miss, miss, miss! Oh, this is so not even... She literally has a baby in the front seat while Ubering. No, no. Tony, tell them they have to close now or they'll lose a window. What hold on I have some fucking brat screaming my ear off. Hey fuck you fucking shit lady this ain't a daycare That's the nigga that works at the bank, bro. Oh She's pissed. Oh shit. Oh Shit doing doing fucking pussy I would've beat the dog shit out there, nigga. Callin' my f",
+    "reason": "prefilter: 4 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 35661.183000000005,
+    "score": 1.9956741234397937,
+    "win_start": 35616.183000000005,
+    "win_end": 35691.183000000005,
+    "found_at": "2026-12-07T14:51:31+00:00",
+    "status": "rejected",
+    "heard": "Yeah, you're in Eiffel too. Fucking Eiffel Tower. The fuck? Sure, I'll take a glass. Oh, she's about to give me a drink. Okay. Yeah, thank you. Yeah, we do. I'm Jason. I'm I'm Jason Duvall. got a nose job, them boobies got done, that ass got done. Yeah. I know where this is going. I I need a couple shots me for this one. Oh, shit. Nigga, I need to get fucking wasted for this one. Holy fuck. She is fucking chock. Yo, Wagyu Leapburgers $94? Nigga, they taxing. you got that never oh yeah no matter who they are I would not be ordering from here here drinking after fuck me I wish I woman just like you walk a flock of mama what the fuck",
+    "seen": {
+      "summary": "The player character stands at a nightclub bar interacting with a seated woman before turning to walk away.",
+      "events": [
+        "Player character stands at the bar talking to a seated woman",
+        "Bartender moves behind the counter",
+        "Player character turns and walks toward the exit"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Contains slurs and explicit sexual comments about the NPC, breaking campaign rules to skip explicit adult jokes. The moment is mainly bar dialogue with no clear setup and payoff, and the ending talk is incoherent.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Jason stands at a bar talking to an NPC while Dasgas Dom comments on her appearance, then he opens the menu and reacts to the $94 Wagyu burger price. There is no clear gameplay payoff beyond standing and talking.",
+      "start": 45.5,
+      "end": 54.7,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 36216.183000000005,
+    "score": 1.5371993036823246,
+    "win_start": 36171.183000000005,
+    "win_end": 36246.183000000005,
+    "found_at": "2026-12-07T14:51:31+00:00",
+    "status": "rejected",
+    "heard": "Yo, you gotta hear these speakers, Jay. Sounds like 919 up in this bitch. Let me know if I'm getting too fancy for you. I can keep up. I'm keeping up, bruh. What the fuck is she talking about? Hey, babe. Race you back to the Y. Yeah, let's see what you got, hot shot. Already out of there. What the fuck is she talking about? Literally slow-ass motherfucker. She's slow as fuck. Of course driving you who Look Look Oh Fuck out of here I wouldn't want you working on a gym, let's be honest. That was bad, Jay! Look at the car! Here we go, home stretch. You can buy a straight set of bulls! Alright, damn!",
+    "seen": {
+      "summary": "A streamer drives a teal sports car through nighttime city streets and highways, with the car's color briefly changing to green.",
+      "events": [
+        "Player drives a teal sports car through city traffic",
+        "Car color changes to green in one frame",
+        "Player navigates turns and highway ramps"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Mostly driving with a long silent gap and no clear streamer payoff. The road departure is unclear, the streamer reaction is garbled or just 'That was bad, Jay!', and a stranger needs context on Jay and the race to follow it.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Dasgas Dom drives a teal car in a night race to the Y Hotel while Jay is ahead. The car leaves the road around the middle of the window and the streamer later says that was bad and to look at the car, but no clear damage or strong streamer reaction is shown.",
+      "start": 42,
+      "end": 52,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 35901.183000000005,
+    "score": 1.4738970355392587,
+    "win_start": 35856.183000000005,
+    "win_end": 35931.183000000005,
+    "found_at": "2026-12-07T14:51:31+00:00",
+    "status": "rejected",
+    "heard": "They're cool people. Lots of great cars. Nice. Our guests usually rent from them for a day or two, sometimes even a week. Really, it's whatever you need. I swear Miami's worse than L.A., at least L.A. doesn't make sure of everything. Fuck no. L.A.'s demonic as fuck. Hey, if you can afford it, it's free, right? When you head over there, just make sure you ask for them. I can't wait to go to Miami one day and fuck some fat-ass train trees. What is wrong with you? Would you like to head there now? How much nut do y'all think y'all busted ever in your life? Like, ever. Uh. You're throwing me off, bro. I'll let Mrs. Walker know to join you. Welcome to the Y. The Y? This shit's called the Y? Wait,",
+    "seen": {
+      "summary": "The player character interacts with a hotel receptionist, then exits the building to walk outside and approach another man.",
+      "events": [
+        "Character talks to receptionist at desk",
+        "Character walks out of building onto street",
+        "Character approaches a man in a suit outside"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Mostly NPC mission briefing and travel/walking to a dealership with no clear payoff or striking visual event. The streamer's confusion is mild, the promised car purchase never happens in the window, and a stranger has no setup-payoff to follow. The full exchange also contains explicit adult jokes unsuitable for the campaign.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Dom stands at a hotel desk while an NPC explains comped rental cars and sends him to a dealership, then travels to Status Auto Imports and walks inside. He questions why he is going to a dealership before saying he will get a nice car, but no purchase or other payoff happens in the window.",
+      "start": 44.7,
+      "end": 53.4,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a24e3d-9f18-716e-8c89-c676f483856f",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a24e3d-9f18-716e-8c89-c676f483856f#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a24e3d-9f18-716e-8c89-c676f483856f",
+    "t": 37801.183000000005,
+    "score": 1.4519798654141591,
+    "win_start": 37756.183000000005,
+    "win_end": 37831.183000000005,
+    "found_at": "2026-12-07T14:51:31+00:00",
+    "status": "rejected",
+    "heard": "Luxury. Ultimate edition exclusive. Pull right on the D-pad. Right on the D-pad? Oh! Nice! Nice! Now we're fucking talking! Bro, what? You niggas really think this car's ugly? Bro, you niggas is hating! Mad as fuck, boy! I'm not getting a street race. I just got a hard-ass garage. Yeah, how do I check my garage? Get his bitches fast",
+    "seen": {
+      "summary": "Streamer drives a pink sports car through city streets and performs a drift on a highway bridge.",
+      "events": [
+        "Player drives a pink sports car through city streets",
+        "Car performs a drift on a highway bridge",
+        "A drone flies overhead"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Rejected: the core reaction at 47-53s contains a repeated racial slur, an automatic reject under slurs/hate and campaign rules. The rest is mostly map browsing and plain driving, and the chat argument needs outside context, so no clean 7+ moment remains.",
+    "judge": {
+      "score": 5,
+      "what_happens": "After browsing mod shops on the map, Dasgas Dom toggles the convertible roof on his pink car and celebrates. He then argues with chat after they call the car ugly.",
+      "start": 37.7,
+      "end": 48.9,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]
