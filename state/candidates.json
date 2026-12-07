@@ -3785,8 +3785,8 @@
     "status": "new",
     "vscan": true,
     "rerun": true,
-    "deferrals": 1,
-    "error": "download failed, will retry (1/4)"
+    "deferrals": 2,
+    "error": "download failed, will retry (2/4)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -6640,15 +6640,16 @@
     "funny": 9.0,
     "quote": "Men in a black SUV confront Lucia at night and say she's not permitted to be there, then a UFO appears overhead, shoots/beams the SUV and it explodes in flames while she shoots back",
     "why": "Aliens suddenly intervene to protect the player and blow up the SUV hunting her - instant absurd payoff a stranger gets with no context, sold by Foltyn screaming that the aliens are protecting him",
-    "found_at": "2026-12-07T13:29:19+00:00",
-    "status": "rejected",
+    "found_at": "2026-12-07T14:11:12+00:00",
+    "status": "rendered",
     "vscan": true,
     "heard": "That was crazy. So now I'm pretty sure we should be able to get the dream. Whoa, what is this? What is this? You're not permitted to be here. People in black SUVs. Whoa. Oh. What is happening right now? Whoa. Oh my gosh. The aliens are protecting me. Okay. Okay. Okay. I did not ask for that. You did not have to do that for me. Thank you. I I appreciate you. die. Okay. Why did I think I could shoot down an alien tower? Buddy, you're done for. Actually, we'll shoot him in the kneecap. Sorry, bro. Oh, the aliens left me! Wait, who am I getting shot by? Bro, come on. Get off me. We're literally one shot. We're one shot. Okay, we gotta get the heck out of here. But guys, that was awesome. We actu",
     "seen": {
-      "summary": "Player engages in a nighttime firefight, shooting a car into a massive explosion before taking damage.",
+      "summary": "Player engages in a nighttime firefight, shooting a car into a massive explosion and firing at distant lights before taking damage.",
       "events": [
         "Player shoots at a car causing it to explode",
-        "Player aims a weapon at a bright light source",
+        "Player fires a weapon at a distant light source",
+        "A dog appears in a picture-in-picture overlay",
         "Player takes damage and screen turns red"
       ],
       "action": 3,
@@ -6657,22 +6658,22 @@
     },
     "final": {
       "overall": 8.0,
-      "stop_scroll": 6,
+      "stop_scroll": 8,
       "payoff": 8,
-      "clarity": 7,
-      "reason": "Dark night-road opener with a black SUV and 'You're not permitted to be here' is a decent mystery but visually dim; the UFO beaming the SUV into flames plus 'The aliens are protecting me... I did not ask for that' is a real no-way visual payoff a stranger gets instantly.",
-      "hook": "UFO blows up the SUV hunting Lucia",
-      "title": "Foltyn didn't ask for help, the aliens blew up the SUV anyway 💀",
+      "clarity": 8,
+      "reason": "A UFO beams a black SUV into a fireball and Foltyn sincerely thanks the aliens for protecting him - absurd, instant, zero-context payoff with the explosion and UFO both fully on screen. Comparable to the streamer's top clips; the only risk is the hook line landing before the fireball if the cut starts too early.",
+      "hook": "Aliens blew up the SUV hunting Lucia",
+      "title": "Foltyn thanks the aliens for saving him in GTA 6 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
+    "rerun": true,
     "judge": {
       "score": 9,
-      "what_happens": "Men in black SUVs confront Lucia at night and tell her she is not permitted to be there, then a UFO appears overhead and blows up the SUV. Foltyn reacts that the aliens are protecting him and thanks them even though he did not ask for help.",
-      "start": 3.1,
-      "end": 25.56,
+      "what_happens": "Men in black SUVs confront Lucia at night, then a UFO appears overhead and blows up the SUV in flames. Foltyn reacts that the aliens are protecting him and thanks them.",
+      "start": 14.04,
+      "end": 25.64,
       "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: UFO appears and blows up the SUV as hooked, with clear streamer reaction, but the weapons/inventory wheel overlay appears in at least 2 frames, so gta_gameplay fails per the 2-frame rule. [failed: gta_gameplay]"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",

@@ -1796,5 +1796,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-fznitefkauk_948.mp4",
+    "title": "@FoltynFamily Foltyn thanks the aliens for saving him in GTA 6 💀 #shorts",
+    "posted_at": "2026-12-07T14:13:52+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_offset": 941.04,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1XFXOMBGj8wRuhwi3oY2t-S-4AN-z-6lm",
+    "ab_test": "length:A",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
