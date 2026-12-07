@@ -47,6 +47,16 @@ storage:
 clipping:
   short_min_sec: 15                # 1 Dec: top Boeshi Shorts by other clippers are 11-25 s; ours (35-45 s) got far fewer views
   short_max_sec: 30
+  # 7 Dec test plan (doc "GTA 6 Clipping: Test Plan & Golden-Period Publish Rules"): draft rules on by default,
+  # and one A/B test at a time. Each finished clip takes the variant with fewer clips so far (state/abtest.json);
+  # the variant's keys override the clipping settings above for that clip.
+  headline_bar: true               # draft rule 4: the hook stays in a black band above the facecam (split layout)
+  title_tag_first: true            # draft rule 5: "@FoltynFamily Foltyn did X in GTA 6" - campaign tag leads the title
+  ab_test:
+    name: length                   # week 1 (8-14 Dec): one beat vs setup + payoff
+    variants:
+      A: {short_min_sec: 8, short_max_sec: 12}
+      B: {short_min_sec: 18, short_max_sec: 25}
   min_gap_same_vod_sec: 360         # skip moments within 6 min of a clip already made from the same stream
   long_target_min: 8               # long-form compilations, only for campaigns with format: long
   highlights_per_vod: 6            # candidate moments scored per VOD
