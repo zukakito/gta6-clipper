@@ -21,11 +21,12 @@ from .common import env, log
 FOLDER_MIME = "application/vnd.google-apps.folder"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 _svc = None
+_creds = None
 _folders: dict[tuple[str, str], str] = {}
 
 
 def _service():
-    global _svc
+    global _svc, _creds
     if _svc is None:
         from google.oauth2.credentials import Credentials
         from googleapiclient.discovery import build
@@ -33,7 +34,18 @@ def _service():
         creds = Credentials(token=None, refresh_token=env("DRIVE_REFRESH_TOKEN") or env("YT_REFRESH_TOKEN"), client_id=env("YT_CLIENT_ID"),
                             client_secret=env("YT_CLIENT_SECRET"), token_uri="https://oauth2.googleapis.com/token")
         _svc = build("drive", "v3", credentials=creds, cache_discovery=False)
+        _creds = creds
     return _svc
+
+
+def access_token() -> str:
+    """A fresh access token for direct downloads (localsrc)."""
+    from google.auth.transport.requests import Request
+
+    _service()
+    if not _creds.valid:
+        _creds.refresh(Request())
+    return _creds.token
 
 
 def _folder(name: str, parent: str | None) -> str:
