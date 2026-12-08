@@ -1,7 +1,7 @@
 {
   "scout": {
-    "checked_at": "2026-12-08T22:02:31+00:00",
-    "new": 2,
+    "checked_at": "2026-12-08T23:05:27+00:00",
+    "new": 0,
     "known": 410,
     "youtube_open": 155,
     "needs_review": [
@@ -93,9 +93,9 @@
       "Lord Kebun 2"
     ]
   },
-  "last_scout": "2026-12-08T22:02:31+00:00",
-  "last_run": "2026-12-08T22:02:32+00:00",
-  "run_seconds": 48,
+  "last_scout": "2026-12-08T23:05:28+00:00",
+  "last_run": "2026-12-08T23:05:28+00:00",
+  "run_seconds": 4,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
