@@ -1,104 +1,6 @@
 [
   {
     "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:bFFST0lu-jM",
-    "vod_url": "https://www.youtube.com/watch?v=bFFST0lu-jM",
-    "vod_title": "Foltyn video bFFST0lu-jM",
-    "t": 719.0,
-    "score": 10.0,
-    "win_start": 704.0,
-    "win_end": 744.0,
-    "src": "video",
-    "funny": 10.0,
-    "quote": "Jason opens a parked sedan's trunk in a parking lot and a huge snake lunges out with its mouth open; he grabs it, stabs it and wrestles it on the ground as it coils around him.",
-    "why": "A live snake hiding in a car trunk is absurd and shocking - viewers stay for the jumpscare and his panicked 'it's actually real' reaction, and will share it as a crazy GTA detail.",
-    "found_at": "2026-12-05T05:59:31+00:00",
-    "status": "rejected",
-    "vscan": true,
-    "heard": "I don't know. I feel like this might be fake. There's no way a snake comes out. No, don't need that. Bro, this guy's just watching me breaking cars. Look at him. Hey, buddy, you better not say nothing. Yeah, that's right. You better run away. I'm trying to find a snake. Come on, is there a snake in here? No, no snake. Oh, Oh, there's a snake. Oh, my gosh, it actually is real. It's actually real. Get this off me. this off me. Square, square. Oh, my gosh, I just stabbed it. What the heck? Why does someone have a snake in their trunk? I I did not think that was gonna be real. Die, buddy! Don't you ever try to bite me. Stop that junk. right, misconfirmed.",
-    "seen": {
-      "summary": "Player interacts with a large snake in a parking lot, holding it before dropping it on the ground.",
-      "events": [
-        "Player opens the trunk of a white car",
-        "Player leans into the back of a blue van",
-        "Player holds a large snake with its mouth open",
-        "Snake is dropped on the ground near a silver car",
-        "Blood appears on the ground near the snake"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 8.0,
-      "stop_scroll": 7,
-      "payoff": 8,
-      "clarity": 8,
-      "reason": "A real jumpscare with a visible payoff: snake lunges out of the trunk, coils on him, he stabs it and yells 'it actually is real' — the frames confirm the snake, the open mouth and the knife, so it reads instantly with no context. Only weakness is the first ~3 seconds are him searching ('I'm trying to find a snake') before the lunge at ~5.7s, so the hook text has to carry the opening.",
-      "hook": "There's a snake in the trunk",
-      "title": "Foltyn found a snake in a GTA 6 trunk and it was real 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "rerun": true,
-    "judge": {
-      "score": 9,
-      "what_happens": "Foltyn searches parked cars for a snake, then one lunges from a sedan trunk and coils around Jason. He panics that it's real, wrestles it off and stabs it, asking why it was in the trunk.",
-      "start": 9.8,
-      "end": 39.62,
-      "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Snake coiled in trunk and lunging at Jason clearly matches hook/title and gameplay is clear GTA 6, but final seconds show stabbing/shooting the snake with visible blood splatter/pool on the ground, which is graphic gore not advertiser-safe. [failed: brand_safe]"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Jzsi737ys0M",
-    "vod_url": "https://www.youtube.com/watch?v=Jzsi737ys0M",
-    "vod_title": "Foltyn video Jzsi737ys0M",
-    "t": 701.0,
-    "score": 9.0,
-    "win_start": 667.0,
-    "win_end": 726.0,
-    "src": "video",
-    "funny": 9.0,
-    "quote": "Foltyn stands motionless directly in front of a stopped sheriff's car staring at the officer; the cop gets out, warns 'last chance, pal' and shoots him dead, triggering WASTED just for staring.",
-    "why": "Absurd GTA 6 cop AI that executes you for eye contact, with Foltyn's shocked reaction - instantly understandable and shareable to strangers.",
-    "found_at": "2026-12-05T05:59:31+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "rerun": true,
-    "heard": "find a cop oh there's a cop right there perfect okay perfect right here okay we're just gonna get out out and stare right at him we're gonna stare at him hey hey cop we're just gonna sit and stare right in front of his car so he can't move uh-oh uh-oh i'm not moving buddy now you ain't on no business i'm on i'm standing on business right now what's he gonna do about it or what what are you gonna do about it uh-oh he's getting mad he's getting mad oh see look at him that's a chance pal I'm just gonna stare at him. Look, we're just staring at each other. Enough, pal. Oh my gosh! I got shot for staring at a cop. Wow, wow. The cops in GTA 6 do not play around. Okay, we only got three more left. ",
-    "seen": {
-      "summary": "Player on a bicycle is stopped by police, tackled to the ground, and then seen running away down the street.",
-      "events": [
-        "Player on bicycle is stopped by police",
-        "Player exits bicycle and stands by police car",
-        "Player is tackled to the ground by police",
-        "Player runs away down the street"
-      ],
-      "action": 3,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 8.0,
-      "stop_scroll": 7,
-      "payoff": 8,
-      "clarity": 9,
-      "reason": "The absurd 'executed for eye contact' beat is fully on screen (cop car, 'Move it.', WASTED) and Foltyn's 'I got shot for staring at a cop' lands the punchline; only the first seconds are slow talk before the cop reacts.",
-      "hook": "GTA 6 cops shoot you for staring",
-      "title": "Foltyn stared at a GTA 6 cop and got shot for it 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 9,
-      "what_happens": "Foltyn stands in front of a stopped cop car staring at the officer and refusing to move. The cop warns him, then shoots him, and Foltyn reacts that he was shot just for staring.",
-      "start": 17.7,
-      "end": 43.48,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
     "vod_id": "youtube:AXjk2qZ8_7Y",
     "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
     "vod_title": "Foltyn video AXjk2qZ8_7Y",
@@ -3162,5 +3064,108 @@
       "end": 32.5,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 5975.0,
+    "score": 1.420455843885235,
+    "win_start": 5930.0,
+    "win_end": 6005.0,
+    "found_at": "2026-12-08T06:40:23+00:00",
+    "status": "rejected",
+    "heard": "is that the experience you get with the cops, like the fact that, like, I can be in my car, do do a crime, and I don't have to worry about police just knowing who the fuck I am, and I can take every precautionary measure to try to just get away from them. Holy fucking shit! Nigga! Fuck! This nigga gave me a full fucking review! Yo! Is it good or no, bro? Fuck. Fuck. Ha ha ha ha ha. Ha ha ha ha. He's been waiting for someone to ask him how to game us. He thought I was giving him a life, bro. He thought I was asking for a life lesson IGN review, nigga. What the fuck, bro? Oh my fucking God. Holy yap fest. Ha ha ha. Fuck me. Yo. Yo. Ah, fuck, bro. That's fucking hilarious. Ah. You're spinning m",
+    "reason": "prefilter: 3 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 5135.0,
+    "score": 1.3587297516841212,
+    "win_start": 5090.0,
+    "win_end": 5165.0,
+    "found_at": "2026-12-08T06:40:23+00:00",
+    "status": "rejected",
+    "heard": "as arabics right now is that we're doing can I put it here straight enough? yes let me call you these hoes is larping as arabics what are you calling the hoes you fucker ya dumb ass bitches larping as arabics nigga what are ya awesome awesome fuck you bitch dirty ass larp fuck you you can eat bacon motherfucker what the fuck is wrong with you I will eat bacon yup you're a larp I knew you was a stupid ass fucking larp bitch I wanna see us together, but it don't matter. Trash. Trash. I got you. Trash. I'm such a meek letter. I've been telling you I haven't been following all these guys on purpose. I don't even know how to do that on purpose. outta here. You sound like Gru off a Despicable Me. ",
+    "seen": {
+      "summary": "The streamer is on a Umingle video chat, interacting with various women who appear on screen, including one with a nosebleed.",
+      "events": [
+        "Streamer interacts with different women on video chat",
+        "One woman blows a kiss at the camera",
+        "Another woman appears with a nosebleed",
+        "A third woman with dark hair joins the chat"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Reject: no GTA 6 gameplay, only Umingle chat; contains slurs/hate and profanity, negative portrayal of streamer, and breaks campaign rules requiring GTA 6 playthrough footage only.",
+    "judge": {
+      "score": 2,
+      "what_happens": "No GTA 6 gameplay is shown. The window is an Umingle.com video chat where the streamer argues with two women on the left panel while sitting with another man on the right, with profanity and slurs throughout.",
+      "start": 0,
+      "end": 0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 6445.0,
+    "score": 1.2511660832909874,
+    "win_start": 6400.0,
+    "win_end": 6475.0,
+    "found_at": "2026-12-08T06:40:23+00:00",
+    "status": "rejected",
+    "heard": "You're not talking to me, you whore. Um, Um, I don't know who I'm talking to either. looks like a dog. Yeah, you look like a fat dog. If I'm a dog, you're a fucking fat-ass dog. A big-ass one, too. A fucking, a mutt. Bro, you're saying, dude, like, look at him here, cunt. Oh, wait, you can't, because you probably broke the cunt. Broke the cunt? What are you talking about, bro? Because you're... You corny, bro. This This bitch is hot-ass. You're a corny bitch stuck on the floor, bro. on a bed, bitch. Actually, I just fell off the bed. Nigga, you got the same rug as a daycare, nigga. That That shit ass, bro. got old people rug. And you got old people face, so shut the fuck And And you got old ",
+    "reason": "prefilter: 16 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 6255.0,
+    "score": 1.2165079105962624,
+    "win_start": 6210.0,
+    "win_end": 6285.0,
+    "found_at": "2026-12-08T06:40:23+00:00",
+    "status": "rejected",
+    "heard": "Yo shit is invisible chin, you got a cartoon chin, you got a borderlands chin, nigga Yo chin look like Peter Griffin's chin, nigga, fuck is you talking about, nigga? Nobody cares, quit saying the fucking n-word, you're not black What's the n-word? You want to say the fucking n-word? PUSSY! Yeah Pussy ass bitch? Yep Where your hair at? Hey, yo, you know what niggas would do to your face? What about yours? Huh? Nobody cares. You gotta be like, nobody cares, nigga. Come on, bro, give me the clip, bro. That'd be such a good clip. Come on, do it. No. Do it. No. Fuck you, whore. Yeah, fuck you too. Fuck you too. Why do you say too like that? Fuck you too. Like you're yodeling. Because I can't. You",
+    "reason": "prefilter: 5 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 4605.0,
+    "score": 1.2029611337385548,
+    "win_start": 4560.0,
+    "win_end": 4635.0,
+    "found_at": "2026-12-08T06:40:23+00:00",
+    "status": "rejected",
+    "heard": "Girl, I know you smell like BL. Ain't Ain't no girl wanna suck. yeah, yeah, yeah. Fuck outta here. Get an AC unit, nigga. I'm a fucking fan on you, dumbass. Yeah, that's not good enough. Get some, like, working conditioner, fuck, nigga. What the fuck is you talking about? The fuck? You look like a fucking egg. Hey, I ain't gonna lie, bro. Slap that bitch for me, Twain. I'll give you an Xbox with GTA 5, nigga. You want GTA 6 with an Xbox, nigga? Slap the fuck out that bitch. He talking crazy, nigga. I already got that shit. Oh, well, just slap her for free, my nigga. For For the culture, bro. you. Your fucking headphones are bigger than your head Yeah, my dick is bigger than my headphones So ",
+    "reason": "prefilter: 8 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 5295.0,
+    "score": 1.2013479837958492,
+    "win_start": 5250.0,
+    "win_end": 5325.0,
+    "found_at": "2026-12-08T06:40:23+00:00",
+    "status": "rejected",
+    "heard": "There is a spell on my life. Oh boy. I'm fuckers separated. Nigga, I'm FN. Nigga, fuck you, chum out. What does that mean, FN? Friday night? Like, I'm confused. Like, what the fuck does that mean? Just know I'm FN, fuck nigga. No, you're fucking stupid and bald. Throw that shit up. Nigga, Nigga, I'm FN. bald as shit. I'm FN, fucking puss at home. Have you ever heard of the hair growth on the ass? ass? nigga, nigga, fuck why I sell. Nigga, nigga, fuck why I sell. Nigga, I'm FN, fuck nigga. That's the clone you use, homeboy. Nigga, nigga, nigga, I'm FN with y'all bitch ass. What the fuck is that? Squirt, squirt, squirt, squirt. Like, I'm confused. You mad as fuck? You mad as fuck I'm FN, pussy",
+    "reason": "prefilter: 19 slurs in the window"
   }
 ]
