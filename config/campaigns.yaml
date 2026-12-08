@@ -233,7 +233,7 @@ campaigns:
       reactions. Submit within 30 minutes of posting. GTA 6-specific channel required.
     verified_brief: true
     joined: true
-    enabled: true
+    enabled: false   # 8 Dec (owner OK): 0 of 112 moments usable since 5 Dec (slurs, non-GTA); not on Content Rewards any more, clipcpm lists it ended 3 Dec
 
   - id: diegoloveless-gta6
     streamer: "Diego Loveless"
