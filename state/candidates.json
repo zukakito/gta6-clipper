@@ -130,53 +130,6 @@
     "error": "CalledProcessError: Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/best', '-S', 'res:1080,fps,br', '--merge-output-format', 'mp4', '--download-sections', '*645.00-685.00', '-o', '/tmp/clipper/src_foltyn-gta6_youtube-nul1fdc5k34_660.mp4', 'https://www.youtube.com/watch?v=nUl1fdc5k34']' returned non-zero exit status 1."
   },
   {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Sz1Dx4h2ldg",
-    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
-    "vod_title": "Foltyn video Sz1Dx4h2ldg",
-    "t": 584.0,
-    "score": 7.0,
-    "win_start": 546.0,
-    "win_end": 609.0,
-    "src": "video",
-    "funny": 7.0,
-    "quote": "Inside a mansion he whistles to lure two security guards over one by one and chokes them out stealthily, says 'we're doing this perfectly', then a third guard instantly spots him and he panics and run",
-    "why": "Perfect stealth setup to instant heist-gone-wrong payoff, with tension and Foltyn's genuine reaction when it falls apart",
-    "found_at": "2026-12-05T16:13:28+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "oh my gosh he's coming this way oh oh my gosh i'm so smart i'm so smart i'm so smart he's he's coming this way he's coming this way wait is he stopping i'm starting yes he stopped oh yes it was nothing grabbing him come here come here oh yes yes yes yes yes choked him out oh my gosh okay now we're gonna we're gonna call him over here can i call him over here come here come here come here grab him grab him grab him grab him let's go let's go let's go guys we're doing this perfectly no they see me never mind we did not do this perfectly okay here's what we're gonna do we're just gonna run upstairs and take money oh my gosh oh my gosh excuse me excuse me sorry oh my gosh i said we're gonna do t",
-    "seen": {
-      "summary": "The player character walks through a modern house interior and exits onto a patio area.",
-      "events": [
-        "Player character moves through a living room",
-        "Player character exits through a glass door",
-        "Player character stands near a staircase"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 6.0,
-      "stop_scroll": 6,
-      "payoff": 7,
-      "clarity": 7,
-      "reason": "The 'we're doing this perfectly' → 'we did not do this perfectly' flip is a real ironic beat with a genuine reaction, and the choke-out is visible on screen. But the actual panic run is cut off at the last second and the frames go blurry, so the visual payoff lands weaker than the line.",
-      "hook": "He said this was going perfectly",
-      "title": "Foltyn said the stealth was perfect. Then a guard saw him 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "rerun": true,
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn lures security guards over one by one inside a mansion and chokes them out, saying they're doing it perfectly, then a guard spots him and he panics and runs upstairs to take money.",
-      "start": 14.7,
-      "end": 40.9,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
     "campaign_id": "dasgasd3m-ruckus",
     "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
     "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
