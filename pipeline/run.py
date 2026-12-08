@@ -146,6 +146,11 @@ def discover_moments(cfg: dict, vod_state: dict, candidates: list[dict], deadlin
         for src in c.get("sources") or []:
             if time.time() > deadline:
                 return
+            if "youtube.com" in src and c.get("youtube_channel_id"):
+                # 8 Dec: YouTube bot-blocks the runner, so these probes only cost ~30 s per run. Uploads from this
+                # channel arrive through the Drive inbox (Mac Downloader) instead.
+                log.info("discover: %s comes via the Drive inbox - not probing YouTube from the runner", src)
+                continue
             try:
                 vods = sources.recent_vods(src, clip_cfg["vod_lookback_hours"], since=c.get("source_since"))
             except Exception as e:  # noqa: BLE001
@@ -315,6 +320,11 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
         name = f'{c["id"]}_{slug(cand["vod_id"], 20)}_{int(cand["t"])}'
         from . import localsrc
         is_yt = str(cand.get("vod_id", "")).startswith("youtube:") and not localsrc.has(cand["vod_url"])
+        if is_yt and c.get("youtube_channel_id"):
+            # 8 Dec: no Drive copy and the runner can't download YouTube - don't retry a download that will fail
+            cand["status"], cand["reason"] = "stale", "YouTube video not on Drive (runner is bot-blocked); use the inbox"
+            log.info("skipped %s: %s", name, cand["reason"])
+            continue
         if is_yt and (yt_blocked or yt_downloads >= yt_cap):
             continue
         yt_downloads += is_yt
@@ -343,6 +353,12 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             seen = scene.describe(src, 0, win_len, curate.streamer_name(c), cfg)   # one vision call: what's on screen
             if seen.get("summary"):
                 cand["seen"] = {k: seen.get(k) for k in ("summary", "events", "action", "gameplay", "model")}
+            if seen.get("gameplay") is False and not str(cand.get("vod_id", "")).startswith("youtube:"):
+                # 8 Dec: streams tagged GTA VI often show other apps/games (Dasgas: Umingle, Amazon, Discord,
+                # Fortnite). Stop here instead of spending the quick check, OCR, video judge and curate on it.
+                cand["status"], cand["reason"] = "rejected", f"no GTA 6 on screen: {str(seen.get('summary'))[:160]}"
+                log.info("rejected %s before curate: %s", name, cand["reason"])
+                continue
             maybe, why = prefilter.quick_check(text, curate.streamer_name(c), clip_cfg, seen["text"])   # small model
             if not maybe:
                 cand["status"], cand["reason"] = "rejected", f"prefilter: {why or 'nothing happens'}"
