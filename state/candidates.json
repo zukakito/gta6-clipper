@@ -134,281 +134,6 @@
     "vod_id": "youtube:Sz1Dx4h2ldg",
     "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
     "vod_title": "Foltyn video Sz1Dx4h2ldg",
-    "t": 1014.0,
-    "score": 9.0,
-    "win_start": 998.0,
-    "win_end": 1039.0,
-    "src": "video",
-    "funny": 9.0,
-    "quote": "She breaks into a black supercar's trunk to grab a revolver and vape, a man walking his dog confronts her, she punches the owner to the ground and the dog immediately tackles her onto the brick drivew",
-    "why": "Absurd mid-heist dog takedown with a clear visual payoff and Foltyn's shocked laughing reaction - exactly the shareable fail people rewatch.",
-    "found_at": "2026-12-05T15:01:23+00:00",
-    "status": "rejected",
-    "vscan": true,
-    "heard": "doggy. I'm sorry, doggy. Ow, no. I'm trying to run the... He's biting my boob. Hey, get off me. Can Can I break in this house? No, I can't. Oh my gosh. I'm sorry, doggy. I'm sorry. Okay, so I'm sure this house right here, we should be able to run. We should be able to go inside. Whoa. Okay, this house looks nice. Guys, some of these houses are like my dream houses. Oh, they're hugging. Aw. Little do they know. They're coming. They don't know I'm right here. Okay, Okay, so it looks like he's leaving. He's about to leave his girl, which is perfect for me. Maybe I can cut through the back. I wish I had a better angle. I wish I could see better. It's perfect. Yes. Okay, we're in. We're in. We're",
-    "seen": {
-      "summary": "A character is seen lying on the ground, then standing near a hedge, and finally walking toward a building entrance.",
-      "events": [
-        "Character lying on the ground",
-        "Character standing near a hedge",
-        "Character walking towards a building entrance"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "Scout's flagged event at second 16 is not shown in frames or transcript - no supercar trunk, revolver, vape or punch occurs, the character is walking toward a house. The actual dog tackle at 0-5s starts mid-action with no setup and includes the sexual line 'He's biting my boob', and the rest is walking/sneaking through bushes with no clear payoff before 'Break it open. Oh, no.'",
-    "judge": {
-      "score": 5,
-      "what_happens": "A dog is on top of the player character on a brick driveway at the start while Foltyn reacts, then the character gets up and walks and sneaks through bushes toward a house. At second 16 the character is walking on a road toward a house, with no car trunk, dog confrontation or punch visible.",
-      "start": 0.0,
-      "end": 15.0,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Sz1Dx4h2ldg",
-    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
-    "vod_title": "Foltyn video Sz1Dx4h2ldg",
-    "t": 183.0,
-    "score": 8.0,
-    "win_start": 167.0,
-    "win_end": 208.0,
-    "src": "video",
-    "funny": 8.0,
-    "quote": "Quietly looting a dresser upstairs in the modern mansion, the homeowner in a towel walks into the bedroom and Foltyn shoots him point-blank in the chest, then tries to loot the body and designer bags ",
-    "why": "Stealth robbery instantly becomes a heist-gone-wrong shooting of a towel-clad homeowner, with his shocked 'right in the heart' reaction - absurd GTA payoff a stranger gets in seconds.",
-    "found_at": "2026-12-05T15:32:21+00:00",
-    "status": "rejected",
-    "vscan": true,
-    "heard": "Okay, let's go upstairs upstairs. Oh, who's that? Who's that? He doesn't notice me though. He doesn't notice me though. Okay, okay, okay. Safe, safe, safe. Break in. Oh my gosh. Hurry up, hurry up, hurry up, hurry up. The cops are here. The cops are here. Break in! Ow! Oh my gosh. Okay, right in the heart. I don't care. I'm sorry, bro. I'm sorry, old guy. How much money you got? How much money you got? Oh, he's got. Wait, he's got the goods. How do I steal? Let's not let me steal. Guys, I'm pressing triangles. Let's not let me steal. Look at this. I'm pressing triangles. They got designer bags everywhere, by the way, so we should be able to steal something. Oh, they have a lot of clothes in ",
-    "seen": {
-      "summary": "A character explores a modern apartment, moving between a desk, kitchen, and seating area while a streamer watches.",
-      "events": [
-        "Character moves from seating area to desk",
-        "Character opens a kitchen drawer",
-        "Screen displays a black and white image of a person",
-        "Red screen flash effect occurs"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 6.0,
-      "stop_scroll": 5,
-      "payoff": 7,
-      "clarity": 7,
-      "reason": "The shooting of the towel-clad homeowner plus the instant 'I'm sorry, old guy' apology and body-looting is a genuine absurd GTA moment, but the first 3 seconds are just quiet sneaking and the shot doesn't land until ~10s in, so the hook is soft for Shorts.",
-      "hook": "Shot the towel guy, then apologized",
-      "title": "Foltyn robs a mansion and apologizes to the man he shot 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "rerun": true,
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn sneaks upstairs to loot a house, then shoots the towel-clad homeowner point-blank when he walks in, apologizes, and tries to loot the body and designer bags.",
-      "start": 3.8,
-      "end": 26.9,
-      "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Towel guy appears in doorway and player aims, but he never falls, is hit visibly, or is looted - he remains standing after 'RIGHT IN THE HEART' and player returns to the safe. Apology is captioned but the shooting payoff claimed in hook/title is not visible, making it misleading. Safe-breaking segme"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Sz1Dx4h2ldg",
-    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
-    "vod_title": "Foltyn video Sz1Dx4h2ldg",
-    "t": 465.0,
-    "score": 8.0,
-    "win_start": 444.0,
-    "win_end": 490.0,
-    "src": "video",
-    "funny": 8.0,
-    "quote": "He sneaks up on two women sunbathing by a mansion pool, beats and drags them into the pool to drown them while apologizing and saying 'don't call the cops', then loots them for only $14",
-    "why": "Absurd payoff: he commits a chaotic pool murder at a rich mansion for pocket change, with Foltyn's panicked apologies making the contrast funny and shareable",
-    "found_at": "2026-12-05T15:01:23+00:00",
-    "status": "rejected",
-    "vscan": true,
-    "heard": "people right here. Oh, wait. She's looking over here. Did she see me? You see that? Oh, no. Okay. We're We're going to try and come from behind and just knock them out really quick. I need a pistol with a silencer, but guys, I don't have enough money for that. All right, we're going. We're going. We're going. We're going. Where are you going? No, you're not going nowhere. You're not going I'm sorry. I'm sorry. I'm sorry. I'm sorry. Don't call the cops. Don't call the cops. Okay, we got a drowner. I'm not letting you get to the phone. No, you're not going nowhere. I'm I'm sorry. Okay. Okay. They're good. They're good. They're good. Okay. So now, can I get in house no whatever let me just rob ",
-    "seen": {
-      "summary": "Player character is seen near a pool with two bodies on the ground, followed by a SpongeBob meme overlay.",
-      "events": [
-        "Player character crouches by the pool",
-        "Two bodies lying on the ground",
-        "SpongeBob meme overlay appears",
-        "Player walks away from the scene"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 8.0,
-      "stop_scroll": 7,
-      "payoff": 8,
-      "clarity": 7,
-      "reason": "Absurd contrast: apologetic pool attack, then only $14 in a mansion. Frames make the dark punchline readable, though the first seconds lean on hook text.",
-      "hook": "He drowned them for $14",
-      "title": "Foltyn drowned them, apologized, then got $14 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn sneaks up on women sunbathing by a pool, knocks them out and drags one into the pool while apologizing, then loots them and finds only $14 in a big house.",
-      "start": 11.6,
-      "end": 36.71,
-      "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Hook is shown - he drags women into the pool apologizing and loots $14 - and picture is mostly clear, but gameplay is GTA V/FiveM RP not GTA 6 (RP loot/pick-up prompts and models), and the punchline is knocking out and drowning women, which is brand unsafe. [failed: gta_gameplay, brand_safe] [score "
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Sz1Dx4h2ldg",
-    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
-    "vod_title": "Foltyn video Sz1Dx4h2ldg",
-    "t": 697.0,
-    "score": 8.0,
-    "win_start": 682.0,
-    "win_end": 722.0,
-    "src": "video",
-    "funny": 8.0,
-    "quote": "Lucia climbs onto a docked yacht to escape the mansion, slips off the side into the harbor, swims underwater in murky green water, then hauls herself back onto the deck",
-    "why": "Instant physical fail - the getaway plan collapses in seconds and Foltyn panics 'No! That's not what I wanted to do, Lucia!'",
-    "found_at": "2026-12-05T15:01:23+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "Oh my gosh. Okay. Okay, we got him. We got him. We We got him. Get on the boat. on the boat. Please tell me I can drive this boat. Let me drive the boat. I know how to drive. No, that's not what I wanted to do, Lucia. Not what I wanted to do. Okay, so far we've robbed two mansions, which is good. Okay, we gotta drive the boat. We gotta drive the boat. We gotta get the heck out of here. Go, Go, go, go, go, go, go. and we're out of here. Yes. Yes. Oh my gosh. you know what we're gonna do, guys? Now, honestly, we're gonna use this boat to go all the way. Oh my gosh, this is gonna take a while. We're gonna go to Capri. Capri Island, right here. Oh my gosh, that was a good getaway. Hopefully the ",
-    "seen": {
-      "summary": "The player climbs onto a boat, dives underwater, and drives a speedboat through the city waterways.",
-      "events": [
-        "player climbs onto a boat",
-        "player dives underwater",
-        "player drives a speedboat",
-        "map screen is displayed"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 6.0,
-      "stop_scroll": 6,
-      "payoff": 7,
-      "clarity": 7,
-      "reason": "The slip into the harbor and the streamer's instant 'No! That's not what I wanted to do, Lucia!' are both on screen early and read instantly, but it's a small stumble rather than a big laugh and the payoff moment is quick; a solid mid-tier Short, not a week-topper.",
-      "hook": "The getaway starts with a swim",
-      "title": "Foltyn told Lucia to get on the boat. She fell in 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn tells Lucia to get on the boat and insists he can drive it, but she slips off the side into the harbor and swims back on. He then drives the boat and they escape.",
-      "start": 8.0,
-      "end": 25.63,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Sz1Dx4h2ldg",
-    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
-    "vod_title": "Foltyn video Sz1Dx4h2ldg",
-    "t": 1098.0,
-    "score": 8.0,
-    "win_start": 1080.0,
-    "win_end": 1123.0,
-    "src": "video",
-    "funny": 8.0,
-    "quote": "After looting the modern mansion she stands on the roof planning a clean escape, jumps off into the bushes below, takes massive fall damage with a red damage vignette and nearly dies, then limps out t",
-    "why": "Heist-gone-wrong instant karma: confident clean escape turns into a near-death fall, a funny fail payoff strangers get in seconds.",
-    "found_at": "2026-12-05T15:01:23+00:00",
-    "status": "rejected",
-    "vscan": true,
-    "heard": "Bro, this is a nice view. Are they still here? I don't think so. Okay, we broke into this house. Let's try and go for this house next. Go for this house. All right, so we're gonna jump in the bushes, and we're out. Clean robbery. Oh my gosh, never mind. Bro, my health is about to die. Okay, maybe not the cleanest robbery, but it was pretty good, I guess. How much money did we steal from them? 124 bucks. Not that good. They got that big old house, but the fake is changed. Doesn't make sense. Private property. Trespass Trespass is solicited and low loitering. is private property. State! If you guys get it, you know good humor. Whoa, this guy's got a jet ski, a muscle car. Okay, can we go insid",
-    "seen": {
-      "summary": "The character walks on a rooftop, falls to the ground, aims a weapon at a street, and then walks along a wall.",
-      "events": [
-        "Character walks on a rooftop",
-        "Character falls from the roof to the ground",
-        "Character aims a weapon at a street with parked cars",
-        "Character walks along a wall"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 5.0,
-      "stop_scroll": 4,
-      "payoff": 6,
-      "clarity": 7,
-      "reason": "The 'clean robbery' → near-death fall → $124 punchline is a real ironic beat and the red vignette/limp is visible, but the first 3 seconds are a map screen with flat setup talk, so the actual moment lands at ~8s and the hook is dead on arrival.",
-      "hook": "Clean robbery. $124. Almost died.",
-      "title": "Foltyn's clean robbery: $124 and a near-death fall 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn plans to jump from the roof into the bushes for a clean escape after breaking into a house, but takes heavy fall damage and nearly dies. He then reveals they only stole $124.",
-      "start": 3.8,
-      "end": 21.7,
-      "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Fall, low health bar and $124 reveal are shown, but no actual break-in/robbery is visible - opening is map planning for about a quarter of the Short, payoff is a brief jump into dark bushes, and rest is walking/talking. Map segment penalises score by 2, leaving a weak, filler-heavy clip below 6. [sc"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Sz1Dx4h2ldg",
-    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
-    "vod_title": "Foltyn video Sz1Dx4h2ldg",
-    "t": 255.0,
-    "score": 7.0,
-    "win_start": 226.0,
-    "win_end": 280.0,
-    "src": "video",
-    "funny": 7.0,
-    "quote": "He breaks into a mansion garage, finds a pink Rolls Royce, loots only $86 and cigarettes from the workbench, then hides behind the car as a cop walks right past the open garage doorway.",
-    "why": "Billionaire mansion robbery ends with $86 and a cop almost catching him hiding behind a pink Rolls Royce - funny anticlimax plus a tense close call.",
-    "found_at": "2026-12-05T15:01:23+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "job gets done, we don't care. Where's the entry? Where's the entryway? Oh, wait. I can break it into the garage. Come on. Come on. Come on. Come on. Come on. Get in. Get in. Yes. Okay. Oh, Rolls Royce. Oh my gosh. This car looks fire. Okay. They got to have money somewhere. Okay. Yes. Cash. We got cash. Let's go. How much money was that? $86. Okay. We got some cigarettes. Nice. Who is that? It's a cop right there. Oh my gosh. It's a cop right there. Oh my gosh. Oh my gosh. gosh. my gosh, oh my gosh, oh my gosh. I I can search for a while. I'm already getting OT for this. Oh my gosh, he just passed us. we go in here? Can we walk in here? No, we can't. How How do I get in this house? we stole ",
-    "seen": {
-      "summary": "The player character climbs a pink SUV, walks through a building, and then drives a pickup truck on a sunny street.",
-      "events": [
-        "Character climbs onto the roof of a pink SUV",
-        "Character walks through a green-walled room",
-        "Character drives a pickup truck down a street"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 8.0,
-      "stop_scroll": 8,
-      "payoff": 8,
-      "clarity": 7,
-      "reason": "Strong visual anticlimax: pink Rolls, $86 and cigarettes, then a cop close call. The cop pass is more audio-led than clearly on-screen, but the low payout and hiding beat are obvious.",
-      "hook": "He robbed a mansion for $86",
-      "title": "Foltyn loots a mansion for $86 and cigarettes 😭",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn finds a Rolls Royce in a mansion garage and loots $86 and cigarettes from the workbench. He then hides behind the car as a cop walks past the open garage doorway.",
-      "start": 7.1,
-      "end": 31.73,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Sz1Dx4h2ldg",
-    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
-    "vod_title": "Foltyn video Sz1Dx4h2ldg",
     "t": 584.0,
     "score": 7.0,
     "win_start": 546.0,
@@ -448,43 +173,6 @@
       "what_happens": "Foltyn lures security guards over one by one inside a mansion and chokes them out, saying they're doing it perfectly, then a guard spots him and he panics and runs upstairs to take money.",
       "start": 14.7,
       "end": 40.9,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Sz1Dx4h2ldg",
-    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
-    "vod_title": "Foltyn video Sz1Dx4h2ldg",
-    "t": 794.0,
-    "score": 7.0,
-    "win_start": 779.0,
-    "win_end": 819.0,
-    "src": "video",
-    "funny": 7.0,
-    "quote": "In the liquor store Lucia threatens the clerk at gunpoint, the clerk replies 'You think you have a choice?', Lucia shoots him point-blank, blood pools on the floor, then loots the register",
-    "why": "NPC talks back with a meme line and instantly gets shot - funny brutal heist payoff with Foltyn's shocked reaction",
-    "found_at": "2026-12-05T15:01:23+00:00",
-    "status": "rejected",
-    "vscan": true,
-    "heard": "maximum boom let's go hey no while we're here one dumb move friend what call the police call the you're you're gonna start with the police give me your money right now no that won't fly you think you have a choice oh he tried to shoot me he tried to shoot me oh no oh no oh no okay how much money you got how much money you got buddy oh my gosh he had a lot of money okay yes we are definitely putting that straight in the atm let's put that in atm hurry up hurry up wait can i not put it ATM? Oh, it's not letting me. I think it's I just shot him. Okay, whatever. Time to make our way to Capri Island. Oh, what's this guy aiming a gun at me? Oh my gosh, I don't want to do this. I don't want to do t",
-    "seen": {
-      "summary": "Streamer plays a character inside a convenience store holding a rifle before running out to the street.",
-      "events": [
-        "Player character stands at the store counter",
-        "Player character holds a rifle inside the store",
-        "Player character runs outside past parked cars"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "Graphic gore: point-blank shooting with blood pooling around the clerk's body visible while looting violates the no graphic gore rule, so rejected despite a clear setup and payoff.",
-    "judge": {
-      "score": 8,
-      "what_happens": "In a liquor store the clerk threatens to call the police and says 'You think you have a choice?' Foltyn shoots him point-blank, then loots the register and reacts to how much money he got.",
-      "start": 6.3,
-      "end": 24.2,
       "judged_by": "video:meta/muse-ember"
     }
   },
@@ -3945,6 +3633,146 @@
       "what_happens": "On a split-screen umingle chat, Dasgas Dom talks with a stranger trying to guess if they know each other and recalls being told to join Discord four years ago. No GTA 6 gameplay is shown.",
       "start": 52.9,
       "end": 70.2,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 33201.316,
+    "score": 1.7098742468934034,
+    "win_start": 33156.316,
+    "win_end": 33231.316,
+    "found_at": "2026-12-08T15:32:22+00:00",
+    "status": "rejected",
+    "heard": "Do you want your vergaduras with it? I want that, I want yeah, all that carne asada dick. I want a carne asada dick. I want a carne asada dick. That nigga guy bro, that nigga's a carne asada dick. What are you saying nigga? Bro you're kidding. I want that fucking pito. I want that pito sandwich daddy. The fucking torso of that pito ese. I'm gonna eat that tortapito pito huevos sandwich nigga. What the fuck are you talking about? I'm fucking out. Nigga want that sandwich de verga. Serio. What nigga? I was on stream once. Nigga had a Cuban restaurant in Miami. And the nigga told me to ask the nigga if they got pito sandwiches. And the fucking workers started laughing at me bro. I I was like, I",
+    "reason": "prefilter: 9 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 32956.316,
+    "score": 1.7088324440798552,
+    "win_start": 32911.316,
+    "win_end": 32986.316,
+    "found_at": "2026-12-08T15:32:22+00:00",
+    "status": "rejected",
+    "heard": "I mean, who isn't trying to fuck on this nigga V-Lone? Bro, I'm trying to fuck on this nigga V-Lone. I'm trying to give this nigga dick, dick. What? Miss y'all, bro, join call. Where the fuck is this at? Yeah, so listen. Take it easy. Oh my god, my weenie hurts. Fucking on V-Lone. I'm eating up with this nigga after the heist. Felipe. Hey. I don't want to talk right now. Felipe! What did Juicer say after he ingested all those pills? Hey, what the fuck? Why is he running? I'm gonna have a seizure, nigger. Oh, Felipe didn't come for the heist, huh? You didn't want to come for the heist? You didn't want to come for the heist, bitch-ass nigga? Technically, Juicer had a medically induced seizure.",
+    "reason": "prefilter: 8 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 32816.316,
+    "score": 1.4430368393013346,
+    "win_start": 32796.316,
+    "win_end": 32846.316,
+    "found_at": "2026-12-08T15:32:22+00:00",
+    "status": "rejected",
+    "heard": "You just fucking saved my ass. Fuck yeah, I did. Now fuck my dick. What if Jason Duvall fucked you in your ass? Yo, what did Jason Duvall say to Lucian Caminos? I'm looking for the nigga Caminos. Something wrong with you, baby. $500 for all that. And I lost $10,000. Yeah, this game's a fucking... Bunch of fucking baloney. I'm going back to that fucking tiger house. And I'm killing somebody. I'm chopping somebody's body parts up. Why didn't they mark it? Not a yes, sir. Not a no, sir. What did Lucio Camino say to the alligator? See you later, nigga, later.",
+    "seen": {
+      "summary": "The streamer drives a black sedan through rural areas and checks the map.",
+      "events": [
+        "Player drives a black sedan on a dirt road",
+        "Player drives on a paved road with palm trees",
+        "Player opens the map screen showing Vice-Dale County"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Reject: window is dominated by explicit sexual jokes and slurs, plus incoherent chat with no clear setup/payoff; any 18-25s cut includes banned content or a violent threat, and the money-loss line lacks context for a stranger.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Dasgas Dom says he earned $500 but lost $10,000 and calls the game baloney, then looks at the map and asks why it was not marked. No clear visual payoff is shown beyond driving and the map screen.",
+      "start": 24.3,
+      "end": 43.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 33571.316,
+    "score": 1.4025193851466804,
+    "win_start": 33526.316,
+    "win_end": 33601.316,
+    "found_at": "2026-12-08T15:32:22+00:00",
+    "status": "rejected",
+    "heard": "Really nigga you busted without me nigga? Come on Yeah nigga. dude I'm sorry man. What the fuck nigga? Sorry my nigga. Second drops done. Oh oh oh oh oh! I'm sorry I was practicing my cha cha. Glad you're enjoying Your retirement. cha cha? You seeing Bellpoint on your GPS? That's your last drop. Coach car tends to hang around in those waters so you know you might want to scoot on around now. Coast Guard. Trust me, brother. Give it 30, 40 years, you'll be on the IAA's most water. Nice. Nice. Sipping Sipping beer and making sweet, beautiful... in 30 years is probably fucking saggy-ass balls, nigga. Very good, He's He's already 30. I will play press square and circle to turn left. Oh, good luck",
+    "reason": "prefilter: 7 slurs in the window"
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 33076.316,
+    "score": 1.1560946334927462,
+    "win_start": 33031.316,
+    "win_end": 33106.316,
+    "found_at": "2026-12-08T15:32:22+00:00",
+    "status": "rejected",
+    "heard": "fuck I dirty monkey bitch nigga said I never heard down speak Spanish I'll be speaking speaking that shit cuz ever since I moved to vice city not a yes sir not a No, sir not a trigger a Not Not a a bigger Bro Uh advised Their location is currently unheld Happy happy happy Do do do do do do Happy happy happy happy Do do do do do do Happy hap wait You remember that song Dom? I think Dom has a good version of it has a good version of it yeah I think he does the family's starving with that savings what do you mean starving",
+    "seen": {
+      "summary": "The player runs from a van, then drives a silver SUV on a highway while checking their phone and map.",
+      "events": [
+        "Player character runs from a white van",
+        "Player drives a silver SUV on a highway",
+        "Player checks phone for bank balance",
+        "Player opens map menu"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Contains racial slurs/hate speech at the start, talk is incoherent and mostly singing/chatting about a song with no clear setup and payoff for a stranger; slurs and weak moments break campaign rules.",
+    "judge": {
+      "score": 3,
+      "what_happens": "The streamer runs to an SUV on a road, drives while using the in-game phone banking app to transfer money, then checks the map, while talking incoherently and singing with others about a song and family savings.",
+      "start": 0,
+      "end": 0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "dasgasd3m-ruckus",
+    "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
+    "vod_title": "kick-vod video #01a253df-35f8-7741-a24a-64df9b78a7b1",
+    "t": 33361.316,
+    "score": 1.0801140426653832,
+    "win_start": 33316.316,
+    "win_end": 33391.316,
+    "found_at": "2026-12-08T15:32:22+00:00",
+    "status": "rejected",
+    "heard": "excuse me I am not that old man ow that hurts fuck me he he long smells and tastes like a Mexican party with carne asada hello Coronas? Oh, this is a start plane. Hello, Coronas. You said hello, Coronas? I'm mainly a munitions filler these days. Just got a few loose ends to tie up is all. I'm pretty loose, P. But I've got it. I'm in the air. Hell yeah. Okay. We got three drops to make. I'll send you the first. Just make a pass and kick the package out. Okay. We gotta stay low. I'll send you the others. But remember to keep good and low so radars don't pick you I'm up. low. Nigga about to pull a Kobe Bryant. Nigga, I'm mad fucking low. I'm not going to be a response or transponder coach. You ",
+    "seen": {
+      "summary": "Streamer pilots a small plane, taking off from a rural airfield, flying over a city, and landing on a road.",
+      "events": [
+        "Plane takes off from a dirt runway",
+        "Plane flies over a coastal city",
+        "Plane banks sharply near the water",
+        "Plane lands on a dirt road"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Reject: mainly mission briefing dialogue while the plane flies, no clear setup/payoff or completed drop, and the transcript contains slurs at 50.5 and 51.9 which break campaign rules. Stranger interest is low.",
+    "judge": {
+      "score": 3,
+      "what_happens": "Dasgas Dom flies a small plane while an NPC briefs him on three drops and staying low to avoid radar. He repeats that he is flying low, but no drop, crash or other payoff happens in the window.",
+      "start": 37.6,
+      "end": 59.7,
       "judged_by": "video:meta/muse-ember"
     }
   }
