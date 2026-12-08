@@ -131,53 +131,6 @@
   },
   {
     "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
-    "t": 2003.433,
-    "score": 1.7417808564749233,
-    "win_start": 1963.433,
-    "win_end": 2033.433,
-    "found_at": "2026-12-05T20:30:03+00:00",
-    "status": "rejected",
-    "heard": "I am Fortnite. Nigga, it says it on his shirt. I am Fortnite. I am Fortnite. I am Fortnite. Fuck. Oh, this nigga funny. Holy shit. No comment. Dang it, mate. What the fuck is going on? Yo, stop shaking your jewels, my nigga. Stop shaking your jewels. All right, how do we feel about comparing the Drake concert to all the concerts that we've seen. Is it better than Travis Scott's or Kid Cudi's? Yeah, Kid Cudi had one like years ago. Didn't Kid Cudi have one? And they played their actual songs all the way through. I don't think Kid Cudi had one. Kid Cudi had one, or was it ASAP? He would have got a skin. Maybe it was ASAP. Travis, bro, Travis Scott's shit was peak. But like, you were like, how ",
-    "reason": "prefilter: 3 slurs in the window"
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
-    "vod_id": "kickvod:01a24797-9858-7cb7-8dad-724867875d9a",
-    "vod_url": "https://kick.com/dasgasd3m/videos/01a24797-9858-7cb7-8dad-724867875d9a#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
-    "vod_title": "kick-vod video #01a24797-9858-7cb7-8dad-724867875d9a",
-    "t": 2533.433,
-    "score": 1.0798411871149625,
-    "win_start": 2488.433,
-    "win_end": 2563.433,
-    "found_at": "2026-12-05T20:30:03+00:00",
-    "status": "rejected",
-    "deferrals": 1,
-    "error": "download failed, will retry (1/4)",
-    "heard": "I need a little Kuga like mom. I need to find a little Kuga mom. Go on the Swinger website. Yo, why is it not letting me log into Fortnite, bro? What happened? Server's down? I think we all got bad. There's a black hole with it. Man, it's some fucking bullshit, I I wanted to buy that Drake skin, bro. Fortnite, damn. They're talking about something. We'll be back tonight. Well, alright, chat. Y'all go watch Venzos. I'm out this bitch. I'll be back, uh... Never. Fuck yeah, niggas. I'll rape people. Alright, Venzos. They're all yours, daddy. I gotta go watch my dick and boss. Oh, shit. Here they go, Moody Moody.",
-    "seen": {
-      "summary": "The screen shows a Fortnite login interface while the streamer switches to a Discord video call.",
-      "events": [
-        "Fortnite login screen displays 'LOGGING IN'",
-        "Streamer switches from game view to a Discord call window"
-      ],
-      "action": 0,
-      "gameplay": false,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "reason": "No GTA 6 gameplay - streamer is on Fortnite LOGGING IN screen and later watching Venzos, playing a different game breaks campaign rules. Contains sexual content and slurs, including Swinger website talk and explicit lines, and explicit adult jokes the campaign says to skip. No GTA 6 setup/payoff for a stranger to follow.",
-    "judge": {
-      "score": 2,
-      "what_happens": "Dasgas Dom is stuck on Fortnite's logging-in screen complaining he cannot log in and wanted the Drake skin, then quits Fortnite and tells chat to watch Venzos instead. No GTA 6 gameplay occurs.",
-      "start": 0,
-      "end": 0,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "dasgasd3m-ruckus",
     "vod_id": "kickvod:01a24a3c-eec8-7219-9272-09c7d941cef3",
     "vod_url": "https://kick.com/dasgasd3m/videos/01a24a3c-eec8-7219-9272-09c7d941cef3#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
     "vod_title": "kick-vod video #01a24a3c-eec8-7219-9272-09c7d941cef3",
