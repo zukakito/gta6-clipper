@@ -42,6 +42,8 @@ jobs:
       CLIPPER_WORKDIR: /tmp/clipper
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # a queued run must see the state the previous run pushed, not the commit it was triggered on
 
       - uses: actions/setup-python@v5
         with:
