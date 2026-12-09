@@ -3485,5 +3485,289 @@
       "end": 59.7,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 350.0,
+    "score": 9.0,
+    "win_start": 313.0,
+    "win_end": 375.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Two shirtless NPCs are leaning on and peeing on his blue car in the parking lot. He confronts them, shoots both dead, then carries the bodies and stuffs them in his trunk.",
+    "why": "Absurd NPC behavior you have to see to believe, plus his escalating 'trying to have a normal day' meltdown and the trunk payoff is instantly shareable.",
+    "found_at": "2026-12-09T01:20:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Oh my gosh, bro. They're lazy in here. That is actually normal. Whoa! Why is there people leaning leaning on my car? Oh my gosh, bro. I'm trying to have a normal day. Hold on. We got to tell cops about this. We're going to take a picture of it. Wait, is he peeing on my car? He's peeing on my car! Editor, blow that out. Oh my gosh. Guys, what do I do? What do I do? Honestly, if we're having a normal life, a normal person... I'm sorry. We have to do it. You know, let's let's talk to him first. Let's talk to him first. Hey, get off my car. They're not listening. not listening. I'm getting mad. All right. Get off my car. Okay. I didn't want to do this. Oh my gosh. This is not normal. This is not",
+    "seen": {
+      "summary": "A player character in a red tracksuit approaches a blue car in a parking lot where two other characters are aiming weapons.",
+      "events": [
+        "Player character in red tracksuit approaches a blue car",
+        "Two other characters stand near the car",
+        "One character in a red hat and yellow shirt aims a weapon",
+        "Another character in a white shirt aims a weapon"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The line 'He's peeing on my car!' plus two shirtless NPCs on the blue car is instantly absurd and needs zero context; the shooting and 'this is not normal' meltdown land. Risk: the first frame is a Photo Studio menu screen, and the trunk payoff the scout saw isn't in the 25 s transcript, so the ending may feel cut short.",
+      "hook": "Two guys are peeing on his car",
+      "title": "Foltyn just wanted a normal day, then they peed on his car 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn finds NPCs leaning on and peeing on his blue car in a parking lot. He tells them to get off, they don't listen, he shoots them and reacts that this is not normal.",
+      "start": 15.4,
+      "end": 40.56,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: No peeing is visible or clearly happening. The NPCs are only seen standing/leaning by the blue car at a distance and then talking to the player; no urine stream or peeing posture is shown, and the streamer only says 'get off my car' and 'this is not normal'. The hook/title claim about peeing is ther"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 23.0,
+    "score": 8.0,
+    "win_start": 8.0,
+    "win_end": 48.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Lucia runs up to a construction worker at a roadworks site, says sorry, then starts punching him - the NPC ragdolls onto a gravel pile and keeps getting beaten while Foltyn laughs in his webcam",
+    "why": "Instant absurd ragdoll violence right after announcing a 'normal life' challenge - no context needed, Foltyn's genuine reaction sells the clip",
+    "found_at": "2026-12-09T01:20:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Today, I want to find out if you can live a normal life inside of GTA 6. But before we start the challenge, I just got to let one out. Okay, I'm sorry. I'm sorry, sir. Come on. What's up? Let's fight. Nah, I got to let this out, man. I'm sorry. I'm sorry. Yeah. Who's calling me? Sorry, I had to hang up. All right, let me get some of his money. And okay, so let's go to sleep. And once I wake up now, we're going to live a normal day. All right. Hey, Jason. By the way, Jason got shot. He is not looking good right now. All right, so we're going to go to sleep, and we're going to sleep all the way until morning. And then once we wake up, it's going to be a nice normal day. We're just waking up. A",
+    "seen": {
+      "summary": "A female character walks through a gravel lot, approaches a man on the ground, and then the scene shifts to a bedroom.",
+      "events": [
+        "Character walks through a gravel lot",
+        "Character approaches a man on the ground",
+        "Scene transitions to a bedroom with a 'REST' prompt"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 5,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The ragdoll onto the gravel pile plus the genuine laugh and the money loot is a real, self-explanatory payoff, but the first 3 seconds are just the challenge announcement over Lucia walking - the punch doesn't land until ~6s, so the hook relies on the text card rather than the footage.",
+      "hook": "He said sorry, then started swinging",
+      "title": "Foltyn's normal life challenge ends with a punch 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn announces a normal life challenge in GTA 6, then apologises to a construction worker before punching him. The worker ragdolls onto a gravel pile while Foltyn laughs, and he loots the worker's money.",
+      "start": 0.0,
+      "end": 21.35,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook and title are supported - he apologises then punches the worker at 9s, who ragdolls and is looted - and gameplay is clear, but punching the worker as the punchline, laughing and looting his money is hitting someone as the punchline, so brand_safe fails. [failed: brand_safe]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 534.0,
+    "score": 8.0,
+    "win_start": 510.0,
+    "win_end": 559.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He drives into a street robbery shootout in an intersection - NPCs run and gun each other down, one guy dies in front of him, he talks to the shooter, loots the body, then cops arrive and the suspects",
+    "why": "Random GTA chaos happening live, not staged, with a guy getting shot dead and cops chasing - viewers will rewatch to see who gets hit.",
+    "found_at": "2026-12-09T01:20:22+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Oh my gosh, so is he? What the? Oh my gosh, stop sign. I gotta stop. What is that? It's a robbery happening over there. What? What? running. Bro, they're shooting. They're having a shootout right here. I just watched the guy die. Bro, you cannot have a normal day in GTA 6. Why did I get a star for that? Oh my gosh. You just shot him. Let me talk to him. Guess I'll think twice before I try to rob your place, huh? Okay, I will not rob your place. Oh my gosh. Let's just take his money. Seven. Okay, I'm sorry, I'm sorry. All right, let's get in our car and get out of here. This is the craziest day ever. I was just trying to have a normal day. Oh, look at that guy. Who is, what is happening? I me",
+    "seen": {
+      "summary": "The streamer plays GTA 6, driving a blue car through city streets and walking around a parking lot and storefront.",
+      "events": [
+        "blue car driving down a street",
+        "player character standing in a parking lot",
+        "player character standing outside a 'Fast Cash' store"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "Real live shootout with a death on screen, then the dark-comedy beat of looting the body for $7 — a clear 'no way' moment a stranger gets instantly. The first frames are just driving, so the hook leans on the text and the 'robbery' line rather than visible action.",
+      "hook": "He looted the body. Seven dollars.",
+      "title": "Foltyn watched a man die, then looted him for $7 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn drives into a street robbery shootout, watches an NPC die, then talks to the shooter, takes his money and drives away.",
+      "start": 5.9,
+      "end": 30.8,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 1067.0,
+    "score": 8.0,
+    "win_start": 1027.0,
+    "win_end": 1092.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "A shirtless man in a speedo approaches Lucia on the beach, calls her mommy, and follows her across the sand despite repeated rejections, flexing and asking 'what's a hint?' while Foltyn yells at him t",
+    "why": "Absurd persistent NPC who won't take no for an answer - creepy, funny, and Foltyn's exasperated reaction is the shareable payoff.",
+    "found_at": "2026-12-09T01:20:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "So do I go swimming guys? Should I go swimming? What? You trying to fool me? Where are we running to girl? Let me be your escort. No! Thank you! Hey mommy! I saw you looking. Bro why is this guy following me? I'm trying to have a normal day! Get away from me before I punch punch you in the face! You saw me looking at you huh? No! Stop following me you creep! Bro please please leave me alone. If he- guys I'm not even if he keeps following me I'm just gonna have to beat him up. Got some solid genes. Leave me alone! Okay reject him! Reject him! Not interested. Thank you. I love a challenge, mom. Stop flexing on me. What is this? I'm trying to have a normal day. Take a hint. You don't know how t",
+    "seen": {
+      "summary": "The player walks along a sunny beach interacting with NPCs before entering the water to ride a jet ski.",
+      "events": [
+        "Player character walks on the sand interacting with NPCs",
+        "Player character enters the water",
+        "Player character mounts and rides a jet ski"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "Speedo NPC and 'what's a hint?' are immediate; Foltyn's exasperation gives a shareable payoff. Likely clears 2K with a strong hook.",
+      "hook": "He called Lucia mommy",
+      "title": "GTA 6 NPC won't take a hint from Foltyn 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "On the beach, an NPC keeps following Lucia, flexing and ignoring her rejections. Foltyn tells him to take a hint, and the NPC replies, 'Nah, what's a hint?'",
+      "start": 32.9,
+      "end": 43.86,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook 'He called Lucia mommy' is never shown or heard - no one calls Lucia mommy in captions, audio or gameplay; only a shirtless NPC flexes on the beach and ignores 'take a hint' / 'Nah, what's a hint?', which supports the title but not the hook, making it misleading. [failed: hook_matches] [score 4"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 828.0,
+    "score": 7.0,
+    "win_start": 804.0,
+    "win_end": 853.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Driving past, Foltyn spots two police cars arresting a man on the street, gets out, pulls out his phone to film the arrest and yells 'police brutality, put this on Instagram' while an officer turns an",
+    "why": "A GTA police arrest happening live on screen with the streamer filming it like a bystander - strangers watch to see if the cop grabs him.",
+    "found_at": "2026-12-09T01:20:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "don't know. We're just gonna have a nice, beautiful day. Right here, cops. Uh-oh, wait, what's happening over over here? Wait, what's happening over here? Wait a second. I'm a little nosy. Oh, they're arresting guy. Hold on, let's get out. We gotta investigate. You okay, bro? Nah, this is police brutality. Oh, sorry, sorry. I'm getting out. I'm getting out. I'm getting out. Sorry, sorry, officer. Sorry, officer. Listen, it's my right. I can record. I can record, officer, and I'm taking pictures. Police brutality. Police brutality. Put this on Instagram. Oh, they're arresting him. Dang. I'm hungry. You wanna grab something on the way? Oh, they're gonna go get food. Okay. Don't mind me. I'm go",
+    "seen": {
+      "summary": "The player drives a blue car, exits to walk near police officers, and then takes a monochrome photo of the vehicle.",
+      "events": [
+        "Player drives a blue sports car",
+        "Player exits car and walks toward police",
+        "Player takes a black and white photo of the car"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 7,
+      "payoff": 6,
+      "clarity": 9,
+      "reason": "The 'police brutality, put this on Instagram' yell while filming a live GTA arrest is a genuinely quotable ironic beat and reads instantly, but nothing escalates (the cop never reacts) and the last third drifts into hunger talk that kills the tension.",
+      "hook": "Police brutality, put this on Instagram",
+      "title": "Foltyn yelled police brutality at GTA 6 cops, then got hungry 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn gets out of his car to film police arresting a man, apologises to an officer while recording, then yells 'police brutality, put this on Instagram' as he takes pictures.",
+      "start": 17.1,
+      "end": 28.6,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: He does yell the phrase at distant police by the cars, but no clear brutality/arrest action is visible - officers are tiny and just standing - and the second half is hungry/food filler with no action. A full in-game phone screen at ~1s (and photo-mode flash/reticle) interrupts gameplay, so gta_gamep"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 1197.0,
+    "score": 7.0,
+    "win_start": 1177.0,
+    "win_end": 1222.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Lucia gets a $290 neck tattoo at Black Spot Tattoo, then Foltyn realizes her hair completely covers it and he's spent all their money on an invisible tattoo.",
+    "why": "Perfect funny fail payoff - wasted all the money on a tattoo no one can see, with Foltyn's genuine shocked reaction.",
+    "found_at": "2026-12-09T01:20:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Sorry, doggy. Oh my gosh, excuse me. Oh wait, I can get a tattoo. Bro, this is the craziest day ever. Can I actually get a tattoo? Hello? Oh my goodness, we're getting a tattoo. Okay, let's get a tattoo on the neck maybe. Neck tat? Ooh, $300. Okay, I can only afford this one. Sorry, Jason, I spent all of our money. I'm an idiot. Oh my gosh, we can't even see the tattoo. The The hair covers it. no, I wasted a lot of money. I'm sorry, Jason. I'm so sorry. But all right, guys, that's gonna be it for today. The question is, can you live a normal life in GTA 6? I'm gonna say kinda, but kinda not, because in the beginning, it got crazy. Alright, but um, yeah, that's gonna be it for today. If you e",
+    "seen": {
+      "summary": "The streamer plays through various GTA 6 scenes including riding a bike, sitting in an office, and standing on a street.",
+      "events": [
+        "Player character rides a bicycle past a task checklist",
+        "Character sits in a chair in an office setting",
+        "Character stands in a room with a desk",
+        "Two characters stand by a blue car on a street",
+        "Streamer makes peace signs at camera"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "A clean, self-contained fail: $290 spent, tattoo bought on screen, then the hair swallows it and Foltyn's face sells the regret. Only weakness is the first 3 seconds are setup dialogue, so the hook text has to carry the scroll-stop.",
+      "hook": "He spent everything on an invisible tattoo",
+      "title": "Foltyn spent all their money on a tattoo nobody can see 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn buys Lucia a $290 neck tattoo at Black Spot Tattoo, then realizes her hair completely covers it after spending all their money on it.",
+      "start": 9.7,
+      "end": 21.89,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "NSFW content detected (score 0.85)"
   }
 ]

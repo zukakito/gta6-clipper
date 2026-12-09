@@ -1824,5 +1824,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-nys2tze22a0_534.mp4",
+    "title": "@FoltynFamily Foltyn watched a man die, then looted him for $7 💀",
+    "posted_at": "2026-12-09T01:27:37+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_offset": 515.9,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1KOGUwDkoL2GWDOyVCNoxif3YGehYuga8",
+    "ab_test": "length:B",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
