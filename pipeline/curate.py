@@ -96,6 +96,7 @@ Decide:
    "Crazy moment", "Epic car chase surprise", "Lost him, hilarious reaction", "Video tape mystery revealed"). Never use hype words (epic, hilarious, insane, crazy, wild, shock, mystery,
    surprise, revealed, chaos, huge, massive, giant, big win). No emojis, no clickbait, no spoilers of major story
    twists - never name a story character being killed, stabbed or betrayed in the hook or title.
+   Never joke about harassment, stalking or consent in the hook or title (no "no means...", "won't take no").
    GROUND IT IN THE TRANSCRIPT: only state events the streamer's own words, the on-screen game text or the frame
    description clearly confirm (if none of them shows a tank, a heist
    or the police, don't put them in the hook or title). Name a weapon, vehicle or
@@ -160,7 +161,7 @@ Current hook: {hook}
 Current title: {title}
 Transcript: {transcript}
 Rules: hook max 7 words, punchy and ironic but true; title under 70 chars, includes "{streamer}", ends with " #shorts". Never use these words:
-epic, hilarious, insane, crazy, wild, shock, mystery, surprise, revealed, chaos. No emojis in the hook; at most one
+epic, hilarious, insane, crazy, wild, shock, mystery, surprise, revealed, chaos. No harassment/consent jokes ("no means..."). No emojis in the hook; at most one
 (😭 or 💀) at the end of the title. No clickbait.
 Return JSON: {{"hook": str, "title": str}}"""
 
