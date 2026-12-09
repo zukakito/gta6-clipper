@@ -1838,5 +1838,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-nys2tze22a0_1067.mp4",
+    "title": "@FoltynFamily Foltyn told him to take a hint. He asked what a hint is 😭",
+    "posted_at": "2026-12-09T04:19:26+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_offset": 1059.9,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1LFMK1GbtYTSNXRA8fPlnGzgsLdK0fQxL",
+    "ab_test": "length:A",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
