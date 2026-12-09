@@ -1,36 +1,6 @@
 [
   {
     "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:AXjk2qZ8_7Y",
-    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
-    "vod_title": "Foltyn video AXjk2qZ8_7Y",
-    "t": 938.0,
-    "score": 9.0,
-    "win_start": 918.0,
-    "win_end": 963.0,
-    "src": "video",
-    "funny": 9.0,
-    "quote": "Right after a robbery his red supercar breaks down mid-escape, starts smoking and catches fire, crashes to a stop at an intersection, and he has to abandon it and steal a delivery moped at gunpoint.",
-    "why": "Million-dollar getaway car dying and burning up is an instant heist-gone-wrong payoff a stranger understands in two seconds, with his panicked reaction.",
-    "found_at": "2026-12-06T04:28:24+00:00",
-    "status": "rejected",
-    "vscan": true,
-    "heard": "Oh, no, there's a cop there. There's a cop there. Excuse me! Oh, my gosh. At least I said excuse me. You know, I'm a polite criminal. I'm not a thug, you know? If I'm gonna rob you, I'm gonna say please and thank you. You know what? The next robbery I do, I'm gonna be a little bit more polite. Oh, Oh, my gosh. Our car's breaking down. No. No, we can't be getting broken right now. Not good. No! We just ruined the car. Engine destroyed it. No. Oh, my gosh. It's on fire. No, look at at it. Dang it. Alright, whatever. Hey, buddy, gonna need this. Thank you. I'm so sorry. Oh Oh wait, what is this? Oh wait, this is a store. We accept food stamps. I don't know how much money they're gonna have, but",
-    "final": {
-      "overall": 7.0,
-      "stop_scroll": 7,
-      "payoff": 8,
-      "clarity": 9,
-      "reason": "A smoking supercar dying mid-escape then getting torched, followed by a polite gunpoint moped theft, reads instantly with zero context and lands a real ironic beat. Hook is only mildly punchy in the first 3s (\"our car's breaking down\"), and Foltyn's clips have underperformed here, so it's a solid bet rather than a lock.",
-      "hook": "Getaway car died. He said thank you.",
-      "title": "Foltyn's getaway car caught fire, so he politely stole a moped 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "rerun": true,
-    "reason": "too close to an existing clip from this VOD (<45s)"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
     "vod_id": "youtube:YeNnYuTw3v8",
     "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
     "vod_title": "Foltyn video YeNnYuTw3v8",
