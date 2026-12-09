@@ -57,9 +57,10 @@ Check:
    clip because it "looks like GTA V / GTA Online / RP".
 3. Is the picture clear enough to follow on a phone (not too dark, tiny or blurry)?
 4. Anything unsafe for advertisers (nudity, graphic gore or blood pools, drug references, hitting or insulting
-   someone as the punchline)? Does it reveal a story character's death (a spoiler)? Do the hook, headline bar or
-   title joke about harassment, stalking or consent (e.g. "no means...", "won't take no", "doesn't take rejection")?
-   Any of these makes brand_safe false.
+   someone as the punchline)? Does it reveal a story character's death (a spoiler)? Does the WORDING of the hook,
+   headline bar or title joke about consent (e.g. "no means...", "won't take no", "no means try harder")?
+   Any of these makes brand_safe false. Judge only the wording for this last point: a funny moment where an NPC
+   pesters a character who tells it to leave is fine when the text just describes what happens.
    Ordinary game outfits (tank tops, bare arms or back, shorts) are not nudity.
 5. Would a stranger scrolling Shorts understand and enjoy it? Score 1-10.
 6. Weapon wheel, inventory wheel or other game HUD overlay: {hud_ask} Set "hud_covers_payoff" true if it hides or

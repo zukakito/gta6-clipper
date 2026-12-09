@@ -96,7 +96,7 @@ Decide:
    "Crazy moment", "Epic car chase surprise", "Lost him, hilarious reaction", "Video tape mystery revealed"). Never use hype words (epic, hilarious, insane, crazy, wild, shock, mystery,
    surprise, revealed, chaos, huge, massive, giant, big win). No emojis, no clickbait, no spoilers of major story
    twists - never name a story character being killed, stabbed or betrayed in the hook or title.
-   Never joke about harassment, stalking or consent in the hook or title (no "no means...", "won't take no").
+   Never word the hook or title as a consent joke (no "no means...", "won't take no").
    GROUND IT IN THE TRANSCRIPT: only state events the streamer's own words, the on-screen game text or the frame
    description clearly confirm (if none of them shows a tank, a heist
    or the police, don't put them in the hook or title). Name a weapon, vehicle or
