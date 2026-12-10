@@ -1801,7 +1801,7 @@
     "first_seen": "2026-11-22T05:38:49+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "ritmo-salsa": {
     "name": "RITMO SALSA",
@@ -2474,7 +2474,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
@@ -2636,8 +2636,7 @@
     "budget_left_usd": 12000,
     "platforms": [
       "instagram",
-      "tiktok",
-      "x"
+      "tiktok"
     ],
     "apply_first": false,
     "streamer": null,
@@ -2646,7 +2645,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "newsdaddy": {
     "name": "NewsDaddy",
@@ -2687,7 +2686,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "rexxlife-raj-handful-of-diamond-rings-gta-6": {
     "name": "RexxLife Raj \"Handful of Diamond Rings\" GTA 6",
@@ -3127,7 +3126,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "the-clip-ship": {
     "name": "The Clip Ship",
@@ -3146,7 +3145,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "phonknight": {
     "name": "Phonknight",
@@ -3704,7 +3703,7 @@
     "first_seen": "2026-11-27T08:03:51+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-10T18:32:59+00:00"
+    "last_seen": "2026-12-10T20:07:03+00:00"
   },
   "2-500-skiimasktimmy-streamer-campaign": {
     "name": "$2,500 SkiiMaskTimmy Streamer Campaign",
@@ -3842,7 +3841,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-10T18:32:59+00:00"
+    "last_seen": "2026-12-10T20:07:03+00:00"
   },
   "7-500-silky-pool-campaign": {
     "name": "$7,500 Silky Pool Campaign",
@@ -4185,7 +4184,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-10T18:32:59+00:00"
+    "last_seen": "2026-12-10T20:07:03+00:00"
   },
   "clipping-hall-of-fame": {
     "name": "Clipping Hall of Fame",
@@ -4301,12 +4300,11 @@
     "name": "$5,000 Lacy 30 Day Campaign (Twitter/X)",
     "host": "Reach",
     "board": "content_rewards",
-    "type": "unknown",
+    "type": "pool",
     "cpm": 3.0,
     "budget_left_usd": 5000,
     "platforms": [
-      "x",
-      "twitter"
+      "x"
     ],
     "apply_first": false,
     "streamer": "Lacy",
@@ -4315,7 +4313,7 @@
     "first_seen": "2026-11-28T10:30:47+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-10T15:00:06+00:00"
+    "last_seen": "2026-12-10T20:07:03+00:00"
   },
   "4k-budget-motion-clipping": {
     "name": "$4k Budget Motion Clipping",
@@ -4432,7 +4430,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "lxnder": {
     "name": "LXNDER",
@@ -5171,7 +5169,7 @@
     "first_seen": "2026-11-29T23:51:34+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "ruckus-gta-6": {
     "name": "Ruckus | GTA 6",
@@ -6095,7 +6093,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.65,
-    "budget_left_usd": 59751,
+    "budget_left_usd": 59127,
     "platforms": [
       "youtube",
       "tiktok",
@@ -6110,7 +6108,7 @@
     "first_seen": "2026-12-03T02:24:59+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-10T18:32:59+00:00"
+    "last_seen": "2026-12-10T20:07:03+00:00"
   },
   "gta-vi-what-city-music-campaign": {
     "name": "GTA VI \"What City\" Music Campaign",
@@ -6272,7 +6270,7 @@
     "first_seen": "2026-12-03T15:35:33+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "grailbet": {
     "name": "Grailbet",
@@ -7270,7 +7268,7 @@
     "board": "clipster",
     "type": "cpm",
     "cpm": 0.75,
-    "budget_left_usd": 3000,
+    "budget_left_usd": 3100,
     "platforms": [
       "tiktok",
       "instagram",
@@ -7283,7 +7281,7 @@
     "first_seen": "2026-12-08T10:39:02+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "bloxclips-new-marvel-contest-of-champions-gaming": {
     "name": "BloxClips New Marvel Contest of Champions [GAMING]",
@@ -7319,7 +7317,7 @@
     "first_seen": "2026-12-08T21:00:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "bloxclips-marvel-contest-of-champions-gaming": {
     "name": "BloxClips Marvel Contest of Champions [GAMING]",
@@ -7561,7 +7559,7 @@
     "first_seen": "2026-12-09T10:55:26+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "issues": {
     "name": "ISSUES",
@@ -7580,7 +7578,7 @@
     "first_seen": "2026-12-09T10:55:26+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   },
   "lasik": {
     "name": "Lasik",
@@ -7740,6 +7738,6 @@
     "first_seen": "2026-12-10T16:44:58+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T16:44:58+00:00"
+    "last_seen": "2026-12-10T20:06:31+00:00"
   }
 }
