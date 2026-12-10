@@ -1,52 +1,5 @@
 [
   {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:fznITeFkaUk",
-    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
-    "vod_title": "Foltyn video fznITeFkaUk",
-    "t": 948.0,
-    "score": 9.0,
-    "win_start": 927.0,
-    "win_end": 973.0,
-    "src": "video",
-    "funny": 9.0,
-    "quote": "Men in a black SUV confront Lucia at night and say she's not permitted to be there, then a UFO appears overhead, shoots/beams the SUV and it explodes in flames while she shoots back",
-    "why": "Aliens suddenly intervene to protect the player and blow up the SUV hunting her - instant absurd payoff a stranger gets with no context, sold by Foltyn screaming that the aliens are protecting him",
-    "found_at": "2026-12-07T16:49:53+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "That was crazy. So now I'm pretty sure we should be able to get the dream. Whoa, what is this? What is this? You're not permitted to be here. People in black SUVs. Whoa. Oh. What is happening right now? Whoa. Oh my gosh. The aliens are protecting me. Okay. Okay. Okay. I did not ask for that. You did not have to do that for me. Thank you. I I appreciate you. die. Okay. Why did I think I could shoot down an alien tower? Buddy, you're done for. Actually, we'll shoot him in the kneecap. Sorry, bro. Oh, the aliens left me! Wait, who am I getting shot by? Bro, come on. Get off me. We're literally one shot. We're one shot. Okay, we gotta get the heck out of here. But guys, that was awesome. We actu",
-    "seen": {
-      "summary": "Player engages in a nighttime firefight, shooting at a car and a drone before taking damage.",
-      "events": [
-        "Player shoots at a car causing it to explode",
-        "Player shoots at a drone with lights",
-        "Player takes damage and screen turns red"
-      ],
-      "action": 3,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 8.0,
-      "stop_scroll": 8,
-      "payoff": 8,
-      "clarity": 8,
-      "reason": "UFO lights + burning SUV are on screen immediately and Foltyn's 'the aliens are protecting me / I did not ask for that' reaction lands inside the first 6 seconds, so a stranger gets the absurd payoff with zero context. Short, visual, and self-explanatory — the kind of moment that beats 2K views.",
-      "hook": "Aliens blew up the SUV for me",
-      "title": "Foltyn didn't ask the aliens to save him 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "rerun": true,
-    "judge": {
-      "score": 9,
-      "what_happens": "A UFO appears over the black SUV and blows it up in flames while the player shoots back. Foltyn reacts that the aliens are protecting him, saying he did not ask for that and thanking them.",
-      "start": 14.1,
-      "end": 25.56,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
     "campaign_id": "dasgasd3m-ruckus",
     "vod_id": "kickvod:01a253df-35f8-7741-a24a-64df9b78a7b1",
     "vod_url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1#__youtubedl_smuggle=%7B%22availability%22%3A+%22public%22%7D",
