@@ -3849,7 +3849,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T10:21:09+00:00"
+    "last_seen": "2026-12-11T18:59:46+00:00"
   },
   "7-500-silky-pool-campaign": {
     "name": "$7,500 Silky Pool Campaign",
@@ -3875,12 +3875,12 @@
     "last_seen": "2026-12-11T17:37:38+00:00"
   },
   "motion-clipping-stream-house-la-clipping": {
-    "name": "Motion Clipping Stream House LA Clipping",
+    "name": "Motion Clipping – Stream House LA Clipping",
     "host": "Motion Clipping",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 1053,
+    "budget_left_usd": 1043,
     "platforms": [
       "youtube",
       "tiktok",
@@ -3895,7 +3895,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T18:59:46+00:00"
   },
   "burst-clipping-fr-7-000-bichou-miami-gta-6": {
     "name": "Burst Clipping – FR $7,000 BICHOU MIAMI GTA 6",
@@ -4196,7 +4196,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T18:59:46+00:00"
   },
   "clipping-hall-of-fame": {
     "name": "Clipping Hall of Fame",
@@ -4365,7 +4365,7 @@
     "name": "YourRAGE $7,500 Pool Campaign",
     "host": "YourRAGE",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "pool",
     "cpm": 3.0,
     "budget_left_usd": 7500,
     "platforms": [
@@ -4382,7 +4382,7 @@
     "first_seen": "2026-11-28T11:28:33+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T18:59:46+00:00"
   },
   "all-again": {
     "name": "All Again",
@@ -6105,7 +6105,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 53653,
+    "budget_left_usd": 50388,
     "platforms": [
       "youtube",
       "tiktok",
@@ -6120,7 +6120,7 @@
     "first_seen": "2026-12-03T02:24:59+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T18:59:46+00:00"
   },
   "gta-vi-what-city-music-campaign": {
     "name": "GTA VI \"What City\" Music Campaign",
