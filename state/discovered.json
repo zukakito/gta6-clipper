@@ -3675,11 +3675,7 @@
     "cpm": 3.0,
     "budget_left_usd": 9000,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
     "apply_first": false,
     "streamer": "Jason",
@@ -3688,7 +3684,7 @@
     "first_seen": "2026-11-27T08:03:51+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "20-000-core-pool-campaign": {
     "name": "$20,000 CORE Pool Campaign",
@@ -3832,15 +3828,11 @@
     "name": "$25,000 Lacy 30 Day Campaign",
     "host": "Lacy",
     "board": "content_rewards",
-    "type": "pool",
+    "type": "cpm",
     "cpm": 3.0,
     "budget_left_usd": 25000,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
     "apply_first": false,
     "streamer": "Lacy",
@@ -3849,7 +3841,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T18:59:46+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "7-500-silky-pool-campaign": {
     "name": "$7,500 Silky Pool Campaign",
@@ -3875,18 +3867,14 @@
     "last_seen": "2026-12-11T17:37:38+00:00"
   },
   "motion-clipping-stream-house-la-clipping": {
-    "name": "Motion Clipping – Stream House LA Clipping",
+    "name": "Motion Clipping Stream House LA Clipping",
     "host": "Motion Clipping",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 1043,
+    "budget_left_usd": 1040,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
     "apply_first": false,
     "streamer": null,
@@ -3895,7 +3883,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T18:59:46+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "burst-clipping-fr-7-000-bichou-miami-gta-6": {
     "name": "Burst Clipping – FR $7,000 BICHOU MIAMI GTA 6",
@@ -4365,15 +4353,11 @@
     "name": "YourRAGE $7,500 Pool Campaign",
     "host": "YourRAGE",
     "board": "content_rewards",
-    "type": "pool",
+    "type": "cpm",
     "cpm": 3.0,
     "budget_left_usd": 7500,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
     "apply_first": false,
     "streamer": "YourRAGE",
@@ -4382,7 +4366,7 @@
     "first_seen": "2026-11-28T11:28:33+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T18:59:46+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "all-again": {
     "name": "All Again",
@@ -6082,13 +6066,9 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 429,
+    "budget_left_usd": 425,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
     "apply_first": false,
     "streamer": "Music",
@@ -6097,7 +6077,7 @@
     "first_seen": "2026-12-03T02:24:59+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "tjr-100-000-clipping-campaign": {
     "name": "TJR $100,000 Clipping Campaign",
@@ -6105,13 +6085,9 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 50388,
+    "budget_left_usd": 48035,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
     "apply_first": false,
     "streamer": "TJR",
@@ -6120,7 +6096,7 @@
     "first_seen": "2026-12-03T02:24:59+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-11T18:59:46+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "gta-vi-what-city-music-campaign": {
     "name": "GTA VI \"What City\" Music Campaign",
@@ -6128,13 +6104,9 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.35,
-    "budget_left_usd": 285,
+    "budget_left_usd": 283,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
     "apply_first": false,
     "streamer": "Music",
@@ -6143,7 +6115,7 @@
     "first_seen": "2026-12-03T04:51:55+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "the-clip-ship-gta-vi-clips-memes-310babii-audio-campaign": {
     "name": "The Clip Ship GTA VI - Clips/Memes - 310babii | Audio Campaign",
@@ -6796,11 +6768,11 @@
   },
   "gta-6-music-clipping-campaign": {
     "name": "GTA 6 Music Clipping Campaign",
-    "host": "Music Promo Clippers",
+    "host": "ClipHaus",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 802,
+    "budget_left_usd": 4000,
     "platforms": [
       "youtube"
     ],
@@ -6811,7 +6783,7 @@
     "first_seen": "2026-12-05T03:41:56+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T21:44:57+00:00"
   },
   "gta-vi-vampira-music-campaign": {
     "name": "GTA VI \"Vampira\" Music Campaign",
@@ -6830,7 +6802,7 @@
     "first_seen": "2026-12-05T09:00:00+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "motion-clipping-stream-house-la-clipping-4k-budget": {
     "name": "Motion Clipping | Stream House LA Clipping $4k Budget",
@@ -7227,7 +7199,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 1.1,
+    "budget_left_usd": 3000,
     "platforms": [
       "youtube"
     ],
@@ -7238,7 +7210,7 @@
     "first_seen": "2026-12-08T05:41:53+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-11T15:42:50+00:00"
+    "last_seen": "2026-12-11T21:44:57+00:00"
   },
   "oxillery-clips-meow": {
     "name": "Oxillery Clips (meow)",
@@ -7337,7 +7309,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 2.0,
-    "budget_left_usd": 5158,
+    "budget_left_usd": 4980,
     "platforms": [
       "youtube"
     ],
@@ -7348,7 +7320,7 @@
     "first_seen": "2026-12-08T22:01:53+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "gta-6-music-clipping-campaign-placements": {
     "name": "GTA 6 Music Clipping Campaign – Placements",
@@ -7494,18 +7466,14 @@
     "last_seen": "2026-12-09T06:20:51+00:00"
   },
   "15-000-core-gaming-campaign": {
-    "name": "$15,000 CORE GAMING Campaign",
+    "name": "$15,000 CORE Gaming Campaign",
     "host": "CORE Gaming",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 16858,
+    "budget_left_usd": 7411,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
     "apply_first": false,
     "streamer": "CORE",
@@ -7514,7 +7482,7 @@
     "first_seen": "2026-12-09T06:20:51+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-11T17:37:38+00:00"
+    "last_seen": "2026-12-11T21:44:22+00:00"
   },
   "clipping-hall-of-fame-foltyn-gta-6-youtube": {
     "name": "Clipping Hall of Fame Foltyn GTA 6 (YouTube)",
