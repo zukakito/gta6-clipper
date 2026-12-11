@@ -1852,5 +1852,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-tfvvfmtmais_783.mp4",
+    "title": "@FoltynFamily Foltyn stole a car, then a stranger carjacked him 💀",
+    "posted_at": "2026-12-11T09:35:37+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=tfVvFMtMais",
+    "vod_offset": 773.8,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/178XajTT614luRbSC2hsTNXkU1vKpe8Dk",
+    "ab_test": "length:B",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

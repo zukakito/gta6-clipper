@@ -1083,5 +1083,195 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "NSFW content detected (score 0.85)"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:tfVvFMtMais",
+    "vod_url": "https://www.youtube.com/watch?v=tfVvFMtMais",
+    "vod_title": "Foltyn video tfVvFMtMais",
+    "t": 215.0,
+    "score": 9.0,
+    "win_start": 200.0,
+    "win_end": 240.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "A gang NPC confronts Lucia saying 'We met before, right? I want everything! You chose this,' then pulls a gun and starts shooting at Foltyn, forcing him to sprint away down the street.",
+    "why": "After slow following, a sudden NPC ambush and shooting is an unexpected payoff, with Foltyn panicking about being on the wrong block - strangers will watch to see if he escapes.",
+    "found_at": "2026-12-11T09:30:02+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "just yet. We're just gonna keep on following them until something happens, bro. We're gonna see something something happen. Trust me. What? Whoa, no, we never met before. What? What? Am I getting wrong right now? Okay. Oh, my gosh. Chill. Oh, my gosh. Oh, my gosh. Oh, my gosh. Oh, my gosh. I ended up on the wrong block. I'm in the wrong hood. Okay, we're running. We're running. We're running. I'm still following the guy in the blue shirt. See, guys, I told you. We're in the hood right now. gonna keep following these guys, though. We're gonna see where they're going. Wait, Wait, don't... Why are you guys scared of me? run from me. I was the one with the gun. Let's keep following him, though. ",
+    "seen": {
+      "summary": "A female character is seen walking and running through urban streets and past a gas station.",
+      "events": [
+        "Player character walks down a sidewalk",
+        "Player character runs down the center of a road",
+        "Player character runs along a curb near a gas station"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 5,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "Real ambush payoff: NPC confronts him, gun comes out, and his panic lines ('I ended up on the wrong block', 'I'm in the wrong hood') are quotable and instantly readable. Costs it points that the first ~7 seconds are just walking behind NPCs before anything happens, the same slow-setup pattern that sank earlier cuts.",
+      "hook": "Wrong block. Wrong hood. Wrong NPC.",
+      "title": "Foltyn followed NPCs until one pulled a gun 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn follows NPCs waiting for something to happen, then one confronts his character, pulls a gun and starts shooting, forcing him to sprint away while panicking that he ended up on the wrong block.",
+      "start": 0.5,
+      "end": 25.39,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Title and editor claim an NPC pulls a gun and starts shooting, but no gun, shooting or muzzle flash is ever visible. Only a brief NPC confrontation with a 'GIVE MONEY' prompt and the character sprinting away panicking about the wrong hood is shown, after a dull following/walking segment. The promise"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:tfVvFMtMais",
+    "vod_url": "https://www.youtube.com/watch?v=tfVvFMtMais",
+    "vod_title": "Foltyn video tfVvFMtMais",
+    "t": 783.0,
+    "score": 9.0,
+    "win_start": 766.0,
+    "win_end": 808.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He steals a white sedan to follow gang members, then a random NPC climbs into the back seat, puts a gun to Lucia's head and forces her to drive and run a red light while Foltyn panics in his webcam.",
+    "why": "Absurd random carjacking in the middle of a car steal - a heist going completely wrong with a gun to his head and Foltyn genuinely freaking out, strangers will stay to see if he escapes.",
+    "found_at": "2026-12-11T09:30:02+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Are these gang members? Oh, they littered! They littered! Oh, they're getting in the car. They're They're getting in the car. No, I don't have a car. don't have a car. Wait. Why could you steal this car? Nice. All right, we're gonna follow these people. See where they're going. All right, let's hurry up. Do this. Thank you. Wait, what the... Hey! What the... I need you to stay calm and drive. What is happening? Stay calm and drive. What What is happening right now? my gosh! Why is there a gun to my head? Bro! Guys, what do I do? What do I do? What the heck? What the heck? What's your name? Lucia. What is happening? Can I just get out the car? Hey, hey, hey. Don't be stupid. He's hitting me. ",
+    "seen": {
+      "summary": "A character walks to a parked car, drives away at night, and encounters a red screen event with a meme overlay.",
+      "events": [
+        "Female character walks on sidewalk",
+        "Character enters a silver sedan",
+        "Player drives the car down the street",
+        "Red screen effect appears with a dog meme overlay"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "Strong absurd moment: a random NPC carjacks during a car steal, gun visible, streamer genuinely panics. First 3s are setup, but the hook text can carry it; payoff is real and clear enough.",
+      "hook": "He stole a car, then got carjacked",
+      "title": "Foltyn stole a car, then a stranger carjacked him 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn steals a white sedan to follow people, then a man climbs into the back seat, puts a gun to Lucia's head and tells her to stay calm and drive. Foltyn panics, asking why there's a gun to his head and what to do.",
+      "start": 7.8,
+      "end": 31.12,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:tfVvFMtMais",
+    "vod_url": "https://www.youtube.com/watch?v=tfVvFMtMais",
+    "vod_title": "Foltyn video tfVvFMtMais",
+    "t": 950.0,
+    "score": 8.0,
+    "win_start": 935.0,
+    "win_end": 975.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Foltyn is following a motorcyclist on an empty road calling him boring, then the rider suddenly runs straight into a car, blood splatters Foltyn's white sedan, and the rider gets back on his bike and ",
+    "why": "Perfect ironic payoff seconds after he says the guy is boring - a sudden wild NPC crash, blood on the car, and the rider nonchalantly getting up and leaving, with Foltyn's shocked 'are you okay?' reac",
+    "found_at": "2026-12-11T09:30:02+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "oh my goodness oh look at him what is he doing oh my gosh move uh oh he's making a u-turn wait where where are you going why are you turning around where are you going okay i'm not glad this guy's boring bro this guy's so boring oh my gosh oh my gosh are you okay what is he gonna do oh my gosh are you okay i literally just said he was boring and then he just runs right into a car he's just getting back on and he's just gonna go drive okay um nice all right you know i'm done following gang or hood people uh but so yeah that it was a pretty interesting day not gonna lie uh we got a",
+    "seen": {
+      "summary": "The player drives a white sedan at night, exits to walk on the road, and is approached by a motorcycle before a green screen flash.",
+      "events": [
+        "Player drives a white sedan on a highway",
+        "Player exits the vehicle and walks on the road",
+        "A motorcycle approaches the player",
+        "Screen flashes green"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The ironic setup (\"boring bro this guy's so boring\") lands seconds before a real crash and Foltyn's genuine \"are you okay?\" — a clean setup-payoff in 12s. But it's dark night footage where the crash reads as smoke and headlights rather than a clear impact, and the frames don't show the blood or the rider riding off, so the payoff is softer than the scout's description implies.",
+      "hook": "He called the rider boring. Then this",
+      "title": "Foltyn called a rider boring and instantly regretted it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn follows a motorcyclist and calls him boring, then the rider runs straight into a car. Foltyn reacts with a shocked 'are you okay?' as the crash happens on the road.",
+      "start": 12.0,
+      "end": 23.5,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: No rider crash into a car is visible. The bottom half is dark night driving with tiny distant cars, then walking on foot; the motorcycle collision/wreck is never clearly shown, so the 'called him boring, then this / instantly regretted it' payoff is unsupported and cannot be followed on a phone. [fa"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:tfVvFMtMais",
+    "vod_url": "https://www.youtube.com/watch?v=tfVvFMtMais",
+    "vod_title": "Foltyn video tfVvFMtMais",
+    "t": 634.0,
+    "score": 7.0,
+    "win_start": 619.0,
+    "win_end": 659.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Two NPCs in a parking lot just stand there doing nothing, he complains they are boring and starts slapping/punching them until they ragdoll flat on the ground.",
+    "why": "Funny ragdoll beatdown of useless idle NPCs with his genuine laugh - a short, shareable GTA NPC moment.",
+    "found_at": "2026-12-11T09:30:02+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "something. Yeah, get slapped. Yeah, get slapped. What's up? What's up? What's up? Get out of here. You You guys are boring. You're doing nothing. Okay, sorry. Sorry, I'm out. I'm out. Sorry, I lost my temper right there. Oh my gosh, we got the cops on us again. What does it say? XXL XXL booty queens? Oh, nah. Let's keep it pushing. Let's keep it pushing. Okay, more people right here, but they're just doing nothing. I want to follow them. Okay, there's people posted up over here doing nothing. Wait, what is that guy doing on the floor? Wait, you guys see that guy? Are you good? Should I talk to him? You taking a nap?",
+    "seen": {
+      "summary": "The player character runs through nighttime city streets, punching a pedestrian in a parking lot before moving to a sidewalk.",
+      "events": [
+        "Player character punches a pedestrian",
+        "Pedestrian falls to the ground",
+        "Player runs past a gas station",
+        "Player approaches a street vendor cart"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The ragdoll beatdown is on screen in the first second (two NPCs flat on the pavement) and his 'I lost my temper' apology lands as a real punchline, so it reads instantly with zero context. It's a solid, short, shareable GTA NPC moment, but the actual slaps happen before the cut starts and the last 4 seconds drift into a cop chase, so it's a good-not-great bet rather than a 2K+ lock.",
+      "hook": "He called them boring. Then he snapped",
+      "title": "Foltyn called two NPCs boring and instantly regretted it 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "In a parking lot Foltyn confronts two NPCs standing and doing nothing, calls them boring, then slaps/punches them until they ragdoll flat on the ground before apologising that he lost his temper.",
+      "start": 8.52,
+      "end": 19.53,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook matches - he calls NPCs boring and punches them flat then apologises - and gameplay is clear, but brand_safe fails because insulting and hitting the NPCs is the punchline celebrated by the hook. [failed: brand_safe]"
   }
 ]

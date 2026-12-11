@@ -108,9 +108,9 @@
     ]
   },
   "last_scout": "2026-12-11T08:36:46+00:00",
-  "last_run": "2026-12-11T08:36:47+00:00",
-  "run_seconds": 40,
-  "made_this_run": 0,
+  "last_run": "2026-12-11T09:39:57+00:00",
+  "run_seconds": 943,
+  "made_this_run": 1,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "foltyn-gta6"
@@ -124,6 +124,6 @@
   "rerun_made": 1,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
   "rescan_audio_fail_v1": "2026-12-01T11:37:28+00:00",
-  "last_inbox": "2026-12-09T01:34:13+00:00",
+  "last_inbox": "2026-12-11T09:39:57+00:00",
   "inbox_made": 1
 }
