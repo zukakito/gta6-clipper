@@ -1,7 +1,7 @@
 {
   "scout": {
-    "checked_at": "2026-12-11T04:20:22+00:00",
-    "new": 2,
+    "checked_at": "2026-12-11T06:18:03+00:00",
+    "new": 0,
     "known": 433,
     "youtube_open": 179,
     "needs_review": [
@@ -96,7 +96,7 @@
       "Funnel Clips Community BrettLiftsXP Fortnite Infinite",
       "Meldr Clipping \"White Basil\"",
       "$10,000 Ohnepixel x Caedrel Campaign",
-      "$15,000 CORE GAMING Campaign",
+      "$15,000 CORE Gaming Campaign",
       "Clipping Hall of Fame Foltyn GTA 6 (YouTube)",
       "Verge Records Sammer - No Te Alcanzan (GTA VI)",
       "CXMXLOT",
@@ -107,9 +107,9 @@
       "The Clip Ship (multi-platform)"
     ]
   },
-  "last_scout": "2026-12-11T04:20:22+00:00",
-  "last_run": "2026-12-11T04:20:23+00:00",
-  "run_seconds": 329,
+  "last_scout": "2026-12-11T06:18:03+00:00",
+  "last_run": "2026-12-11T06:18:04+00:00",
+  "run_seconds": 47,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
