@@ -1922,5 +1922,47 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-sz1dx4h2ldg_468.mp4",
+    "title": "@FoltynFamily Foltyn apologized to the woman he drowned in GTA 6 😭",
+    "posted_at": "2026-12-12T10:43:40+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_offset": 447.3,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1-q5J8FALhQDZp6InBPI23XVwZx5Hhg1L",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-sz1dx4h2ldg_1095.mp4",
+    "title": "@FoltynFamily Foltyn called it a clean robbery, then checked the loot 💀",
+    "posted_at": "2026-12-12T10:46:49+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_offset": 1088.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1kIlz2LA8egTGuYsoRw4hoQf5RgmhFCkH",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-sz1dx4h2ldg_184.mp4",
+    "title": "@FoltynFamily Foltyn says sorry to the homeowner he just shot 💀",
+    "posted_at": "2026-12-12T10:48:57+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Sz1Dx4h2ldg",
+    "vod_offset": 168.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1A78OZd_EFDMrD6YX-1AJvTFNn_mg4gHg",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
