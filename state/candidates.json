@@ -322,5 +322,401 @@
       "end": 21.83,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:AXjk2qZ8_7Y",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_title": "Foltyn video AXjk2qZ8_7Y",
+    "t": 520.0,
+    "score": 9.0,
+    "win_start": 505.0,
+    "win_end": 545.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Driving the red supercar toward a raised drawbridge, Foltyn says they're jumping it, the car launches off the ramp, flies high over the city between skyscrapers and lands on the other side still drivi",
+    "why": "Absurd physics spectacle with no context needed - a car flying over a city is instantly shareable and Foltyn's screaming reaction sells it.",
+    "found_at": "2026-12-12T07:20:54+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Leave, leave, leave. Okay, let's open this. Okay, open this. Okay, now we shoot here. Headshot. Reload, reload, reload. Headshot. Okay, we're out of here. Baby, yes. Oh my gosh. All right, we're out of here. We're out of here. We're out of here. Okay, oh my gosh. I crushed it. Go, Go, go, go, go. gotta get the heck out of here. Where do I go now? Where do I go now? Okay, wait, wait, wait. I I know, wait. Stash bags you're carrying or any in your trunk may be lost if you don't escape the cops. we gotta escape the cops. I know the perfect area, guys. Because Because I think if we go over here, hold on. we drop it at Donnie's trailer, he's going to give us the money. Yes. We're making money, bo",
+    "seen": {
+      "summary": "A character walks through a gate, followed by a red sports car crashing into a fence and then driving on a highway.",
+      "events": [
+        "Character walks through a metal gate",
+        "Red sports car crashes into a fence",
+        "Red sports car drives down a highway",
+        "Tutorial text overlays appear on screen"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Scout's claimed drawbridge jump/flying over city at ~15s is not in frames or transcript: at ~15s he is exiting a gate in the red car, and at 37.5s he only says 'Oh, the bridge is up' / 'No, no' with no jump or payoff before window ends. Rest is plain shooting/driving and a mission-plan explanation needing outside context, with no self-contained setup-moment-reaction scoring 7+.",
+    "judge": {
+      "score": 4,
+      "what_happens": "Foltyn shoots in a driveway, gets into a red supercar and drives while explaining he needs to escape cops and drop stash bags at Donnie's trailer for money. The window ends when he notices the bridge is up, with no jump, flight or landing shown.",
+      "start": 0,
+      "end": 0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:AXjk2qZ8_7Y",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_title": "Foltyn video AXjk2qZ8_7Y",
+    "t": 99.0,
+    "score": 8.0,
+    "win_start": 74.0,
+    "win_end": 124.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Player points a gun at a grandma on a mobility scooter to rob her, she immediately flees at full speed down the sidewalk and across a road, he chases her on foot, catches her at a crosswalk, pulls her",
+    "why": "Absurd weird NPC - an elderly woman on a scooter outruns an armed robber, with Foltyn's genuine shocked reaction that she's actually fast. Instantly shareable and visual.",
+    "found_at": "2026-12-12T07:20:54+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "dollars. Okay, this is gonna be a lot harder than I thought. Are you serious? Okay, maybe Granny has a lot more money, you know, because old people usually have more money. Hey, Granny, give me money. Give me money. I need money. Granny, do not try to run from me. I mean, roll away. Nah, Granny, I'm sorry. I'm not letting you get away with this. I need money. Oh my gosh, why is she actually fast? Wait, she's actually moving. Hey, Granny. Granny. Oh my gosh. Stop it. Stop being so fast. Come on. I need money. How much money? Come on. How much money did I get? Wait, what? I got... I didn't even get money oh my gosh oh you know what it is it's because we're in the poor area right now we need to",
+    "seen": {
+      "summary": "The player character runs through a suburban area, aims a pistol at a pedestrian in a wheelchair, and briefly opens the map.",
+      "events": [
+        "Player character aims a pistol at a person in a wheelchair",
+        "Player character runs along a sidewalk",
+        "Player opens the map interface"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "The gun-to-grandma setup is instantly readable and the payoff (she outruns him, he gets nothing, his genuine 'why is she actually fast?') lands as a real laugh; frames confirm the chase, the scooter and his face are all on screen.",
+      "hook": "He thought old people carry cash",
+      "title": "Foltyn tried to rob a grandma and she outran him 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn targets an elderly woman on a mobility scooter, thinking old people have more money, and demands money at gunpoint. She flees at full speed, he chases her on foot and catches her at a crosswalk, but gets almost no money and reacts in shock at how fast she was.",
+      "start": 3.0,
+      "end": 31.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:AXjk2qZ8_7Y",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_title": "Foltyn video AXjk2qZ8_7Y",
+    "t": 666.0,
+    "score": 8.0,
+    "win_start": 642.0,
+    "win_end": 691.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He sells the stash bag for +$2,800 with a green money/confetti explosion at Donnie's trailer, then checks his buckme phone and his Checking Account is $0, freaking out over Donnie's 'Thx amigo' text.",
+    "why": "Instant twist: a $2,800 mission pays out then his bank is empty - a stranger wants to see if Donnie scammed him and his genuine meltdown.",
+    "found_at": "2026-12-12T07:20:54+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Oh, mission accomplished, baby. Yes. Wait, why do I have zero dollars? What just happened? Where'd my money go? Why do I have zero dollars? Wait, whoa, whoa, whoa, what happened? Hold on, let me check my bank account. Did it go straight to the bank? What happened? Where's my money? Are you joking? Donnie put eye emoji. Did Did you rob me, Donnie? the money? He said, thanks, amigo. You find anything else, I mean, anything, you bring it to me. No, no, no, no, where's my money? All right, that's it. Time to rob some gas stations, okay? Maybe that'll help us get some money. I don't know, but this is not good. We only have 30 minutes left to the challenge. This is really not good. All right, here",
+    "seen": {
+      "summary": "Streamer walks, uses phone, drives a red sports car, and enters a store.",
+      "events": [
+        "Player walks on a dirt road",
+        "Player uses in-game phone",
+        "Player drives a red sports car",
+        "Player enters a convenience store"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "Genuine meltdown with a real twist (mission done, account empty, Donnie's 'Thx amigo' text) and a funny exit line about robbing gas stations. Risk: the cut opens on 'mission accomplished' after the $2,800 sale, so the payout-vs-empty contrast the scout flagged may not be on screen, and the bank frame shown reads $600, not $0.",
+      "hook": "He finished the mission. His money didn't.",
+      "title": "Foltyn finished the mission and his bank was empty 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn celebrates finishing a mission, then checks his buckme phone and sees his checking account is $0. He reads Donnie's 'Thx amigo' text, asks if Donnie robbed him, and decides to rob gas stations to make money.",
+      "start": 0.0,
+      "end": 27.62,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook is supported by the mission accomplished celebration and the clear $0 BuckMe checking account reveal, and the picture is clear and brand-safe, but from about 11s to 24s the bottom half is phone and text-message screens rather than gameplay, so gta_gameplay fails. [HUD/weapon wheel in the first "
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:AXjk2qZ8_7Y",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_title": "Foltyn video AXjk2qZ8_7Y",
+    "t": 954.0,
+    "score": 8.0,
+    "win_start": 939.0,
+    "win_end": 979.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Right after a pawn-shop robbery his red supercar starts smoking, breaks down and bursts into flames on the highway, forcing him to abandon it.",
+    "why": "Instant heist-gone-wrong visual payoff - a million-dollar car turning into a fireball in seconds, with his panicked reaction.",
+    "found_at": "2026-12-12T07:20:54+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "destroyed it no oh my gosh it's on fire no look at it dang it all right whatever hey buddy i'm gonna gonna need this thank you i'm so sorry oh wait what is this oh wait this is a store we accept food stamps okay i don't know how much money they're gonna have but probably not that much uh hey buddy let me in break open come on break this open oh break it open yeah give me money give me money how much money oh my gosh wait why is it this is the richest store okay this is good have $2,000 now, guys. We have $2,000. All right. Back on the moped and back to robin'. Oh, Oh, wait. forgot. I had to be polite. Oh, no. I'm sorry. Okay. We're going to be polite right here. All right. Here Here we go. n",
+    "seen": {
+      "summary": "The player shoots a red car, robs a convenience store, and then rides away on a scooter.",
+      "events": [
+        "Player shoots a red sports car",
+        "Player enters a convenience store",
+        "Player robs the store register",
+        "Player rides a red scooter with a delivery box"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 4.0,
+      "stop_scroll": 5,
+      "payoff": 5,
+      "clarity": 8,
+      "reason": "The scout's flagged moment (supercar smoking, breaking down and burning on the highway) is not in this cut at all - the transcript and frames only show the food-stamp store robbery, so the promised visual payoff is missing. What's actually here is a clear but mild irony beat: he expects a poor store and pulls $2,000, which reads as a small 'no way' rather than a laugh, and the first 3 s ('oh wait, this is a store') is flat on its own.",
+      "hook": "He picked the poorest store to rob",
+      "title": "Foltyn robs a food stamp store, finds $2,000 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 7,
+      "what_happens": "Foltyn breaks into a store that accepts food stamps expecting little money, then is surprised to get $2,000 and calls it the richest store.",
+      "start": 7.9,
+      "end": 28.9,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "final judge 4: The scout's flagged moment (supercar smoking, breaking down and burning on the highway) is not in this cut at all - the transcript and frames only show the food-stamp store robbery, so the promised visual payoff is missing. What's actually here is a "
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:AXjk2qZ8_7Y",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_title": "Foltyn video AXjk2qZ8_7Y",
+    "t": 1016.0,
+    "score": 8.0,
+    "win_start": 998.0,
+    "win_end": 1041.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He bursts into Downtown Pawn at gunpoint shouting 'Give me the money now!' then immediately adds 'Please' and keeps saying 'Thank you' while the clerk hands over cash.",
+    "why": "The absurd polite-criminal bit is quotable and shareable - robbing at gunpoint but obsessively saying please and thank you.",
+    "found_at": "2026-12-12T07:20:54+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Okay, drive! Excuse me, guys. Excuse me. Hey, watch out, buddy. Oh, my gosh. The The cops are here. The cops are here. cops are here. Oh, no. Oh, no, guys. Bro, no, no, no. This This is not good. Okay, I kind of want to take all this money and put it in my stash because I kind of need money. Oh, no. We're in the slowest vehicle possible. Oh, please. I I don't want to get caught. lose all the money if I get caught. Watch out, cop. Watch out. Watch Watch Watch out. out. Bro, this moped does not go faster than 30 miles an hour. on! Oh, my gosh. No, no, no, no, engine damage, engine damage Okay, Okay, it's okay, it's okay, okay We're gonna steal this car and drive stealing this car and we're dri",
+    "seen": {
+      "summary": "A player rides a motorcycle through city streets, passing pedestrians and traffic before stopping near a red car.",
+      "events": [
+        "Player rides a motorcycle with a delivery box",
+        "Player passes a pedestrian in an orange shirt",
+        "Player rides under a highway overpass",
+        "Player stops next to a red car"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Scout's claimed shop robbery at gunpoint with please/thank you is not in the transcript or frames at second 18 - frames show a moped on the road with a police car, transcript is 'Oh, please. I don't want to get caught.' No shop, clerk or cash handover is shown, so that moment cannot be used. The actual window is extended slow driving with generic panic commentary and a late car steal, with no strong quotable payoff for a stranger, scoring below 7.",
+    "judge": {
+      "score": 6,
+      "what_happens": "Foltyn flees police on a slow moped, saying it will not go faster than 30 mph, then steals a car to keep driving.",
+      "start": 16.2,
+      "end": 39.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:AXjk2qZ8_7Y",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_title": "Foltyn video AXjk2qZ8_7Y",
+    "t": 261.0,
+    "score": 7.0,
+    "win_start": 246.0,
+    "win_end": 286.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Player robs a man on a motorcycle in the middle of a busy road, kicks him off the bike, the victim lands in traffic and a passing black SUV drives over him while the player kneels and loots his body o",
+    "why": "Wild ragdoll chaos - a robbery victim gets run over by traffic mid-robbery, a crazy GTA physics moment a stranger would rewatch and share.",
+    "found_at": "2026-12-12T07:20:54+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Walk away, and then time to rob some more grandmas. You know, while we rob people, let's go back into the no hat. So no hat and no glasses. Okay, here we go. All right, this guy only has a bike. He probably doesn't have a lot of money. Give me money. Give me money. Come on, come on. We We gotta hurry up, hurry up. my gosh. Jason is the Hulk. Okay, what money you got? What money you got? How much, how much, how much? 10 bucks. Okay, that's not bad. That's not bad. Sorry, guys. Give me money. Give me money. Give me money now. Come on, come on. Okay, how much you got? How much you got? You got $15. That's not bad. How much you got? Okay. He... What? He didn't have money. Alright. Put the gun aw",
+    "seen": {
+      "summary": "The player character is seen attacking pedestrians on a city street, including a cyclist and a man against a wall.",
+      "events": [
+        "Player character attacks a man on a bicycle",
+        "Player character attacks a pedestrian against a wall",
+        "Player character walks along a sidewalk"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The run-over lands mid-clip and is a genuine 'no way' physics moment, and the $10 punchline is a clean button; the first 3 s are a plain robbery setup with no strong tease, so it hooks on situation rather than a line. Closest analogue to the channel's hits (visible, self-explanatory chaos) but Foltyn's own clips have underperformed, so I'd bet mid-tier rather than top.",
+      "hook": "Never rob a man in traffic",
+      "title": "Foltyn robbed a biker and traffic had other plans 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn robs a biker in traffic, pulls him off the bike and loots him while a passing black SUV drives over the victim. He gets $10 and says that's not bad.",
+      "start": 8.5,
+      "end": 21.5,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook and title match: Foltyn confronts and pulls a biker off his bike in traffic, a black SUV drives over the victim, and he loots $10 saying that's not bad. It is clear GTA gameplay with no menu/map, no gore, nudity, drug or consent-joke wording, and the payoff is understandable and funny. [HUD/wea"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:AXjk2qZ8_7Y",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_title": "Foltyn video AXjk2qZ8_7Y",
+    "t": 591.0,
+    "score": 7.0,
+    "win_start": 576.0,
+    "win_end": 616.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He drives up on a street incident thinking someone is being robbed, then a completely naked male NPC is standing in the road and Foltyn freaks out asking the editor to blur it.",
+    "why": "Weird NPC in GTA 6 is inherently clip-worthy; naked guy plus genuine shocked reaction is funny and shareable out of context.",
+    "found_at": "2026-12-12T07:20:54+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Oh, this is new. Wait, they just added this in the game. Whoa, wait, I wait guys. They added Brickle in the game Wait, Wait, this is so cool. Okay. Excuse me guys. I have a mission to complete. I'm trying to get money. Excuse me. Excuse me. Excuse me what what's happening? Wait, I think we can save somebody is someone getting robbed over here. Wait, what's happening? Whoa, what is happening? Why is this guy naked editor blur that out? Oh my gosh, he was naked. He was actually naked. Okay. Yeah Let's just hurry up and go back to Donnie's place. Okay, finally, we hit the highway. Woo! We're going back to Donnie's. Cha-ching. We're getting that money. Okay, I'm not gonna lie. We We are mogging ",
+    "seen": {
+      "summary": "A red sports car drives through city streets and highways, eventually crashing into traffic and spinning out.",
+      "events": [
+        "Red sports car driving on highway",
+        "Red sports car colliding with traffic",
+        "Red sports car spinning out on a side street"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Rejected for nudity: the moment centres on a naked NPC and Foltyn's reaction to it. Rules require keep:false for any nudity or sexual content even if blurred or censored, so it cannot be used despite the strong reaction.",
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn drives toward a street incident thinking someone is being robbed, then encounters a naked male NPC in the road and reacts asking his editor to blur it.",
+      "start": 12.1,
+      "end": 25.5,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:AXjk2qZ8_7Y",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_title": "Foltyn video AXjk2qZ8_7Y",
+    "t": 796.0,
+    "score": 7.0,
+    "win_start": 780.0,
+    "win_end": 821.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He robs Hamlet Pawn at gunpoint, staff kneel and a customer tries to be a hero, he shoots them down and green cash bursts from the register for +$260 and +$130.",
+    "why": "Heist going wrong with a weird NPC intervening and an absurd green money explosion - chaotic robbery people share.",
+    "found_at": "2026-12-12T07:20:54+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Money's in there. Oh, oh, don't try to be a hero, Granny. Do not try to be a hero, Granny. I'm sorry, Granny. Okay, how do I get the money? How do I get the money? Come on, come on, come on. How How much money is it? Come on. Oh, yes, we're getting money now. Yes. Okay, we need to rob pawn shops. Okay, I'm robbing you now. Give me money. Seven bucks. Oh my gosh, he's broke. Hey, what is this? This armed security system? Okay, nice, nice, nice, nice. Give me money. Give me money. Give me money. Give me money. How much money is it? Okay, we got $13. We got $13. Not bad, not not bad. Okay, we gotta go. We gotta go. We gotta go. This is good, though. This is good. Okay, Let's find the next pawn ",
+    "seen": {
+      "summary": "The player robs a pawn shop, leaving a clerk on the floor, then drives a red sports car away.",
+      "events": [
+        "Player aims a rifle at a pawn shop clerk",
+        "Clerk is seen lying on the floor",
+        "Player drives a red sports car down a street"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 8,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The first second lands a genuinely funny, quotable line ('don't try to be a hero, Granny') over a visible robbery with a body on the floor, and it teases without spoiling; the payoff is a two-beat combo (cash burst from the register, then the 'he's broke' reaction to $7/$13). Slightly long at 26 s and the money explosion is mid-cut rather than the opener, but it's the kind of chaotic robbery beat that travels.",
+      "hook": "Don't try to be a hero, Granny",
+      "title": "Foltyn told Granny not to be a hero. She didn't listen 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn robs a pawn shop at gunpoint while Granny tries to be a hero and green cash bursts from the register. He then robs a man who only has $13, reacting that he's broke.",
+      "start": 0.0,
+      "end": 25.5,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:AXjk2qZ8_7Y",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_title": "Foltyn video AXjk2qZ8_7Y",
+    "t": 1078.0,
+    "score": 7.0,
+    "win_start": 1063.0,
+    "win_end": 1103.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Fleeing on a slow Hotbox delivery moped with cops shooting, the engine gets damaged, he crashes, then carjacks a red sedan at gunpoint and speeds off.",
+    "why": "Chaotic escape escalation - slowest vehicle, police shooting, crash and desperate carjacking in one run.",
+    "found_at": "2026-12-12T07:20:54+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Oh, he hit the tires. He hit the tires. Not good. Not Not good. good. You'll never take me alive. Haha, that cop crashed, dummy. Oh, wait. That's That's a Porsche car. That's a Porsche truck right there. car is actually really fast. So we're going to get out. Oh my gosh, that cop is coming. Whoa. Wow, there's so many people in this car. Get out, get out, get out, get out. Here we go. Nice. And we're out, we're out, we're out, we're out. Kick this guy out. Get out my car. See ya. Guys, I think we can escape. I think we can escape. I've escaped cops in real life before, so I'm a professional. That was a joke. Oh my gosh. We're driving on the wrong side of the road. Ooh, we can go right here. N",
+    "seen": {
+      "summary": "The player drives a red car and then a white SUV on a highway, passing a police car and construction cones.",
+      "events": [
+        "Player drives a red car",
+        "Player switches to a white SUV",
+        "Police car and officer visible on the road",
+        "Player drives through construction cones"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The Porsche carjack and the 'professional escapee / that was a joke' beat land and read instantly, but the flagged moped-crash-and-gunpoint-carjack second isn't in the transcript or frames - this cut is the Porsche carjack instead, and the first 3 s are just driving plus a cop crash, so the hook is only mildly curious.",
+      "hook": "Cop crashed. Then he spotted the Porsche",
+      "title": "Foltyn's getaway car came with passengers 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is fleeing cops when a cop crashes and he spots a fast Porsche truck. He carjacks the crowded truck, kicks the occupants out, jokes he's a professional escapee, and starts losing the cops.",
+      "start": 3.6,
+      "end": 33.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook and title are supported: streamer reacts to a cop crash, spots the silver Porsche SUV/truck, carjacks it to find multiple passengers inside and kicks them out before driving off. Gameplay is clear and continuous, no brand-unsafe content, and the crowded carjack plus professional escapee joke is"
   }
 ]

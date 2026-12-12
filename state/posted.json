@@ -1894,5 +1894,33 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-axjk2qz8-7y_99.mp4",
+    "title": "@FoltynFamily Foltyn tried to rob a grandma and she outran him 💀",
+    "posted_at": "2026-12-12T07:25:21+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_offset": 77.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1pxTz2CbgtFlVtFBiqfo_PHy4gWcYRyZ9",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-axjk2qz8-7y_796.mp4",
+    "title": "@FoltynFamily Foltyn told Granny not to be a hero. She didn't listen 💀",
+    "posted_at": "2026-12-12T07:37:50+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_offset": 780.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1bYOy9FPOsWXfBE-uwcwG1FjqD1hAG0GF",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
