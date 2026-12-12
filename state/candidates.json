@@ -955,5 +955,195 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "final judge 3: The only tease is 'excuse me' and the Miami-recognition talk, and the frames never show the scooter-vs-pedestrian ragdoll the scout flagged - it lands at the very last second (transcript ends mid-sentence at 'oh wait what is'), so the payoff is effec"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:TH3JptU3FFw",
+    "vod_url": "https://www.youtube.com/watch?v=TH3JptU3FFw",
+    "vod_title": "Foltyn video TH3JptU3FFw",
+    "t": 916.0,
+    "score": 8.0,
+    "win_start": 901.0,
+    "win_end": 941.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "A white pickup truck launches airborne over the highway and flies over their red Range Rover in traffic",
+    "why": "Absurd flying-vehicle physics glitch is an instant visual hook and both streamers react with open mouths",
+    "found_at": "2026-12-12T09:11:34+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "but like it ain't no bugatti oh my gosh that's why the range rover is good so here's the thing with with the sports cars you can't carry a lot of bags in them bags of money you can't steal that much money yeah you can only carry like two bags so if you're a real bank robber you need a truck g-wagon range rover yeah something like that makes sense that makes sense oh my god oh my god to rob here is this how they drive in miami anyway this is not how they drive in miami Definitely not like this. Oh, my goodness. See how smooth that was. All right, we're pulling up to the spot. We We only got like a mile left. you only have six minutes left of the challenge, too. Okay, this is not looking good.",
+    "seen": {
+      "summary": "The player drives a red car on a nighttime highway, passing a white van before the screen turns red.",
+      "events": [
+        "Player drives a red car on a highway",
+        "A white van passes the player's vehicle",
+        "Screen turns red indicating damage or death"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 4,
+      "payoff": 6,
+      "clarity": 7,
+      "reason": "First 3 s is mid-sentence car talk with no visual hook, and the flying-truck payoff only lands around 15 s in; the reaction ('oh my god') is genuine, but the attached frames show only the Range Rover and a passing truck, so the money shot isn't confirmed on screen. Reads like the 'long setup, payoff barely visible' cuts that flopped.",
+      "hook": "Not how they drive in Miami",
+      "title": "Foltyn explains getaway cars and Miami disagrees 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn explains sports cars cannot carry enough robbery bags so a truck or Range Rover is needed, then a white pickup flies over his Range Rover on the highway and they react, joking that is not how they drive in Miami.",
+      "start": 0.0,
+      "end": 30.6,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: No visible pickup flying over the Range Rover or other crazy Miami driving is shown - just straight night highway driving while Foltyn talks about getaway cars, with a white pickup only appearing as normal traffic in front at ~15s. The Miami line at the end has no visual payoff, so hook/title are no"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:TH3JptU3FFw",
+    "vod_url": "https://www.youtube.com/watch?v=TH3JptU3FFw",
+    "vod_title": "Foltyn video TH3JptU3FFw",
+    "t": 160.0,
+    "score": 7.0,
+    "win_start": 141.0,
+    "win_end": 185.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Nate sneaks into the Lombank back security office and headshots a guard, but the guard survives, gets back up and starts shooting back at him point-blank in the hallway",
+    "why": "Nate claimed he's the smoothest robber, then his stealth instantly turns into a shootout because the NPC ate a headshot, with Foltyn screaming 'this is not smooth'",
+    "found_at": "2026-12-12T09:11:34+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Oh my gosh. Oh, you're still alive? Oh no, this is not smooth! This is not smooth! Bro, ate the bullet. What the heck? Oh no! Wait, so is this good or bad? This is good. This is fine. No one has noticed us. We're We're good. Alright, so you lost some points on the smoothness. Not gonna lie, but safe is right here. That was smooth. 2, 9, 3, 5. Boom. Oh my gosh. Wait, so how much money's in here? Let's see. It's always different. That's $22,000. Oh my gosh! $27,000. $27,000. What? Oh, every time I steal money, steal like $5. Alright, there's some cigarettes on the table. We don't need that. We just walk out of here and I could get the money from the register, but to be honest, you don't get a ",
+    "seen": {
+      "summary": "The player aims a gun at a masked individual, enters a keypad code, and moves through an office environment.",
+      "events": [
+        "Player aims pistol at a man in a red mask",
+        "Player enters a code into a keypad",
+        "Player crouches behind a desk",
+        "Player walks through office hallway"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "The guard eating a headshot then shooting back is a strong no-way moment, and the $27,000 safe payout gives a clear end. The first seconds rely on the streamer's reaction, but the failed-smoothness hook is enough to hold.",
+      "hook": "Smoothest robber? The guard disagrees",
+      "title": "Foltyn's 'smooth' robbery hit a snag: one alive guard 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "A guard survives the shot and shoots back, ruining the smooth stealth, then the safe is opened and $27,000 is robbed.",
+      "start": 0.3,
+      "end": 25.72,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Guard is visibly alive and shoots back in first seconds, ruining stealth, then safe is opened and marked bills taken, matching hook/title. Gameplay is clear throughout with no map/menu/black screens, no nudity, graphic gore, drug or consent-joke wording, and the reaction/captions make the joke under"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:TH3JptU3FFw",
+    "vod_url": "https://www.youtube.com/watch?v=TH3JptU3FFw",
+    "vod_title": "Foltyn video TH3JptU3FFw",
+    "t": 747.0,
+    "score": 7.0,
+    "win_start": 711.0,
+    "win_end": 772.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Wanted with $81,400 in duffel bags, he hides in a parking garage, opens his trunk to swap into a suit to go incognito, breaks into a silver sedan, then smashes through the garage exit barrier and esca",
+    "why": "A complete heist-escape trick a stranger can follow in one Short: robber literally changes his outfit and car to lose the cops, with the barrier-smash as the payoff and Foltyn celebrating in his webca",
+    "found_at": "2026-12-12T09:11:34+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Great. Thank you. Let me get up a little high. You're going to park right here? Then what? Just watch. Oh, you're going to change your outfit now, huh? Oh, yeah. You're catching on. Okay. Now we got the suit on. And guess what? We just got away. You're carrying bags of money. The cops here aren't that smart. Really? So you can walk past them and they wouldn't detect you? Oh, yeah. We're out. No way you're going to drive past the cops with that much money. That is how good I am, okay? They have this whole place surrounded. So one thing I got to make sure is I gotta make sure I don't hit any cops on the way out. I've done that before and it messed up everything. So So here they go. not hit a c",
+    "seen": {
+      "summary": "The player approaches a red car, then drives a silver vehicle through a parking garage and onto city streets at night.",
+      "events": [
+        "Player character approaches a red car with a duffel bag",
+        "Player drives a silver car through a parking garage",
+        "Player drives on a city street past a postal truck"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 6,
+      "payoff": 5,
+      "clarity": 6,
+      "reason": "The first 3 s set up a clean heist-escape promise (bags of money, cops outside, no payoff spoiled), but most of the 34 s is talking and the barrier smash itself is only partly on screen - the last frame shows the car already out with debris, so the visual payoff lands weaker than the setup.",
+      "hook": "Garage surrounded. He's got the money",
+      "title": "Foltyn promised not to hit a cop on the way out 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn, in a suit and carrying bags of money, drives a silver sedan through a parking garage while cops surround the place, smashes through the exit barrier and escapes, celebrating as his friend reacts in disbelief.",
+      "start": 11.3,
+      "end": 45.08,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Money bags are shown at the start, he drives through the garage, exits and escapes without hitting a cop as promised, with friend's disbelief and celebration supporting the hook/title. Gameplay is followable despite dark garage, no brand-safety issues. [HUD/weapon wheel in the first 2 s] [failed: hu"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:TH3JptU3FFw",
+    "vod_url": "https://www.youtube.com/watch?v=TH3JptU3FFw",
+    "vod_title": "Foltyn video TH3JptU3FFw",
+    "t": 1072.0,
+    "score": 7.0,
+    "win_start": 1057.0,
+    "win_end": 1097.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Lucia plants a sticky bomb on the Fleeca vault door and blows it, setting off the alarm and killing the guard/staff after a supposedly quiet robbery for a few hundred dollars",
+    "why": "Heist going wrong payoff - quiet robbery turns into a loud explosion and bodies for tiny money, with shocked reactions",
+    "found_at": "2026-12-12T09:11:34+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "cash first. Okay, $400. Great, I guess. Grab all this. We need bags now. How much money is that? $400. Okay, we're at $3,200. Now, it's going to get a little loud, alright? Bomb! This must be quiet and smooth. Bro, this is the only way to get in this one. Okay. Alright, now everything goes off. It's alright, though. Knock this dude out. Stomp him out, maybe. Since everything's already loud, we're just going to blow that one up as well, and I just killed that guy. 2,400. Okay, you stole what? Nine grand. Okay. Yeah, $10,000. You killed four people for $9,000. I don't know if that was worth it. No, I'd kill people for less, buddy.",
+    "seen": {
+      "summary": "The player character robs an office register and safe, then exits the building to crouch on the street.",
+      "events": [
+        "Player character robs a register",
+        "Player opens a safe",
+        "Player exits the building",
+        "Player crouches on the street"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The first 3 s set up the irony cleanly (bomb in hand, 'this must be quiet and smooth') and the cut does contain the loud payoff plus a real closing joke ('I'd kill people for less'). It's a solid, self-contained heist-gone-wrong beat, but the money numbers on screen ($119,464 vs the $9,000 they joke about) muddy the punchline and Foltyn's clips have yet to prove they pull views.",
+      "hook": "Supposed to be a quiet robbery",
+      "title": "Foltyn killed 4 people for $9,000 in GTA 6 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "During a Fleeca bank robbery in GTA 6, Lucia uses a sticky bomb after the robbery was meant to be quiet and smooth, then the streamers total the take at $9,000 for four kills and joke about it.",
+      "start": 9.6,
+      "end": 39.87,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Fleeca robbery with visible sticky-bomb explosion matches 'supposed to be a quiet robbery' hook, and dialogue/captions total $9,000 for four kills matching title. Gameplay is clear and followable, no nudity, graphic gore, drug, consent or spoiler issues, and the bomb/kill total is entertaining and u"
   }
 ]
