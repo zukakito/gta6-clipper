@@ -24,6 +24,38 @@ LIVE_EDGE_SEC = 90              # don't analyse the last 90 s of a live VOD (sti
 BACKFILL_WINDOW_SEC = 24 * 3600 # backfill skipped parts of the last 24 h of each recent VOD (2-day lookback)
 
 
+def _blocks_moment(p: dict) -> bool:
+    """12 Dec (owner: backfill older Foltyn videos if we haven't posted the moment ourselves): a render only blocks
+    nearby moments while it is fresh (48 h) or when it really went out. Publishing happens on the Mac, so every
+    render here is privacy dry_run; state/published.json (written from the Mac) lists what was actually published."""
+    if p.get("published") or p.get("privacy") != "dry_run":
+        return True
+    try:
+        return parse_iso(p["posted_at"]) > now() - dt.timedelta(hours=48)
+    except (KeyError, ValueError, TypeError):
+        return True
+
+
+def _with_published(posted: list[dict]) -> list[dict]:
+    pub = load_state("published.json", [])
+    return posted + [{"vod_url": x["vod_url"], "vod_offset": x["t"], "published": True} for x in pub]
+
+
+def _requeue_ok(x: dict) -> bool:
+    """12 Dec backfill: a re-scan of an older video may queue a moment again if it was only skipped for timing
+    (expired, too close to another clip) or rendered more than 48 h ago and never published (published.json and the
+    Mac's tracking check stop real duplicates). Moments rejected for content stay rejected."""
+    st, why = x.get("status", ""), str(x.get("reason", ""))
+    if st == "stale" or why.startswith("too close"):
+        return True
+    if st in ("rendered", "posted"):
+        try:
+            return parse_iso(x.get("found_at", "")) < now() - dt.timedelta(hours=48)
+        except (ValueError, TypeError):
+            return False
+    return False
+
+
 def _posted_today(posted: list[dict]) -> list[dict]:
     day_ago = now() - dt.timedelta(hours=24)
     return [p for p in posted if p.get("privacy") != "dry_run" and parse_iso(p["posted_at"]) > day_ago]
@@ -311,7 +343,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
         gap = clip_cfg.get("min_gap_same_vod_sec", 360)   # no near-duplicate clips from the same part of a stream
         if str(cand.get("vod_id", "")).startswith("youtube:"):   # 5 Dec: 15-20 min edited videos, dense with moments
             gap = clip_cfg.get("min_gap_same_video_sec", 45)
-        if any(p.get("vod_url") == cand["vod_url"] and abs(float(p.get("vod_offset") or -1e9) - cand["t"]) < gap for p in posted):
+        if any(p.get("vod_url") == cand["vod_url"] and abs(float(p.get("vod_offset") or -1e9) - cand["t"]) < gap
+               and _blocks_moment(p) for p in _with_published(posted)):
             cand["status"], cand["reason"] = "rejected", f"too close to an existing clip from this VOD (<{gap}s)"
             continue
         if c.get("format") == "long":
@@ -950,9 +983,11 @@ def vscan(spec: str, cfg: dict, deadline: float, yt_campaign: str | None = None)
                 log.warning("vscan: %s %.0f-%.0f failed: %s", v["id"], s0, e0, e)
     added = 0
     for v, m in sorted(found, key=lambda vm: -vm[1]["score"]):
-        if any(x.get("vod_id") == v["id"] and abs(x["t"] - m["t"]) < 60 and x.get("src") == "video" for x in candidates):
+        if any(x.get("vod_id") == v["id"] and abs(x["t"] - m["t"]) < 60 and x.get("src") == "video"
+               and not _requeue_ok(x) for x in candidates):
             continue
-        if any(p.get("vod_url") == v["url"] and abs(float(p.get("vod_offset") or -1e9) - m["t"]) < 90 for p in posted):
+        if any(p.get("vod_url") == v["url"] and abs(float(p.get("vod_offset") or -1e9) - m["t"]) < 90 and _blocks_moment(p)
+               for p in _with_published(posted)):
             continue
         candidates.append({"campaign_id": v["c"]["id"], "vod_id": v["id"], "vod_url": v["url"], "vod_title": v["title"],
                            **m, "found_at": iso(), "status": "new", "vscan": True})
