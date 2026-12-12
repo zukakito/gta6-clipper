@@ -60,12 +60,12 @@
     "funny": 9.0,
     "quote": "A gang NPC confronts Lucia saying 'We met before, right? I want everything! You chose this,' then pulls a gun and starts shooting at Foltyn, forcing him to sprint away down the street.",
     "why": "After slow following, a sudden NPC ambush and shooting is an unexpected payoff, with Foltyn panicking about being on the wrong block - strangers will watch to see if he escapes.",
-    "found_at": "2026-12-12T05:09:28+00:00",
-    "status": "rejected",
+    "found_at": "2026-12-12T05:23:13+00:00",
+    "status": "rendered",
     "vscan": true,
     "heard": "just yet. We're just gonna keep on following them until something happens, bro. We're gonna see something something happen. Trust me. What? Whoa, no, we never met before. What? What? Am I getting wrong right now? Okay. Oh, my gosh. Chill. Oh, my gosh. Oh, my gosh. Oh, my gosh. Oh, my gosh. I ended up on the wrong block. I'm in the wrong hood. Okay, we're running. We're running. We're running. I'm still following the guy in the blue shirt. See, guys, I told you. We're in the hood right now. gonna keep following these guys, though. We're gonna see where they're going. Wait, Wait, don't... Why are you guys scared of me? run from me. I was the one with the gun. Let's keep following him, though. ",
     "seen": {
-      "summary": "The player character walks and runs through an urban environment, passing a gas station and interacting with an NPC.",
+      "summary": "A female character walks and runs through an urban environment, passing a gas station and interacting with an NPC.",
       "events": [
         "Player character walks down a sidewalk",
         "Player character runs down the middle of a road",
@@ -77,24 +77,23 @@
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 4.0,
-      "stop_scroll": 3,
-      "payoff": 5,
-      "clarity": 4,
-      "reason": "The cut opens on a calm sidewalk walk with a vague line ('Am I getting wrong right now?'), so the ambush isn't in the first 3 seconds; the frames show fleeing and blood rather than the gun pull, so the payoff is running away plus a relatable 'wrong hood' panic, not the confrontation itself.",
-      "hook": "NPC remembered him, then pulled a gun",
-      "title": "Foltyn got ambushed in the wrong hood in GTA 6 💀",
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The first line openly promises something will happen while he tails strangers, and the payoff lands: an NPC turns, pulls a gun and Foltyn sprints off, then panics about the wrong block. Same shape as the channel's hits (creepy NPC, alligator), and the shooting is on screen, not just talked about.",
+      "hook": "He followed strangers until one turned around",
+      "title": "Foltyn followed the wrong stranger in GTA 6 😭",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "An NPC confronts Lucia and starts shooting, forcing Foltyn to sprint away down the street. He panics and says he ended up on the wrong block.",
-      "start": 13.0,
-      "end": 24.63,
+      "what_happens": "Foltyn follows NPCs saying something will happen, then one confronts Lucia, pulls a gun and starts shooting, forcing him to sprint away. He panics that he ended up on the wrong block while running.",
+      "start": 0.5,
+      "end": 25.39,
       "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "final judge 4: The cut opens on a calm sidewalk walk with a vague line ('Am I getting wrong right now?'), so the ambush isn't in the first 3 seconds; the frames show fleeing and blood rather than the gun pull, so the payoff is running away plus a relatable 'wrong h"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",

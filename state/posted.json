@@ -1880,5 +1880,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-tfvvfmtmais_215.mp4",
+    "title": "@FoltynFamily Foltyn followed the wrong stranger in GTA 6 😭",
+    "posted_at": "2026-12-12T05:25:45+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=tfVvFMtMais",
+    "vod_offset": 200.5,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1qucT95aEiT6C4qiE31edecKhsHC34j5M",
+    "ab_test": "length:B",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
