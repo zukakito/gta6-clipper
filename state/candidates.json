@@ -238,5 +238,138 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "vision review: Hook matches - he calls NPCs boring and punches them flat then apologises - and gameplay is clear, but brand_safe fails because insulting and hitting the NPCs is the punchline celebrated by the hook. [failed: brand_safe]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:fznITeFkaUk",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_title": "Foltyn video fznITeFkaUk",
+    "t": 210.0,
+    "score": 9.0,
+    "win_start": 170.0,
+    "win_end": 235.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "A UFO hovers over a naked woman in dark woods and beams her, then leaves her behind. Foltyn helps her up, she grabs him and asks him to bring her car, he warns they will get abducted, her car vanishes",
+    "why": "A real alien abduction in GTA 6 with setup and payoff - he predicts it, then it actually happens, with Foltyn's shocked genuine reaction and a night-to-day cut strangers will rewatch.",
+    "found_at": "2026-12-12T05:17:46+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "She's grabbing me. Get your dirty hands off me. I'll shoot you right now. Where are you? You're in the woods. You. Did you see them? See who? The aliens? I saw them. I did. Where are they? Okay, let's offer her help. Is there anything I can do? You You know what? Bring me my car. Bring you her car? Okay. Just wait here. Okay, wait here. I got you. Okay, I got you. Don't worry. But guys, we're not going to be able to get her car. Okay, because I think once we go to the car, we're going to get abducted by aliens or something. Oh my gosh, bro. Oh, wait, her car's gone. Wait, her car's gone. Oh, no. No, we're getting abducted. Oh, my gosh. Oh, my gosh. Okay, so we just got abducted. Oh, my goodn",
+    "seen": {
+      "summary": "A character encounters a stranger at night, is abducted by a UFO, and then appears in a sunny field.",
+      "events": [
+        "Character stands near a dark figure in the night",
+        "Subtitle 'Bring me my car' appears",
+        "Screen flashes bright white",
+        "Character is beamed up by a UFO",
+        "Character stands in a sunny field"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "A real on-screen abduction with setup and payoff: he calls it ('we're getting abducted'), the white light fills the frame, then a hard cut to him on the ground in a field with a genuine shocked reaction. Visual, self-explanatory, and rewatchable like the channel's hits.",
+      "hook": "Her car vanished. Then the light came",
+      "title": "Foltyn warned her about the aliens, then they took the car 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn notices the woman's car is gone, then a bright light hits and he realizes they're being abducted by aliens, reacting loudly as they land in a field.",
+      "start": 31.4,
+      "end": 42.5,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "NSFW content detected (score 0.82)"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:fznITeFkaUk",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_title": "Foltyn video fznITeFkaUk",
+    "t": 147.0,
+    "score": 8.0,
+    "win_start": 107.0,
+    "win_end": 172.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Following shoes and clothes on a trail at 12:54am, Foltyn spots a light in the woods, runs toward it, and a UFO appears in the sky beaming down on a naked lady before flying off and leaving her on the",
+    "why": "Absurd on-screen UFO plus naked NPC is an instant hook, and his freaked-out 'what would you do' reaction makes it shareable without any context.",
+    "found_at": "2026-12-12T05:17:46+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Okay, let's keep walking. Am I supposed to be seeing something? Oh, there's a light. There's a light right there. Is that where the aliens are? Oh my gosh, let's run over there. Bro, guys, what would you do if you saw this in real life? Seriously, what would you do? I'm not gonna lie. I'm I'm not going over there. running away. But all right, let's get a little bit closer. Oh my gosh, this is actually so creepy, bro. You can actually get abducted at GTA 6. Look at the UFO. Oh, look, there's a lady. There's There's a lady. Okay, we're gonna blur her out a little bit because she's butt naked right now. can see everything. Wait a second. I can see everything. Okay. Anyway. Okay, let's get a lit",
+    "seen": {
+      "summary": "A player character walks through a dark field at night towards a bright light source and then crouches down.",
+      "events": [
+        "Player character walks through a dark field",
+        "A bright light source appears in the distance",
+        "Player character crouches down"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Contains nudity/sexual content central to the moment - a naked NPC under the UFO beam, with the streamer saying she's butt naked and he can see everything. Strict rule: keep false for sexual content/nudity even if blurred or censored, and campaign reviewers would reject it.",
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn approaches a UFO beam in the woods, sees a naked lady under it, then the UFO flies off leaving her on the ground. He goes to help her and she grabs him.",
+      "start": 33.1,
+      "end": 45.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:fznITeFkaUk",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_title": "Foltyn video fznITeFkaUk",
+    "t": 1109.0,
+    "score": 7.0,
+    "win_start": 1093.0,
+    "win_end": 1134.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "In the alien dream footage, the player grabs milk in a white room and a herd of cows immediately swarms and surrounds him",
+    "why": "Bizarre funny payoff - alien dream ends with cows mobbing you for milk, perfect weird NPC clip",
+    "found_at": "2026-12-12T05:17:46+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "anus. Sorry. But yeah. And then you can go to Earth. And then after all that, look at this. You go in this white room and there's cows. I don't know what they have with cows and milk, but they love it. I I don't know why. But yeah. And guys, what happens when you grab the milk. All the cows try to get you. I don't know. I don't know what they do. This is awkward. And then you just walk away. Then Then yeah, that's it. That's the dream and then you wake up from the dream. But yeah, guys, that's gonna be it for today. We got abducted by aliens and we got to touch an alien. I mean, we got to pick up an alien, alright? But, um, yeah, that's gonna be it for tonight. If you enjoyed me, share a lik",
+    "seen": {
+      "summary": "Streamer reacts to a glitched white void environment featuring cows, a portal, and a flashback to an alien encounter.",
+      "events": [
+        "Streamer reacts to a white void environment",
+        "Character walks among cows in a white space",
+        "Character stands near a glowing portal",
+        "Flashback clip shows a character interacting with an alien"
+      ],
+      "action": 1,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The white-room cow mob is instantly readable and genuinely odd, and the milk grab is on screen in the first seconds, so no context is needed. It's a short visual gag with a real 'what is happening' beat, though the spoken hook is a flat question rather than a punchline.",
+      "hook": "He grabbed the milk. Cows swarmed.",
+      "title": "Foltyn grabbed milk in an alien dream and the cows came 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "In an alien dream in GTA 6, Foltyn grabs milk in a white room and a herd of cows immediately swarms and surrounds him, prompting him to call it awkward and walk away.",
+      "start": 13.6,
+      "end": 21.83,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]

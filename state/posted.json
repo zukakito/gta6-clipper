@@ -1866,5 +1866,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-fznitefkauk_1109.mp4",
+    "title": "@FoltynFamily Foltyn grabbed milk in an alien dream and the cows came 💀",
+    "posted_at": "2026-12-12T05:21:40+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=fznITeFkaUk",
+    "vod_offset": 1106.6,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1bUwgzHZ6OzvJGrMYQ86dtJGlcuvVal0u",
+    "ab_test": "length:A",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
