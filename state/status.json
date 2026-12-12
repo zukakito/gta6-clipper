@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-12-12T17:40:14+00:00",
-    "new": 0,
-    "known": 436,
+    "checked_at": "2026-12-12T19:19:52+00:00",
+    "new": 2,
+    "known": 438,
     "youtube_open": 183,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -104,13 +104,14 @@
       "Conglomerate Clipping – White Basil by Irys",
       "babyysel – $1.50 per 1K views",
       "Foltyn GTA 6 (YouTube) Hall of Fame",
-      "The Clip Ship (multi-platform)"
+      "The Clip Ship (multi-platform)",
+      "The Clip Ship (multi)"
     ]
   },
-  "last_scout": "2026-12-12T17:40:14+00:00",
-  "last_run": "2026-12-12T17:40:15+00:00",
-  "run_seconds": 33,
-  "made_this_run": 0,
+  "last_scout": "2026-12-12T19:19:52+00:00",
+  "last_run": "2026-12-12T19:39:23+00:00",
+  "run_seconds": 1416,
+  "made_this_run": 5,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "foltyn-gta6"
@@ -124,6 +125,6 @@
   "rerun_made": 1,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
   "rescan_audio_fail_v1": "2026-12-01T11:37:28+00:00",
-  "last_inbox": "2026-12-12T10:48:57+00:00",
-  "inbox_made": 3
+  "last_inbox": "2026-12-12T19:39:23+00:00",
+  "inbox_made": 5
 }

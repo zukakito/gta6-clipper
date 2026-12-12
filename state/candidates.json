@@ -1371,5 +1371,287 @@
       "end": 24.9,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:LC0fP-fqGrY",
+    "vod_url": "https://www.youtube.com/watch?v=LC0fP-fqGrY",
+    "vod_title": "Foltyn video LC0fP-fqGrY",
+    "t": 587.0,
+    "score": 9.0,
+    "win_start": 552.0,
+    "win_end": 612.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He floors a stolen sedan off-road, launches it over the barbed-wire fence in a huge jump, lands on the military runway, sprints to a fighter jet, jumps in and takes off into the sky",
+    "why": "Impossible physics chain - car flying into a military base and stealing a jet in seconds, with Foltyn screaming the whole way",
+    "found_at": "2026-12-12T19:25:01+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "daddle out of here. Hopefully, I don't get too mad. All right. Hey, fellas. How's it going? Yep, it's it's me again. Fulton, back to trying to sneak in. Oh, I forgot. We're going to turn here. Don't shoot me. Please don't shoot me. Oh, yeah, and we're in. Let's go. Go for the jet. We're in and That's it, Fulton. In and out. Kind of like the burger. I want some in and out now. Here we go. All right, let's get out. Get out. No, I didn't. They're shooting. They're shooting. They're shooting. shooting. I better not die. If I die, I'm going to be so mad. Get in, Lucia. Oh, my gosh. Okay, hurry up hurry up hurry up and oh my gosh let's see it go go go go go go we're out we're out let's go this is ",
+    "seen": {
+      "summary": "The player drives a car, interacts with a fighter jet on an airfield, and then flies the jet with a 5-star wanted level.",
+      "events": [
+        "Player drives a sedan on a road",
+        "Player walks near a fighter jet on an airfield",
+        "Confetti falls around the jet",
+        "Player flies a fighter jet with a 5-star wanted level"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The jet takeoff is a real 'no way' visual and the 28 s cut is tighter than the 45 s version that flopped at 69 views, but the first frames are just a sedan parked on tarmac and this exact moment already underperformed for Foltyn, so I wouldn't bet it clears 2K.",
+      "hook": "That runway was empty for five seconds",
+      "title": "Foltyn found the one jet with the keys in it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn sneaks into the military area, his car jumps the fence onto the runway, and he gets into a fighter jet with Lucia and takes off while shouting they're out and it's perfect.",
+      "start": 9.6,
+      "end": 37.79,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:LC0fP-fqGrY",
+    "vod_url": "https://www.youtube.com/watch?v=LC0fP-fqGrY",
+    "vod_title": "Foltyn video LC0fP-fqGrY",
+    "t": 706.0,
+    "score": 9.0,
+    "win_start": 684.0,
+    "win_end": 731.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Foltyn flies the small orange-and-black 'BLACK DRAGON' prop plane straight at Leonida State Prison, tries to land it inside the walls, the plane skids, flips nose-over in the prison yard and Lucia is ",
+    "why": "Landing an entire plane inside a prison is absurd GTA chaos a stranger has to see - the crash/flip payoff is instant and his shocked reaction sells it.",
+    "found_at": "2026-12-12T19:25:01+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Oh, no. Oh, no. That's the prison, guys. We're going in. Okay. How do I land this thing? How do I land this thing? How do I land? Here we go. Slow it down. Slow it down. Oh, my gosh, guys. We're about to be in the prison. We are officially in the walls. Okay. Okay. Land nice. Land nicely, Fulton. Land nicely, Fulton. We landed. We landed. Oh, my gosh. We're in. We're in. Oh, I see prisoners. Yes. We snuck in. We snuck in. Okay. We have four. We have four stars. Hey, fellas. I'm here to let you out. Fellas, I released you guys. Wait, wait, wait. Yes. Run away. You're free now. I did it for you guys. Just kidding. I came here to kill you guys. Bop, bop, bop. Bop, bop, bop. Oh my gosh. We snuck",
+    "seen": {
+      "summary": "The streamer plays through a prison level, observing a plane flyover and confetti before aiming a weapon at inmates.",
+      "events": [
+        "Aircraft flies over the prison",
+        "Confetti falls in the yard",
+        "Player aims a gun at inmates",
+        "Weapon selection menu opens"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The first 3 s set up real tension ('That's the prison, guys. We're going in') and the plane visibly drops into the yard and noses over with confetti popping - a stranger needs no context. It's a bit slow in the middle (repeated 'how do I land this thing'), so it's a solid bet rather than a guaranteed 2K+.",
+      "hook": "He's landing a plane inside the prison",
+      "title": "Foltyn landed a plane inside the prison and just walked out 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn flies a plane toward Leonida State Prison and tries to land it inside the walls. The plane flips nose-over in the yard, and he gets out saying he snuck in and sees prisoners.",
+      "start": 0.0,
+      "end": 24.47,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:LC0fP-fqGrY",
+    "vod_url": "https://www.youtube.com/watch?v=LC0fP-fqGrY",
+    "vod_title": "Foltyn video LC0fP-fqGrY",
+    "t": 972.0,
+    "score": 9.0,
+    "win_start": 957.0,
+    "win_end": 997.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "A green Sheriff helicopter lands in the prison yard and Foltyn shoots it while trying to steal it; it explodes mid-air and crashes spinning onto the helipad in flames and debris.",
+    "why": "He blows up the exact helicopter he was desperate to steal, instant absurd GTA karma with his shocked reaction.",
+    "found_at": "2026-12-12T19:25:01+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Oh, there's only two cops right there. Wait, I hear the helicopter. No, is he taking it? Don't take it yet I I want to steal it. Where you at? Where you at? Where you at? Do not take that helicopter. Do not take that helicopter No Come here. It's mine. Oh my gosh. Oh my gosh We are so dead now we are so dead. Oh my gosh, we were so close to stealing it do I get in the prison? Oh my gosh, wait, you see this room right here? Maybe I can go in this room. Oh my gosh, run, run, run, run. Move, get out my way. Get out my way. All right, go in, go in, go in, Poulton. Just, oh, we can go in through here. Oh, we're in, we're in. Open the dang door.",
+    "seen": {
+      "summary": "A player character walks and runs through an outdoor area with a police helicopter overhead before entering a police station.",
+      "events": [
+        "Player character walks near a green and white building",
+        "A green police helicopter hovers overhead",
+        "Player character runs across a grassy area",
+        "Player character enters a police station interior"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "First 3 s set up real tension (he hears the helicopter, someone might take it before him) without giving away the explosion, and the payoff is a visible mid-air fireball plus his 'we were so close' reaction. Clear with zero context, but the streamer's only prior clip flopped and the hook is talk-driven rather than an instant visual, so it's a solid 7 rather than a lock for 2K+.",
+      "hook": "He begged them not to take it",
+      "title": "Foltyn told his team not to touch the helicopter 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn begs his team not to take the Sheriff helicopter because he wants to steal it himself. He shoots it, it explodes mid-air and crashes onto the helipad, and he reacts that they were so close to stealing it.",
+      "start": 2.9,
+      "end": 23.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:LC0fP-fqGrY",
+    "vod_url": "https://www.youtube.com/watch?v=LC0fP-fqGrY",
+    "vod_title": "Foltyn video LC0fP-fqGrY",
+    "t": 368.0,
+    "score": 8.0,
+    "win_start": 349.0,
+    "win_end": 393.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He steals a semi truck during a prison chase, unhooks the trailer so the cab drives off alone, then rams a police car and crashes around the prison wall",
+    "why": "A trailer-less semi cab ramming cops is absurd GTA chaos a stranger instantly gets",
+    "found_at": "2026-12-12T19:25:01+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "should i sneak in the prison oh my gosh okay we're gonna get in this traffic trailer and we're going in in come on get in oh this car's gonna be so slow huh wire it wire it let's go let's go go okay this thing's not that slow this thing is actually not that slow not gonna lie okay guys while we drive around we need to scope out the area oh i can unhook it nice yes get that off me oh they got an ambulance right there bro how do i get on this oh my gosh i know how to sneak in the prison i know how to sneak the prison guys if i don't find an entrance this way we're gonna grab a plane and gonna fly to the prison. That is gonna be a great way. Wait, can I get into over here? Oh, wait, maybe I can",
+    "seen": {
+      "summary": "A semi-truck cab detaches from its trailer, crashes into a building, and triggers a police response.",
+      "events": [
+        "Player character runs past a semi-truck",
+        "Truck cab detaches from trailer",
+        "Truck crashes into a building wall",
+        "Police cars appear near the crash site"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The unhook-and-ram is genuinely absurd and fully on screen (frames 3-4 show the trailer-less cab buried in a cop car with his jaw dropped), but the payoff lands ~19s into a 28s cut after a long drive, so the hook has to carry a slow first half.",
+      "hook": "Sneaking into prison in a stolen semi truck",
+      "title": "Foltyn's prison plan lost its trailer 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tries to sneak into the prison by stealing a semi truck with a trailer, then unhooks the trailer so the cab drives off alone and rams a vehicle by the prison wall while reacting in surprise.",
+      "start": 0.0,
+      "end": 27.8,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: He steals the semi and unhooks the trailer (title payoff at ~17s), but never sneaks into the prison - he only drives around the outside wall, ends by the wall with a pickup, and says if he doesn't find an entrance he'll grab a plane. The promised prison entry is not visible, so the hook is misleadin"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:LC0fP-fqGrY",
+    "vod_url": "https://www.youtube.com/watch?v=LC0fP-fqGrY",
+    "vod_title": "Foltyn video LC0fP-fqGrY",
+    "t": 209.0,
+    "score": 7.0,
+    "win_start": 175.0,
+    "win_end": 234.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He steals a tractor from a field, drives it to the locked Leonida State Prison gate pretending to be a farmer on a delivery, then repeatedly rams the gate and honks while a sheriff truck and guards ju",
+    "why": "Absurd premise of trying to tractor into a prison and weird NPC guards ignoring him is instantly funny and shareable for strangers",
+    "found_at": "2026-12-12T19:25:01+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Oh, wait a second. I have a great idea. What if I pretend to be a farmer, right? I use the tractor, maybe? So let's get in here, and maybe this will work. Oh, yeah. Don't mind me. I'm just a farmer in my tractor. Oh, there's an entrance over there. There's an entrance over here. Maybe I can get in over here, maybe? I don't know if this is safe or not, guys. I don't know if this is safe. Okay, I'm just gonna chill right here. Hey, guys. Tractor's here. Tractor delivery. You guys gonna let me in or what? Howdy, partner. Okay, they are literally doing nothing. Look, they're literally just standing there. guys what if i crash into it oh they do nothing if i crash into it again hey guys let me in",
+    "seen": {
+      "summary": "A player drives a tractor from a field to the entrance of a prison, stopping near a police vehicle.",
+      "events": [
+        "Player runs towards a tractor",
+        "Tractor drives down a road",
+        "Tractor approaches a prison gate",
+        "Tractor stops near a police pickup"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 9,
+      "reason": "Absurd premise is on screen instantly (tractor at a prison gate, sheriff truck, guards) and the 'Tractor delivery' line sells it; the payoff is the guards doing literally nothing while he rams and honks, which is a clean no-way beat. Slightly less punchy than the top hits because the ram itself is mild, but it's clear, visual and needs zero context.",
+      "hook": "He brought a tractor to a prison",
+      "title": "Foltyn tries a tractor delivery at GTA 6 prison 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn drives a tractor to the prison gate claiming a tractor delivery, but the guards stand there doing nothing. He crashes into the gate and honks, then reacts to how tall the prison fences are.",
+      "start": 19.8,
+      "end": 46.6,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:LC0fP-fqGrY",
+    "vod_url": "https://www.youtube.com/watch?v=LC0fP-fqGrY",
+    "vod_title": "Foltyn video LC0fP-fqGrY",
+    "t": 431.0,
+    "score": 7.0,
+    "win_start": 393.0,
+    "win_end": 456.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Under cop fire he climbs the water-tower ladder - Lucia climbs the wrong way first - shoots guards from the top, then leaps off the tower and over the prison fence to escape",
+    "why": "Heist going wrong turned into a desperate, funny tower escape with a huge jump",
+    "found_at": "2026-12-12T19:25:01+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "down. You see that? Wait, yes, it does. Okay, Okay, it's go time. It's go time. It's go time. We're gonna try climb up. We're gonna try and climb up. Go. Go. Go. Go, Lucia. Go, Lucia. Lucia, why are you climbing down? Climb up. Oh, we might be quick here, guys. We might be quick here. Climb up! Oh my gosh, they're hitting me. They're hitting me. They're hitting me. They're hitting me. No, that's not good. That's not good. Okay. Oh, yes. This is a good spot. This is a good spot. Let's go. Oh, yeah. You're done. You're done. Headshot. Headshot. Nice. Where's everybody else? everybody else? Is he down here? Get down, buddy. Okay, can I jump over this fence? We're gonna run for it. We're gonna r",
+    "seen": {
+      "summary": "Player climbs a prison tower, shoots a guard, and flees into a parking lot with a high wanted level.",
+      "events": [
+        "Player climbs a metal tower structure",
+        "Player shoots at a guard through a fence",
+        "Player runs through a parking lot with a wanted level active"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "Under-fire tower climb is a decent tension hook and the leap off the tower plus the fence 'No!' is a real visual beat, but the 30 s cut spends a long time on the climb before the payoff and the fail is more confusing than funny.",
+      "hook": "They shot at him. He climbed higher",
+      "title": "Foltyn picked the worst way out of prison 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn climbs a tower while being shot at, gets a headshot from the top, then tries to jump over the prison fence and fails to get over it.",
+      "start": 13.5,
+      "end": 43.79,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]
