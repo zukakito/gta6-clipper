@@ -1,54 +1,6 @@
 [
   {
     "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:nyS2TZe22a0",
-    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
-    "vod_title": "Foltyn video nyS2TZe22a0",
-    "t": 1067.0,
-    "score": 8.0,
-    "win_start": 1027.0,
-    "win_end": 1092.0,
-    "src": "video",
-    "funny": 8.0,
-    "quote": "A shirtless man in a speedo approaches Lucia on the beach, calls her mommy, and follows her across the sand despite repeated rejections, flexing and asking 'what's a hint?' while Foltyn yells at him t",
-    "why": "Absurd persistent NPC who won't take no for an answer - creepy, funny, and Foltyn's exasperated reaction is the shareable payoff.",
-    "found_at": "2026-12-09T04:16:09+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "So do I go swimming guys? Should I go swimming? What? You trying to fool me? Where are we running to girl? Let me be your escort. No! Thank you! Hey mommy! I saw you looking. Bro why is this guy following me? I'm trying to have a normal day! Get away from me before I punch punch you in the face! You saw me looking at you huh? No! Stop following me you creep! Bro please please leave me alone. If he- guys I'm not even if he keeps following me I'm just gonna have to beat him up. Got some solid genes. Leave me alone! Okay reject him! Reject him! Not interested. Thank you. I love a challenge, mom. Stop flexing on me. What is this? I'm trying to have a normal day. Take a hint. You don't know how t",
-    "seen": {
-      "summary": "The player character walks along a beach, enters the water, and drives a jet ski into the ocean.",
-      "events": [
-        "Player character walks on the sand",
-        "Player character enters the water",
-        "Player character mounts a jet ski",
-        "Player drives the jet ski into the ocean"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 7.0,
-      "stop_scroll": 7,
-      "payoff": 7,
-      "clarity": 8,
-      "reason": "Shirtless speedo NPC flexing at Lucia is instantly readable and Foltyn's 'get away from me, bro' plus the NPC genuinely asking 'what's a hint?' lands as a real laugh in 11s. Closest comp is the 'creepiest GTA 6 character' clip (7.3K), so it should clear 2K but isn't a blowout.",
-      "hook": "He doesn't know what a hint is",
-      "title": "Foltyn told him to take a hint. He asked what a hint is 😭",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "rerun": true,
-    "judge": {
-      "score": 8,
-      "what_happens": "On the beach, a shirtless NPC flexes in front of Lucia while Foltyn tries to have a normal day and tells him to take a hint. The NPC asks what's a hint, and Foltyn tells him to get away from him.",
-      "start": 32.9,
-      "end": 43.86,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
     "vod_id": "youtube:tfVvFMtMais",
     "vod_url": "https://www.youtube.com/watch?v=tfVvFMtMais",
     "vod_title": "Foltyn video tfVvFMtMais",
