@@ -85,13 +85,18 @@ Decide:
    gameplay and reaction must be the focus); or anything breaks
    the campaign rules. Otherwise true. Be strict - campaign reviewers reject weak clips.
 2. start, end: the best self-contained cut between {minlen} and {maxlen} seconds. Start right before the
-   setup (strong first 2 seconds), end right after the payoff/reaction. Prefer the short end: short clips get watched to the end
-   and replayed. Keep just the setup line, the moment and the streamer's reaction; cut everything before and after.
+   setup (strong first 2 seconds). End where the moment naturally finishes (owner, 12 Dec): after the payoff AND the
+   streamer's reaction have fully played out - never mid-reaction, mid-sentence or before the joke lands - and no
+   later than that (no trailing small talk). Let the moment decide the length within the limits. Keep just the setup
+   line, the moment and the streamer's reaction; cut everything before and after.
    Use transcript times.
 3. hook: the text on screen for the first seconds, max 7 words. It decides whether people keep watching, so write it
    like the funniest comment under the video or a friend's one-line text about THIS moment: punchy, ironic or
    curious, and concrete (good: "GTA 6 only sells pork sandwiches", "The bridge just ends", "He trusted a stranger.
    Big mistake", "Outplayed by a dog", "No cops behind us... right?", "He robs a store for $13";
+   TEASE, DON'T SPOIL (owner, 12 Dec): the hook sets up the situation or the streamer's plan and makes people wait for
+   what happens. It must NOT give away the payoff or the twist that the clip builds to (bad: "He stole a car, then
+   got carjacked" - that is the whole clip; good: "He finally got a nice car...", "Nobody checked the back seat");
    bad - flat: "His front bumper already fell off", "He drives to the mission"; bad - empty: "Wait for it",
    "Crazy moment", "Epic car chase surprise", "Lost him, hilarious reaction", "Video tape mystery revealed"). Never use hype words (epic, hilarious, insane, crazy, wild, shock, mystery,
    surprise, revealed, chaos, huge, massive, giant, big win). No emojis, no clickbait, no spoilers of major story
@@ -115,7 +120,7 @@ Decide:
 7. what_happens: one or two sentences on what happens in the cut; evidence: 1-3 short transcript quotes that prove
    it; score: 1-10, how much a stranger scrolling Shorts would care (below 7 means keep: false).
 8. teaser: the transcript second (between start and end) of the single most striking instant - the payoff or the
-   streamer's biggest reaction. It is shown first as a 1.6 s cold open, so viewers see the moment before the setup.
+   streamer's biggest reaction (only used when the cold open is on; it is off since 12 Dec because it spoiled the payoff).
 9. setup_line and end_line: our own storytelling, max 7 words each, shown on screen at the start and at the end.
    setup_line frames the situation ("He thinks he lost the cops"), end_line lands it ("The ATV never stopped").
    Same rules as the hook: only what the transcript, on-screen text or frame description confirms, no hype words, no spoilers, never
