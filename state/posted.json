@@ -1964,5 +1964,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-axjk2qz8-7y_1078.mp4",
+    "title": "@FoltynFamily Foltyn kicks a guy out of a Porsche and calls himself a pro 💀",
+    "posted_at": "2026-12-12T13:30:30+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=AXjk2qZ8_7Y",
+    "vod_offset": 1066.6,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1EwpLIYBnkeBSZ6wn6b9apoJk6wdqKwvg",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

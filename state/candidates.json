@@ -554,12 +554,12 @@
     "funny": 7.0,
     "quote": "Player robs a man on a motorcycle in the middle of a busy road, kicks him off the bike, the victim lands in traffic and a passing black SUV drives over him while the player kneels and loots his body o",
     "why": "Wild ragdoll chaos - a robbery victim gets run over by traffic mid-robbery, a crazy GTA physics moment a stranger would rewatch and share.",
-    "found_at": "2026-12-12T07:20:54+00:00",
+    "found_at": "2026-12-12T13:25:34+00:00",
     "status": "rejected",
     "vscan": true,
     "heard": "Walk away, and then time to rob some more grandmas. You know, while we rob people, let's go back into the no hat. So no hat and no glasses. Okay, here we go. All right, this guy only has a bike. He probably doesn't have a lot of money. Give me money. Give me money. Come on, come on. We We gotta hurry up, hurry up. my gosh. Jason is the Hulk. Okay, what money you got? What money you got? How much, how much, how much? 10 bucks. Okay, that's not bad. That's not bad. Sorry, guys. Give me money. Give me money. Give me money now. Come on, come on. Okay, how much you got? How much you got? You got $15. That's not bad. How much you got? Okay. He... What? He didn't have money. Alright. Put the gun aw",
     "seen": {
-      "summary": "The player character is seen attacking pedestrians on a city street, including a cyclist and a man against a wall.",
+      "summary": "The player character engages in combat with pedestrians on a city street, attacking a cyclist and a man against a wall.",
       "events": [
         "Player character attacks a man on a bicycle",
         "Player character attacks a pedestrian against a wall",
@@ -571,22 +571,23 @@
     },
     "final": {
       "overall": 7.0,
-      "stop_scroll": 6,
+      "stop_scroll": 7,
       "payoff": 8,
       "clarity": 8,
-      "reason": "The run-over lands mid-clip and is a genuine 'no way' physics moment, and the $10 punchline is a clean button; the first 3 s are a plain robbery setup with no strong tease, so it hooks on situation rather than a line. Closest analogue to the channel's hits (visible, self-explanatory chaos) but Foltyn's own clips have underperformed, so I'd bet mid-tier rather than top.",
-      "hook": "Never rob a man in traffic",
-      "title": "Foltyn robbed a biker and traffic had other plans 💀",
+      "reason": "The robbery-in-traffic setup plus the victim getting run over mid-loot and the deadpan '$10... that's not bad' is a real no-way moment a stranger gets instantly; the hit-and-run lands early (around 3-5s) so the hook has to carry the first seconds without spoiling it.",
+      "hook": "Worst place to rob someone",
+      "title": "Foltyn robbed a man in traffic and got $10 for it 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
+    "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn robs a biker in traffic, pulls him off the bike and loots him while a passing black SUV drives over the victim. He gets $10 and says that's not bad.",
+      "what_happens": "Foltyn robs a biker he thinks has little money, the victim is knocked into traffic and run over by a passing SUV while Foltyn loots him for $10 and says that's not bad.",
       "start": 8.5,
       "end": 21.5,
       "judged_by": "video:meta/muse-ember"
     },
-    "reason": "vision review: Hook and title match: Foltyn confronts and pulls a biker off his bike in traffic, a black SUV drives over the victim, and he loots $10 saying that's not bad. It is clear GTA gameplay with no menu/map, no gore, nudity, drug or consent-joke wording, and the payoff is understandable and funny. [HUD/wea"
+    "reason": "vision review: Robbery in middle of traffic is clearly shown: Foltyn confronts biker on road, knocks him off, victim is run over by SUV, then looted for $10 as captioned. Gameplay is clear and followable, no graphic gore, nudity, drug references or consent-joking wording, and the $10 payoff is funny and understand"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -684,17 +685,18 @@
     "funny": 7.0,
     "quote": "Fleeing on a slow Hotbox delivery moped with cops shooting, the engine gets damaged, he crashes, then carjacks a red sedan at gunpoint and speeds off.",
     "why": "Chaotic escape escalation - slowest vehicle, police shooting, crash and desperate carjacking in one run.",
-    "found_at": "2026-12-12T07:20:54+00:00",
-    "status": "rejected",
+    "found_at": "2026-12-12T13:25:34+00:00",
+    "status": "rendered",
     "vscan": true,
     "heard": "Oh, he hit the tires. He hit the tires. Not good. Not Not good. good. You'll never take me alive. Haha, that cop crashed, dummy. Oh, wait. That's That's a Porsche car. That's a Porsche truck right there. car is actually really fast. So we're going to get out. Oh my gosh, that cop is coming. Whoa. Wow, there's so many people in this car. Get out, get out, get out, get out. Here we go. Nice. And we're out, we're out, we're out, we're out. Kick this guy out. Get out my car. See ya. Guys, I think we can escape. I think we can escape. I've escaped cops in real life before, so I'm a professional. That was a joke. Oh my gosh. We're driving on the wrong side of the road. Ooh, we can go right here. N",
     "seen": {
-      "summary": "The player drives a red car and then a white SUV on a highway, passing a police car and construction cones.",
+      "summary": "The player drives a red sedan, then switches to a white SUV to stop next to a police car before continuing down the highway.",
       "events": [
-        "Player drives a red car",
+        "Player drives a red sedan on a highway",
         "Player switches to a white SUV",
-        "Police car and officer visible on the road",
-        "Player drives through construction cones"
+        "White SUV stops next to a police car",
+        "Player character exits the white SUV",
+        "Player drives the white SUV through a construction zone"
       ],
       "action": 2,
       "gameplay": true,
@@ -703,21 +705,21 @@
     "final": {
       "overall": 6.0,
       "stop_scroll": 6,
-      "payoff": 7,
+      "payoff": 6,
       "clarity": 8,
-      "reason": "The Porsche carjack and the 'professional escapee / that was a joke' beat land and read instantly, but the flagged moped-crash-and-gunpoint-carjack second isn't in the transcript or frames - this cut is the Porsche carjack instead, and the first 3 s are just driving plus a cop crash, so the hook is only mildly curious.",
-      "hook": "Cop crashed. Then he spotted the Porsche",
-      "title": "Foltyn's getaway car came with passengers 💀",
+      "reason": "A cop chase into a gunpoint carjack with a funny 'professional' closer is clear and clip-worthy, but the first seconds are a fairly standard chase line and the frames show the carjack rather than the moped crash the scout flagged.",
+      "hook": "He said they'd never take him alive",
+      "title": "Foltyn kicks a guy out of a Porsche and calls himself a pro 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
+    "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn is fleeing cops when a cop crashes and he spots a fast Porsche truck. He carjacks the crowded truck, kicks the occupants out, jokes he's a professional escapee, and starts losing the cops.",
+      "what_happens": "Foltyn says 'you'll never take me alive' during a police chase, spots a Porsche, kicks its occupants out and drives off. He then jokes he's escaped cops in real life before and calls himself a professional.",
       "start": 3.6,
-      "end": 33.0,
+      "end": 26.26,
       "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Hook and title are supported: streamer reacts to a cop crash, spots the silver Porsche SUV/truck, carjacks it to find multiple passengers inside and kicks them out before driving off. Gameplay is clear and continuous, no brand-unsafe content, and the crowded carjack plus professional escapee joke is"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
