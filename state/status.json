@@ -1,6 +1,6 @@
 {
   "scout": {
-    "checked_at": "2026-12-12T13:23:30+00:00",
+    "checked_at": "2026-12-12T14:50:24+00:00",
     "new": 0,
     "known": 436,
     "youtube_open": 181,
@@ -107,9 +107,9 @@
       "The Clip Ship (multi-platform)"
     ]
   },
-  "last_scout": "2026-12-12T13:23:30+00:00",
-  "last_run": "2026-12-12T13:23:31+00:00",
-  "run_seconds": 2,
+  "last_scout": "2026-12-12T14:50:24+00:00",
+  "last_run": "2026-12-12T14:50:25+00:00",
+  "run_seconds": 3,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
