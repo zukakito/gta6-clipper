@@ -718,5 +718,242 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "vision review: Hook and title are supported: streamer reacts to a cop crash, spots the silver Porsche SUV/truck, carjacks it to find multiple passengers inside and kicks them out before driving off. Gameplay is clear and continuous, no brand-unsafe content, and the crowded carjack plus professional escapee joke is"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 363.0,
+    "score": 9.0,
+    "win_start": 323.0,
+    "win_end": 388.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Two NPCs are leaning on and peeing on his blue car in the parking lot and ignore him when he tells them to get off. He shoots them both dead, then carries their bodies over and stuffs them in his trun",
+    "why": "Absurd weird NPCs peeing on his car, his genuine freakout, then GTA body-disposal in the trunk is a crazy funny situation a stranger would share.",
+    "found_at": "2026-12-12T07:48:39+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Hold on. We got to tell the cops about this. We're going to take a picture of it. He's peeing. Wait, is he peeing on my car? He's peeing on my car. Editor, blow that out. Oh my gosh. Guys, what do I do? What do I do? Honestly, if we're having a normal life, a normal person. I'm sorry. We have to do it. You know, let's talk to him first. Let's talk to him first. Hey, get off my car. They're not listening. They're not listening. I'm getting mad. All right. Get off my car. Okay. I didn't want to do this. Oh Oh my gosh. This is not normal. this is not normal. I was trying to have a normal day, bro. Um, it's okay. Some days are a little not normal than others, so that's fine. Um, we're gonna go t",
+    "seen": {
+      "summary": "The player character shoots NPCs near a blue car in a parking lot and then drives away.",
+      "events": [
+        "Player character in red tracksuit approaches a blue car",
+        "NPCs standing near the car are shot and fall to the ground",
+        "Player drives the blue car away from the scene"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "The setup (telling two NPCs to get off his car, then shooting them) lands in the first 3 seconds and the trunk disposal with 'that's something a normal person would do' is a genuine laugh. But at 34s with a saggy cops-talk middle and the trunk payoff only arriving at 23-34s, it's longer than this channel's hits (11-27s) and risks the same drop-off as the 36-45s rejects.",
+      "hook": "He asked nicely. They didn't listen.",
+      "title": "Foltyn asked them to move, so now they're in his trunk 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn tells two NPCs to get off his blue car and they ignore him, then he shoots them and later puts their bodies in his trunk, saying he has a dead body in his trunk.",
+      "start": 23.0,
+      "end": 57.11,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook and title are supported: Foltyn tells NPCs to get off his blue car, they stay/ignore him, they end up dead on the ground, and he later opens the trunk and puts a body in while saying 'we have a dead body'. Clear GTA gameplay with expressive reaction and a funny trunk payoff, despite a slow driv"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 1196.0,
+    "score": 8.0,
+    "win_start": 1178.0,
+    "win_end": 1221.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Foltyn spends almost all his remaining $333 on a $290 neck tattoo at Black Spot Tattoo, sits in the chair to get it, then stands up and his hair completely covers the new tattoo so you can't even see ",
+    "why": "He wasted all his money on an invisible tattoo and immediately roasts himself for it - a relatable, funny fail ending strangers will share.",
+    "found_at": "2026-12-12T07:48:39+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Oh my gosh, excuse me. Oh, wait. I can get a tattoo. Bro, this is the craziest day ever. Can I actually get a tattoo? Hello? Oh my goodness, we're getting a tattoo. Okay, let's get a tattoo on the neck, maybe. Neck tat? Ooh, $300. Okay, I can only afford this one. Sorry, Jason, I spent all of our money. I'm an idiot. Oh my gosh, we can't even see the tattoo. The The hair covers it. Oh no, I wasted all our money. sorry, Jason. I'm so sorry. But all right, guys, that's gonna be it for today. The The question is, can you live a normal life in GTA 6? gonna say kinda, but kinda not, because in the beginning, it got crazy. Alright, but, um, yeah, that's gonna be it for today. If you enjoyed it, ma",
+    "seen": {
+      "summary": "The player character walks along a city street with a task checklist visible, then enters a building to approach an NPC at a desk.",
+      "events": [
+        "Character walks down a city sidewalk",
+        "Task Checklist UI is displayed",
+        "Character enters a building interior",
+        "Character walks towards a desk with an NPC"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "Real, visible money-waste fail with a self-roast at the end and a clean $333/$290 number that reads instantly; the first 3 s is mostly talk at the tattoo counter, so the hook leans on the tease rather than a visual jolt.",
+      "hook": "Last $290 on a neck tattoo",
+      "title": "Foltyn spent his last $290 on a neck tattoo 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn finds a tattoo shop and spends almost all his money on a neck tattoo, then stands up to see his hair completely covers it and apologizes to Jason for wasting the money.",
+      "start": 1.8,
+      "end": 24.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "NSFW content detected (score 0.83)"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 23.0,
+    "score": 7.0,
+    "win_start": 8.0,
+    "win_end": 48.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Right before the 'normal life' challenge, Foltyn apologizes to a construction worker in a green vest, then beats him until the NPC ragdolls and collapses on a gravel pile, then loots his money while l",
+    "why": "Absurd GTA ragdoll violence is the opposite of the normal-life premise he just announced, and his genuine laughing reaction makes it instantly shareable.",
+    "found_at": "2026-12-12T07:48:39+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Today, I want to find out if you can live a normal life inside of GTA 6. But before we start the challenge, I just got to let one out. Okay, I'm sorry. I'm sorry, sir. Bop. Come on. What's up? Let's fight. Nah, Nah, I got to let this out, man. sorry. I'm sorry. Ha! Ha! Yeah! Who's calling me? Sorry, I had to hang up. All right, let me get some of his money. And okay, so let's go to sleep. And once I wake up now, we're going to live a normal day. All right, hey, Jason. By the way, Jason got shot. He He is not looking good right now. right, so we're going to go to sleep, and we're going to sleep all the way until morning. And then once we wake up, it's going to be a nice normal day. We're just",
+    "seen": {
+      "summary": "The player character walks through a gravel lot past a truck before the scene transitions to a bedroom where a man is lying in bed.",
+      "events": [
+        "Player character walks through a gravel lot",
+        "Character walks past a large truck",
+        "Scene transitions to a bedroom",
+        "Character approaches a bed with a man lying in it"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The 'normal life' premise immediately contradicted by an apology-then-beatdown on a gravel pile, with his real laugh and a money loot, is a clean self-contained gag a stranger gets instantly; only the first 3 s is a plain challenge announcement, carried by the ironic hook text.",
+      "hook": "A normal life starts with one apology",
+      "title": "Foltyn's normal life challenge lasted one apology 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn announces a normal life challenge in GTA 6, but first apologizes to a construction worker, fights him until he collapses on a gravel pile, laughs, and takes his money.",
+      "start": 0.0,
+      "end": 22.03,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook/title are supported: he announces a normal-life challenge, apologizes to a construction worker, then fights him until he collapses on gravel and loots his money. Gameplay is clear throughout with no map/menu/black screen. However the punchline is hitting/beating the NPC and taking his money whi"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 677.0,
+    "score": 7.0,
+    "win_start": 650.0,
+    "win_end": 702.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Lucia sprints full-speed on a gym treadmill while Foltyn spams X to keep her up, the program % climbs, then she flies off the treadmill and ragdolls onto the floor by the window.",
+    "why": "Instant physics fail payoff - he is screaming 'do not fall' and she eats it, a novel GTA 6 gym crash strangers get with no context.",
+    "found_at": "2026-12-12T07:48:39+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "10 whoa this is cool all right let's start it start this bad boy level one oh i gotta i gotta keep keep pressing x come on keep it up keep it up keep it up oh my gosh i'm literally spamming x right come on come on lucia do not fall do not fall oh my gosh should i jog a little bit maybe nah we got a full sprint we got a full sprint nah come on lucia we're not lazy we're not lazy Go! Full speed! Excuse me! Go! Go! Go! Go! No! Oh, we got the 73%. And And then, uh, let's get off. think that's good. All right, what else can we do? Oh, Oh, we should do the leg press. we gotta, we gotta, we gotta legs. Okay, we're moving up and weight 140 pounds. That's not bad. All right, guys, after this, I think",
+    "seen": {
+      "summary": "A character in a red tracksuit exercises on a treadmill and then a leg press machine inside a gym.",
+      "events": [
+        "Character runs on a treadmill",
+        "Character moves to a leg press machine",
+        "Character performs leg press exercises"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 4.0,
+      "stop_scroll": 3,
+      "payoff": 5,
+      "clarity": 7,
+      "reason": "The fall is a genuinely novel GTA 6 physics-fail, but it lands at ~27s of a 30s cut with no aftermath, and the first 3s is flat setup talk ('let's start this bad boy') with no hook — the same long-setup shape as the rejected 'Says No Cops, Then Crashes' (279 views). The attached frames only reach 65% program with Lucia still upright, so the payoff itself is barely on screen.",
+      "hook": "He told Lucia not to fall",
+      "title": "Foltyn told Lucia not to fall on the treadmill 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn starts Lucia's treadmill workout in GTA 6 and spams X to keep her sprinting at full speed while the program percentage climbs. She then flies off the treadmill onto the floor, prompting his 'No!' reaction.",
+      "start": 0.6,
+      "end": 31.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "final judge 4: The fall is a genuinely novel GTA 6 physics-fail, but it lands at ~27s of a 30s cut with no aftermath, and the first 3s is flat setup talk ('let's start this bad boy') with no hook — the same long-setup shape as the rejected 'Says No Cops, Then Crash"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nyS2TZe22a0",
+    "vod_url": "https://www.youtube.com/watch?v=nyS2TZe22a0",
+    "vod_title": "Foltyn video nyS2TZe22a0",
+    "t": 897.0,
+    "score": 7.0,
+    "win_start": 882.0,
+    "win_end": 922.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Lucia rides an e-scooter down a park path straight into a pedestrian, sending the man ragdolling to the ground.",
+    "why": "Classic GTA NPC wipeout - scooter vs pedestrian is absurd, visual, and shareable in seconds.",
+    "found_at": "2026-12-12T07:48:39+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "at the perfect time excuse me guys excuse me that's normal don't try to tell me that's not normal normal oh there's a cop right there hello officer don't mind me just gonna chill right here so the cop goes and then once he's out we're gonna jaywalk i know it says we can't oh wait never mind it says we can walk nice excuse me guys excuse me excuse me i've done that before in real life that's normal bro this is so cool because guys i've literally walked down this in real life in miami like it literally looks exactly like it's so crazy oh wait what is Wait, we can get some new clothes. Yes, shopping. I almost forgot. That's normal. All right, let's get some new clothes in here. Oh, this jacket'",
+    "seen": {
+      "summary": "A character rides a scooter through a city street, enters a clothing store, and browses the outfit menu.",
+      "events": [
+        "Character rides electric scooter on sidewalk",
+        "Character enters Alpha Clothing store",
+        "Character browses clothing menu"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 3.0,
+      "stop_scroll": 4,
+      "payoff": 3,
+      "clarity": 6,
+      "reason": "The only tease is 'excuse me' and the Miami-recognition talk, and the frames never show the scooter-vs-pedestrian ragdoll the scout flagged - it lands at the very last second (transcript ends mid-sentence at 'oh wait what is'), so the payoff is effectively cut off.",
+      "hook": "She said excuse me. Twice.",
+      "title": "Foltyn swears he's walked this exact GTA 6 sidewalk 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 7,
+      "what_happens": "Lucia rides an e-scooter down a park path saying excuse me, then wipes out a pedestrian who ragdolls to the ground. Foltyn reacts that he's done that in real life and that the Miami sidewalk looks exactly like the real one he walked.",
+      "start": 12.5,
+      "end": 27.1,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "final judge 3: The only tease is 'excuse me' and the Miami-recognition talk, and the frames never show the scooter-vs-pedestrian ragdoll the scout flagged - it lands at the very last second (transcript ends mid-sentence at 'oh wait what is'), so the payoff is effec"
   }
 ]
