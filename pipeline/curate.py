@@ -458,6 +458,42 @@ def final_judge(campaign: dict, words: list[dict], meta: dict, images: list[byte
     return None
 
 
+RECOPY_PROMPT = """The vision reviewer rejected this GTA 6 Short ONLY because its on-screen text claims something the
+footage doesn't show. The moment itself passed. Write new on-screen text that the clip fully supports.
+Streamer: {streamer}
+Rejected hook: {hook}
+Rejected title: {title}
+Reviewer's reason: {reason}
+What the editor saw happen: {what}
+Evidence quotes: {evidence}
+Transcript of the cut: {transcript}
+Rules: state only what the transcript quotes or the reviewer confirm; drop the unsupported claim entirely. Hook max 7
+words, tease the situation, never give away the payoff; title under 60 chars, includes "{streamer}", conversational,
+at most one 😭 or 💀 at the end. No hype words (epic, hilarious, insane, crazy, wild, shock, mystery, surprise,
+revealed, chaos), no consent jokes. setup_line / end_line: max 7 words each or "".
+Return JSON: {{"hook": str, "title": str, "setup_line": str, "end_line": str}}"""
+
+
+def recopy(campaign: dict, meta: dict, words: list[dict], reason: str) -> bool:
+    """9 Dec audit (_1067) / 12 Dec: a reviewer reject for the wording only shouldn't waste a good moment. Ask for
+    grounded text once; True if meta's hook or title changed."""
+    if not llm.available():
+        return False
+    streamer = streamer_name(campaign)
+    cut = [w for w in words if meta["start"] <= w["s"] <= meta["end"]]
+    new = llm.ask(RECOPY_PROMPT.format(streamer=streamer, hook=meta.get("hook"), title=meta.get("title"),
+                                       reason=str(reason)[:400], what=meta.get("what_happens") or "",
+                                       evidence="; ".join(map(str, meta.get("evidence") or []))[:600],
+                                       transcript=_transcript_text(cut)[:3000]),
+                  want_json=True, temperature=0.3, system=SYSTEM_COPY)
+    if not isinstance(new, dict):
+        return False
+    before = (meta.get("hook"), meta.get("title"))
+    apply_copy(campaign, meta, new)
+    log.info("recopy: %r / %r -> %r / %r", before[0], before[1], meta.get("hook"), meta.get("title"))
+    return (meta.get("hook"), meta.get("title")) != before
+
+
 def apply_copy(campaign: dict, meta: dict, new: dict) -> None:
     """Use the final judge's hook/title/lines when they pass the same hard filters as the first judge's."""
     streamer = streamer_name(campaign)

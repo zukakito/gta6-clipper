@@ -498,7 +498,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             if ccfg.get("title_tag_first"):
                 meta["title"] = curate.tag_first(meta["title"], c)
             meta["description"] = curate.first_line(meta.get("description") or "", c)
-            for hud_try in range(2):   # 7 Dec: at most one re-render that trims a weapon wheel / HUD stretch out
+            recopied = hud_done = False
+            for hud_try in range(3):   # 7 Dec: one re-render that trims a weapon wheel / HUD out; 12 Dec: one for wording
                 out = render.render_short(src, meta["start"], meta["end"], words, meta["hook"],
                                           c.get("overlay_text") or "", bool(c.get("paid_disclosure")),
                                           c.get("layout") or clip_cfg["layout"], name,
@@ -511,7 +512,23 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                                           headline=bool(ccfg.get("headline_bar")), streamer=curate.streamer_name(c))
                 rv = review.review_clip(out, meta, words, curate.streamer_name(c), cfg.get("review", {}))
                 fix = None
-                if hud_try == 0 and rv.get("verdict") == "reject" and rv.get("hud_allowed") is False:
+                wording_only = (rv.get("verdict") == "reject" and rv.get("hook_matches") is False
+                                and rv.get("gta_gameplay") is not False and rv.get("clear_picture") is not False
+                                and rv.get("brand_safe") is not False and rv.get("hud_allowed") is not False
+                                and float(rv.get("score") or 0) >= float(cfg.get("review", {}).get("min_score", 6)))
+                if wording_only and not recopied:
+                    recopied = True
+                    if ccfg.get("title_tag_first"):
+                        meta["title"] = re.sub(r"^(@\w+\s+)+", "", meta["title"])
+                    changed = curate.recopy(c, meta, words, rv.get("reason"))
+                    if ccfg.get("title_tag_first"):
+                        meta["title"] = curate.tag_first(meta["title"], c)
+                    if changed:
+                        log.info("vision review: wording only (%s) - re-rendering with grounded text",
+                                 str(rv.get("reason"))[:160])
+                        continue
+                if not hud_done and rv.get("verdict") == "reject" and rv.get("hud_allowed") is False:
+                    hud_done = True
                     fix = _hud_trim(meta, rv, float(ccfg["short_min_sec"]),
                                     1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0,
                                     words)
