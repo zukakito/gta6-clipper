@@ -60,39 +60,41 @@
     "funny": 9.0,
     "quote": "A gang NPC confronts Lucia saying 'We met before, right? I want everything! You chose this,' then pulls a gun and starts shooting at Foltyn, forcing him to sprint away down the street.",
     "why": "After slow following, a sudden NPC ambush and shooting is an unexpected payoff, with Foltyn panicking about being on the wrong block - strangers will watch to see if he escapes.",
-    "found_at": "2026-12-11T09:30:02+00:00",
+    "found_at": "2026-12-12T05:09:28+00:00",
     "status": "rejected",
     "vscan": true,
     "heard": "just yet. We're just gonna keep on following them until something happens, bro. We're gonna see something something happen. Trust me. What? Whoa, no, we never met before. What? What? Am I getting wrong right now? Okay. Oh, my gosh. Chill. Oh, my gosh. Oh, my gosh. Oh, my gosh. Oh, my gosh. I ended up on the wrong block. I'm in the wrong hood. Okay, we're running. We're running. We're running. I'm still following the guy in the blue shirt. See, guys, I told you. We're in the hood right now. gonna keep following these guys, though. We're gonna see where they're going. Wait, Wait, don't... Why are you guys scared of me? run from me. I was the one with the gun. Let's keep following him, though. ",
     "seen": {
-      "summary": "A female character is seen walking and running through urban streets and past a gas station.",
+      "summary": "The player character walks and runs through an urban environment, passing a gas station and interacting with an NPC.",
       "events": [
         "Player character walks down a sidewalk",
-        "Player character runs down the center of a road",
-        "Player character runs along a curb near a gas station"
+        "Player character runs down the middle of a road",
+        "Player character runs past a gas station sign",
+        "NPC character approaches the player"
       ],
       "action": 1,
       "gameplay": true,
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 7.0,
-      "stop_scroll": 5,
-      "payoff": 8,
-      "clarity": 8,
-      "reason": "Real ambush payoff: NPC confronts him, gun comes out, and his panic lines ('I ended up on the wrong block', 'I'm in the wrong hood') are quotable and instantly readable. Costs it points that the first ~7 seconds are just walking behind NPCs before anything happens, the same slow-setup pattern that sank earlier cuts.",
-      "hook": "Wrong block. Wrong hood. Wrong NPC.",
-      "title": "Foltyn followed NPCs until one pulled a gun 💀",
+      "overall": 4.0,
+      "stop_scroll": 3,
+      "payoff": 5,
+      "clarity": 4,
+      "reason": "The cut opens on a calm sidewalk walk with a vague line ('Am I getting wrong right now?'), so the ambush isn't in the first 3 seconds; the frames show fleeing and blood rather than the gun pull, so the payoff is running away plus a relatable 'wrong hood' panic, not the confrontation itself.",
+      "hook": "NPC remembered him, then pulled a gun",
+      "title": "Foltyn got ambushed in the wrong hood in GTA 6 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
+    "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn follows NPCs waiting for something to happen, then one confronts his character, pulls a gun and starts shooting, forcing him to sprint away while panicking that he ended up on the wrong block.",
-      "start": 0.5,
-      "end": 25.39,
+      "what_happens": "An NPC confronts Lucia and starts shooting, forcing Foltyn to sprint away down the street. He panics and says he ended up on the wrong block.",
+      "start": 13.0,
+      "end": 24.63,
       "judged_by": "video:meta/muse-ember"
     },
-    "reason": "vision review: Title and editor claim an NPC pulls a gun and starts shooting, but no gun, shooting or muzzle flash is ever visible. Only a brief NPC confrontation with a 'GIVE MONEY' prompt and the character sprinting away panicking about the wrong hood is shown, after a dull following/walking segment. The promise"
+    "reason": "final judge 4: The cut opens on a calm sidewalk walk with a vague line ('Am I getting wrong right now?'), so the ambush isn't in the first 3 seconds; the frames show fleeing and blood rather than the gun pull, so the payoff is running away plus a relatable 'wrong h"
   },
   {
     "campaign_id": "foltyn-gta6",
