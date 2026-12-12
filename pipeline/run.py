@@ -531,7 +531,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                     hud_done = True
                     fix = _hud_trim(meta, rv, float(ccfg["short_min_sec"]),
                                     1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0,
-                                    words)
+                                    words, float((cfg.get("review", {}).get("hud") or {}).get("trim_opening_speech_sec", 0)))
                 if not fix:
                     break
                 log.info("HUD in the cut (%s): re-rendering %.1f-%.1f as %.1f-%.1f%s", rv.get("hud_reason"),
@@ -581,8 +581,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
 
 
 
-def _hud_trim(meta: dict, rv: dict, min_len: float, cold: float, words: list[dict] | None = None
-              ) -> tuple[float, float, bool] | None:
+def _hud_trim(meta: dict, rv: dict, min_len: float, cold: float, words: list[dict] | None = None,
+              max_speech_cut: float = 0.0) -> tuple[float, float, bool] | None:
     """7 Dec owner rule: when the vision review rejects a Short only because of a weapon wheel / HUD stretch, try once
     to cut around it instead. Short time t maps to source time ~ start + (t - cold) (silence trims make it approximate;
     the re-rendered Short is reviewed again, hook and title included). A later start is only used when no speech is
@@ -607,7 +607,12 @@ def _hud_trim(meta: dict, rv: dict, min_len: float, cold: float, words: list[dic
         else:
             return None
     if s > s0 and any(s0 - 0.2 <= w["s"] < s + 0.2 for w in words or []):
-        return None   # owner, 7 Dec: a later start must not cut speech the title or headline may refer to ("He said X...")
+        # owner, 7 Dec: a later start must not cut speech the title or headline may refer to ("He said X...").
+        # owner, 12 Dec: test cutting up to review.hud.trim_opening_speech_sec of opening speech; such clips are
+        # marked OWNER_REVIEW and wait for the owner before publishing.
+        if not (max_speech_cut and s - s0 <= max_speech_cut):
+            return None
+        meta["speech_trimmed"] = round(s - s0, 1)
     pay_src = s0 + (pay - cold)
     if e - s < min_len or not s <= pay_src <= e or (s, e, drop) == (s0, e0, False):
         return None

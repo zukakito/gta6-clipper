@@ -146,6 +146,7 @@ review:
     max_seconds: 1.5               # video review: on screen 3 frames at 2 fps or less
     first_seconds: 2.0             # still rejected in the first 2 s (cold open + hook) or over the payoff
     max_still_frames: 1            # stills fallback (5 frames spread over the Short): only 1 frame may show it
+    trim_opening_speech_sec: 2.0   # owner 12 Dec (test): the HUD trim may cut up to 2 s of opening speech; clip marked OWNER_REVIEW
 
 scout:
   # Boards the scout reads to discover new GTA 6 campaigns.
