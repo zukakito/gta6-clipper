@@ -1788,7 +1788,7 @@
   },
   "gattouz0-clipping": {
     "name": "Gattouz0 - Clipping",
-    "host": "Gattouz0",
+    "host": "Gattouz0 - Clipping",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.35,
@@ -1805,7 +1805,7 @@
     "first_seen": "2026-11-22T05:38:49+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "ritmo-salsa": {
     "name": "RITMO SALSA",
@@ -2467,7 +2467,7 @@
   },
   "arthurtv": {
     "name": "ArthurTV",
-    "host": "GTA Clips",
+    "host": "ArthurTV",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -2482,7 +2482,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
@@ -2653,7 +2653,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "newsdaddy": {
     "name": "NewsDaddy",
@@ -2679,7 +2679,7 @@
   },
   "donbet": {
     "name": "DonBet",
-    "host": "DonBet Logo Campaign (GTA6)",
+    "host": "DonBet",
     "board": "clipstake",
     "type": "cpm",
     "cpm": 0.25,
@@ -2694,7 +2694,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "rexxlife-raj-handful-of-diamond-rings-gta-6": {
     "name": "RexxLife Raj \"Handful of Diamond Rings\" GTA 6",
@@ -3119,7 +3119,7 @@
   },
   "reach": {
     "name": "Reach",
-    "host": "$5,000 Lauren Hamden GTA 6 Clipping Campaign",
+    "host": "Reach",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -3134,17 +3134,19 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "the-clip-ship": {
     "name": "The Clip Ship",
-    "host": "DJ Tunez - GTA 6 Clipping",
+    "host": "The Clip Ship",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
     "budget_left_usd": 2500,
     "platforms": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "youtube"
     ],
     "apply_first": false,
     "streamer": null,
@@ -3153,7 +3155,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "phonknight": {
     "name": "Phonknight",
@@ -3768,7 +3770,7 @@
     "first_seen": "2026-11-27T14:00:14+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "droma": {
     "name": "DROMA",
@@ -4434,7 +4436,7 @@
   },
   "rayhaan-perfumes": {
     "name": "Rayhaan Perfumes",
-    "host": null,
+    "host": "Rayhaan Perfumes",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -4443,14 +4445,14 @@
       "instagram",
       "tiktok"
     ],
-    "apply_first": true,
+    "apply_first": false,
     "streamer": "Ishowspeed",
     "url": null,
     "status": "open",
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "lxnder": {
     "name": "LXNDER",
@@ -5174,11 +5176,11 @@
   },
   "noit": {
     "name": "NOIT",
-    "host": null,
+    "host": "NOIT",
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 2000,
+    "budget_left_usd": 1700,
     "platforms": [
       "tiktok"
     ],
@@ -5189,7 +5191,7 @@
     "first_seen": "2026-11-29T23:51:34+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "ruckus-gta-6": {
     "name": "Ruckus | GTA 6",
@@ -6286,7 +6288,7 @@
   },
   "artist-influence": {
     "name": "Artist Influence",
-    "host": null,
+    "host": "Artist Influence",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
@@ -6302,7 +6304,7 @@
     "first_seen": "2026-12-03T15:35:33+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "grailbet": {
     "name": "Grailbet",
@@ -6822,9 +6824,9 @@
     "name": "GTA 6 Music Clipping Campaign",
     "host": "Placements",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 0.5,
-    "budget_left_usd": 0.8,
+    "budget_left_usd": 3300,
     "platforms": [
       "youtube"
     ],
@@ -6835,7 +6837,7 @@
     "first_seen": "2026-12-05T03:41:56+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:32:22+00:00"
+    "last_seen": "2026-12-12T17:40:14+00:00"
   },
   "gta-vi-vampira-music-campaign": {
     "name": "GTA VI \"Vampira\" Music Campaign",
@@ -7253,9 +7255,9 @@
     "name": "Foltyn GTA 6 (YouTube)",
     "host": "Clipping Hall of Fame",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "unknown",
     "cpm": 1.5,
-    "budget_left_usd": 0.9,
+    "budget_left_usd": 2200,
     "platforms": [
       "youtube"
     ],
@@ -7266,7 +7268,7 @@
     "first_seen": "2026-12-08T05:41:53+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-12T10:32:22+00:00"
+    "last_seen": "2026-12-12T17:40:14+00:00"
   },
   "oxillery-clips-meow": {
     "name": "Oxillery Clips (meow)",
@@ -7342,11 +7344,11 @@
   },
   "rein-me-in": {
     "name": "Rein Me In",
-    "host": null,
+    "host": "Rein Me In",
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 3200,
+    "budget_left_usd": 2100,
     "platforms": [
       "tiktok"
     ],
@@ -7357,7 +7359,7 @@
     "first_seen": "2026-12-08T21:00:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "bloxclips-marvel-contest-of-champions-gaming": {
     "name": "BloxClips Marvel Contest of Champions [GAMING]",
@@ -7588,11 +7590,11 @@
   },
   "cxmxlot": {
     "name": "CXMXLOT",
-    "host": null,
+    "host": "CXMXLOT",
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 1600,
+    "budget_left_usd": 1500,
     "platforms": [
       "youtube"
     ],
@@ -7603,11 +7605,11 @@
     "first_seen": "2026-12-09T10:55:26+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "issues": {
     "name": "ISSUES",
-    "host": null,
+    "host": "ISSUES",
     "board": "clipster",
     "type": "cpm",
     "cpm": 2.0,
@@ -7622,7 +7624,7 @@
     "first_seen": "2026-12-09T10:55:26+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "lasik": {
     "name": "Lasik",
@@ -7767,7 +7769,7 @@
   },
   "run-away-with-me": {
     "name": "RUN AWAY WITH ME",
-    "host": null,
+    "host": "RUN AWAY WITH ME",
     "board": "clipster",
     "type": "cpm",
     "cpm": 2.0,
@@ -7782,7 +7784,7 @@
     "first_seen": "2026-12-10T16:44:58+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-12T10:29:18+00:00"
+    "last_seen": "2026-12-12T17:39:46+00:00"
   },
   "the-clip-ship-multi-platform": {
     "name": "The Clip Ship (multi-platform)",
