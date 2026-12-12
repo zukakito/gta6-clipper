@@ -392,7 +392,10 @@ These examples show the KIND of moment that works or doesn't. A cut that resembl
 to mark it down (several clippers posting the same moment is normal - the best moments get clipped by everyone).
 
 Score this cut honestly, 1-10 each:
-- stop_scroll: do the first 3 seconds (hook text + what is on screen + what he says) make a stranger stay?
+- stop_scroll: do the first 3 seconds (hook text + what is on screen + what he says) make a stranger stay? They
+  should build tension or curiosity (a teasing hook, his face, a setup that promises something). They must NOT give
+  away the payoff (owner, 12 Dec: spoiling it in the first seconds kills watch time), so don't mark a cut down for
+  holding the payoff back - only for a first 3 s that is flat AND has no hook that makes people wait for it.
 - payoff: is there a real laugh, "no way" or "same" moment, not just talk?
 - clarity: does a stranger get it with zero context?
 - overall: would this be one of the streamer's most-viewed Shorts this week? Most cuts are 4-6. Give 8+ only if
@@ -401,6 +404,8 @@ Then write the best on-screen text for it (only true facts from the transcript, 
 - hook: max 7 words, the line that stops the scroll - punchy, ironic or curious, like the top comment (good: "GTA 6
   only sells pork sandwiches", "The bridge just ends", "He trusted a stranger. Big mistake", "No cops behind
   us... right?"; bad: flat descriptions like "His front bumper already fell off", or empty bait like "Wait for it").
+  Tease, don't spoil: set up the situation and make people wait; never state the payoff/twist the clip builds to
+  (bad: "He stole a car, then got carjacked"; good: "Nobody checked the back seat").
   No emojis, none of these words: epic, hilarious, insane, crazy, wild, shock, mystery, surprise, revealed, chaos.
 - title: under 70 chars, includes "{streamer}", conversational with a twist, at most one 😭 or 💀 at the end.
 - setup_line and end_line: max 7 words each, shown at the start and the end ("" if nothing true and funny).
