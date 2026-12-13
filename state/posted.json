@@ -2048,5 +2048,33 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-bffst0lu-jm_872.mp4",
+    "title": "@FoltynFamily Foltyn took a stranger's car to test a bridge 💀",
+    "posted_at": "2026-12-13T05:06:01+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=bFFST0lu-jM",
+    "vod_offset": 856.9,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1begAqdeQLnoL05xUv7rPGrH3W_vtBsXw",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-bffst0lu-jm_64.mp4",
+    "title": "@FoltynFamily Foltyn tried to fly a jet to space in GTA 6 💀",
+    "posted_at": "2026-12-13T05:09:01+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=bFFST0lu-jM",
+    "vod_offset": 43.1,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/158_09Q9Vvoopk9tevVn8VzZdQvK1zRL8",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

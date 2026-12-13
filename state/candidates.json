@@ -1653,5 +1653,289 @@
       "end": 43.79,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bFFST0lu-jM",
+    "vod_url": "https://www.youtube.com/watch?v=bFFST0lu-jM",
+    "vod_title": "Foltyn video bFFST0lu-jM",
+    "t": 558.0,
+    "score": 9.0,
+    "win_start": 543.0,
+    "win_end": 583.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "A tiger emerges from tall grass by a muddy dirt road, pounces on Foltyn, mauls and ragdolls him on the ground, and he has to shoot it to get it off him",
+    "why": "Wild animal mauling in GTA 6 - the myth was the tiger won't eat you and it immediately does, with Foltyn screaming",
+    "found_at": "2026-12-13T04:52:24+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "come bite. Alright, whatever. I'm just running you over. Where you at? Get ran over. What the hell are you doing? Hey, guys, get away. Wait, I don't know what's happening. Oh my gosh, it's a tiger! Okay, let's do a miss. The tiger won't eat me. Hey, buddy. You're not gonna eat me, right? Oh my gosh! Bro, get off of me! Oh my gosh, let's go. Okay, take out the gun. I'm sorry, tiger. I'm sorry. I'm sorry! Get out of here. Oh my gosh. Alright, miss busted. The tiger will definitely eat you. Oh, yes. Crocodile right here. Crocodile right here. Okay, let's see if he will bite my tire. Look, Look, I'm going to honk. that'll do it.",
+    "seen": {
+      "summary": "A white pickup truck drives on a rural dirt road before the scene cuts to a character lying on the ground with a 'Myth Busted' graphic overlay.",
+      "events": [
+        "White pickup truck driving on dirt road",
+        "Character lying on ground next to a cat image overlay",
+        "Red screen tint appears",
+        "Myth Busted logo appears on screen"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 9,
+      "clarity": 9,
+      "reason": "Strong ironic setup with a visible tiger and a clear mauling/shooting payoff; first seconds build curiosity without spoiling. Easy to follow with no context.",
+      "hook": "You're not gonna eat me, right?",
+      "title": "Foltyn told the tiger not to eat him, then... 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn spots a tiger and insists it won't eat him, then it pounces and mauls him on a muddy road. He screams, shoots it off him, and concludes the tiger will definitely eat you.",
+      "start": 8.6,
+      "end": 31.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Tiger is clearly visible approaching, then pounces and mauls Foltyn on muddy road exactly as hook/title promise, he shoots it off and concludes it will eat you. Gameplay is clear and understandable, no nudity, graphic gore, drug or consent-joke wording, and no story death spoiler. [HUD/weapon wheel "
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bFFST0lu-jM",
+    "vod_url": "https://www.youtube.com/watch?v=bFFST0lu-jM",
+    "vod_title": "Foltyn video bFFST0lu-jM",
+    "t": 720.0,
+    "score": 9.0,
+    "win_start": 680.0,
+    "win_end": 745.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "After checking several car trunks for cash and loot, a huge snake lunges out of a sedan trunk with its mouth wide open, Jason grabs it by the head and shoots it dead on the pavement",
+    "why": "The myth is actually real - a snake living in a car trunk is shocking and Foltyn's genuine freak-out is the perfect payoff after the long setup",
+    "found_at": "2026-12-13T04:52:24+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "like I can see in the back of this one. There's definitely no snake in here. Um, okay. Nothing. Oh, what about this car? This car just looks like, oh wait, I can't even rob it. All right. Come on. I I lowkey want to see if a snake actually comes out. Okay. Nothing. I don't want to get jump either though. I don't like getting jump scared. Okay. What about this one? Snake? Nope. Nothing. Oh, wallet. Yes. Give me some money. 36 bucks. I don't know. I feel like this might be fake. fake. There's no way a snake comes out. Uh, no, don't need that. Bro. This guy's just watched me breaking cars. Look at them. Hey, buddy, you better not say nothing. Yeah, that's right. You run away. I'm trying to find",
+    "seen": {
+      "summary": "The player character walks through a parking lot and interacts with a large snake near a vehicle.",
+      "events": [
+        "Player character walks through a parking lot",
+        "Player character holds a large snake",
+        "Snake is seen near a car trunk"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The hook is a genuine setup ('I'm trying to find a snake') that promises a payoff without giving it away, and the payoff lands: a real snake in a trunk, a real freak-out, and a kill on the pavement. Zero context needed, and it matches the kind of visible, shocking moment that gets clipped by everyone.",
+      "hook": "Everyone said the trunk snake story was fake",
+      "title": "Foltyn didn't believe the snake story until he opened the trunk 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn checks car trunks looking for a snake while doubting the myth, then a snake comes out of a sedan trunk and he freaks out, grabs it and kills it on the pavement before confirming the myth.",
+      "start": 33.8,
+      "end": 61.86,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook and title are supported: Foltyn checks a van trunk with no snake, then opens a sedan trunk and a large snake is clearly revealed, he grabs it, freaks out and stabs it on the pavement while confirming the story is real. Gameplay is clear and bright throughout with no map/menu screens, no nudity,"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bFFST0lu-jM",
+    "vod_url": "https://www.youtube.com/watch?v=bFFST0lu-jM",
+    "vod_title": "Foltyn video bFFST0lu-jM",
+    "t": 261.0,
+    "score": 8.0,
+    "win_start": 232.0,
+    "win_end": 286.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Holding a basketball, Foltyn runs up to pedestrians on a sidewalk and in a parking lot and throws the ball at them - a woman on the sidewalk ragdolls to the ground, then another woman in a parking lot",
+    "why": "Absurd GTA ragdoll physics on repeat - strangers hitting random NPCs with a basketball and Foltyn laughing that it's his new favorite myth is instantly shareable.",
+    "found_at": "2026-12-13T04:52:24+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "quarter. Let's find someone else. Oh, I see somebody walking up there. You saw them? Yeah, they're done. Hey, excuse me, ladies. Want to hear a joke? What's round and bounces up and down? A basketball. Hi-ya! Oh my gosh, he actually got knocked down. Okay, wow, myth confirmed. Nice. Hey, don't do it. Don't do it. You don't want this. I said you don't want this. Yeah. Stay Stay down. Hey, guys, LeBron James. Oh, she didn't fall down. What? Hey, back up. I got a basketball back up pop oh my gosh right in the face okay this might be my new favorite myth i'm not gonna lie all right guys so this myth says that if you take a selfie with a stranger they'll get really mad okay so let's put that to t",
+    "seen": {
+      "summary": "The player character walks through a suburban neighborhood, stops near a body, and takes a photo of a woman.",
+      "events": [
+        "Player character walks along a sidewalk",
+        "Player character stands near a body on the ground",
+        "Player character takes a photo of a woman",
+        "Meme overlay appears on screen"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 9,
+      "clarity": 8,
+      "reason": "Joke setup creates curiosity, then multiple basketball ragdoll hits deliver a shareable payoff with the streamer's genuine reaction. Slightly long but the visual action is clear and funny.",
+      "hook": "What's round and bounces up and down?",
+      "title": "Foltyn's new favorite GTA 6 myth is just basketball 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tells pedestrians a basketball joke and throws the ball at them, knocking them down in GTA 6. He reacts that the myth might be his new favorite.",
+      "start": 4.2,
+      "end": 37.25,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook and title are supported: the basketball joke is told and he throws the ball, knocking pedestrians down at ~6s, with clear gameplay. However the punchline is hitting pedestrians - he targets ladies, knocks them down and celebrates 'right in the face' - which is hitting someone as the punchline a"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bFFST0lu-jM",
+    "vod_url": "https://www.youtube.com/watch?v=bFFST0lu-jM",
+    "vod_title": "Foltyn video bFFST0lu-jM",
+    "t": 637.0,
+    "score": 8.0,
+    "win_start": 615.0,
+    "win_end": 662.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Jason puts his hands on the back of a pickup truck on the highway and shoves it, and the truck rolls dozens of feet down the road like he has super strength",
+    "why": "One man pushing a truck that far is absurd physics that looks fake, and Foltyn is stunned watching it keep rolling",
+    "found_at": "2026-12-13T04:52:24+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "You can ride an alligator. Myth busted. Okay, so this myth says that if your car ever, like, runs out of gas or just won't move, you can literally push your car. So, uh, Jason, as you can see, we've been working out. All right, we got the muscle. Um, let's see if we can push it. Here Here we go. Three, two, one. it's working. Oh, my gosh. Wait, shove. Oh, my gosh. We're actually pushing the car. Whoa. Okay, this is so fake. Wait, there's no way Jason just pushed the car that far. No way you just push the car like that. Hold on. This is actually so cool. Wait, does anybody stop and help me push the car? I want to see if that happens. Okay, not going to lie. I don't think anybody's going to he",
+    "seen": {
+      "summary": "A male character runs to a green pickup truck, climbs into the bed, and then runs away towards a billboard.",
+      "events": [
+        "Player character runs towards a green pickup truck",
+        "Player character climbs into the truck bed",
+        "Player character runs away from the truck towards a billboard"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "Myth-test setup plus a truck rolling absurdly far and Foltyn's genuine 'this is so fake' disbelief make a clean no-way moment a stranger gets instantly. Slightly held back by a 28 s runtime and a payoff that is a rolling truck rather than a face-cam freakout, but it's a bettable clip.",
+      "hook": "Can one man push a truck?",
+      "title": "Foltyn didn't think Jason could push a truck 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tests a myth that you can push a car that won't move. Jason shoves a pickup truck on the highway and it rolls far, leaving Foltyn stunned that he pushed it that far.",
+      "start": 3.1,
+      "end": 30.8,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook is supported: Jason visibly pushes the green pickup on the highway and it rolls far while Foltyn reacts, matching the myth test in the title. Footage is clear daylight gameplay throughout with no map/menu screens, no nudity, gore, drugs, insult punchline, death spoiler or consent-joking wording"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bFFST0lu-jM",
+    "vod_url": "https://www.youtube.com/watch?v=bFFST0lu-jM",
+    "vod_title": "Foltyn video bFFST0lu-jM",
+    "t": 872.0,
+    "score": 8.0,
+    "win_start": 856.0,
+    "win_end": 897.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "A black SUV drives off the side of a bridge, flips end-over-end down into the field below and lands upside-down still rolling",
+    "why": "A vehicle flying off a bridge and ragdoll-flipping through the air is exactly the wild crash physics that gets shared",
+    "found_at": "2026-12-13T04:52:24+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "All right, sorry, G-Wagon. We need to try this with a new car. Maybe this one would be better. Sorry, get out. I need this. Well, maybe we try this spot again. Maybe we try this spot again. Okay, Okay, okay. is how you flip a car. Okay, you go like this. Like this. Look, look, look. Just like this. Yes! Yes! Do not land perfectly! Oh, my gosh! Okay, I'm gonna try this one more time right here. Come on. We We just need to flip the car. just need to flip the car. Here we go. Here we go. Tip it over. Oh, my gosh. Don't land. Yes! Oh, Oh, yes! Perfect, perfect, perfect. no. Okay, we need a new way to flip a car. Oh, my gosh. I I found I I found it. found it. it. found it. Perfect. Perfect. Perfe",
+    "seen": {
+      "summary": "A black SUV driven by the player crashes off a highway ramp, hits a bridge pillar, and flips into a canal.",
+      "events": [
+        "Player character exits a black SUV",
+        "SUV drives off a highway ramp",
+        "Vehicle crashes into a bridge support",
+        "Car flips upside down and lands in water"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The carjacking setup ('Sorry, get out') plus a visible SUV flipping off the bridge and landing upside down is a clean, self-explanatory crash moment, but the flip only lands around 11-15s and Foltyn's own clips have flopped before, so it's a solid mid-tier cut rather than a guaranteed hit.",
+      "hook": "Sorry, get out. I need this",
+      "title": "Foltyn took a stranger's car to test a bridge 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 7,
+      "what_happens": "Foltyn gets a new black SUV and tries to show how to flip a car off a bridge. The SUV drives off the side of the bridge, flips over and lands upside down in the field below as he reacts with 'Oh, my gosh!'",
+      "start": 0.9,
+      "end": 17.75,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bFFST0lu-jM",
+    "vod_url": "https://www.youtube.com/watch?v=bFFST0lu-jM",
+    "vod_title": "Foltyn video bFFST0lu-jM",
+    "t": 64.0,
+    "score": 7.0,
+    "win_start": 25.0,
+    "win_end": 89.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Foltyn steals a fighter jet from a military base, takes off and flies straight up trying to reach space, hits an invisible ceiling that forces the jet down, then barrel-rolls into the ocean as 'myth b",
+    "why": "The premise of flying a jet to space in GTA 6, then the game slamming it back into the sea, is a big visual spectacle with a clear payoff.",
+    "found_at": "2026-12-13T04:52:24+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "fighter jet and fly to space. I'm going to Mars. This is actually so smart because if you're in Mars, Mars, you can't get arrested. So, all right, hurry up, Jason. Come on. Why am I not wearing any shoes? Go, go, go. Close it, close it, close it. All right, let's go, let's go, let's go. There we go. It's go time. It's go time. It's go time. Oh, this is perfect. This is perfect. Woo! All right, it's go time. We are flying into space. Hopefully this myth is true because I kind of to see what space looks like at GTA 6. So, uh, here we go. Come on. Keep flying. Keep flying. No, wait, it's not letting me fly up guys. Look i'm literally pull it plate Wait, Wait, no, let me fly into space. It's act",
+    "seen": {
+      "summary": "A fighter jet takes off, flies through the air and over water, while the player character is also seen walking on the ground.",
+      "events": [
+        "fighter jet takes off from runway",
+        "jet flies through clouds",
+        "jet skims across water surface",
+        "player character walks near hangar"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 6,
+      "payoff": 6,
+      "clarity": 8,
+      "reason": "Clear, self-contained spectacle: jet climbs, invisible ceiling slams it down, barrel roll into the sea with him dizzy. But the payoff is a soft 'the game won't let you' rather than a laugh or a no-way moment, and the first 3 s is just a jet climbing with a plain myth-test line, so it reads more like a decent clip than a 2K+ banger.",
+      "hook": "He stole a jet to reach space",
+      "title": "Foltyn tried to fly a jet to space in GTA 6 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn flies a fighter jet upward trying to reach space in GTA 6, but the game forces it back down. He declares the myth busted as the jet barrel-rolls into the sea, leaving him dizzy.",
+      "start": 18.1,
+      "end": 50.26,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]
