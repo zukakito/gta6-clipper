@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-13T21:41:20+00:00",
-  "new": 0,
-  "known": 449,
-  "youtube_open": 189,
+  "checked_at": "2026-12-13T23:12:12+00:00",
+  "new": 1,
+  "known": 450,
+  "youtube_open": 190,
   "needs_review": [
     "Jack [GTA LOGO]",
     "$2,500 Pilat Clipping Campaign",
@@ -107,6 +107,7 @@
     "The Clip Ship (multi)",
     "Artist Influence (multi)",
     "The Clip Ship (extended)",
-    "The Clip Ship (YouTube)"
+    "The Clip Ship (YouTube)",
+    "$15,000 Jynxzi Gaming Campaign"
   ]
 }
