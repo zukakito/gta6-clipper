@@ -295,6 +295,8 @@ def _ab_pick(clip_cfg: dict) -> tuple[str, dict]:
     if not variants:
         return "", {}
     name = str(ab.get("name") or "test")
+    if ab.get("start") and (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date().isoformat() < str(ab["start"]):
+        return "", {}   # 13 Dec: a test can be set up ahead of its week
     counts = load_state("abtest.json", {}).get(name, {})
     v = min(sorted(variants), key=lambda k: counts.get(k, 0))
     return f"{name}:{v}", dict(variants.get(v) or {})
@@ -464,7 +466,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                     except Exception as e:  # noqa: BLE001
                         log.warning("final judge: could not encode the cut (%s)", e)
                 fin = curate.final_judge(c, words, meta, curate.frames(src, meta["start"], meta["end"], n=4), fj,
-                                         hint=_hint(cand), video=vid)
+                                         hint=_hint(cand), video=vid, hook_style=ccfg.get("hook_style", ""))
                 if fin is None:
                     cand["deferrals"] = cand.get("deferrals", 0) + 1
                     if cand["deferrals"] >= 6:

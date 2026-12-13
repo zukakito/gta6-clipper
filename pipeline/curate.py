@@ -246,6 +246,17 @@ def streamer_name(campaign: dict) -> str:
     return s.title() if s.isupper() else s
 
 
+# Week 2 test (owner, 13 Dec: "agreed"): variant "twist" states the situation AND the twist plainly in the hook and
+# title, like the best competitor Shorts ("Foltyn STOLE a car... someone was in the BACK"). Variant "tease" = default.
+TWIST_NOTE = """
+
+HOOK STYLE FOR THIS CLIP (A/B test, overrides "tease, don't spoil" for the hook and title only): write the hook
+and title as a plain statement of what happens INCLUDING the twist, the way a friend would text it - who did what
+and what went wrong (good: "He stole a car... someone was in the back", "Foltyn accidentally shot the homeowner",
+"He walked out of prison, then the heli exploded"). Still max 7 words for the hook, still only what the transcript,
+HUD or frames confirm, still no hype words. The cut itself still starts at the setup (no cold open of the payoff)."""
+
+
 def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float, cfg: dict,
            images: list[bytes] | None = None, require_llm: bool = True, screen_lines: str | None = None,
            scene_text: str = "", providers: list[str] | None = None, models: list[str] | None = None,
@@ -277,7 +288,8 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
             rules=(campaign.get("rules") or "none").strip(), dur=window_len, peak=peak_rel,
             hint=f"\nA scout flagged this window: {hint}" if hint else "",
             transcript=_transcript_text(words), minlen=minlen, maxlen=maxlen,
-            screen=screen_lines or "(not available)", vision=VIDEO_NOTE), video, timeout=240)
+            screen=screen_lines or "(not available)", vision=VIDEO_NOTE)
+            + (TWIST_NOTE if cfg.get("hook_style") == "twist" else ""), video, timeout=240)
         if isinstance(res, dict) and "keep" in res:
             res["judged_by"] = f"video:{vm}"
             attempts = []
@@ -294,7 +306,8 @@ def curate(campaign: dict, words: list[dict], window_len: float, peak_rel: float
             hint=f"\nA scout flagged this window: {hint}" if hint else "",
             transcript=_transcript_text(words), minlen=minlen, maxlen=maxlen,
             screen=screen_lines or "(not available)",
-            vision=VISION_NOTE if images and sees else SEEN_NOTE.format(scene=scene_text) if scene_text else BLIND_NOTE),
+            vision=VISION_NOTE if images and sees else SEEN_NOTE.format(scene=scene_text) if scene_text else BLIND_NOTE)
+            + (TWIST_NOTE if cfg.get("hook_style") == "twist" else ""),
             want_json=True, temperature=0.4, images=images if (sees or att["images"] is None) else None,
             system=SYSTEM_EDITOR, effort=cfg.get("judge_effort", "medium"), providers=att["providers"],
             models=att["models"], retries=1 if att["providers"] and not providers else 2)
@@ -418,7 +431,8 @@ def _bullets(items) -> str:
 
 
 def final_judge(campaign: dict, words: list[dict], meta: dict, images: list[bytes] | None, fcfg: dict,
-                hint: str = "", models: list[str] | None = None, video: bytes | None = None) -> dict | None:
+                hint: str = "", models: list[str] | None = None, video: bytes | None = None,
+                hook_style: str = "") -> dict | None:
     """Returns the final judge's scores + copy, or None if no model answered.
     Models written "video:<model>" watch the cut itself (`video`, picture + audio) instead of 4 stills (4 Dec: the
     owner wants moments judged on what happens on screen)."""
@@ -431,6 +445,8 @@ def final_judge(campaign: dict, words: list[dict], meta: dict, images: list[byte
         dur=e - s, transcript=_transcript_text(cut),
         frames_note="{frames_note}",
         hits=_bullets(fcfg.get("examples_hit")), misses=_bullets(fcfg.get("examples_miss")))
+    if hook_style == "twist":
+        prompt += TWIST_NOTE.replace("{", "{{").replace("}", "}}")
     for model in models or fcfg.get("models") or ["anthropic/claude-sonnet-5.5"]:
         if model.startswith("video:"):
             if not video:

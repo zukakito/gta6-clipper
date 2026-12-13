@@ -54,8 +54,14 @@ clipping:
   cold_open: false                 # owner, 12 Dec: the 1.6 s payoff teaser spoiled the clip in its first second
   title_tag_first: true            # draft rule 5: "@FoltynFamily Foltyn did X in GTA 6" - campaign tag leads the title
   # Length A/B (8-12 s vs 18-25 s) ended 12 Dec (owner "yes"): A 1 post / 1 view, B 2 posts / 263 + 1.1K; competitors'
-  # top-10 Foltyn Shorts 13-33 s. No A/B running until week 2's test is set.
-  ab_test: {}
+  # top-10 Foltyn Shorts 13-33 s.
+  # Week 2 (owner 13 Dec "agreed"): hook/title style - A states the twist plainly (like top competitor Shorts), B teases.
+  ab_test:
+    name: hook-wk2
+    start: "2026-12-15"
+    variants:
+      A-twist: {hook_style: twist}
+      B-tease: {hook_style: tease}
   min_gap_same_vod_sec: 360         # skip moments within 6 min of a clip already made from the same stream
   long_target_min: 8               # long-form compilations, only for campaigns with format: long
   highlights_per_vod: 6            # candidate moments scored per VOD
