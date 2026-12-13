@@ -6828,7 +6828,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 602,
+    "budget_left_usd": 600,
     "platforms": [
       "youtube"
     ],
@@ -6839,7 +6839,7 @@
     "first_seen": "2026-12-05T03:41:56+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-13T09:05:01+00:00"
+    "last_seen": "2026-12-13T13:26:59+00:00"
   },
   "gta-vi-vampira-music-campaign": {
     "name": "GTA VI \"Vampira\" Music Campaign",
@@ -7259,7 +7259,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 561,
+    "budget_left_usd": 500,
     "platforms": [
       "youtube"
     ],
@@ -7270,7 +7270,7 @@
     "first_seen": "2026-12-08T05:41:53+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-13T09:05:01+00:00"
+    "last_seen": "2026-12-13T13:26:59+00:00"
   },
   "oxillery-clips-meow": {
     "name": "Oxillery Clips (meow)",
