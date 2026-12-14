@@ -1937,5 +1937,245 @@
       "end": 50.26,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Oi8d-APzFS4",
+    "vod_url": "https://www.youtube.com/watch?v=Oi8d-APzFS4",
+    "vod_title": "Foltyn video Oi8d-APzFS4",
+    "t": 267.0,
+    "score": 9.0,
+    "win_start": 227.0,
+    "win_end": 292.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He steals a private jet on the runway with 4 stars, takes off over the city, fighter jets chase him out over the ocean, the jet is shot up, engine smoking, crashes into the water and sinks, then Lucia",
+    "why": "The whole escape-GTA-6 premise pays off in a spectacular failure - shot down by fighter jets, crash into the sea, and cops shooting a swimmer miles from land is absurd and watch-to-the-end",
+    "found_at": "2026-12-14T00:06:02+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Look how far we are. Okay, we just gotta keep on swimming. This might take a while. I'm not gonna lie. This might take a while to keep on swimming, but whatever. Like I said, I wanna see what happens if you try to leave GTA 6. Wait, I feel it. Wait, am I even moving? Oh, they're shooting me. Oh my gosh, bro. I'm trying to leave GTA 6. Oh my gosh, they're still shooting me, bro. Let me swim away. How far are we on the map now? Oh my gosh. Okay, we're very far. Look, guys, my cursor stops literally right there. I can't go any further. All right, but we just gotta keep swimming. We gotta keep swimming. Oh my gosh. They're shooting me underwater, bro. Oh yeah, we're cooked. We're cooked. All rig",
+    "seen": {
+      "summary": "The player character swims and dives in the ocean before the view shifts to a boat with several people.",
+      "events": [
+        "Character swims in open water",
+        "Character dives underwater",
+        "View switches to a boat with multiple characters"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 6,
+      "payoff": 5,
+      "clarity": 8,
+      "reason": "The 'trying to leave GTA 6' line plus open ocean and 4 stars is a decent curiosity hook, and the map-edge reveal is clear, but the cut is mostly swimming and the flagged spectacle (jet shot down, crash, sinking) is not in these 29 seconds — the scout's moment sits around second 40, outside the cut. Without that visual payoff it plays like a slower version of the map-size clip that already did well for another streamer.",
+      "hook": "How far does GTA 6's map go",
+      "title": "Foltyn tried to swim out of GTA 6 and the map just ends 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tries to swim out of GTA 6 to see how far the map goes, checks the map in the Atlantic Ocean, and keeps swimming while being shot at underwater until he gets wasted and says Plan A failed.",
+      "start": 15.3,
+      "end": 44.7,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook is supported - he swims in the ocean, checks the map and says his cursor stops at the edge - and picture is clear and brand-safe, but about 7-14s is a full map/menu screen, not gameplay, with 2+ frames shown, so gta_gameplay fails. The long static map segment also drags the clip. [HUD/weapon wh"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Oi8d-APzFS4",
+    "vod_url": "https://www.youtube.com/watch?v=Oi8d-APzFS4",
+    "vod_title": "Foltyn video Oi8d-APzFS4",
+    "t": 545.0,
+    "score": 9.0,
+    "win_start": 530.0,
+    "win_end": 570.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Helicopter flying far out over the dark ocean gets 'Engine damaged', spins out and crashes into the water, triggering the red wasted screen as Foltyn screams and covers his face",
+    "why": "Spectacular, absurd failed escape - the game kills you for leaving the map, with a dramatic helicopter crash payoff a stranger will rewatch",
+    "found_at": "2026-12-14T00:06:02+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "or no? Okay, we're actually going pretty far. We're actually pretty far now, but we still need to get right at this marker, and we got to go even further. No, engine damage. No. Okay, okay, we're going to jump out. How do I use my parachute? How do I use my parachute? The blade cut me as I jumped out. You got to be kidding me. Oh my gosh. No. No. That was plan C. I thought it was going to work. Bro, I feel like GTA 6 really doesn't want to leave like you're stuck here every time i get close it either just kills me or the helicopter engine damage what the heck was that bro all right guys we've taken a plane and we've taken jet ski we've taken a helicopter now i'm gonna try and go",
+    "seen": {
+      "summary": "The stream shows a map, a 'Wasted' screen, and an 'Engine damaged' notification, with the streamer reacting to the failure.",
+      "events": [
+        "Map of Lumox County is displayed",
+        "Wasted screen appears",
+        "Engine damaged notification appears",
+        "Streamer reacts to the events",
+        "Flashback shows jet ski on water"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "First seconds are a slow dark-ocean flight with a 'we're going pretty far' tease - not a hard hook, but it builds 'he's going too far' tension. The payoff lands: engine damage, blade cut, helicopter spinning into the water, red wasted screen and his hands over his face, capped by 'That was plan C.' Clear with zero context and a rewatchable crash.",
+      "hook": "He flew past the map's edge",
+      "title": "Foltyn's Plan C escape ends in the ocean 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is flying far toward a marker in GTA 6 when the helicopter engine is damaged. He tries to jump out, the blade cuts him, he gets wasted, and he reacts that plan C failed.",
+      "start": 1.0,
+      "end": 26.6,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook claims he flew past the map's edge but he never reaches the marker/edge - he is still 1.24mi away on the map, then crashes over the ocean after engine damage. First ~6s is a map menu, not gameplay, and the dark flight makes the promised payoff misleading despite the clear Plan C wasted ending. "
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Oi8d-APzFS4",
+    "vod_url": "https://www.youtube.com/watch?v=Oi8d-APzFS4",
+    "vod_title": "Foltyn video Oi8d-APzFS4",
+    "t": 420.0,
+    "score": 8.0,
+    "win_start": 396.0,
+    "win_end": 445.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Jet ski far out in the Atlantic gets fuel low / engine damaged, sinks under Lucia, she swims while her health bar drains and she gets wasted",
+    "why": "Funny shocking twist that GTA 6 won't let you jet-ski out of the map, Foltyn's genuine 'why am I losing health?' reaction makes it shareable",
+    "found_at": "2026-12-14T00:06:02+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "No, fuel low. See, I was already just talking about that. I was already just talking about that. No, No, keep going. How far are we now? far are we? Oh my gosh, look how far we are. Look how far we are. Engine damage, what? No, oh. Oh my gosh, the jet ski's sinking. The jet ski's literally sinking. Okay, all right, let's just. Why am I losing health? Wait, it's not gonna let me go. Oh my gosh, it doesn't let you leave. Why did I just die? Wait, if you go too far out the map, does GTA 6 just kill you? What the heck was that? All right, plan A, plan B, both failed. It's time for plan C. Hey, guys, for plan C, we're going to be going back in the sky. But this time, we're using a helicopter, oka",
+    "seen": {
+      "summary": "The player drives a boat in the rain, dies with a 'wasted' screen, and then appears on a city street and rooftop.",
+      "events": [
+        "Player drives a boat in the rain",
+        "Health bar depletes to zero",
+        "Screen turns red with 'wasted' text",
+        "Player stands on a street at night",
+        "Player stands on a rooftop near a car"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 5,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The opening 3 s is a map screen plus 'No, fuel low' — mild tension, not a visual hook, so the text has to carry it. But the payoff is real and proven for this streamer: the jet ski sinks, the health bar drains, 'wasted', and a genuine 'why did I just die?' — the same map-boundary discovery format that did 11.5K for Dasgas Dom. 34 s is on the long side and the death lands at ~27 s, so it's a strong-but-not-certain 2K+ bet.",
+      "hook": "Fuel low and no land in sight",
+      "title": "Foltyn jet-skied too far in GTA 6 and found out 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn jet-skis far out in the Atlantic until fuel low and engine damage make the jet ski sink. Lucia swims as her health drains and she gets wasted, and Foltyn asks if going too far out the map just kills you.",
+      "start": 0.0,
+      "end": 34.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Jet ski far out with no land, fuel low, engine damage, sinking and wasted supports hook/title, but map screen at 6-8s and black screen at end fail gameplay check, with score lowered for brief map. HUD health-bar zoom at 19-22s also obscures gameplay. [HUD/weapon wheel on screen 3.0 s (> 1.5 s)] [fai"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Oi8d-APzFS4",
+    "vod_url": "https://www.youtube.com/watch?v=Oi8d-APzFS4",
+    "vod_title": "Foltyn video Oi8d-APzFS4",
+    "t": 640.0,
+    "score": 8.0,
+    "win_start": 613.0,
+    "win_end": 665.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He drives a boat out into the Atlantic Ocean toward a 0.95 mi destination trying to escape GTA 6; the engine is damaged then destroyed, the boat sinks, and while he's just floating in the water his he",
+    "why": "Absurd invisible-wall payoff: NPC planes fly away freely but the game instantly kills the player for trying to leave the map, with his genuine panicked reaction 'NO! Let me leave!' - a shareable GTA b",
+    "found_at": "2026-12-14T00:06:02+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "it. We can do this. Okay, as you can see, we're about a mile away from our destination, so we're getting close. We're getting close to right there, okay, and we just gotta keep on going. Engine damaged. Bro, it doesn't let you, and look, the boat is sinking. And let me guess, my health is gonna go down? Yep, my health is going down. Oh my gosh, GJ6 doesn't let you leave. We're stuck here forever. No, let me leave. Look at my health. I'm not even doing anything. We're dead wow plan d sucks but anyways guys uh i came to conclusion i guess you can't leave gta 6 it's really really impossible okay so we're just gonna live in the matrix we'll just sit down on the beach and accept it this is our wo",
+    "seen": {
+      "summary": "A boat drives across the ocean before a Wasted screen appears, followed by a black and white tunnel effect.",
+      "events": [
+        "boat drives across the water",
+        "Wasted screen appears",
+        "screen turns black and white",
+        "tunnel appears on the horizon"
+      ],
+      "action": 2,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The sinking boat plus health bar draining is a clear, proven 'you can't leave the map' beat and his 'No, let me leave!' panic lands, but the kill is a slow invisible-wall drain rather than a punchy visual and the opening frame is nearly black, so it's solid-but-not-a-lock for 2K.",
+      "hook": "GTA 6 won't let him leave",
+      "title": "Foltyn tried to escape GTA 6 by boat... it didn't end well 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn drives a boat about a mile out in the Atlantic Ocean trying to leave GTA 6. The engine is damaged, the boat sinks, and his health drains while he's floating in the water until he dies.",
+      "start": 11.16,
+      "end": 37.56,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Boat in ocean with engine damage, sinking, health bars draining and wasted death are all visible, supporting hook/title. Gameplay is clear enough despite brief dark/zoomed HUD emphasis, and no brand-safety issues. [HUD/weapon wheel in the first 2 s] [failed: hud]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Oi8d-APzFS4",
+    "vod_url": "https://www.youtube.com/watch?v=Oi8d-APzFS4",
+    "vod_title": "Foltyn video Oi8d-APzFS4",
+    "t": 46.0,
+    "score": 7.0,
+    "win_start": 20.0,
+    "win_end": 71.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "A cop car approaches at the airport, he hides crouched behind a tiny airport tug vehicle, then drives that slow tug across the runway and instantly gets a 3-star wanted level",
+    "why": "A 3-star police chase in a tiny slow airport tug is a funny absurd visual strangers will share",
+    "found_at": "2026-12-14T00:06:02+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Let's grab a plane and just fly until we escape TJ6. I have no idea what this is. Oh, Oh, that's a cop coming. a cop coming. Let's hide. Let's Let's Let's hide. hide. have guns. Oh my gosh. Oh my gosh. Oh my gosh. Oh Oh my gosh. Don't get caught. Don't get caught. get caught. Whew. That was close. My plan was already about to get destroyed. All right. Let's steal this car. What even is this thing, bro? Okay. Hopefully we don't get stars while we're trying to steal a plane. Oh no. Oh no. No. We We got three stars. got three stars. Bro. Can I just hurry up and get on the plane? Hurry Hurry Hurry Hurry up. up. up. got to steal a plane. I'm trying to escape GTA 6. You can't keep me here. Go, Bol",
+    "seen": {
+      "summary": "The player drives a small airport utility vehicle across a tarmac while a female character crouches nearby.",
+      "events": [
+        "Player drives a small airport utility vehicle",
+        "A female character is seen crouching by the roadside",
+        "A red-tinted screen effect appears",
+        "A wanted level indicator is visible"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "Crouched behind the tug with a cop rolling up is a real tension hook, and the 3-star chase in a slow airport tug is an absurd, shareable visual that's fully on screen (stars visible in frames, confirmed at ~19s). It's held back by a 36s runtime with the payoff landing halfway in, and the back half is just slow driving.",
+      "hook": "He picked the slowest getaway car",
+      "title": "Foltyn hid from cops, then stole the slowest ride at the airport 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn hides behind an airport tug from a cop, then steals the slow tug to reach a plane and instantly gets a three-star wanted level while driving across the runway.",
+      "start": 6.3,
+      "end": 42.42,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]

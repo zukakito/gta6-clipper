@@ -2076,5 +2076,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-oi8d-apzfs4_46.mp4",
+    "title": "@FoltynFamily Foltyn hid from cops, then stole the slowest ride at the airport 💀",
+    "posted_at": "2026-12-14T00:17:48+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Oi8d-APzFS4",
+    "vod_offset": 26.3,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1Fh6XgpQ9pX_NmPgGYXdPJFMv2vcZsTvK",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
