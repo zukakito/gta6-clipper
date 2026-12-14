@@ -573,7 +573,7 @@
     "first_seen": "2026-11-20T20:06:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-12T22:18:40+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "yourrage-5-000-gta-6-pool-campaign": {
     "name": "YourRAGE $5,000 GTA 6 Pool Campaign",
@@ -3677,7 +3677,7 @@
     "name": "$9,000 Jason Pool Campaign",
     "host": "Jason",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "pool",
     "cpm": 0.5,
     "budget_left_usd": 9000,
     "platforms": [
@@ -3694,7 +3694,7 @@
     "first_seen": "2026-11-27T08:03:51+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-13T23:12:11+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "20-000-core-pool-campaign": {
     "name": "$20,000 CORE Pool Campaign",
@@ -3838,7 +3838,7 @@
     "name": "$25,000 Lacy 30 Day Campaign",
     "host": "Lacy",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "pool",
     "cpm": 3.0,
     "budget_left_usd": 25000,
     "platforms": [
@@ -3855,13 +3855,13 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-13T23:12:11+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "7-500-silky-pool-campaign": {
     "name": "$7,500 Silky Pool Campaign",
     "host": "Silky",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "pool",
     "cpm": 0.5,
     "budget_left_usd": 7500,
     "platforms": [
@@ -3878,7 +3878,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-13T23:12:11+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "motion-clipping-stream-house-la-clipping": {
     "name": "Motion Clipping Stream House LA Clipping",
@@ -4083,7 +4083,7 @@
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-12T22:18:40+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "ikee-motola-clipping-2-300-budget-2-cpm": {
     "name": "Ikee Motola Clipping | $2,300 budget | $2 CPM",
@@ -4379,7 +4379,7 @@
     "name": "YourRAGE $7,500 Pool Campaign",
     "host": "YourRAGE",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "pool",
     "cpm": 0.5,
     "budget_left_usd": 7500,
     "platforms": [
@@ -4396,7 +4396,7 @@
     "first_seen": "2026-11-28T11:28:33+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-13T23:12:11+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "all-again": {
     "name": "All Again",
@@ -6126,7 +6126,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 33921,
+    "budget_left_usd": 33861,
     "platforms": [
       "youtube",
       "tiktok",
@@ -6141,7 +6141,7 @@
     "first_seen": "2026-12-03T02:24:59+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-13T23:12:11+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "gta-vi-what-city-music-campaign": {
     "name": "GTA VI \"What City\" Music Campaign",
@@ -6370,8 +6370,8 @@
     "host": "Stream House LA",
     "board": "content_rewards",
     "type": "cpm",
-    "cpm": 0.5,
-    "budget_left_usd": 534,
+    "cpm": 0.75,
+    "budget_left_usd": 538,
     "platforms": [],
     "apply_first": false,
     "streamer": "Stream House LA",
@@ -6380,7 +6380,7 @@
     "first_seen": "2026-12-04T03:59:17+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-13T09:05:01+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "ranz-kyle-x-clip-loom": {
     "name": "RANZ KYLE x Clip Loom",
@@ -7472,7 +7472,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 2.0,
-    "budget_left_usd": 4139,
+    "budget_left_usd": 4137,
     "platforms": [
       "youtube",
       "tiktok",
@@ -7487,7 +7487,7 @@
     "first_seen": "2026-12-09T01:13:21+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-13T23:12:11+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "funnel-clips-community-brettliftsxp-fortnite-infinite": {
     "name": "Funnel Clips Community BrettLiftsXP Fortnite Infinite",
@@ -7968,7 +7968,7 @@
     "name": "$30,000 CORE Pool Campaign",
     "host": "CORE",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "pool",
     "cpm": 0.5,
     "budget_left_usd": 30000,
     "platforms": [
@@ -7985,7 +7985,7 @@
     "first_seen": "2026-12-12T19:19:52+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-13T23:12:11+00:00"
+    "last_seen": "2026-12-14T00:40:10+00:00"
   },
   "artist-influence-multi": {
     "name": "Artist Influence (multi)",
