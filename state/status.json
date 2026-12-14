@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-12-14T17:43:51+00:00",
-    "new": 0,
-    "known": 452,
+    "checked_at": "2026-12-14T19:37:48+00:00",
+    "new": 2,
+    "known": 454,
     "youtube_open": 189,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -82,7 +82,7 @@
       "Grailbet [GTA LOGO]",
       "GTA VI \"1 AM\" Music Campaign",
       "TJR $100,000 Clipping Campaign",
-      "GTA VI \"What City\" Music Campaign",
+      "GTA VI 'What City' Music Campaign",
       "The Clip Ship GTA VI - Clips/Memes - 310babii | Audio Campaign",
       "Grailbet",
       "CORE Pool Campaign (YouTube)",
@@ -112,9 +112,9 @@
       "$15,000 Jynxzi Gaming Campaign"
     ]
   },
-  "last_scout": "2026-12-14T17:43:51+00:00",
-  "last_run": "2026-12-14T17:43:52+00:00",
-  "run_seconds": 7,
+  "last_scout": "2026-12-14T19:37:48+00:00",
+  "last_run": "2026-12-14T19:37:49+00:00",
+  "run_seconds": 448,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
