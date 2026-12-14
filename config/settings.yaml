@@ -46,7 +46,7 @@ storage:
 
 clipping:
   short_min_sec: 12                # owner 12 Dec: length A/B ended; the moment sets the length (usually 15-30 s)
-  short_max_sec: 35
+  short_max_sec: 20                # owner 14 Dec "yes": 13-20 s Shorts median 12.2K vs 310 for 21-30 s (weekly scan, 65 Shorts)
   # 7 Dec test plan (doc "GTA 6 Clipping: Test Plan & Golden-Period Publish Rules"): draft rules on by default,
   # and one A/B test at a time. Each finished clip takes the variant with fewer clips so far (state/abtest.json);
   # the variant's keys override the clipping settings above for that clip.
