@@ -6819,10 +6819,10 @@
   "gta-6-music-clipping-campaign": {
     "name": "GTA 6 Music Clipping Campaign",
     "host": "ClipUp Official",
-    "board": "other",
+    "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 375,
+    "budget_left_usd": 200,
     "platforms": [
       "youtube"
     ],
@@ -6833,7 +6833,7 @@
     "first_seen": "2026-12-05T03:41:56+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-14T19:37:47+00:00"
+    "last_seen": "2026-12-14T23:49:51+00:00"
   },
   "gta-vi-vampira-music-campaign": {
     "name": "GTA VI \"Vampira\" Music Campaign",
@@ -7254,10 +7254,10 @@
   "foltyn-gta-6-youtube": {
     "name": "Foltyn GTA 6 (YouTube)",
     "host": "Foltyn",
-    "board": "clipping_net",
+    "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 226,
+    "budget_left_usd": 200,
     "platforms": [
       "youtube"
     ],
@@ -7268,7 +7268,7 @@
     "first_seen": "2026-12-08T05:41:53+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-14T19:37:47+00:00"
+    "last_seen": "2026-12-14T23:49:51+00:00"
   },
   "oxillery-clips-meow": {
     "name": "Oxillery Clips (meow)",
