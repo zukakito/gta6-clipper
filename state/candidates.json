@@ -863,16 +863,15 @@
     "funny": 9.0,
     "quote": "He steals a private jet at the airport with a 4-star wanted level, flies it over Vice City at sunset, and lands it directly on the crowded beach, plowing through beachgoers and police cars before gett",
     "why": "Landing a jet on a beach in GTA 6 is an absurd visual spectacle strangers haven't seen, with his genuine shocked celebration as payoff.",
-    "found_at": "2026-12-15T17:08:51+00:00",
+    "found_at": "2026-12-15T17:39:37+00:00",
     "status": "rejected",
     "vscan": true,
-    "heard": "Hurry up, hurry up, hurry up. Please don't shoot me down, guys. I just want to land on the beach. That's all I want to do. It's my dream. We have four stars. This is just not good. Okay, come on, come on, come on, come on, come on. Bro, I just don't want any fighter jets right next to me. Okay, so far, no fighter jets are near me, which is good, which is good. Wait, is that a fighter jet? Oh, my gosh, there's fighter jets right there. Just let me land on the beach. Let me land, let me land. You know, I don't even care if it's a crash landing, as long as I just... I hear them, I hear them, I hear them. There they are! No! No! let me land on the beach! Let's go. Let's go. Can I get a clean lan",
+    "heard": "Hurry up, hurry up, hurry up. Please don't shoot me down, guys. I just want to land on the beach. That's all I want to do. It's my dream. We have four stars. This is just not good. Okay, come on, come on, come on, come on, come on. Bro, I just don't want any fighter jets right next to me. Okay, so far, no fighter jets are near me, which is good, which is good. Wait, is that a fighter jet? Oh my gosh, there's fighter jets right there. Just let me land on the beach. Let me land, let me land. You know, I don't even care if it's a crash landing, as long as I just... I hear them, I hear them, I hear them. There they are! No! No! let me land on the beach! It's all I want. Let's go. Let's go. Let's",
     "seen": {
-      "summary": "The player pilots a jet and then a passenger plane, which crashes into the beach, resulting in a red screen.",
+      "summary": "The player attempts to land a plane on a beach, crashes it, and the screen flashes red.",
       "events": [
-        "Player flies a jet fighter",
-        "Player switches to a passenger plane",
-        "Plane crashes into the beach",
+        "Player flies a plane over a beach",
+        "Plane crashes into the sand",
         "Screen turns red indicating damage or death"
       ],
       "action": 3,
@@ -880,23 +879,24 @@
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 7.0,
-      "stop_scroll": 6,
-      "payoff": 8,
+      "overall": 6.0,
+      "stop_scroll": 7,
+      "payoff": 7,
       "clarity": 8,
-      "reason": "The 19 s cut opens on the jet over Vice City at sunset with 'Can I get a clean landing?' — a real setup that promises a landing without giving it away, and the payoff (jet plowing through beachgoers and cop cars, then 'we took a couple of humans out') is a genuine no-way visual with his shocked celebration. It's clear and short, unlike the 45 s 'Foltyn Steals a Jet' flop, but it's spectacle rather than the funny-character moments that top this channel, so it lands mid-high rather than a lock for 2K+.",
-      "hook": "Foltyn landed a jet on the crowd",
-      "title": "Foltyn landed a jet on the beach and took a couple humans out 💀",
+      "reason": "Sunset jet over Vice City with a 'clean landing' ask is a solid tease, and the beach touchdown through beachgoers plus his 'not so smooth... took a couple humans out' is a real payoff. Foltyn's earlier jet clip flopped at 69 views, so this is a decent but not certain bet.",
+      "hook": "He asked for a clean landing",
+      "title": "Foltyn asked for a clean landing on the beach 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
+    "rerun": true,
     "judge": {
       "score": 9,
-      "what_happens": "Foltyn tries for a clean landing on the beach and lands the plane there. He celebrates the smooth landing, noting he took a couple of humans out.",
-      "start": 30.0,
-      "end": 49.0,
+      "what_happens": "Foltyn tries to land a plane on the beach and asks for a clean landing. He lands it and celebrates, then admits it was not so smooth after taking a couple humans out.",
+      "start": 31.0,
+      "end": 48.87,
       "judged_by": "video:meta/muse-ember"
     },
-    "reason": "vision review: Plane is visibly flown in and landed on the beach with people on it, streamer celebrates the smooth landing and says he took a couple humans out, matching hook and title. Gameplay is clear and followable, no nudity, graphic gore, drugs, spoiler or consent joke. [HUD/weapon wheel in the first 2 s] [f"
+    "reason": "vision review: Plane landing on the beach is clearly visible throughout and matches the hook/title, with the landing and celebration as payoff. Gameplay is clear and followable, no nudity, gore, drugs, consent joke or spoiler, and the clip is entertaining and understandable. [HUD/weapon wheel in the first 2 s] [fa"
   },
   {
     "campaign_id": "foltyn-gta6",
