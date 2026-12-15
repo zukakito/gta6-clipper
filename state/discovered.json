@@ -1805,7 +1805,7 @@
     "first_seen": "2026-11-22T05:38:49+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "ritmo-salsa": {
     "name": "RITMO SALSA",
@@ -2482,7 +2482,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
@@ -2640,8 +2640,8 @@
     "host": null,
     "board": "content_rewards",
     "type": "cpm",
-    "cpm": 1.0,
-    "budget_left_usd": 73400,
+    "cpm": 1.5,
+    "budget_left_usd": 12000,
     "platforms": [
       "instagram",
       "tiktok"
@@ -2653,7 +2653,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "newsdaddy": {
     "name": "NewsDaddy",
@@ -2694,7 +2694,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-14T10:02:02+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "rexxlife-raj-handful-of-diamond-rings-gta-6": {
     "name": "RexxLife Raj \"Handful of Diamond Rings\" GTA 6",
@@ -3134,7 +3134,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "the-clip-ship": {
     "name": "The Clip Ship",
@@ -3153,7 +3153,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "phonknight": {
     "name": "Phonknight",
@@ -4434,14 +4434,14 @@
       "instagram",
       "tiktok"
     ],
-    "apply_first": false,
+    "apply_first": true,
     "streamer": "Ishowspeed",
     "url": null,
     "status": "open",
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "lxnder": {
     "name": "LXNDER",
@@ -5180,7 +5180,7 @@
     "first_seen": "2026-11-29T23:51:34+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "ruckus-gta-6": {
     "name": "Ruckus | GTA 6",
@@ -6300,7 +6300,7 @@
     "first_seen": "2026-12-03T15:35:33+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "grailbet": {
     "name": "Grailbet",
@@ -6822,18 +6822,18 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 200,
+    "budget_left_usd": 100,
     "platforms": [
       "youtube"
     ],
     "apply_first": false,
     "streamer": null,
     "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/dd617572-f0f7-4754-8df5-4c0deb81763a",
-    "status": "open",
+    "status": "unknown",
     "first_seen": "2026-12-05T03:41:56+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-14T23:49:51+00:00"
+    "last_seen": "2026-12-15T07:59:41+00:00"
   },
   "gta-vi-vampira-music-campaign": {
     "name": "GTA VI \"Vampira\" Music Campaign",
@@ -7257,18 +7257,18 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 156,
+    "budget_left_usd": 200,
     "platforms": [
       "youtube"
     ],
     "apply_first": false,
     "streamer": "Foltyn",
     "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/ea0fc271-d32e-49fb-adff-d08ef7f3cc23",
-    "status": "open",
+    "status": "unknown",
     "first_seen": "2026-12-08T05:41:53+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-15T01:43:51+00:00"
+    "last_seen": "2026-12-15T07:59:41+00:00"
   },
   "oxillery-clips-meow": {
     "name": "Oxillery Clips (meow)",
@@ -7359,7 +7359,7 @@
     "first_seen": "2026-12-08T21:00:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "bloxclips-marvel-contest-of-champions-gaming": {
     "name": "BloxClips – Marvel Contest of Champions [GAMING]",
@@ -7594,7 +7594,7 @@
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 1500,
+    "budget_left_usd": 1400,
     "platforms": [
       "youtube"
     ],
@@ -7605,7 +7605,7 @@
     "first_seen": "2026-12-09T10:55:26+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-14T11:59:40+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "issues": {
     "name": "ISSUES",
@@ -8053,7 +8053,7 @@
     "first_seen": "2026-12-13T02:53:09+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "french-montana": {
     "name": "French Montana",
@@ -8072,7 +8072,7 @@
     "first_seen": "2026-12-13T02:53:09+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T01:43:12+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "bloxclips": {
     "name": "BloxClips",
@@ -8165,7 +8165,7 @@
     "first_seen": "2026-12-13T17:39:33+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-14T19:30:25+00:00"
+    "last_seen": "2026-12-15T07:59:05+00:00"
   },
   "15-000-jynxzi-gaming-campaign": {
     "name": "$15,000 Jynxzi Gaming Campaign",
