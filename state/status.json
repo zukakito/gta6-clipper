@@ -113,9 +113,9 @@
     ]
   },
   "last_scout": "2026-12-15T17:02:51+00:00",
-  "last_run": "2026-12-15T17:29:24+00:00",
-  "run_seconds": 1776,
-  "made_this_run": 1,
+  "last_run": "2026-12-15T17:34:18+00:00",
+  "run_seconds": 1,
+  "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "foltyn-gta6"
