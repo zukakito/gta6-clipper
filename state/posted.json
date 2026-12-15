@@ -2090,5 +2090,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-7wl24oseyj4_829.mp4",
+    "title": "@FoltynFamily Foltyn jumped on a stranger's car and she pulled a gun 💀",
+    "posted_at": "2026-12-15T17:24:06+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_offset": 817.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1efaulx2W9qiucHSsgKYrKfnLBUjJiaEU",
+    "ab_test": "hook-wk2:A-twist",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

@@ -802,5 +802,338 @@
     },
     "rerun": true,
     "reason": "too close to an existing clip from this VOD (<45s)"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:7wL24osEYJ4",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_title": "Foltyn video 7wL24osEYJ4",
+    "t": 568.0,
+    "score": 9.0,
+    "win_start": 536.0,
+    "win_end": 593.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He stands motionless staring at three NPC women against a wall for the 'stare at a stranger for too long' challenge; they confront him, one walks up and slaps/pushes him, then he pulls a pistol and sh",
+    "why": "Absurd challenge with escalating NPC anger, a slap payoff, and an unexpected GTA revenge shooting - funny, visual, and built to be shared",
+    "found_at": "2026-12-15T17:08:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "me up i don't know uh-oh uh-oh uh-oh hey guys no chill all right i'm gonna still stare at them i'm i'm still staring at her oh this is not good guys they're getting angry oh she pushed me again just keep staring at her is she gonna punch me my face is insured for 190 million pesos oh she just slapped me okay it doesn't matter we're gonna keep staring at them we gotta stare there for too long. Oh. They're walking away. Even though we just beat the challenge, we stared at them them for too long. We're not letting her get away with that. Yeah, right. You think you're gonna slap me like that? Bop. Headshots. What the heck? Who'd you think you were slapping? Stop that. Don't ever do that. Oh, no,",
+    "seen": {
+      "summary": "The player character walks through a plaza and street area, eventually standing near a body on the ground.",
+      "events": [
+        "Player character walks through a plaza with NPCs",
+        "Player character stands near a body on the street",
+        "A skull image overlay appears on the screen"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "Absurd challenge setup, a slap, then a revenge shooting with 'bop' headshots - visual, self-explanatory and built to be shared; first 3 s is mostly setup talk, so the hook text has to carry the scroll.",
+      "hook": "She slapped him, so he shot her",
+      "title": "Foltyn beat the staring challenge, then shot the slapper 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "After beating the 'stare at a stranger for too long' challenge, Foltyn decides not to let the NPC who slapped him get away with it and shoots her and her friends in the street.",
+      "start": 30.4,
+      "end": 48.73,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Slap and staring-challenge win are never shown; clip only shows shooting NPCs in street, so hook/title premise is unsupported and confusing. Shooting NPCs as revenge punchline is advertiser-unsafe violence. [failed: hook_matches, brand_safe] [score 4 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:7wL24osEYJ4",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_title": "Foltyn video 7wL24osEYJ4",
+    "t": 761.0,
+    "score": 9.0,
+    "win_start": 721.0,
+    "win_end": 786.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He steals a private jet at the airport with a 4-star wanted level, flies it over Vice City at sunset, and lands it directly on the crowded beach, plowing through beachgoers and police cars before gett",
+    "why": "Landing a jet on a beach in GTA 6 is an absurd visual spectacle strangers haven't seen, with his genuine shocked celebration as payoff.",
+    "found_at": "2026-12-15T17:08:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Hurry up, hurry up, hurry up. Please don't shoot me down, guys. I just want to land on the beach. That's all I want to do. It's my dream. We have four stars. This is just not good. Okay, come on, come on, come on, come on, come on. Bro, I just don't want any fighter jets right next to me. Okay, so far, no fighter jets are near me, which is good, which is good. Wait, is that a fighter jet? Oh, my gosh, there's fighter jets right there. Just let me land on the beach. Let me land, let me land. You know, I don't even care if it's a crash landing, as long as I just... I hear them, I hear them, I hear them. There they are! No! No! let me land on the beach! Let's go. Let's go. Can I get a clean lan",
+    "seen": {
+      "summary": "The player pilots a jet and then a passenger plane, which crashes into the beach, resulting in a red screen.",
+      "events": [
+        "Player flies a jet fighter",
+        "Player switches to a passenger plane",
+        "Plane crashes into the beach",
+        "Screen turns red indicating damage or death"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The 19 s cut opens on the jet over Vice City at sunset with 'Can I get a clean landing?' — a real setup that promises a landing without giving it away, and the payoff (jet plowing through beachgoers and cop cars, then 'we took a couple of humans out') is a genuine no-way visual with his shocked celebration. It's clear and short, unlike the 45 s 'Foltyn Steals a Jet' flop, but it's spectacle rather than the funny-character moments that top this channel, so it lands mid-high rather than a lock for 2K+.",
+      "hook": "Foltyn landed a jet on the crowd",
+      "title": "Foltyn landed a jet on the beach and took a couple humans out 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn tries for a clean landing on the beach and lands the plane there. He celebrates the smooth landing, noting he took a couple of humans out.",
+      "start": 30.0,
+      "end": 49.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Plane is visibly flown in and landed on the beach with people on it, streamer celebrates the smooth landing and says he took a couple humans out, matching hook and title. Gameplay is clear and followable, no nudity, graphic gore, drugs, spoiler or consent joke. [HUD/weapon wheel in the first 2 s] [f"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:7wL24osEYJ4",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_title": "Foltyn video 7wL24osEYJ4",
+    "t": 179.0,
+    "score": 8.0,
+    "win_start": 139.0,
+    "win_end": 204.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He point-blank shoots a gas station pump over and over, it never explodes and he runs out of ammo, then a black car crashes straight into the station knocking over the barrier",
+    "why": "GTA gas stations are supposed to explode, so watching this one refuse to blow up is an absurd physics glitch strangers will wait for, with Foltyn shouting why it won't blow up",
+    "found_at": "2026-12-15T17:08:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "All right, here we are. The gas station is right here. And all we have to do is shoot it. All right, here we go. Three, two, one. Ha! Yeah! Isn't that supposed to, like, blow up or something? Why is this not blowing up? What the? Why is it not blowing up? What? Aren't gas stations supposed to blow up? You know what I'm trying to say. Aren't they supposed to blow up or something? Bruh. blow up oh my gosh what is happening i ran out of ammo i have no more ammo oh my gosh okay but that that that still counts because all it said was shoot a gas station not blow it up what the this person just crashed into the gas station are you good all right goodbye all right here we go let's spin the wheel ag",
+    "seen": {
+      "summary": "The player character aims a weapon at a gas station pump before walking away, while the streamer reacts to a challenge wheel.",
+      "events": [
+        "Player aims a gun at a gas pump",
+        "Player walks away from the gas station",
+        "Stream overlay shows a spinning wheel of choices"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The 'Shoot a gas station' objective on screen plus a pump that refuses to blow up builds instant curiosity, and the black car slamming the barrier lands as a real 'no way' beat with his 'that still counts' line. Slightly held back by the first second being just 'Bruh.' before the shooting reads.",
+      "hook": "Pump wouldn't blow. Then a car did",
+      "title": "Foltyn shot a gas pump, then a car finished the job 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn shoots a gas station pump point-blank but it won't blow up and he runs out of ammo, then a black car crashes into the station knocking over the barrier.",
+      "start": 28.9,
+      "end": 47.21,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook promises pump wouldn't blow but a car did blow it up. Foltyn shoots the pump with no explosion, runs out of ammo, then at ~14s a black car only crashes into the barrier/station entrance and stops. No explosion or pump blowing up is ever visible, so 'Then a car did' / 'car finished the job' is m"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:7wL24osEYJ4",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_title": "Foltyn video 7wL24osEYJ4",
+    "t": 385.0,
+    "score": 8.0,
+    "win_start": 370.0,
+    "win_end": 410.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He pulls out his phone to take a selfie in front of a police car and a cop immediately tackles and tases him mid-pose, wrestling him to the ground while he keeps trying to get the photo",
+    "why": "Instant visual gag: the cop ruins the selfie he begged for, with Foltyn panicking and shouting about just wanting the selfie",
+    "found_at": "2026-12-15T17:08:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Please! Can one cop come over here? Oh, I see cops. I see red and blue. Yes, this is all I want. Hey, guys, it's me. It's me. It's me. Yep. Okay, just take out the camera. Flip it. Alright, run. Selfie, selfie, selfie. No! Get off me! I'm getting a selfie. No, I'm getting a selfie. Get off me. Okay, run. I got tased. Go, go, go, go, go, go. I need the selfie. I need the selfie. I need the selfie. Yes. Selfie! I took the selfie! Wait, did I take it? I don't know if I took it. Get off me! I need a selfie please! No! Please! No! All I want is a selfie! Am I getting arrested?",
+    "seen": {
+      "summary": "The player character is tackled and held by a police officer on a city street, then shown in a park in the rain.",
+      "events": [
+        "Player character is tackled by a police officer",
+        "Player character is held in a bear hug by the officer",
+        "Player character is lying on the ground",
+        "Player character is being held in a park in the rain"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 9,
+      "clarity": 9,
+      "reason": "Clear challenge setup with HUD confirming the goal, then the cop tackle/tase mid-selfie is a strong visual payoff while he still demands the selfie. Stranger gets it instantly.",
+      "hook": "Cop tased him mid-selfie",
+      "title": "Foltyn asked a cop for a selfie, then got tased 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn asks a cop to come over so he can take a selfie, pulls out his phone and poses. The cop tackles and tases him mid-pose while he keeps shouting that he just wants the selfie.",
+      "start": 0.2,
+      "end": 18.58,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Cop tackles/tases him mid-selfie pose with red flash and grapple visible, matching hook/title. Clear gameplay, no nudity/gore/consent joke. Brief in-game phone home screen for about 1 frame, so score lowered by 2, but payoff is clear and funny. [HUD/weapon wheel covers the payoff] [failed: hud]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:7wL24osEYJ4",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_title": "Foltyn video 7wL24osEYJ4",
+    "t": 829.0,
+    "score": 8.0,
+    "win_start": 798.0,
+    "win_end": 854.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He jumps onto a moving car's roof and stands on it in traffic; the driver gets out furious and starts shooting at him just for jumping on her car, forcing him to shoot back.",
+    "why": "Unexpected NPC reaction - getting shot at for standing on someone's car is funny, absurd, and instantly understandable without context.",
+    "found_at": "2026-12-15T17:08:51+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "What does it say? Jump on someone's car. Alright. This literally seems so easy. Alright, so this guy's car right here. This This car looks pretty sick. jump on it. Hey, why are you driving? Oh! Okay, I guess they let me jump in on the car. Alright, let me do it on this guy's car. Jump. Jump. Jump. Oh, she's getting out. Uh-oh, she's mad. Oh my gosh! I'm getting shot for jumping on someone's car. Oh, my. All right, bro. All right, bro. I'm not gonna let you shoot me. Sorry. Goodness. All right. Well, mission accomplished, I guess. All right. What's the next one? Come on. Come on. What What do we got? do we got? What is this? What is this? What is this? What is it? Oh, Oh, throw a basketball a",
+    "seen": {
+      "summary": "A character is seen on a city street at night, falling to the ground and interacting with a weapon menu.",
+      "events": [
+        "Character stands on sidewalk",
+        "Character falls onto the pavement",
+        "Weapon selection menu appears",
+        "Character walks near a motorcycle"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "Absurd, instantly readable moment: he stands on a stranger's car and she opens fire over it, with the mission HUD reading 'Jump on someone's car' as the punchline. First 3 s are only mild (jumping on a roof) so the hook text has to carry the scroll-stop, but the payoff lands and needs zero context.",
+      "hook": "Shot at for jumping on her car",
+      "title": "Foltyn jumped on a stranger's car and she pulled a gun 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn jumps onto a woman's car in traffic. She gets out angry and shoots at him, so he shoots back and calls the mission accomplished.",
+      "start": 19.0,
+      "end": 35.86,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:7wL24osEYJ4",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_title": "Foltyn video 7wL24osEYJ4",
+    "t": 469.0,
+    "score": 7.0,
+    "win_start": 454.0,
+    "win_end": 494.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He rents a bike, rides down the sidewalk at full speed, and plows straight into a pedestrian, sending them ragdolling to the ground",
+    "why": "Clean, satisfying GTA physics payoff to a dumb challenge - simple, fast, and instantly understandable to a stranger",
+    "found_at": "2026-12-15T17:08:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "some for me you know we got fifteen hundred dollars in the account and uh i see someone right right there so we're just gonna bike into them real quick come on come on come on come on yeah on that was too fun i want to do that again come on come on oh yeah go go go all right vision accomplished come on what we getting this time oh my guys still watch this video video right now you're not subscribed what are you doing hit that subscribe button all right but we have to... What? Wait, what do we have to do? Stare at a stranger for too long? Okay, I mean, I could do that. I could do that with you guys, too. Okay, this is uncomfortable. All right, so all we have to do is stare.",
+    "seen": {
+      "summary": "The player rides a bike into a pedestrian on a sidewalk, causing them to fall, while stream overlays display a challenge wheel.",
+      "events": [
+        "Player rides a bicycle down a sidewalk",
+        "Player crashes into a pedestrian",
+        "Pedestrian falls to the ground",
+        "Stream overlay shows a spinning wheel and a 'Vice City Rules' card"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "The first seconds set up a clear GTA challenge with a visible pedestrian and the promise of a hit, without giving away the ragdoll payoff. The collision is readable and the repeat/vision accomplished line gives it a satisfying dumb-fun button.",
+      "hook": "He's about to ruin this pedestrian's day",
+      "title": "Foltyn's bike challenge went exactly as planned 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn sees a pedestrian on the sidewalk, rides a bike straight into them, then does it again after saying it was too fun. He calls the second hit vision accomplished.",
+      "start": 2.5,
+      "end": 18.5,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook matches - Foltyn rides a bike into a pedestrian at ~6s and again at ~15s with 'VISION ACCOMPLISHED' - but brand_safe fails because hitting a pedestrian is the punchline with the streamer laughing at the victim, which is unsafe for advertisers. [failed: brand_safe]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:7wL24osEYJ4",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_title": "Foltyn video 7wL24osEYJ4",
+    "t": 913.0,
+    "score": 7.0,
+    "win_start": 896.0,
+    "win_end": 938.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He rides a motorcycle up to police cars to pop a tire, dismounts, shoots the tires out, then point-blank shoots the officer dead as more police SUVs screech in and wreck in the intersection, wanted le",
+    "why": "A simple tire-pop objective instantly escalates into a cop-killing shootout and police pileup - the mission going completely wrong in seconds, with his 'I'm going crazy' reaction.",
+    "found_at": "2026-12-15T17:08:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "this cop get away buddy fuck where you going where you going for the last rule we're popping cop's cop's tires what's up buddy your tires are gone boom boom boom what's up i'm going crazy now i'm going crazy all right yeah that's it we've broken a lot of rules this video guys so that's gonna be it for today if you enjoyed me share like a subscribe button like always i love every single of you thank you so much for watching and i'm about to die in the game now all right we're dead Okay, I'll pull it to that mouth.",
+    "seen": {
+      "summary": "The player character walks down a city street at night, aims a weapon at a police officer, and is then seen crouching near a police car.",
+      "events": [
+        "Player character walks down the street",
+        "Player character aims a gun at a police officer",
+        "Police car is present on the street",
+        "Player character is shown crouching in a red-tinted view"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 6,
+      "payoff": 6,
+      "clarity": 7,
+      "reason": "The 'Pop a car's tire' objective plus 'last rule' line sets up a clean escalation and the cop grapple/officer-down frames land the turn, but the transcript never sells the shooting and the scout's flagged second (17) sits past the 16s cut, so the pileup payoff may be clipped off. Solid but not a bet-beater.",
+      "hook": "The last rule went very wrong",
+      "title": "Foltyn's last rule broke everything in GTA 6 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn follows his last rule to pop a cop's tires, shooting them out on the street. The stop turns into a close-range shooting where the officer goes down and police SUVs pile up, and he reacts that they have broken a lot of rules.",
+      "start": 3.6,
+      "end": 19.9,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Popping cops' tires escalates to close-range shooting, officer goes down and police SUVs pile up, supporting 'last rule went very wrong'. Gameplay is clear and followable, no graphic gore, nudity, drug or consent-joke issues, and the escalation with captions and streamer reaction is understandable a"
   }
 ]
