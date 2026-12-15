@@ -92,6 +92,8 @@ def run() -> dict:
                               "platforms": [], "status": "unknown", "board": "other"})
 
         for c in found:
+            if not isinstance(c, dict):   # free LLMs sometimes mix bare strings into the list (15 Dec crash)
+                continue
             name = (c.get("name") or "").strip()
             if not name:
                 continue
