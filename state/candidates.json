@@ -60,17 +60,18 @@
     "funny": 9.0,
     "quote": "Helicopter flying far out over the dark ocean gets 'Engine damaged', spins out and crashes into the water, triggering the red wasted screen as Foltyn screams and covers his face",
     "why": "Spectacular, absurd failed escape - the game kills you for leaving the map, with a dramatic helicopter crash payoff a stranger will rewatch",
-    "found_at": "2026-12-16T15:44:07+00:00",
+    "found_at": "2026-12-16T16:31:47+00:00",
     "status": "rejected",
     "vscan": true,
     "heard": "or no? Okay, we're actually going pretty far. We're actually pretty far now, but we still need to get right at this marker, and we got to go even further. No, engine damage. No. Okay, okay, we're going to jump out. How do I use my parachute? How do I use my parachute? The blade cut me as I jumped out. You got to be kidding me. Oh my gosh. No. No. That was plan C. I thought it was going to work. Bro, I feel like GTA 6 really doesn't want to leave like you're stuck here every time i get close it either just kills me or the helicopter engine damage what the heck was that bro all right guys we've taken a plane and we've taken jet ski we've taken a helicopter now i'm gonna try and go",
     "seen": {
-      "summary": "The stream shows a map, a 'wasted' screen, and an 'engine damaged' notification, with the streamers reacting to the failure.",
+      "summary": "The stream shows a map, an engine damage notification, and a wasted screen, with streamers reacting to the failure.",
       "events": [
         "Map of Lumox County is displayed",
-        "Red 'wasted' screen appears",
-        "Text 'Engine damaged' is shown",
-        "Streamers react to the events"
+        "'Engine damaged' notification appears",
+        "'Wasted' screen appears",
+        "Streamers react to the events",
+        "Flashback shows a jet ski on water"
       ],
       "action": 0,
       "gameplay": false,
@@ -78,23 +79,23 @@
     },
     "final": {
       "overall": 7.0,
-      "stop_scroll": 7,
+      "stop_scroll": 6,
       "payoff": 8,
       "clarity": 8,
-      "reason": "Engine damage hits at 1.4s and the wasted screen with his face in his hands lands as a real 'no way' payoff; the blade-cut line explains the death so no context is needed. Only risk is the first seconds are a dark ocean with little visual pull before the crash.",
-      "hook": "He jumped out. The blade got him.",
-      "title": "Foltyn jumped out of the heli and the blade got him 💀",
+      "reason": "Engine damage at 5s, parachute panic, blade hit and the wasted screen with him covering his face — a clear, escalating crash payoff a stranger rewatches. The first 3s are just dark ocean and a marker, so the hook text has to carry the opening.",
+      "hook": "He jumped out. The blade got him",
+      "title": "Foltyn's helicopter died, then the blade got him 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
     "judge": {
       "score": 9,
-      "what_happens": "Foltyn is flying a helicopter far out trying to reach a marker even further away when the engine takes damage. He jumps out to use his parachute, but the blade cuts him as he jumps, triggering the wasted screen while he reacts in disbelief.",
-      "start": 6.4,
-      "end": 25.13,
+      "what_happens": "Foltyn flies far out over the ocean trying to reach the marker when his helicopter engine is damaged. He jumps out asking about his parachute, but the blade cuts him and he gets wasted.",
+      "start": 3.1,
+      "end": 23.31,
       "judged_by": "video:meta/muse-ember"
     },
-    "reason": "vision review: Hook and title are fully supported: helicopter over water takes engine damage, character jumps out, is hit by the blade, red wasted screen appears and streamer reacts saying the blade cut him as he jumped. Gameplay is clear and followable, no unsafe content, and the fail is funny and understandable "
+    "reason": "vision review: Hook payoff is shown - engine damage, jump and blade cut leading to wasted - but the first ~4 seconds are a map/destination screen instead of gameplay, failing the gameplay check and lowering the score. [HUD/weapon wheel in the first 2 s] [failed: gta_gameplay, hud]"
   },
   {
     "campaign_id": "foltyn-gta6",
