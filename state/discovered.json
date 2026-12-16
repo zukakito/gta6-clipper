@@ -763,7 +763,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T18:50:37+00:00"
+    "last_seen": "2026-12-16T06:58:34+00:00"
   },
   "3-000-8lanco-every-little-thing-sound-campaign": {
     "name": "$3,000 8lanco 'Every Little Thing' Sound Campaign",
@@ -1153,7 +1153,7 @@
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 2189,
+    "budget_left_usd": 2600,
     "platforms": [
       "tiktok"
     ],
@@ -1164,7 +1164,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-01T16:34:09+00:00"
+    "last_seen": "2026-12-16T06:58:34+00:00"
   },
   "love-devotion-gta6-edits": {
     "name": "LOVE & DEVOTION [GTA6 + EDITS]",
@@ -1259,7 +1259,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-03T02:24:24+00:00"
+    "last_seen": "2026-12-16T06:58:34+00:00"
   },
   "cola-camelphat-gta-6-edits": {
     "name": "Cola - CamelPhat [GTA 6 EDITS]",
@@ -1285,8 +1285,8 @@
     "host": "French Montana",
     "board": "clipster",
     "type": "cpm",
-    "cpm": 1.0,
-    "budget_left_usd": 2.8,
+    "cpm": 2.0,
+    "budget_left_usd": 1500,
     "platforms": [
       "tiktok"
     ],
@@ -1297,7 +1297,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-11-20T23:52:30+00:00"
+    "last_seen": "2026-12-16T06:58:34+00:00"
   },
   "gravity-gta6-edits": {
     "name": "Gravity [GTA6 EDITS]",
@@ -1598,7 +1598,7 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 4313,
+    "budget_left_usd": 4300,
     "platforms": [
       "instagram"
     ],
@@ -1609,7 +1609,7 @@
     "first_seen": "2026-11-21T21:45:08+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-07T07:48:51+00:00"
+    "last_seen": "2026-12-16T06:58:34+00:00"
   },
   "clipup-official-gta-vi-clipup-logo-campaign": {
     "name": "ClipUp Official - GTA VI Clipup Logo Campaign",
@@ -2480,7 +2480,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-16T04:49:09+00:00"
+    "last_seen": "2026-12-16T06:58:34+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
@@ -4435,7 +4435,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-16T04:49:09+00:00"
+    "last_seen": "2026-12-16T06:58:34+00:00"
   },
   "lxnder": {
     "name": "LXNDER",
@@ -5746,13 +5746,10 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 12016,
+    "budget_left_usd": 12000,
     "platforms": [
-      "youtube",
-      "tiktok",
       "instagram",
-      "x",
-      "facebook"
+      "tiktok"
     ],
     "apply_first": false,
     "streamer": null,
@@ -5761,7 +5758,7 @@
     "first_seen": "2026-12-02T13:17:43+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-16T02:03:12+00:00"
+    "last_seen": "2026-12-16T06:58:34+00:00"
   },
   "rexxliferaj-1k-rexxlife-raj-handful-of-diamond-rings-gta-6": {
     "name": "RexxLifeRaj – $1K RexxLife Raj \"Handful of Diamond Rings\" GTA 6",
@@ -8426,5 +8423,120 @@
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
     "last_seen": "2026-12-16T04:51:29+00:00"
+  },
+  "my-only-vice-feat-the-weeknd-from-gtavi": {
+    "name": "My Only Vice (feat. The Weeknd) (from GTAVI)",
+    "host": null,
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 2500,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T06:58:34+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T06:58:34+00:00"
+  },
+  "brick-by-brick-ep-edits": {
+    "name": "BRICK BY BRICK EP [EDITS]",
+    "host": null,
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 1.5,
+    "budget_left_usd": 2400,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T06:58:34+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T06:58:34+00:00"
+  },
+  "daytona-lasik-edits": {
+    "name": "DAYTONA - Lasik [EDITS]",
+    "host": null,
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 1900,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T06:58:34+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T06:58:34+00:00"
+  },
+  "terminator-tekk-cxmxlot-youtube-edits": {
+    "name": "TERMINATOR TEKK - CXMXLOT [YOUTUBE EDITS]",
+    "host": null,
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 1500,
+    "platforms": [
+      "youtube"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T06:58:34+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": true,
+    "last_seen": "2026-12-16T06:58:34+00:00"
+  },
+  "one-of-them-young-franco-gta6-edits": {
+    "name": "One Of Them - Young Franco [GTA6 + EDITS]",
+    "host": null,
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 2.0,
+    "budget_left_usd": 1500,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T06:58:34+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T06:58:34+00:00"
+  },
+  "issues-gta-edits": {
+    "name": "ISSUES [GTA EDITS]",
+    "host": null,
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 2.0,
+    "budget_left_usd": 1400,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T06:58:34+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T06:58:34+00:00"
   }
 }
