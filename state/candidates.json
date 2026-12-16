@@ -854,5 +854,53 @@
       "end": 26.89,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:7wL24osEYJ4",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_title": "Foltyn video 7wL24osEYJ4",
+    "t": 385.0,
+    "score": 9.0,
+    "win_start": 370.0,
+    "win_end": 420.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Trying to take a selfie with cops, his character gets tackled, tased and swarmed by multiple officers, breaks free and runs, then gets jumped again in a park and wasted while he screams he just wants ",
+    "why": "A harmless selfie turns into a full police beatdown and wasted, with Foltyn panicking and yelling the whole time - absurd escalation strangers will watch to the end",
+    "found_at": "2026-12-16T15:39:16+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Please! Can one cop come over here? Oh, I see cops. I see red and blue. Yes, this is all I want. Hey, guys, it's me. It's me. It's me. Yep. Okay, just take out the camera. Flip it. Alright, run. Selfie, selfie, selfie. No! Get off me! I'm getting a selfie. No, I'm getting a selfie. Get off me. Okay, run. I got tased. Go, go, go, go, go, go. I need the selfie. I need the selfie. I need the selfie. Yes. Selfie! I took the selfie! Wait, did I take it? I don't know if I took it. Get off me! I need a selfie, please! No! Please! No! All I want is a selfie! Am I getting arrested? Get off me! Yes! Yes! I'm getting jumped! Stop! I just want a selfie! We're getting this selfie! I don't care, we're get",
+    "seen": {
+      "summary": "The player runs down a city street, enters photo mode with an NPC, who is then tackled by a cop.",
+      "events": [
+        "Player character runs down the street",
+        "Photo mode interface appears with a female NPC",
+        "NPC is tackled to the ground by a police officer",
+        "Meme image overlay appears in the corner"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 9,
+      "clarity": 9,
+      "reason": "Mission text 'Take a selfie with a cop' plus 'I see red and blue' sets up an absurd premise in the first 3 s, and the payoff is fully on screen: tackle, taser, 'I got tased', then he breaks free still yelling for the selfie. No context needed and it's short enough to hold to the end.",
+      "hook": "He wanted a selfie, got tased",
+      "title": "Foltyn asked a cop for a selfie and got tased 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn spots cops and pulls out his camera to take a selfie with one. Police tackle him, he says he got tased, and he runs off still trying to get the selfie.",
+      "start": 2.8,
+      "end": 21.25,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook is supported: he spots cops, pulls out phone/camera for a selfie view, police tackle him and he says 'I GOT TASED' and runs off. Gameplay is clear and bright throughout. Brief in-game phone screen at ~5s lowers score by 2, but overall it is gameplay. No nudity, gore, drugs, consent-joke wording"
   }
 ]
