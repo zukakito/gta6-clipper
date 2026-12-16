@@ -65,7 +65,10 @@ Check:
    pesters a character who tells it to leave is fine when the text just describes what happens.
    Ordinary game outfits (tank tops, bare arms or back, shorts) are not nudity.
 5. Would a stranger scrolling Shorts understand and enjoy it? Score 1-10.
-6. Weapon wheel, inventory wheel or other game HUD overlay: {hud_ask} Set "hud_covers_payoff" true if it hides or
+6. Weapon wheel, inventory wheel or other game HUD overlay: {hud_ask} (Owner, 16 Dec: short game pop-up messages
+   that are part of the moment - "Engine damaged", "Engine destroyed", "Wasted", "Busted", mission/challenge text,
+   wanted stars - are NOT HUD for this check; do not list them. The weapon wheel, inventory, phone and full-screen
+   menus/maps still count.) Set "hud_covers_payoff" true if it hides or
    sits on top of the key moment the hook promises. Do not change the verdict or score for it (the pipeline applies
    the rule).
 
