@@ -60,17 +60,17 @@
     "funny": 9.0,
     "quote": "Helicopter flying far out over the dark ocean gets 'Engine damaged', spins out and crashes into the water, triggering the red wasted screen as Foltyn screams and covers his face",
     "why": "Spectacular, absurd failed escape - the game kills you for leaving the map, with a dramatic helicopter crash payoff a stranger will rewatch",
-    "found_at": "2026-12-14T16:23:11+00:00",
+    "found_at": "2026-12-16T15:44:07+00:00",
     "status": "rejected",
     "vscan": true,
     "heard": "or no? Okay, we're actually going pretty far. We're actually pretty far now, but we still need to get right at this marker, and we got to go even further. No, engine damage. No. Okay, okay, we're going to jump out. How do I use my parachute? How do I use my parachute? The blade cut me as I jumped out. You got to be kidding me. Oh my gosh. No. No. That was plan C. I thought it was going to work. Bro, I feel like GTA 6 really doesn't want to leave like you're stuck here every time i get close it either just kills me or the helicopter engine damage what the heck was that bro all right guys we've taken a plane and we've taken jet ski we've taken a helicopter now i'm gonna try and go",
     "seen": {
-      "summary": "The stream shows a map screen followed by a 'wasted' screen and an 'Engine damaged' notification, with the streamer reacting.",
+      "summary": "The stream shows a map, a 'wasted' screen, and an 'engine damaged' notification, with the streamers reacting to the failure.",
       "events": [
         "Map of Lumox County is displayed",
         "Red 'wasted' screen appears",
         "Text 'Engine damaged' is shown",
-        "Streamer reacts to the events"
+        "Streamers react to the events"
       ],
       "action": 0,
       "gameplay": false,
@@ -81,20 +81,20 @@
       "stop_scroll": 7,
       "payoff": 8,
       "clarity": 8,
-      "reason": "First 3 s tease real trouble (engine damage far out over the ocean, plus the 'methods to escape' overlay showing two FAILED attempts) without giving away the crash; payoff is a genuine 'no way' — the game kills him for leaving the map, blade cut mid-jump, wasted screen, and his 'that was plan C' reaction. Clear with zero context and short enough to hold, though the crash itself lands late (~15 s) so the opening relies on the overlay and his face.",
-      "hook": "Two plans failed. He tried the helicopter",
-      "title": "Foltyn's plan C to escape GTA 6 went like plan A 💀",
+      "reason": "Engine damage hits at 1.4s and the wasted screen with his face in his hands lands as a real 'no way' payoff; the blade-cut line explains the death so no context is needed. Only risk is the first seconds are a dark ocean with little visual pull before the crash.",
+      "hook": "He jumped out. The blade got him.",
+      "title": "Foltyn jumped out of the heli and the blade got him 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
     "judge": {
-      "score": 8,
-      "what_happens": "Foltyn flies a helicopter far out trying to reach a marker even further, gets engine damage, and jumps out asking for his parachute. The blade cuts him as he jumps, he gets wasted, and he reacts that it was plan C and he thought it would work.",
+      "score": 9,
+      "what_happens": "Foltyn is flying a helicopter far out trying to reach a marker even further away when the engine takes damage. He jumps out to use his parachute, but the blade cuts him as he jumps, triggering the wasted screen while he reacts in disbelief.",
       "start": 6.4,
-      "end": 26.57,
+      "end": 25.13,
       "judged_by": "video:meta/muse-ember"
     },
-    "reason": "vision review: Helicopter flight, engine damage, jump/parachute panic, wasted screen and 'that was plan C' reaction are all clearly shown and match hook/title, with a strong funny fail reaction and no brand-safety issues. [HUD/weapon wheel in the first 2 s] [failed: hud]"
+    "reason": "vision review: Hook and title are fully supported: helicopter over water takes engine damage, character jumps out, is hit by the blade, red wasted screen appears and streamer reacts saying the blade cut him as he jumped. Gameplay is clear and followable, no unsafe content, and the fail is funny and understandable "
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -679,8 +679,8 @@
     "funny": 9.0,
     "quote": "After taking off in a stolen private jet to escape the map, a fighter jet appears over the ocean, missiles hit his plane, engine damaged and smoking, it spirals down and crashes into the Atlantic and ",
     "why": "He actually gets airborne escaping GTA 6, then gets shot out of the sky by a fighter jet - absurd escalation with his panicked reaction.",
-    "found_at": "2026-12-16T15:23:14+00:00",
-    "status": "rendered",
+    "found_at": "2026-12-16T15:44:07+00:00",
+    "status": "rejected",
     "vscan": true,
     "heard": "Oh my gosh, there's a fire jet right there. There's a fire jet right there. Okay, wait. First of all, I want to see how far we are. We're not that far. Guys, come on, bro. Keep flying, keep flying. Please Please don't shoot me down. don't shoot me down. Go, go, go. Okay, look. There's my marker. There's my marker. Okay, Okay, what happens if I keep going past this area, though? going, keep going, keep going, keep going. Are they even going to... Oh, Oh, we passed. they're shooting me down. No, let me leave. Wait, where are we at on the map? Okay, so this is where we're at on the map. Wait guys look I can't even move my cursor past that. Oh my gosh. What happens if I keep going now? Keep goin",
     "seen": {
@@ -705,13 +705,8 @@
       "title": "Foltyn flew off the map and got shot down by a jet 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
-    "judge": {
-      "score": 9,
-      "what_happens": "Foltyn keeps flying past the map in a private jet while a fighter jet shoots at him. His plane goes down into the Atlantic and he gets out to swim.",
-      "start": 31.0,
-      "end": 44.73,
-      "judged_by": "video:meta/muse-ember"
-    }
+    "rerun": true,
+    "reason": "too close to an existing clip from this VOD (<45s)"
   },
   {
     "campaign_id": "foltyn-gta6",
