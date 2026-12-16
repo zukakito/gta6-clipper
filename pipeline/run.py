@@ -48,6 +48,12 @@ def _requeue_ok(x: dict) -> bool:
     st, why = x.get("status", ""), str(x.get("reason", ""))
     if st == "stale" or why.startswith("too close"):
         return True
+    # 16 Dec: moments lost to a map/menu/HUD stretch or to a cut that missed the payoff were found before the
+    # jump-cut and payoff-window fixes; a re-scan may try them once more (only those found before the fix)
+    if st == "rejected" and x.get("found_at", "") < "2026-12-16T15:00" and (
+            "[failed: hud" in why or "gta_gameplay" in why or "HUD/weapon wheel" in why or "quality gate" in why
+            or why.startswith("final judge")):
+        return True
     if st in ("rendered", "posted"):
         try:
             return parse_iso(x.get("found_at", "")) < now() - dt.timedelta(hours=48)
