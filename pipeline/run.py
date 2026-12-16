@@ -541,11 +541,17 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                     fix = _hud_trim(meta, rv, float(ccfg["short_min_sec"]),
                                     1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0,
                                     words, float((cfg.get("review", {}).get("hud") or {}).get("trim_opening_speech_sec", 0)))
-                if not fix and not meta.get("drop_spans") and rv.get("verdict") == "reject":
-                    drops = _screen_drops(meta, rv, float(ccfg["short_min_sec"]),
-                                          1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0)
-                    if drops:
-                        meta["drop_spans"] = drops
+                early = rv.get("verdict") != "reject" and any(a < 2.0 for a, _ in rv.get("screen_spans") or [])
+                if not fix and not meta.get("drop_spans") and (rv.get("verdict") == "reject" or early):
+                    # 16 Dec: also when the reviewer keeps a clip that OPENS on a map/menu screen (jet _213)
+                    cold = 1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0
+                    drops = _screen_drops(meta, rv, float(ccfg["short_min_sec"]), cold)
+                    if drops is None and cold and any(b <= cold + 0.4 for _, b in rv.get("hud_spans") or []):
+                        drops = []   # HUD only in the cold-open teaser (heli _544): drop the teaser instead
+                    if drops is not None:
+                        if any(b <= cold + 0.4 for _, b in (rv.get("hud_spans") or []) + (rv.get("screen_spans") or [])):
+                            meta["teaser"] = None
+                        meta["drop_spans"] = drops or [[0.0, 0.0]]
                         log.info("map/menu/HUD stretches in the cut: re-rendering without %s (Short-relative %s)",
                                  drops, (rv.get("screen_spans") or []) + (rv.get("hud_spans") or []))
                         continue
@@ -623,8 +629,10 @@ def _screen_drops(meta: dict, rv: dict, min_len: float, cold: float) -> list | N
         if rb > ra:
             out.append([round(ra, 2), round(rb, 2)])
     cut = sum(b - a for a, b in out)
-    if not out or cut > 8.0 or (e0 - s0) - cut < min_len:
+    if cut > 8.0 or (e0 - s0) - cut < min_len:
         return None
+    if not out:
+        return [] if any(b <= cold for _, b in spans) else None
     return out
 
 

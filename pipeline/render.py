@@ -514,6 +514,8 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
     segs = speech_segments(words, rel_start, rel_end) if trim_silence else [(0.0, rel_end - rel_start)]
     if drop_spans:   # 16 Dec: jump-cut map/menu/HUD stretches out of the middle instead of losing the whole clip
         for da, db in drop_spans:
+            if db - da < 0.05:
+                continue
             nxt = []
             for a, b in segs:
                 if db <= a or da >= b:
