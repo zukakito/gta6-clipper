@@ -2467,7 +2467,7 @@
   },
   "arthurtv": {
     "name": "ArthurTV",
-    "host": "ArthurTV",
+    "host": "Content Rewards",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -2482,7 +2482,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T20:24:36+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
@@ -2637,7 +2637,7 @@
   },
   "bounty": {
     "name": "Bounty",
-    "host": null,
+    "host": "Content Rewards",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -2653,7 +2653,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T20:24:36+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "newsdaddy": {
     "name": "NewsDaddy",
@@ -2679,7 +2679,7 @@
   },
   "donbet": {
     "name": "DonBet",
-    "host": "DonBet",
+    "host": "Clipstake",
     "board": "clipstake",
     "type": "cpm",
     "cpm": 0.25,
@@ -2694,7 +2694,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T20:24:36+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "rexxlife-raj-handful-of-diamond-rings-gta-6": {
     "name": "RexxLife Raj \"Handful of Diamond Rings\" GTA 6",
@@ -3119,7 +3119,7 @@
   },
   "reach": {
     "name": "Reach",
-    "host": "Reach",
+    "host": "Content Rewards",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -3134,7 +3134,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T20:24:36+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "the-clip-ship": {
     "name": "The Clip Ship",
@@ -4435,7 +4435,7 @@
   },
   "rayhaan-perfumes": {
     "name": "Rayhaan Perfumes",
-    "host": "Rayhaan Perfumes",
+    "host": "Content Rewards",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -4451,7 +4451,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T18:50:37+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "lxnder": {
     "name": "LXNDER",
@@ -5181,7 +5181,7 @@
   },
   "noit": {
     "name": "NOIT",
-    "host": "NOIT",
+    "host": "Clipster",
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
@@ -5196,7 +5196,7 @@
     "first_seen": "2026-11-29T23:51:34+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T18:50:37+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "ruckus-gta-6": {
     "name": "Ruckus | GTA 6",
@@ -6304,7 +6304,7 @@
   },
   "artist-influence": {
     "name": "Artist Influence",
-    "host": "Artist Influence",
+    "host": "Content Rewards",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
@@ -6320,7 +6320,7 @@
     "first_seen": "2026-12-03T15:35:33+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T18:50:37+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "grailbet": {
     "name": "Grailbet",
@@ -7370,11 +7370,11 @@
   },
   "rein-me-in": {
     "name": "Rein Me In",
-    "host": "Rein Me In",
+    "host": "Clipster",
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 2500,
+    "budget_left_usd": 2600,
     "platforms": [
       "tiktok"
     ],
@@ -7385,7 +7385,7 @@
     "first_seen": "2026-12-08T21:00:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T18:50:37+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "bloxclips-marvel-contest-of-champions-gaming": {
     "name": "BloxClips – Marvel Contest of Champions [GAMING]",
@@ -7616,11 +7616,11 @@
   },
   "cxmxlot": {
     "name": "CXMXLOT",
-    "host": "CXMXLOT",
+    "host": "Clipster",
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 1400,
+    "budget_left_usd": 1500,
     "platforms": [
       "youtube"
     ],
@@ -7631,15 +7631,15 @@
     "first_seen": "2026-12-09T10:55:26+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": true,
-    "last_seen": "2026-12-15T07:59:05+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "issues": {
     "name": "ISSUES",
-    "host": "ISSUES",
+    "host": "Clipster",
     "board": "clipster",
     "type": "cpm",
     "cpm": 2.0,
-    "budget_left_usd": 1600,
+    "budget_left_usd": 1400,
     "platforms": [
       "tiktok"
     ],
@@ -7650,11 +7650,11 @@
     "first_seen": "2026-12-09T10:55:26+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T18:50:37+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "lasik": {
     "name": "Lasik",
-    "host": null,
+    "host": "Clipster",
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.0,
@@ -7669,7 +7669,7 @@
     "first_seen": "2026-12-10T04:18:55+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-10T12:40:36+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "gta-6-x-foltyn-hall-of-fame": {
     "name": "GTA 6 x Foltyn Hall of Fame",
@@ -8068,11 +8068,11 @@
   },
   "brick-by-brick-ep": {
     "name": "BRICK BY BRICK EP",
-    "host": null,
+    "host": "Clipster",
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 2700,
+    "budget_left_usd": 2800,
     "platforms": [
       "tiktok"
     ],
@@ -8083,11 +8083,11 @@
     "first_seen": "2026-12-13T02:53:09+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T20:24:36+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "french-montana": {
     "name": "French Montana",
-    "host": "French Montana",
+    "host": "Clipster",
     "board": "clipster",
     "type": "cpm",
     "cpm": 2.0,
@@ -8102,7 +8102,7 @@
     "first_seen": "2026-12-13T02:53:09+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-15T18:50:37+00:00"
+    "last_seen": "2026-12-16T03:46:37+00:00"
   },
   "bloxclips": {
     "name": "BloxClips",
@@ -8338,5 +8338,24 @@
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
     "last_seen": "2026-12-16T02:03:12+00:00"
+  },
+  "not-done-yet": {
+    "name": "Not Done Yet",
+    "host": "Clipster",
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 2200,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T03:46:37+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T03:46:37+00:00"
   }
 }

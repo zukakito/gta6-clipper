@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-12-16T02:03:13+00:00",
+    "checked_at": "2026-12-16T03:46:57+00:00",
     "new": 1,
-    "known": 457,
+    "known": 458,
     "youtube_open": 192,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -112,9 +112,9 @@
       "$15,000 Jynxzi Gaming Campaign"
     ]
   },
-  "last_scout": "2026-12-16T02:03:13+00:00",
-  "last_run": "2026-12-16T02:48:44+00:00",
-  "run_seconds": 0,
+  "last_scout": "2026-12-16T03:46:57+00:00",
+  "last_run": "2026-12-16T03:46:58+00:00",
+  "run_seconds": 25,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
