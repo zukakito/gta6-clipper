@@ -763,7 +763,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-16T09:56:51+00:00"
+    "last_seen": "2026-12-16T20:47:29+00:00"
   },
   "3-000-8lanco-every-little-thing-sound-campaign": {
     "name": "$3,000 8lanco 'Every Little Thing' Sound Campaign",
@@ -1164,7 +1164,7 @@
     "first_seen": "2026-11-20T23:52:30+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-16T08:00:57+00:00"
+    "last_seen": "2026-12-16T20:47:29+00:00"
   },
   "love-devotion-gta6-edits": {
     "name": "LOVE & DEVOTION [GTA6 + EDITS]",
@@ -2465,7 +2465,7 @@
   },
   "arthurtv": {
     "name": "ArthurTV",
-    "host": "Content Rewards",
+    "host": "ArthurTV",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -2480,7 +2480,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-16T18:49:05+00:00"
+    "last_seen": "2026-12-16T20:47:29+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
@@ -2635,8 +2635,8 @@
   },
   "bounty": {
     "name": "Bounty",
-    "host": "Content Rewards",
-    "board": "content_rewards",
+    "host": "Bounty",
+    "board": "other",
     "type": "cpm",
     "cpm": 1.5,
     "budget_left_usd": 12000,
@@ -2651,7 +2651,7 @@
     "first_seen": "2026-11-24T14:26:20+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-16T18:49:05+00:00"
+    "last_seen": "2026-12-16T20:47:29+00:00"
   },
   "newsdaddy": {
     "name": "NewsDaddy",
@@ -3119,7 +3119,7 @@
   },
   "reach": {
     "name": "Reach",
-    "host": "Content Rewards",
+    "host": "Reach",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -3134,7 +3134,7 @@
     "first_seen": "2026-11-25T14:47:28+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-16T18:49:05+00:00"
+    "last_seen": "2026-12-16T20:47:29+00:00"
   },
   "the-clip-ship": {
     "name": "The Clip Ship",
@@ -4429,7 +4429,7 @@
   },
   "rayhaan-perfumes": {
     "name": "Rayhaan Perfumes",
-    "host": "Content Rewards",
+    "host": "Rayhaan Perfumes",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
@@ -4445,7 +4445,7 @@
     "first_seen": "2026-11-28T13:44:11+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-16T18:49:05+00:00"
+    "last_seen": "2026-12-16T20:47:29+00:00"
   },
   "lxnder": {
     "name": "LXNDER",
@@ -8460,11 +8460,11 @@
   },
   "brick-by-brick-ep-edits": {
     "name": "BRICK BY BRICK EP [EDITS]",
-    "host": null,
+    "host": "BRICK BY BRICK EP",
     "board": "clipster",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 2400,
+    "budget_left_usd": 2500,
     "platforms": [
       "tiktok"
     ],
@@ -8475,7 +8475,7 @@
     "first_seen": "2026-12-16T06:58:34+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-16T08:00:57+00:00"
+    "last_seen": "2026-12-16T20:47:29+00:00"
   },
   "daytona-lasik-edits": {
     "name": "DAYTONA - Lasik [EDITS]",
@@ -8588,5 +8588,121 @@
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
     "last_seen": "2026-12-16T08:01:37+00:00"
+  },
+  "artist-influence-gtavi": {
+    "name": "Artist Influence (GTAVI)",
+    "host": "Artist Influence",
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 2500,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T20:47:29+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T20:47:29+00:00"
+  },
+  "clippedin-gtavi-sound-campaign": {
+    "name": "ClippedIn (GTAVI Sound Campaign)",
+    "host": "ClippedIn",
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 2500,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T20:47:29+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T20:47:29+00:00"
+  },
+  "noit-gta6-edits": {
+    "name": "NOIT [GTA6 + EDITS]",
+    "host": "NOIT",
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 2000,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T20:47:29+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T20:47:29+00:00"
+  },
+  "young-franco-gta6-edits": {
+    "name": "Young Franco [GTA6 + EDITS]",
+    "host": "Young Franco",
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 2.0,
+    "budget_left_usd": 1600,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T20:47:29+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-16T20:47:29+00:00"
+  },
+  "phonknight-youtube-edits": {
+    "name": "Phonknight [YOUTUBE EDITS]",
+    "host": "Phonknight",
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 2.0,
+    "budget_left_usd": 1600,
+    "platforms": [
+      "youtube"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T20:47:29+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": true,
+    "last_seen": "2026-12-16T20:47:29+00:00"
+  },
+  "cxmxlot-youtube-edits": {
+    "name": "CXMXLOT [YOUTUBE EDITS]",
+    "host": "CXMXLOT",
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 1600,
+    "platforms": [
+      "youtube"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-16T20:47:29+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": true,
+    "last_seen": "2026-12-16T20:47:29+00:00"
   }
 }
