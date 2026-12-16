@@ -617,5 +617,53 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "vision review: Baggage tug is visible throughout as the slow getaway vehicle, three-star wanted level appears at ~9s and he hurries away in the tug, matching hook/title. Bright clear gameplay, no brand-safety issues, captions make it understandable and funny. [HUD/weapon wheel covers the payoff] [failed: hud]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:7wL24osEYJ4",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_title": "Foltyn video 7wL24osEYJ4",
+    "t": 94.0,
+    "score": 7.0,
+    "win_start": 62.0,
+    "win_end": 119.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "After failing to steal cars with no clone key and getting cops on him, he disguises, steals a white sedan and rams a traffic light pole until it snaps over the car.",
+    "why": "Chaotic car-theft attempts finally pay off with a pole-crashing payoff strangers can follow in seconds.",
+    "found_at": "2026-12-16T15:12:40+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Uh, see, this is good. This is good. All we have to do is knock down a traffic light. That's not bad. So let's go ahead and steal this car right here. Hopefully I can steal it. Aw, dang it. I don't have a clone key. All right, what about this car? Can I steal this car? Is this car good? Oh my gosh, I need a clone key. Why are the cops here? I didn't even do nothing bad. Okay, I might have done a little something, a little bit bad. Okay, let's actually put on disguise really quick. Okay, Okay, let's put all this stuff on. And then let's steal a car. here, right here. Sorry, you gotta get out the car. I need to hit a traffic light. I need to knock it down. Traffic light right here. Boom. There",
+    "seen": {
+      "summary": "Streamer plays GTA 6, running through a city street where a traffic light crashes onto a car, while frequently switching to menus and overlays.",
+      "events": [
+        "Player character runs past a white sedan",
+        "A traffic light pole falls onto the white car",
+        "Streamer opens the in-game map",
+        "Streamer opens a weapon selection menu",
+        "Streamer shows a 'Wheel of Misfortune' overlay"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The hook teases a bad deed and disguise without spoiling the pole payoff; the visual smash is clear and short, though the menu first frame and visible challenge text slightly soften the scroll-stop.",
+      "hook": "He might have done something bad",
+      "title": "Foltyn's disguise plan ended with a traffic light on his car 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn admits he might have done something bad, puts on a disguise to steal a car, then rams a traffic light and knocks it down.",
+      "start": 17.7,
+      "end": 37.05,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]

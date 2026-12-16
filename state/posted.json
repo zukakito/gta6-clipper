@@ -2104,5 +2104,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-7wl24oseyj4_94.mp4",
+    "title": "@FoltynFamily Foltyn's disguise plan ended with a traffic light on his car 💀",
+    "posted_at": "2026-12-16T15:16:29+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
+    "vod_offset": 79.7,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1KIJ5A5iHnwOTMO10uCt7ftIJswqWGu1R",
+    "ab_test": "hook-wk2:B-tease",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
