@@ -2118,5 +2118,33 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-oi8d-apzfs4_213.mp4",
+    "title": "@FoltynFamily Foltyn flew off the map and got shot down by a jet 💀",
+    "posted_at": "2026-12-16T15:25:40+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Oi8d-APzFS4",
+    "vod_offset": 204.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1XkQL9eXzKFAzYJ3-oMsMqcMCRtT6yVr3",
+    "ab_test": "hook-wk2:A-twist",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-oi8d-apzfs4_295.mp4",
+    "title": "@FoltynFamily Foltyn tried to steal a boat, the game disagreed 😭",
+    "posted_at": "2026-12-16T15:31:31+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Oi8d-APzFS4",
+    "vod_offset": 279.1,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1iAlkhE1h44wozU1wD4h87ZXDbSgDzy7K",
+    "ab_test": "hook-wk2:B-tease",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
