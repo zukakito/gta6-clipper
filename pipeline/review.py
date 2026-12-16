@@ -31,7 +31,9 @@ MAX_IMAGES = 3   # Groq vision models refuse more than 3 images per request
 HUD_ASK_VIDEO = ('list every stretch where one is on screen as "hud_spans": [[start_sec, end_sec], ...] in seconds '
                  'of the Short ([] if never; a single glimpse is [t, t]). Set "payoff_at" to the second of the Short '
                  'where the key moment the hook promises happens.')
-HUD_JSON_VIDEO = '"hud_spans": [[number, number]], "payoff_at": number'
+HUD_JSON_VIDEO = ('"hud_spans": [[number, number]], "payoff_at": number, "screen_spans": [[number, number]] '
+                  '(16 Dec: every stretch, in seconds of the Short, showing a map, menu, phone, loading or black '
+                  'screen instead of gameplay; [] if none. Report only - it does not change your verdict)')
 HUD_ASK_STILLS = ('list the frames (1 = first/left-most) that show one as "hud_frames" ([] if none).')
 HUD_JSON_STILLS = '"hud_frames": [number]'
 
@@ -155,7 +157,14 @@ def review_clip(out: Path, meta: dict, words: list[dict], streamer: str, rcfg: d
             for vm in vmodels:
                 res = _ask_video(vm, vprompt, vid, timeout=180)
                 if isinstance(res, dict) and "verdict" in res:
-                    return _finish(res, f"video:{vm}", meta, min_score, _hud_rule(res, "video", [], hcfg))
+                    out = _finish(res, f"video:{vm}", meta, min_score, _hud_rule(res, "video", [], hcfg))
+                    sp = [[round(_num(a), 2), round(_num(b), 2)] for a, b in
+                          (x for x in (res.get("screen_spans") or []) if isinstance(x, (list, tuple)) and len(x) == 2)
+                          if _num(a) is not None and _num(b) is not None]
+                    if sp:
+                        out["screen_spans"] = [sorted(x) for x in sp]
+                        out.setdefault("payoff_at", _num(res.get("payoff_at")))
+                    return out
                 log.warning("review: video model %s gave no usable answer - using stills", vm)
         except Exception as e:  # noqa: BLE001
             log.warning("review: video review failed (%s) - using stills", str(e)[:200])

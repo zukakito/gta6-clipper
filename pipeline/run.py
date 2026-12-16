@@ -511,7 +511,8 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                                           facecam_box=c.get("facecam"), facecam_border=c.get("facecam_border"),
                                           setup=meta.get("setup_line") or "", ending=meta.get("end_line") or "",
                                           blur_subs=bool(clip_cfg.get("blur_game_subs", True)),
-                                          headline=bool(ccfg.get("headline_bar")), streamer=curate.streamer_name(c))
+                                          headline=bool(ccfg.get("headline_bar")), streamer=curate.streamer_name(c),
+                                          drop_spans=meta.get("drop_spans"))
                 rv = review.review_clip(out, meta, words, curate.streamer_name(c), cfg.get("review", {}))
                 fix = None
                 wording_only = (rv.get("verdict") == "reject" and rv.get("hook_matches") is False
@@ -534,6 +535,14 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                     fix = _hud_trim(meta, rv, float(ccfg["short_min_sec"]),
                                     1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0,
                                     words, float((cfg.get("review", {}).get("hud") or {}).get("trim_opening_speech_sec", 0)))
+                if not fix and not meta.get("drop_spans") and rv.get("verdict") == "reject":
+                    drops = _screen_drops(meta, rv, float(ccfg["short_min_sec"]),
+                                          1.6 if clip_cfg.get("cold_open", True) and meta.get("teaser") is not None else 0.0)
+                    if drops:
+                        meta["drop_spans"] = drops
+                        log.info("map/menu/HUD stretches in the cut: re-rendering without %s (Short-relative %s)",
+                                 drops, (rv.get("screen_spans") or []) + (rv.get("hud_spans") or []))
+                        continue
                 if not fix:
                     break
                 log.info("HUD in the cut (%s): re-rendering %.1f-%.1f as %.1f-%.1f%s", rv.get("hud_reason"),
@@ -581,6 +590,36 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
             save_state("candidates.json", candidates)
     return made
 
+
+
+def _screen_drops(meta: dict, rv: dict, min_len: float, cold: float) -> list | None:
+    """16 Dec audit: the jet ski (33K views for another clipper), heli and swim escapes were rejected because a map
+    screen or HUD sat in the middle or the first 2 s. When that is the ONLY failed check, cut those stretches out
+    (jump cut) and let the reviewer judge the new render under the same rules. Returns spans relative to meta start."""
+    failed = re.findall(r"\[failed: ([^\]]*)\]", str(rv.get("reason") or ""))
+    bad = set(x.strip() for x in failed[-1].split(",")) if failed else set()
+    if bad - {"hud", "gta_gameplay"} or rv.get("hud_covers_payoff"):
+        return None
+    if rv.get("score") is not None and float(rv["score"]) < 6:
+        return None
+    spans = [tuple(x) for x in (rv.get("screen_spans") or []) + (rv.get("hud_spans") or [])]
+    pay = rv.get("payoff_at")
+    if not spans:
+        return None
+    s0, e0 = float(meta["start"]), float(meta["end"])
+    out = []
+    for a, b in sorted(spans):
+        if b <= cold:                      # only in the cold-open teaser: the HUD-trim path handles that
+            continue
+        if pay is not None and a - 0.5 <= pay <= b + 0.5:
+            return None                    # the payoff itself is on the map/HUD: nothing to save
+        ra, rb = max(0.0, a - cold - 0.3), min(e0 - s0, max(a, b) - cold + 0.4)
+        if rb > ra:
+            out.append([round(ra, 2), round(rb, 2)])
+    cut = sum(b - a for a, b in out)
+    if not out or cut > 8.0 or (e0 - s0) - cut < min_len:
+        return None
+    return out
 
 
 def _hud_trim(meta: dict, rv: dict, min_len: float, cold: float, words: list[dict] | None = None,

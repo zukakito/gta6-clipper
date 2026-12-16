@@ -498,7 +498,8 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
                  disclosure: bool, layout: str, name: str, overlay_img: Path | None = None,
                  trim_silence: bool = True, min_len: float = 0.0, teaser_at: float | None = None,
                  setup: str = "", ending: str = "", facecam_box=None, blur_subs: bool = False,
-                 facecam_border: str | None = None, headline: bool = False, streamer: str = "") -> Path:
+                 facecam_border: str | None = None, headline: bool = False, streamer: str = "",
+                 drop_spans: list | None = None) -> Path:
     """teaser_at: moment (seconds in the source window) shown as a 1.6 s cold open before the clip, with the hook.
     setup / ending: short storytelling lines shown at the start / end of the clip."""
     out = OUT / f"{name}.mp4"
@@ -511,11 +512,23 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
                 or (detect_border_cam(src, rel_start, rel_end, facecam_border) if facecam_border else None)
                 or detect_facecam(src, rel_start, rel_end))
     segs = speech_segments(words, rel_start, rel_end) if trim_silence else [(0.0, rel_end - rel_start)]
+    if drop_spans:   # 16 Dec: jump-cut map/menu/HUD stretches out of the middle instead of losing the whole clip
+        for da, db in drop_spans:
+            nxt = []
+            for a, b in segs:
+                if db <= a or da >= b:
+                    nxt.append((a, b))
+                    continue
+                if da - a > 0.3:
+                    nxt.append((a, da))
+                if b - db > 0.3:
+                    nxt.append((db, b))
+            segs = nxt or segs
     vtrim = atrim = ""
     orig_len = rel_end - rel_start
     total = sum(b - a for a, b in segs)
     # Trim dead air, but never below the campaign/Shorts minimum length (mostly-action clips are left whole).
-    if len(segs) > 1 and total >= max(0.75 * (rel_end - rel_start), min_len):
+    if len(segs) > 1 and (total >= max(0.75 * (rel_end - rel_start), min_len) or (drop_spans and total >= min_len)):
         cut = WORK / f"{name}_cut.mp4"
         parts = ";".join(f"[0:v]trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS[v{i}];[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS[a{i}]"
                          for i, (a, b) in enumerate(segs))

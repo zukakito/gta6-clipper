@@ -35,9 +35,14 @@ NPC, a physics glitch, a heist going wrong - or a funny situation (the game only
 put a sandwich down and punches a grandma instead), with {streamer}'s genuine reaction.
 What does NOT win: driving with small talk, chatting with chat, menus/maps, cutscenes, slow walking, explaining.
 
+Short challenges and attempts count too (he tries to flip a car 5 times, a challenge list item that goes wrong):
+list each one that has a payoff, even when several are close together.
+
 Return JSON only: {{"moments": [{{"start": <second in THIS video where the setup starts>, "peak": <second of the
-payoff>, "what": "<what happens on screen, concretely>", "why": "<why a stranger would care>", "score": <1-10>}}]}}
-At most 4, best first. Score 8+ only for moments you'd bet on; most 5-minute stretches have none ({{"moments": []}})."""
+PAYOFF itself (the crash, the shot, the reveal - not where the sequence begins)>, "end": <second his reaction to the
+payoff finishes>, "what": "<what happens on screen, concretely>", "why": "<why a stranger would care>",
+"score": <1-10>}}]}}
+At most 6, best first. Score 8+ only for moments you'd bet on; most 5-minute stretches have none ({{"moments": []}})."""
 
 SPOT_PROMPT = """This is a {dur:.0f}-second clip of {streamer}'s GTA 6 livestream (stream picture + webcam + audio).
 Does something a stranger would find funny, crazy or absurd HAPPEN ON SCREEN or between {streamer} and the game here
@@ -117,12 +122,23 @@ def watch(src: Path, offset: float, streamer: str, model: str, piece: float = 30
                 continue
             if not (0 <= pk <= d + 5):
                 continue
+            try:
+                en = float(m.get("end"))
+            except (TypeError, ValueError):
+                en = pk
             found.append({"t": offset + a + pk, "start": offset + a + max(0.0, min(st, pk)), "score": sc,
+                          "end": offset + a + max(pk, min(en, pk + 30)),
                           "what": str(m.get("what"))[:200], "why": str(m.get("why"))[:200], "src": "watch"})
             log.info("vscout watch: %.0fs score %g %s | %s", offset + a + pk, sc, str(m.get("what"))[:100],
                      str(m.get("why"))[:80])
-        a += piece
-    return found
+        a += piece - 30 if dur - (a + piece) > 20 else piece
+    # pieces overlap by 30 s: drop the same moment found twice (keep the higher score)
+    found.sort(key=lambda f: -f["score"])
+    uniq = []
+    for f in found:
+        if all(abs(f["t"] - u["t"]) > 12 for u in uniq):
+            uniq.append(f)
+    return uniq
 
 
 # ---------------------------------------------------------------- A: free signals + a cheap look at each spot
@@ -251,7 +267,9 @@ def scout(campaign: dict, vod: dict, start: float, end: float, streamer: str, cf
         # 4 Dec audit: wide windows let the editor cut the wrong 20 s (a fox bit instead of the crash it was found for).
         # Window = from the setup (at most 40 s before the peak) to 25 s after it.
         ws = max(0.0, max(min(m["start"] - 4, m["t"] - 15), m["t"] - 40))
-        we = m["t"] + 25
+        # 16 Dec audit: the jet moment (Oi8d @267) was "peak" at the takeoff and the shoot-down came later, outside
+        # the window, so the cut drifted to a swim. Reach the scout's reported end of the reaction too (cap +40 s).
+        we = max(m["t"] + 25, min(m.get("end", m["t"]) + 5, m["t"] + 40))
         out.append({"t": m["t"], "score": m["score"], "win_start": ws, "win_end": we, "src": "video",
                     "funny": m["score"], "quote": m["what"], "why": m["why"]})
     return out
