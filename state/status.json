@@ -1,6 +1,6 @@
 {
   "scout": {
-    "checked_at": "2026-12-18T19:48:37+00:00",
+    "checked_at": "2026-12-18T21:41:03+00:00",
     "new": 0,
     "known": 483,
     "youtube_open": 206,
@@ -119,9 +119,9 @@
       "CXMXLOT [YOUTUBE EDITS]"
     ]
   },
-  "last_scout": "2026-12-18T19:48:37+00:00",
-  "last_run": "2026-12-18T20:41:20+00:00",
-  "run_seconds": 0,
+  "last_scout": "2026-12-18T21:41:03+00:00",
+  "last_run": "2026-12-18T21:41:04+00:00",
+  "run_seconds": 7,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
