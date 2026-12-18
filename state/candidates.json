@@ -1052,7 +1052,36 @@
     "quote": "Drives the blue car full-speed for a crazy car crash, smashes head-on, the car is wrecked with the hood torn off and 35 bones broken",
     "why": "First big car-crash attempt with a wrecked car payoff and his reaction that the car got hurt more than he did",
     "found_at": "2026-12-18T03:56:28+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rendered",
+    "vscan": true,
+    "heard": "bone and the first one on the list is a car crash so let's get in the car and let's get in like a crazy crazy car crash all right here we go we're driving full speed i want to get in the craziest car crash ever like i said guys we want to break every single bone oh yeah we're going the opposite way oh okay that wasn't that bad i don't even think we broke a bone oh my gosh okay it's getting worse it's getting worse all right we only broke one bone as you can see right there we gotta go head we gotta go head on right here right here right here ah ah okay we only broke 35 bones right there Dang it! Bro, the car Got Got more hurt than me look at that girl, what is she trying to do? Is she trying",
+    "seen": {
+      "summary": "Streamer drives a blue car on a highway, crashes into a tree and another vehicle, then is seen on foot.",
+      "events": [
+        "Blue car crashes into a palm tree",
+        "Blue car crashes into a silver car",
+        "Player character on foot on highway"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "Setup ('we only broke one bone' → 'we gotta go head on') builds real tension and the head-on wreck plus the 35-bone counter and 'the car got got' reaction land on screen. Crash is visible and the payoff is his own line, though the first 3 s are talk over driving rather than the impact itself.",
+      "hook": "Foltyn broke 35 bones, car broke worse",
+      "title": "Foltyn broke 35 bones and the car still lost 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn, trying to break every bone, goes head-on for a car crash after only breaking one bone before. He breaks 35 bones, but the wrecked car looks worse than him, which he points out in his reaction.",
+      "start": 18.4,
+      "end": 31.78,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]

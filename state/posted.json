@@ -2230,5 +2230,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-5ozfuq5t8ha_67.mp4",
+    "title": "@FoltynFamily Foltyn broke 35 bones and the car still lost 💀",
+    "posted_at": "2026-12-18T04:55:38+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=5ozFuQ5T8HA",
+    "vod_offset": 58.4,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1fo-UYDpIrwlBBEGiT63BvildoNxmntZp",
+    "ab_test": "hook-wk2:A-twist",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
