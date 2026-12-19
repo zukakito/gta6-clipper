@@ -51,54 +51,6 @@
   },
   {
     "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:Oi8d-APzFS4",
-    "vod_url": "https://www.youtube.com/watch?v=Oi8d-APzFS4",
-    "vod_title": "Foltyn video Oi8d-APzFS4",
-    "t": 45.0,
-    "score": 7.0,
-    "win_start": 20.0,
-    "win_end": 70.0,
-    "src": "video",
-    "funny": 7.0,
-    "quote": "A police car comes for him at the airport, he crouches and hides behind a tiny slow airport tug, then drives the tug onto the runway and instantly gets 3 wanted stars while fleeing at walking pace.",
-    "why": "Absurd getaway vehicle - hiding from cops behind a baggage tug and escaping in it at slow speed is instantly funny and visual.",
-    "found_at": "2026-12-16T15:02:30+00:00",
-    "status": "rejected",
-    "vscan": true,
-    "heard": "Let's grab a plane and just fly until we escape TJ6. I have no idea what this is. Oh, Oh, that's a cop coming. a cop coming. Let's hide. Let's Let's Let's hide. hide. have guns. Oh my gosh. Oh my gosh. Oh my gosh. Oh Oh my gosh. Don't get caught. Don't get caught. get caught. Whew. That was close. My plan was already about to get destroyed. All right. Let's steal this car. What even is this thing, bro? Okay. Hopefully we don't get stars while we're trying to steal a plane. Oh no. Oh no. No. We We got three stars. got three stars. Bro. Can I just hurry up and get on the plane? Hurry Hurry Hurry Hurry up. up. up. got to steal a plane. I'm trying to escape GTA 6. You can't keep me here. Go, Bol",
-    "seen": {
-      "summary": "A player drives a small utility vehicle from a road onto an airport tarmac, passing a stationary crate.",
-      "events": [
-        "Player drives a small utility vehicle on a road",
-        "Player enters the vehicle from the side",
-        "Vehicle drives onto an airport tarmac",
-        "Player passes a wooden crate on a trailer"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 6.0,
-      "stop_scroll": 6,
-      "payoff": 7,
-      "clarity": 8,
-      "reason": "The tiny baggage tug with three stars flashing while he 'flees' at walking pace is a genuinely absurd, readable visual and the 3-star moment is on screen in the cut. But the first 3 s are just him climbing onto a slow cart with mild curiosity, no strong tease, so it lands as a solid mid-tier clip rather than a 2K+ banger.",
-      "hook": "The slowest getaway car in GTA 6",
-      "title": "Foltyn tried to outrun the cops in a baggage tug 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn steals a slow airport tug at the airport hoping not to get wanted stars while trying to steal a plane, but instantly gets three stars and tries to hurry away in the tug.",
-      "start": 16.5,
-      "end": 38.0,
-      "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Baggage tug is visible throughout as the slow getaway vehicle, three-star wanted level appears at ~9s and he hurries away in the tug, matching hook/title. Bright clear gameplay, no brand-safety issues, captions make it understandable and funny. [HUD/weapon wheel covers the payoff] [failed: hud]"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
     "vod_id": "youtube:7wL24osEYJ4",
     "vod_url": "https://www.youtube.com/watch?v=7wL24osEYJ4",
     "vod_title": "Foltyn video 7wL24osEYJ4",
