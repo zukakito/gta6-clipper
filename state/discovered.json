@@ -6782,20 +6782,20 @@
     "name": "GTA 6 Music Clipping Campaign",
     "host": "Placements",
     "board": "content_rewards",
-    "type": "unknown",
+    "type": "cpm",
     "cpm": 0.5,
-    "budget_left_usd": 600.0,
+    "budget_left_usd": 0.5,
     "platforms": [
       "youtube"
     ],
     "apply_first": false,
     "streamer": null,
     "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/dd617572-f0f7-4754-8df5-4c0deb81763a",
-    "status": "unknown",
+    "status": "open",
     "first_seen": "2026-12-05T03:41:56+00:00",
     "source_board": "https://contentrewards.com/c/discover/clipping",
     "needs_review": false,
-    "last_seen": "2026-12-19T09:42:11+00:00"
+    "last_seen": "2026-12-19T16:07:24+00:00"
   },
   "gta-vi-vampira-music-campaign": {
     "name": "GTA VI \"Vampira\" Music Campaign",
@@ -8699,18 +8699,18 @@
     "name": "The Weeknd x GTA VI",
     "host": "Clouted",
     "board": "content_rewards",
-    "type": "unknown",
+    "type": "cpm",
     "cpm": 1,
-    "budget_left_usd": 2700.0,
+    "budget_left_usd": 2.2,
     "platforms": [],
     "apply_first": false,
     "streamer": null,
     "url": null,
-    "status": "unknown",
+    "status": "open",
     "first_seen": "2026-12-18T12:56:40+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-19T09:42:11+00:00"
+    "last_seen": "2026-12-19T16:07:24+00:00"
   },
   "distributed": {
     "name": "Distributed",
