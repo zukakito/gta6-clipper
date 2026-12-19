@@ -3856,14 +3856,14 @@
     "platforms": [
       "youtube"
     ],
-    "apply_first": false,
+    "apply_first": true,
     "streamer": "Silky",
-    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/4f0a64cd-3751-45cd-bb68-5e6fa74b07d6",
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
     "status": "open",
     "first_seen": "2026-11-27T14:00:50+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-18T15:43:55+00:00"
+    "last_seen": "2026-12-19T10:38:40+00:00"
   },
   "motion-clipping-stream-house-la-clipping": {
     "name": "Motion Clipping - Stream House LA Clipping",
@@ -4352,20 +4352,20 @@
     "name": "YourRAGE $7,500 Pool Campaign",
     "host": "YourRAGE",
     "board": "content_rewards",
-    "type": "cpm",
+    "type": "pool",
     "cpm": 0.5,
     "budget_left_usd": 7500,
     "platforms": [
       "youtube"
     ],
-    "apply_first": false,
+    "apply_first": true,
     "streamer": "YourRAGE",
-    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/09901f8e-e4e2-4115-97bc-9d41e6ee73f6",
     "status": "open",
     "first_seen": "2026-11-28T11:28:33+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-19T03:45:28+00:00"
+    "last_seen": "2026-12-19T10:38:40+00:00"
   },
   "all-again": {
     "name": "All Again",
@@ -4967,20 +4967,16 @@
     "cpm": null,
     "budget_left_usd": 9000,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
-    "apply_first": false,
+    "apply_first": true,
     "streamer": null,
-    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/2064cdb1-4357-4380-b99c-119c5b320d31",
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/58c0235c-b238-4117-9ead-6b1a7b6bb6d8",
     "status": "open",
     "first_seen": "2026-11-29T06:03:25+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-11-30T22:45:59+00:00"
+    "last_seen": "2026-12-19T10:38:40+00:00"
   },
   "patch": {
     "name": "Patch",
@@ -5484,18 +5480,16 @@
     "cpm": 3.0,
     "budget_left_usd": 25000,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram"
+      "youtube"
     ],
-    "apply_first": false,
+    "apply_first": true,
     "streamer": "Lacy",
-    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/...",
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
     "status": "open",
     "first_seen": "2026-12-01T18:47:44+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-17T03:46:01+00:00"
+    "last_seen": "2026-12-19T10:38:40+00:00"
   },
   "money-for-nothing": {
     "name": "Money For Nothing",
@@ -6111,19 +6105,19 @@
     "host": "Music",
     "board": "content_rewards",
     "type": "cpm",
-    "cpm": 0.35,
+    "cpm": 1.175,
     "budget_left_usd": 300,
     "platforms": [
       "youtube"
     ],
-    "apply_first": false,
+    "apply_first": true,
     "streamer": "Music",
-    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/3d795017-57d5-41b6-9bec-d848f38697c6",
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/2064cdb1-4357-4380-b99c-119c5b320d31",
     "status": "open",
     "first_seen": "2026-12-03T04:51:55+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-19T03:45:28+00:00"
+    "last_seen": "2026-12-19T10:38:40+00:00"
   },
   "the-clip-ship-gta-vi-clips-memes-310babii-audio-campaign": {
     "name": "The Clip Ship GTA VI - Clips/Memes - 310babii | Audio Campaign",
@@ -6876,21 +6870,23 @@
     "last_seen": "2026-12-06T23:50:41+00:00"
   },
   "motion-clipping-4k-budget": {
-    "name": "Motion Clipping | $4k Budget",
+    "name": "Motion Clipping $4k Budget",
     "host": null,
     "board": "content_rewards",
     "type": "cpm",
-    "cpm": 1.5,
-    "budget_left_usd": 1232,
-    "platforms": [],
-    "apply_first": false,
+    "cpm": 0.75,
+    "budget_left_usd": 412,
+    "platforms": [
+      "youtube"
+    ],
+    "apply_first": true,
     "streamer": null,
-    "url": null,
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/37f68297-664c-4820-a020-9bbb4a703bf9",
     "status": "open",
     "first_seen": "2026-12-06T01:56:02+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-06T01:56:02+00:00"
+    "last_seen": "2026-12-19T10:38:40+00:00"
   },
   "the-trooper": {
     "name": "The Trooper",
@@ -7405,22 +7401,18 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 2.0,
-    "budget_left_usd": 2840,
+    "budget_left_usd": 2789,
     "platforms": [
-      "youtube",
-      "tiktok",
-      "instagram",
-      "x",
-      "facebook"
+      "youtube"
     ],
-    "apply_first": false,
+    "apply_first": true,
     "streamer": null,
-    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/...",
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/4e8f7d3a-4582-4323-a4e9-56b8a5403ab5",
     "status": "open",
     "first_seen": "2026-12-09T01:13:21+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-19T02:03:47+00:00"
+    "last_seen": "2026-12-19T10:38:40+00:00"
   },
   "funnel-clips-community-brettliftsxp-fortnite-infinite": {
     "name": "Funnel Clips Community BrettLiftsXP Fortnite Infinite",
@@ -7485,18 +7477,18 @@
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 5485,
+    "budget_left_usd": 5398,
     "platforms": [
       "youtube"
     ],
-    "apply_first": false,
+    "apply_first": true,
     "streamer": "CORE",
-    "url": "whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/a2730f07-3202-4e24-8b92-9d7a34e29383",
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/4f0a64cd-3751-45cd-bb68-5e6fa74b07d6",
     "status": "open",
     "first_seen": "2026-12-09T06:20:51+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": true,
-    "last_seen": "2026-12-19T03:45:28+00:00"
+    "last_seen": "2026-12-19T10:38:40+00:00"
   },
   "clipping-hall-of-fame-foltyn-gta-6-youtube": {
     "name": "Clipping Hall of Fame – Foltyn GTA 6 (YouTube)",
@@ -8793,5 +8785,24 @@
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
     "last_seen": "2026-12-19T02:03:47+00:00"
+  },
+  "reach-30-000-core-pool-campaign": {
+    "name": "Reach $30,000 CORE Pool Campaign",
+    "host": null,
+    "board": "content_rewards",
+    "type": "pool",
+    "cpm": null,
+    "budget_left_usd": null,
+    "platforms": [
+      "youtube"
+    ],
+    "apply_first": true,
+    "streamer": null,
+    "url": "whop.com/experiences/exp_1W8UwRDQXfYdn8/campaigns/954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+    "status": "open",
+    "first_seen": "2026-12-19T10:38:40+00:00",
+    "source_board": "https://gtaclipper.com/campaigns",
+    "needs_review": true,
+    "last_seen": "2026-12-19T10:38:40+00:00"
   }
 }
