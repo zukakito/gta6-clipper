@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-12-19T00:07:02+00:00",
-    "new": 0,
-    "known": 483,
+    "checked_at": "2026-12-19T02:03:49+00:00",
+    "new": 2,
+    "known": 485,
     "youtube_open": 206,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -119,9 +119,9 @@
       "CXMXLOT [YOUTUBE EDITS]"
     ]
   },
-  "last_scout": "2026-12-19T00:07:02+00:00",
-  "last_run": "2026-12-19T01:01:13+00:00",
-  "run_seconds": 0,
+  "last_scout": "2026-12-19T02:03:49+00:00",
+  "last_run": "2026-12-19T02:03:49+00:00",
+  "run_seconds": 405,
   "made_this_run": 0,
   "publisher": "dry_run",
   "enabled_campaigns": [
