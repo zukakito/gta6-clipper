@@ -45,7 +45,7 @@ storage:
   drive_folder: "Zukakito Clips"
 
 clipping:
-  short_min_sec: 12                # owner 12 Dec: length A/B ended; the moment sets the length (usually 15-30 s)
+  short_min_sec: 10                # owner 29 Dec "go for optimal": 16 top recent Foltyn Shorts run 8-23 s, median 17; was 12 - owner 12 Dec: length A/B ended; the moment sets the length (usually 15-30 s)
   short_max_sec: 20                # owner 14 Dec "yes": 13-20 s Shorts median 12.2K vs 310 for 21-30 s (weekly scan, 65 Shorts)
   # 7 Dec test plan (doc "GTA 6 Clipping: Test Plan & Golden-Period Publish Rules"): draft rules on by default,
   # and one A/B test at a time. Each finished clip takes the variant with fewer clips so far (state/abtest.json);
@@ -55,13 +55,9 @@ clipping:
   title_tag_first: true            # draft rule 5: "@FoltynFamily Foltyn did X in GTA 6" - campaign tag leads the title
   # Length A/B (8-12 s vs 18-25 s) ended 12 Dec (owner "yes"): A 1 post / 1 view, B 2 posts / 263 + 1.1K; competitors'
   # top-10 Foltyn Shorts 13-33 s.
-  # Week 2 (owner 13 Dec "agreed"): hook/title style - A states the twist plainly (like top competitor Shorts), B teases.
-  ab_test:
-    name: hook-wk2
-    start: "2026-12-15"
-    variants:
-      A-twist: {hook_style: twist}
-      B-tease: {hook_style: tease}
+  # 29 Dec (owner: "no tests, go for optimal"): the week-2 hook test ended at 5 posts, too few to call. Every clip now
+  # states the situation and the twist plainly, like most of the top recent Foltyn Shorts. No ab_test = no variants.
+  hook_style: twist
   min_gap_same_vod_sec: 360         # skip moments within 6 min of a clip already made from the same stream
   long_target_min: 8               # long-form compilations, only for campaigns with format: long
   highlights_per_vod: 6            # candidate moments scored per VOD

@@ -340,14 +340,14 @@ campaigns:
 
   - id: foltyn-gta6
     streamer: "Foltyn"
-    name: "Foltyn GTA 6 (YouTube) (Clipping Hall of Fame)"
+    name: "GTA 6 x Foltyn (Clipping Hall of Fame)"
     board: content_rewards
     host: Clipping Hall of Fame
-    join_url: https://contentrewards.com/c/campaigns/fca02c06-f8ae-411b-90b3-62ef6d2a6c1b   # new YouTube-only campaign, launched + joined 4 Dec ($3,000); the old one (ec9a0d02...) is full on YouTube
+    join_url: https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e   # launched 22 Dec ($4,500, YouTube + TikTok), joined 29 Dec; fca02c06 and ec9a0d02 are out of budget
     rules_doc: https://docs.google.com/document/d/1Ty8QZVEyLbMRrT0X9doqrSs2DLACPbEEa3GGtRdsYzo/edit
     type: cpm
     cpm: 1.50
-    min_payout_usd: 30      # 4 Dec campaign: $30 min = 20K views before a clip pays
+    min_payout_usd: 37.5    # YouTube: $37.50 min = 25K views before a clip pays
     cap_usd: 300
     # Source per brief: only NEW GTA 6 videos on Foltyn's YouTube (edited videos, not streams). No GTA 5.
     # YouTube source: may hit yt-dlp's bot check on GitHub runners (no YTDLP_COOKIES secret yet).
@@ -355,12 +355,12 @@ campaigns:
     youtube_channel_id: UCMgx8Z7DmuurzslRjYgVqrw   # Drive inbox (Source Downloader on the owner's Mac) maps uploads to this campaign
     source_since: "2026-11-18"   # 4 Dec brief: "Any GTA 6 content from Foltyn can be used"
     format: short
-    must_include: ["@FoltynFamily"]
-    description_first_line: "@FoltynFamily"   # 7 Dec: brief requires the tag as the FIRST line (was line 2 after the paid line)
+    must_include: ["@FoltynGaming3"]   # 29 Dec brief: YouTube tag is @FoltynGaming3, in the title
+    description_first_line: "@FoltynGaming3"   # 7 Dec: brief requires the tag as the FIRST line (was line 2 after the paid line)
     overlay_text: "FOLTYN"
     rules: >
       GTA 6 content only, cut from Foltyn's own new GTA 6 YouTube videos (not GTA 5, not other creators).
-      Tag @FoltynFamily in the FIRST line of the caption/description. Never negative toward Foltyn.
+      Tag @FoltynGaming3 in the title and in the FIRST line of the caption/description. Never negative toward Foltyn.
       No external logos (stake, rainbet, kalshi etc.). No story-share or collab posts. No reposting the same clip,
       no low-effort or rushed posts, no stolen clips or reworded captions from other clippers - own edit, own caption.
       Clips need 0.75%+ engagement to be approved. Good audio and video quality only.
