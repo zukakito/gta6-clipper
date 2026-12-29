@@ -372,5 +372,371 @@
       "end": 31.78,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Qfk_ykmzShs",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_title": "Foltyn video Qfk_ykmzShs",
+    "t": 210.0,
+    "score": 9.0,
+    "win_start": 181.0,
+    "win_end": 235.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "After stealing a red Ferrari and drifting through traffic, he crashes into other cars at an intersection, shirtless NPCs swarm and try to pull him out and rob him, and he brawls them bare-knuckle in t",
+    "why": "Absurd NPC robbery turns a car steal into a street fight - a stranger stays for the chaos, the knockout, and his shocked reaction.",
+    "found_at": "2026-12-29T17:45:18+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Excuse me, excuse me. Oh, sorry. Oh. Oh, my gosh. Is this guy trying to take me out my Ferrari? Am I getting robbed right now? What is happening? Ow! Guys, stop it. Oh, my gosh. Okay, how do I... Okay, ow. Okay, bro. All right, it's go time. What's up? What's What's What's up? up? up? Let's go. Let's Let's Let's fight. fight. fight. Oh. Oh, yeah. Dodge Dodge it. yeah. Wait, how do I punch him? Oh, yeah. What's up? Oh, get off me. Yeah. Get knocked out. Oh, my gosh. We're getting arrested again. No. Okay, so far, so good. We've stolen two supercars now. It's time for the third supercar. I'm I'm not going to lie. don't know which supercar we should steal. But what I do know is on South Beach, ",
+    "seen": {
+      "summary": "A red sports car crashes into another vehicle, leading to a physical altercation between pedestrians on the street.",
+      "events": [
+        "Red sports car crashes into a silver car",
+        "Pedestrians gather around the crashed vehicles",
+        "A man in a suit is seen fighting or grappling with a shirtless man",
+        "A man in a suit is seen running away"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "Starts on the shirtless men closing in on the crashed Ferrari with Foltyn's nervous 'Guys, stop it,' so the threat is clear and curiosity holds. The bare-knuckle brawl and knockout at ~18.5s with his 'Get knocked out' / 'Oh, my gosh' gives a real payoff, though the 20s middle is a bit loose for Shorts pacing.",
+      "hook": "Foltyn crashed his Ferrari and got jumped",
+      "title": "Foltyn crashed his Ferrari and got jumped by shirtless men 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "NPCs swarm Foltyn's crashed red Ferrari and try to rob him. He fights them bare-knuckle and knocks one out while reacting in shock.",
+      "start": 14.6,
+      "end": 34.82,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Qfk_ykmzShs",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_title": "Foltyn video Qfk_ykmzShs",
+    "t": 412.0,
+    "score": 9.0,
+    "win_start": 384.0,
+    "win_end": 437.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He tries to steal the red Ferrari outside the hotel, police swarm him, he gets in a shootout by his wrecked pink car and gets shot and wasted",
+    "why": "Heist going wrong with a screaming wasted payoff - he was going for the Ferrari in 3,2,1 and dies instantly",
+    "found_at": "2026-12-29T17:45:18+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "And I shot two cops. I forgot about that. All right, but let's go. We're We're going to... let's park the car right here. Let's park the car right here. And then now... No, no, please, please, please, please, please, please. No, no, no. No, stop. We're so dead. We're so dead. We're so dead. Actually, Actually, no, we're not. No, we're not. Bop, bop. Come on. Bop, Bop, bop, bop, bop, bop. I want to steal that Ferrari right there. You see that red car right there? That thing looks sick. Oh, we're so dead. We're so dead. We have one heart. We have one heart Okay, we're gonna go for the Ferrari in 3, 2 No No No it, bro I'm coming back for that Ferrari That thing was clean, I'm not gonna lie, I w",
+    "seen": {
+      "summary": "Streamer crashes a red sports car into a wall, then walks away while reacting to the incident.",
+      "events": [
+        "Red sports car crashes into a wall",
+        "Player character walks away from the crash",
+        "Streamer reacts with shock and laughter"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "Clear setup (one heart, red Ferrari, 3-2-1 countdown) into an instant wasted with a screaming 'I'm coming back for that Ferrari' and a crying webcam face — a real no-way payoff a stranger gets instantly. Comparable to the channel's mid-tier hits, and the death is on screen, not talked about.",
+      "hook": "Foltyn counted down, then got shot",
+      "title": "Foltyn counted down to steal the Ferrari, then got shot 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn spots a red Ferrari he wants to steal and counts down to go for it with one heart left, but he gets shot and wasted instantly, then screams that he is coming back for it.",
+      "start": 20.5,
+      "end": 40.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Qfk_ykmzShs",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_title": "Foltyn video Qfk_ykmzShs",
+    "t": 664.0,
+    "score": 9.0,
+    "win_start": 649.0,
+    "win_end": 689.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Driving the stolen blue/orange #26 supercar at full speed on the highway, he clips traffic, launches into the air, flips end-over-end and lands destroyed on the exit ramp.",
+    "why": "A pristine supercar he just stole is instantly totaled in a huge flip - the classic steal-it-then-wreck-it payoff strangers will rewatch.",
+    "found_at": "2026-12-29T17:45:18+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "of here come on we gotta make it to the next rich neighborhood dang it oh my gosh our car's done i can't can't even drive it no look at this no all right i'm calling an uber whatever come pick me up take me to where i want to go i'm ready to steal the next supercar no drivers nearby what do you mean driving nearby! Come pick me up! What? What are you talking about? Come pick me up, please! Oh my gosh. Alright, time's to a car. Hey. Hey. I need this. Come here. I'm sorry, I don't want to do this. It's It's moving. shit!",
+    "seen": {
+      "summary": "Player drives a race car that crashes, then uses an in-game phone to book a ride and runs to a sedan.",
+      "events": [
+        "Player drives a race car on a highway",
+        "Car crashes and becomes wrecked",
+        "Player uses in-game phone to book a ride",
+        "Player character runs to a parked sedan"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 8,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The flip is the first thing on screen (the format the owner says works) and the 'car's done / calling an uber' reaction gives a second beat; it's a solid crash clip but a fairly standard GTA wreck with no proven hit on this channel yet.",
+      "hook": "He stole a supercar and totaled it",
+      "title": "Foltyn stole a supercar and instantly totaled it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is driving a stolen blue and orange #26 supercar on the highway when he clips traffic, flips end-over-end and lands with the car destroyed. He reacts that the car is done and he cannot even drive it.",
+      "start": 5.22,
+      "end": 21.52,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Qfk_ykmzShs",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_title": "Foltyn video Qfk_ykmzShs",
+    "t": 125.0,
+    "score": 8.0,
+    "win_start": 101.0,
+    "win_end": 150.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He does donuts in the stolen white Lamborghini right in front of police, gets stopped at gunpoint, surrenders, and gets the red wasted screen.",
+    "why": "Heist going wrong payoff: showing off in a stolen Lambo instantly gets him busted, which is the whole joke of the steal.",
+    "found_at": "2026-12-29T17:45:18+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Oh, yeah. Oh, yeah. This is how you drive a lambo. This is how you do it. Okay Officer watch out. I'm trying to do donuts. I know you know a lot about that, right? Oh Oh, all right officer. It's okay. You're just mad because I got a lambo and you don't what's up You're You're just mad. Wait, i'm on my brother's account. I don't want to headshot anybody. I don't want to mess up his account All right, fine arrest me arrest me fine. Just do it. Ow. Hey, i'm not gonna i'm not even mad we stole our first Lamborghini, but guys, I want to steal even crazier cars. Okay, so far, we've stolen the first supercar, which is the Lamborghini. So now, it's time to steal the next supercar. And luckily, we ju",
+    "seen": {
+      "summary": "Streamer plays GTA 6, driving a white car before a 'Wasted' screen appears, followed by the character walking on a sidewalk.",
+      "events": [
+        "White car drifting on street",
+        "Player character walking on sidewalk",
+        "Red sports car parked",
+        "Wasted screen appears"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "Cop draws on him at gunpoint over a stolen Lambo and he surrenders mid-taunt, then the wasted screen lands with a real punchline ('not even mad we stole our first Lamborghini'). Visual is unmistakable with zero context needed; only the first 3 s of dialogue ('all right officer') is soft, carried by the skid-mark Lambo and cop on screen.",
+      "hook": "Stole a Lambo, taunted a cop, wasted",
+      "title": "Foltyn taunted a cop in a stolen Lamborghini 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn does donuts in a stolen white Lamborghini in front of police, taunts the officer, then surrenders and gets the wasted screen. He reacts that he's not even mad because they stole their first Lamborghini.",
+      "start": 10.6,
+      "end": 29.73,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Qfk_ykmzShs",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_title": "Foltyn video Qfk_ykmzShs",
+    "t": 300.0,
+    "score": 8.0,
+    "win_start": 274.0,
+    "win_end": 325.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He key-clones the pink supercar with NPCs twerking on it, drives off fast, then immediately crashes and dents/scratches it",
+    "why": "Brand new steal destroyed in seconds - 'I literally just got this car!' is the perfect shareable reaction",
+    "found_at": "2026-12-29T17:45:18+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Wait a second. Wait a second. This thing is clean. What is that? Oh, they're shaking on it. This is my car, guys. Anybody want to ride? Just kidding. I'm going to steal it. All right. Thank you. Come on. Oh, yeah. Look, they're walking away. Yeah, Yeah, get away from my car. is mine. Oh, my gosh. We actually got this car. Oh, my gosh. Let's go. Oh, my gosh. This This car is insane. car is fast. Hey, watch out. Bruh. I I literally just got this car. No. my gosh. It's all scratched up now. Damn it. All right, whatever. This thing is fast. Oh yeah, drift. Come on, come on. You You know, I'm gonna take this car back to my house. That's what we have to do. my house at? Oh, my house is over here. ",
+    "seen": {
+      "summary": "The player approaches and steals a pink sports car, then drives it down a city street while a mission menu is visible.",
+      "events": [
+        "Player character approaches a parked pink sports car",
+        "Player enters the car and drives away",
+        "A 'Cars to Steal' mission menu appears on screen",
+        "Player drives the car down a multi-lane road"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Sexual content in the flagged moment: NPCs twerking/shaking on the car are pixelated/censored with an emoji overlay. Campaign rules ban sexual content/nudity even if covered by a censor graphic, so this must be rejected despite the strong crash reaction.",
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn key-clones a pink supercar with NPCs shaking/twerking on it, drives off fast, then immediately crashes and scratches it, reacting that he literally just got the car.",
+      "start": 19.2,
+      "end": 32.5,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Qfk_ykmzShs",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_title": "Foltyn video Qfk_ykmzShs",
+    "t": 564.0,
+    "score": 8.0,
+    "win_start": 528.0,
+    "win_end": 589.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He breaks into the Capri mansion garage, finds the blue/orange #24 race car he always wanted, steals it with the key cloner, drives out and immediately crashes it into cones/bush with a red damage fla",
+    "why": "Long setup for his dream car, then instant wreck payoff at the end of the clip",
+    "found_at": "2026-12-29T17:45:18+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "richest uh neighborhood in gta 6 i'm pretty sure this is the house right here with like the crazy supercar is it is it this one because the car is in a garage i think it's this one come on please be be this one i've always wanted to drive this car i really hope it's in here please please please please please please oh yeah look at it look at it oh my gosh i think it's crazy hey guys look the only way you can steal this car is if you have a key cloner and guess what we have a key corner oh my gosh yes oh my gosh this car is clean look how beautiful this car looks guys oh my gosh we are gonna drive this car and take it on a drive ride hold on let's get out the car let's just take a look at thi",
+    "seen": {
+      "summary": "The player character opens a garage door, drives a sports car out, and is chased by a police car.",
+      "events": [
+        "Player character opens garage door",
+        "Player drives sports car out of garage",
+        "Police car chases player car"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 5,
+      "payoff": 6,
+      "clarity": 7,
+      "reason": "Clean race car and a genuine 'cops already here' reaction give it a real beat, but the first ~10 s is just admiring the car before anything happens, and the crash/cop payoff lands late and small on screen — closer to the 'long setup, crash barely visible' rejects than to the hits.",
+      "hook": "Stole his dream car, cops already there",
+      "title": "Foltyn stole his dream car and the cops were already there 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn admires the clean race car and drives it out of the garage. He then spots police already arriving and reacts in surprise.",
+      "start": 31.1,
+      "end": 49.63,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: He drives the clean race car out of the garage, a 'Crime reported' pop-up appears, and at the end a police car arrives as he reacts 'the cops already here?', supporting the hook. Gameplay is clear throughout with no brand issues; payoff is brief but visible and understandable. [HUD/weapon wheel in t"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Qfk_ykmzShs",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_title": "Foltyn video Qfk_ykmzShs",
+    "t": 860.0,
+    "score": 8.0,
+    "win_start": 845.0,
+    "win_end": 885.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Seconds after stealing the yellow Lambo and bragging it's his perfect automobile, he speeds down a palm-tree street, clips a road sign/pole, spins off the road and gets an 'Engine damaged' popup, then",
+    "why": "Instant ironic fail - he just stole it clean and called it perfect, then destroys it in seconds. Strangers love a brag-then-wreck payoff and his laughing reaction sells it.",
+    "found_at": "2026-12-29T17:45:18+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "did it we did it we've stolen like i don't even know how many supercars but look at this look at this this bad boy this is mine this is the fortune mobile we've stolen rolls royces we've stolen ferrari porsches and lambos guys we've stolen everything so well but yeah that's probably gonna be it for today oh okay just all right and the engine's damaged okay yeah that's probably gonna be it for today guys if you enjoyed me shout like and subscribe button like always i love every single of you thank you so much for watching and i'm fulton and i'm out",
+    "seen": {
+      "summary": "Streamer drives sports cars on suburban roads, then exits the vehicle while a meme overlay appears on screen.",
+      "events": [
+        "Player drives a yellow sports car",
+        "Player switches to a red sports car with flames",
+        "Player exits the car and walks away",
+        "A 'chill dog' meme overlay appears"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 6,
+      "payoff": 6,
+      "clarity": 7,
+      "reason": "Brag-then-wreck is a proven format here and the 'Engine damaged' popup plus hood smoke are clearly on screen, but the actual impact isn't visible and the payoff only lands at ~15s of an 18s cut, so it plays like the rejected 'No Cops, Then Crashes' (long setup, crash barely on screen).",
+      "hook": "He stole a Lambo, then broke it",
+      "title": "Foltyn called the stolen Lambo perfect, then this 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn brags he has stolen supercars and claims one as his, then seconds later crashes, spins off the road and gets an 'Engine damaged' popup while laughing.",
+      "start": 2.0,
+      "end": 20.11,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Qfk_ykmzShs",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_title": "Foltyn video Qfk_ykmzShs",
+    "t": 754.0,
+    "score": 7.0,
+    "win_start": 739.0,
+    "win_end": 779.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He clone-keys the teal Porsche in a driveway, gets in, then realizes the gate is closed - he gets out, runs around panicking trying to open it, then tries to drive straight through it.",
+    "why": "He steals a supercar but can't figure out the gate, creating a frantic funny heist-gone-wrong loop before he finally escapes.",
+    "found_at": "2026-12-29T17:45:18+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "is actually clean this is the pores i like this dang all right we're stealing this this is mine clone the key yes sir and boom mission successful we stole it oh wait i forgot to open the gate how how do i open this hold on uh-oh not good is this how i open it right here right here wait i want to steal this car how do i open this oh is it right here bro i don't even know how to open the gate maybe i could just drive right through it come on Here we go. Come on! Oh! Oh! it opens automatically. Okay, nice. Woo! We stole it, baby! Yes or no!",
+    "seen": {
+      "summary": "A character exits a green sports car in a driveway, walks to the street, and then drives the car away.",
+      "events": [
+        "Character walks from a green sports car to a wall",
+        "Character walks away from the driveway onto the street",
+        "Green sports car drives down the street"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "A clean visual heist-gone-wrong: he clone-keys the Porsche, then panics at a closed gate and only escapes because it opens on its own. Self-explanatory with zero context and a real 'same' beat, though the first seconds are a fairly standard steal setup that the hook text has to carry.",
+      "hook": "He stole a Porsche, then couldn't leave",
+      "title": "Foltyn stole a Porsche, then couldn't find the gate 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tries to steal a car but can't figure out how to open the driveway gate, running around trying to open it. He tries driving straight through and the gate opens automatically, so he escapes celebrating he stole it.",
+      "start": 3.0,
+      "end": 23.54,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Stealing/cloning the key and 'Mission Successful' are visible, then he is stuck at the closed driveway gate running around trying to open it, matching hook/title. Gameplay is clear throughout with no unsafe content, and the struggle is understandable and funny. [HUD/weapon wheel covers the payoff] ["
   }
 ]

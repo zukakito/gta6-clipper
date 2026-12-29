@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-12-19T17:34:35+00:00",
-    "new": 0,
-    "known": 486,
+    "checked_at": "2026-12-29T17:40:23+00:00",
+    "new": 12,
+    "known": 498,
     "youtube_open": 208,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -120,10 +120,10 @@
       "Reach $30,000 CORE Pool Campaign"
     ]
   },
-  "last_scout": "2026-12-19T17:34:35+00:00",
-  "last_run": "2026-12-19T18:02:18+00:00",
-  "run_seconds": 0,
-  "made_this_run": 0,
+  "last_scout": "2026-12-29T17:40:23+00:00",
+  "last_run": "2026-12-29T18:02:57+00:00",
+  "run_seconds": 1390,
+  "made_this_run": 5,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "foltyn-gta6"
@@ -137,6 +137,6 @@
   "rerun_made": 0,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
   "rescan_audio_fail_v1": "2026-12-01T11:37:28+00:00",
-  "last_inbox": "2026-12-18T04:14:56+00:00",
-  "inbox_made": 6
+  "last_inbox": "2026-12-29T18:02:57+00:00",
+  "inbox_made": 5
 }
