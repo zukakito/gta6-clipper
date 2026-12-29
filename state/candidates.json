@@ -738,5 +738,414 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "vision review: Stealing/cloning the key and 'Mission Successful' are visible, then he is stuck at the closed driveway gate running around trying to open it, matching hook/title. Gameplay is clear throughout with no unsafe content, and the struggle is understandable and funny. [HUD/weapon wheel covers the payoff] ["
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 132.0,
+    "score": 9.0,
+    "win_start": 114.0,
+    "win_end": 157.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He puts on glasses as a disguise thinking cops won't recognize him, walks calmly, then cops immediately tackle and arrest him - busted screen shows -$46 and -$25, losing all the money he robbed",
+    "why": "The disguise plan fails instantly in the most absurd way, and his 'I'm not resisting, I'm just a girl!' reaction is the shareable payoff",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "We're chilling. We're walking. Do the cops notice me? Okay, fine. Dang it, we're already getting arrested. We lost all our money we robbed. Dang it. I'm not resisting. I'm just a girl. All right, well, we got arrested. Guys, look at us. We lost $46. Dang it. But you know what? This time, I have a different plan. Okay, we need to find a store to rob. Because, guys, like I said, this town has luxury stores that that we might be able to get a lot of money from. So let's check out the map and let's rob fashion retailer. Oh my gosh, they probably have designer clothes there. We're gonna rob that store. All right, here we go. The store's right here. It is Nola and look at this. That's some nice cl",
+    "seen": {
+      "summary": "The player character is detained by a police officer on a street before walking past a fashion store.",
+      "events": [
+        "Police officer holds player character at gunpoint",
+        "Player character walks past a shop window",
+        "Map interface displays store information"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "The cut opens with a cop drawing on him and the question 'Do the cops notice me?', then the tackle and the 'I'm not resisting, I'm just a girl!' line land cleanly — funny and instantly readable with no context. The glasses disguise that makes it truly absurd isn't called out in the transcript and isn't clearly visible, but the busted screen and -$46 still deliver.",
+      "hook": "Asked if cops noticed, got tackled instantly",
+      "title": "Foltyn asked if cops noticed... then got tackled 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn walks calmly and asks if cops noticed him, then police tackle and arrest him. He loses the $46 he robbed and reacts, 'I'm not resisting, I'm just a girl!'",
+      "start": 0.8,
+      "end": 20.5,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 515.0,
+    "score": 9.0,
+    "win_start": 486.0,
+    "win_end": 540.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He breaks into a mansion garage, finds a supercar, thinks it's an instant $1M steal, disarms the security system, then tries to smash the window/clone key and can't drive it without a clone key.",
+    "why": "Teased jackpot supercar steal that instantly fails - perfect setup/payoff disappointment a stranger will share.",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "this house is nice right here. This house is really nice. Let's try and rob this house, actually. Let's go in here. Can I rob this right here? Let's break in. Come on, come on, come on. Nice. All right, we're in. Oh, my gosh. Oh, my gosh. Can I please tell me I can rob that? If I rob that, that's instantly plus $1 million, right, guys? That's got to count. Oh, my gosh. Wait, what is this button? What is this button? Disarmed security system. Disarmed security system. Nice. Can I drive this? No way. Can I drive this? No, I need a clone, Keener. Whatever. Dang it. This will stick with my minivan right here, whatever this is. No, that would be so perfect. Okay, wait. Is there anything back here",
+    "seen": {
+      "summary": "Character enters a garage, interacts with a car security system, and then drives a white car at night.",
+      "events": [
+        "Character walks into a garage",
+        "Prompt to disarm security system appears",
+        "Character approaches a blue sports car",
+        "Screen flashes red",
+        "Character drives a white car on a street"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 7,
+      "payoff": 6,
+      "clarity": 7,
+      "reason": "The '$1 million' line over a visible supercar is a strong tease and the clone-key fail is a real setup/payoff, but the payoff is a menu prompt plus a mild 'dang it' rather than a laugh, so it lands mid-pack.",
+      "hook": "Foltyn's $1M steal needs a clone key",
+      "title": "Foltyn found a $1M supercar and couldn't drive it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn breaks into a house garage, finds a supercar and thinks stealing it is instantly plus $1 million. He disarms the security system, tries to drive it, but can't without a clone key and reacts with disappointment.",
+      "start": 16.7,
+      "end": 36.5,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 826.0,
+    "score": 9.0,
+    "win_start": 786.0,
+    "win_end": 851.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "After selling a gold collectible card for $800 at a pawn shop, he immediately decides to rob that same shop, shoots the staff, loots the register, then gets into a full shootout with more people enter",
+    "why": "Instant irony and escalation: a legit sale turns into a robbery that goes catastrophically wrong in seconds, ending with him losing everything he worked for - a perfect heist-gone-wrong payoff strange",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "We're not gonna do that. Just kidding. We're robbing this pawn shop. Give me money. Give me money. Give me money. Bro. Oh my gosh. I didn't want to have to kill. Bro, I literally just got $1,000 to it. Hurry up. Open Open the register. How much money can we get? much money can we get? 40, 50 bucks. Okay. Why am I getting shot at? Who was that? It wasn't even the cops. Give me money. Give me money. Give me money. Give me money. Oh my gosh. Oh my gosh. Oh my gosh. Oh my gosh. I'm not trying to die, bro. Oh my... I'm missing my shots. I don't want to lose my money. Shoot her. Shoot her. Okay. Okay. No! Oh my god. I knew I shouldn't have robbed the pawn shop. Oh my gosh. And now I just lost my m",
+    "seen": {
+      "summary": "The player commits a bank robbery involving shooting and explosions before escaping in a pickup truck.",
+      "events": [
+        "Player shoots at bank tellers",
+        "Explosions occur inside the bank",
+        "Player drives a pickup truck away"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 6,
+      "reason": "The 'I did rob people, but I still worked hard for it' + 'back to zero dollars' beat is a genuinely funny ironic payoff and the hands-on-face reaction frame sells it; the first 3 s ('I don't want to lose my money' / 'Shoot her') has tension but the dark pawn-shop visuals and unclear shootout keep it from being a sure 2K+ hit for a channel whose own clips sit in the low hundreds.",
+      "hook": "Robbed the shop that just paid him",
+      "title": "Foltyn sold a card, robbed the shop, left with $0 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "During a shootout in the pawn shop he robbed, Foltyn is killed and loses the money he had just earned, ending back at zero dollars.",
+      "start": 34.9,
+      "end": 55.42,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: No card sale, robbery, or death is shown. Only a brief pawn-shop interior with 'shoot her' is visible, then the clip cuts to facecam reaction, rain/meme effects and dark night driving. The $0 payoff is only a caption/graphic, not a visible in-game moment, so the hook/title are not visually supported"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 999.0,
+    "score": 9.0,
+    "win_start": 964.0,
+    "win_end": 1024.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He steals the Vivi's van with $740 of restaurant loot, police cars ram and chase him down the street, the van crashes and flips and he gets WASTED again.",
+    "why": "Biggest payoff in the video: he finally gets rich, escapes in a getaway van, then immediately loses everything in a police crash - perfect broke-to-rich-to-broke Short arc with a shocked reaction.",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "oh my gosh headshot headshot okay we have four stars already oh my gosh okay i need to figure out out a way we got 740 i'm not gonna lie that's good we need to figure out a way to get to an atm and put this money in there go go go go we gotta get that out of here oh my gosh now we have to escape the cops guys all right but hey i'm not gonna we did good we got 740 stolen oh no oh no my gosh oh my gosh that's a nice car right there hey sir i'm gonna need that Get back in the car, Bolton. Never mind, never mind, never mind. Drive! Drive! Alright. Bro, we went to rob rich NPCs. They're not rich, okay? We got 10, 20 bucks from them. Alright, yeah, that's gonna be it today. We failed terribly, and",
+    "seen": {
+      "summary": "Streamer plays GTA 6 at night, driving a red van while being chased by police, leading to a crash.",
+      "events": [
+        "Player drives a red van",
+        "Police car chases the van",
+        "Van crashes into a motorcycle"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "The crash-and-flip with his shocked face is a real visual payoff and the frames confirm it's on screen, but the first 3 s are a muddled line over a police car tailing a van, and the crash only lands ~15 s in, so the setup runs long for a 20 s Short.",
+      "hook": "Foltyn's getaway van lasted 20 seconds",
+      "title": "Foltyn stole $740 and a van, then the cops flipped it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn steals the Vivi's van with $740 from the restaurant and tries to escape the cops. Police cars ram the van down the street, it crashes and flips, and he gets wasted with a shocked reaction.",
+      "start": 19.2,
+      "end": 39.36,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 220.0,
+    "score": 8.0,
+    "win_start": 201.0,
+    "win_end": 245.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He robs the clerk in the upscale Ferruccio Tucci store, shoots people and gets shot at, and only gets $4 - he shouts he's literally killing people for under $10",
+    "why": "A luxury-store heist with a violent payoff that yields pocket change is an ironic, quotable hook for strangers",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "us. Not good, not good, not good, not good. Oh my gosh, that cop sees me. That cop sees me. Oh my gosh, no, no, no, no, no. I'm going in here. I'm robbing this store. Hey! I need money now! Where you at? I need money now! Come on, hurry up. Cop, Cop, please, trying to rob. Stop. Leave me alone. Pop. Alright, give me money. How much money you got? Give me money. I'm not your bra. Give me money! Four dollars! Oh Oh my gosh! I'm literally people for under ten bucks. Ow! I'm getting shot I'm I'm getting shot. Oh my gosh. Oh my gosh. Oh my gosh This is not going good. This is not going good Pop! Okay, we gotta get the heck out of here We gotta run. We gotta run. What's up here? Maybe Maybe there'",
+    "seen": {
+      "summary": "The player walks down a street, enters a clothing store, and points a gun at a staff member at the counter.",
+      "events": [
+        "Player walks down a street",
+        "Player enters a store",
+        "Player points a gun at a staff member",
+        "Player moves through the store interior"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "A 20 s luxury-store robbery that ends in a +$4 HUD pop and Foltyn's stunned face is instantly legible and ironic; the twist is confirmed on screen, not just in talk. Short, visual, quotable - the kind of cut that travels.",
+      "hook": "He robbed a luxury store for $4",
+      "title": "Foltyn robbed a luxury store and got $4 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn points a gun at a store clerk and demands money, then reacts in disbelief when the robbery only gives him four dollars, joking he's killing people for under ten bucks.",
+      "start": 8.2,
+      "end": 28.08,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 65.0,
+    "score": 8.0,
+    "win_start": 46.0,
+    "win_end": 90.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He targets a man in Capri because his gold watch shines and he looks rich, robs him at gunpoint, and gets only $19",
+    "why": "The richest-looking NPC in the richest town gives $19 - the ironic disappointment is instantly understandable",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Give me money. Give me money rob him. How much money you got you look rich. Give me money Give me money. How much is it? Thank you. Thank you. $19. What you're supposed to be rich Oh my gosh, $19 is nothing. Oh, look at these guys right here. These guys look like business guys No, No, we have a star. Okay. You know what? Since we have a star, it's time to start going crazy. Give me money. Give me money Everyone does he have a gun? Oh my gosh robbery gone wrong robbery gone wrong. This is not going good right now This is not going good right now. Okay, give me money. Give me money. much money you got? $17. What about you? Give me money. What do you got? What do you got? Give me money. Hey, do",
+    "seen": {
+      "summary": "The player character engages in a shootout with multiple pedestrians on a sunny street before running away.",
+      "events": [
+        "Player character shoots a man in a blue shirt",
+        "Player character shoots two men in white shirts",
+        "Player character runs away from the scene"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The $19 HUD and his disbelief make the irony land instantly with zero context, and the 11 s length is right; the first seconds are talky target-picking, so the hook text has to carry the stop.",
+      "hook": "He robbed the richest guy for $19",
+      "title": "Foltyn robbed the richest guy in town and got $19 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn robs a man on the street at gunpoint because he looks rich, then gets only $19 and reacts in disbelief.",
+      "start": 12.64,
+      "end": 23.31,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook promises he robbed the richest guy for $19, but the clip only shows Foltyn approaching business-looking NPCs and shouting 'give me money', ending on 'does he have a gun?' with no robbery completed, no money pickup and no $19 payoff visible. Richest-guy status is never established. [failed: hook"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 409.0,
+    "score": 8.0,
+    "win_start": 386.0,
+    "win_end": 434.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He tries a silent robbery on a woman outside a mansion with a Rolls Royce, she pulls a gun on him, he kills her and loots only $30.",
+    "why": "Rich victim with a gun and $30 loot is absurd - he roasts her for being broke while robbing her mansion.",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "in the back? Oh! Wait. He's driving away. He's driving away. I'm not gonna lie. We're gonna rob that girl right there. What's up? What's up? Give me money! No, don't make no noise. Just make... Why does she have a gun? Why does she have a gun? I don't want no noise! I want no noise! No noise! No noise! Shush! Shush! Thank you. Okay. How much... Wait. Can we loot her? How much money? 30 bucks. Why are you so so broke? I mean, I can't call you broke. you got these cars. I'm the broke one. I'm over here robbing your house. All right. Hopefully, there's nobody here. We're going to go. We're just going to walk in. Break open. Hurry up. Hurry up. Get in. Let's go. Let's go. We need $700 so we can ",
+    "seen": {
+      "summary": "Player character shoots a woman outside a house, then enters the building and approaches a jewelry counter.",
+      "events": [
+        "Player character shoots at a woman standing outside",
+        "Woman falls to the ground",
+        "Player enters a building through a glass door",
+        "Player looks at a jewelry counter inside"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "Woman pulls a gun outside a mansion with a Rolls Royce, he drops her and the loot is $30 - the absurd mismatch plus his 'why are you so broke' roast is a real laugh and reads instantly. Hook is curiosity-driven ('Why does she have a gun?') over a clear visual, though the takedown itself is quick and low-key.",
+      "hook": "He robbed a mansion, she had $30",
+      "title": "Foltyn robbed a mansion and she only had $30 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tries a silent robbery on a woman outside a house, but she pulls a gun on him. He takes her down, loots only $30, and roasts her for being broke while robbing her house.",
+      "start": 12.0,
+      "end": 32.3,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 304.0,
+    "score": 8.0,
+    "win_start": 266.0,
+    "win_end": 329.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Chased by an exhausted officer, he tries to rob NPCs in a rich town who have no money, then carjacks a driver and gets shot and wasted.",
+    "why": "Chaotic robbery attempt where everyone is broke and he dies instantly - heist going wrong with a genuine shocked reaction.",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "here wait i don't have the key cloner no officer just take me in oh is he tired look at him you're you're fat buddy you are fat how are you tired run run run we gotta go we gotta go we gotta go we gotta go there's another porsche right here but i don't i can't steal hey guys you're in a rich town i need money i need money i need money getting money give me this what do you got how much money you got zombies are you trolling you don't even got money no no no no getting in the no no no no no do not run for me what money you got what money you got what money you got oh i'm gonna die i'm gonna die how much money you got bro i thought these mpcs i thought i can't talk i thought these mpcs were su",
+    "seen": {
+      "summary": "The player character walks through a residential neighborhood, is shown downed on the ground, and then enters a jewelry store.",
+      "events": [
+        "Player character walks across a lawn",
+        "Player character is shown lying on the ground with a red screen effect",
+        "Player character stands on a sidewalk near a parked car",
+        "Player character enters a jewelry store"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The carjack-and-die is on screen fast and the 'wasted' screen plus his genuine 'I thought these NPCs were rich' reaction lands as a real no-way beat. It's a solid mid-tier cut: the premise (broke rich NPCs) needs a couple of seconds of context, and the death is quick rather than a big build, so it likely sits around the streamer's 1-2K tier rather than breaking out.",
+      "hook": "Foltyn robbed rich NPCs. They were broke.",
+      "title": "Foltyn tried to rob a rich town and everyone was broke 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tries to rob NPCs in a rich town for money, but they have none. He carjacks a driver, gets shot and wasted, then reacts in shock that the NPCs were supposed to be rich.",
+      "start": 28.9,
+      "end": 50.46,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 614.0,
+    "score": 8.0,
+    "win_start": 574.0,
+    "win_end": 639.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "While looting a mansion for $30 jewelry pieces, a police pursuit timer counts down from 1.95 miles to 0.1 miles. He sprints out, hides behind a wall, swaps his hat for a mask, steals a white car outsi",
+    "why": "Tense countdown plus smooth getaway: cops closing in the whole time, then they enter the empty house as he escapes in a stolen car right outside - a satisfying close call with a genuine shocked reacti",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "new",
+    "vscan": true
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:znZf_5SwnZo",
+    "vod_url": "https://www.youtube.com/watch?v=znZf_5SwnZo",
+    "vod_title": "Foltyn video znZf_5SwnZo",
+    "t": 892.0,
+    "score": 7.0,
+    "win_start": 869.0,
+    "win_end": 917.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He holds up a couple in the supposedly rich Capri neighborhood at gunpoint, the NPC says people who threaten him get their pockets turned out, and he only gets +$10.",
+    "why": "Absurd funny situation a stranger gets instantly: rich neighborhood, rich-looking NPCs, and they are completely broke - the joke the whole video is built around.",
+    "found_at": "2026-12-29T23:33:56+00:00",
+    "status": "new",
+    "vscan": true
   }
 ]

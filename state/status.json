@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-12-29T17:40:23+00:00",
-    "new": 12,
-    "known": 498,
+    "checked_at": "2026-12-29T23:28:52+00:00",
+    "new": 13,
+    "known": 511,
     "youtube_open": 208,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -40,7 +40,7 @@
       "New $7,500 LUXDROP Logo Clipping Campaign",
       "$1,000 GTA VI \"Things I Could've Said\" Music Campaign",
       "$5,000 GTA VI Marathon Pool Campaign",
-      "ArthurTV GTA Clips",
+      "ArthurTV - GTA Clips",
       "GTA 6 x GTA Clipper Tool Campaign",
       "Reach $12,500 LACY GTA VI Marathon Pool Campaign",
       "Reach - $7,500 LUXDROP Logo Clipping Campaign",
@@ -117,13 +117,14 @@
       "TERMINATOR TEKK - CXMXLOT [YOUTUBE EDITS]",
       "Phonknight [YOUTUBE EDITS]",
       "CXMXLOT [YOUTUBE EDITS]",
-      "Reach $30,000 CORE Pool Campaign"
+      "Reach $30,000 CORE Pool Campaign",
+      "DiamondzCartel"
     ]
   },
-  "last_scout": "2026-12-29T17:40:23+00:00",
-  "last_run": "2026-12-29T18:02:57+00:00",
-  "run_seconds": 1390,
-  "made_this_run": 5,
+  "last_scout": "2026-12-29T23:28:52+00:00",
+  "last_run": "2026-12-29T23:52:15+00:00",
+  "run_seconds": 1447,
+  "made_this_run": 6,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "foltyn-gta6"
@@ -137,6 +138,6 @@
   "rerun_made": 0,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
   "rescan_audio_fail_v1": "2026-12-01T11:37:28+00:00",
-  "last_inbox": "2026-12-29T18:02:57+00:00",
-  "inbox_made": 5
+  "last_inbox": "2026-12-29T23:52:15+00:00",
+  "inbox_made": 6
 }
