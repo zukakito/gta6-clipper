@@ -2482,5 +2482,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-lkuwrfgq0py_160.mp4",
+    "title": "@FoltynGaming3 Foltyn threw an egg off a tower and found a girl up there 💀",
+    "posted_at": "2026-12-30T05:34:48+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=lKUWrfgq0PY",
+    "vod_offset": 156.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/19ePek660JVFSCNntwUV-rJVcffdE_Cbm",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

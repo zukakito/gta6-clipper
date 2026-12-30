@@ -105,8 +105,8 @@
     "funny": 9.0,
     "quote": "Driving the stolen blue/orange #26 supercar at full speed on the highway, he clips traffic, launches into the air, flips end-over-end and lands destroyed on the exit ramp.",
     "why": "A pristine supercar he just stole is instantly totaled in a huge flip - the classic steal-it-then-wreck-it payoff strangers will rewatch.",
-    "found_at": "2026-12-29T17:45:18+00:00",
-    "status": "rendered",
+    "found_at": "2026-12-30T05:31:53+00:00",
+    "status": "rejected",
     "vscan": true,
     "heard": "of here come on we gotta make it to the next rich neighborhood dang it oh my gosh our car's done i can't can't even drive it no look at this no all right i'm calling an uber whatever come pick me up take me to where i want to go i'm ready to steal the next supercar no drivers nearby what do you mean driving nearby! Come pick me up! What? What are you talking about? Come pick me up, please! Oh my gosh. Alright, time's to a car. Hey. Hey. I need this. Come here. I'm sorry, I don't want to do this. It's It's moving. shit!",
     "seen": {
@@ -131,13 +131,8 @@
       "title": "Foltyn stole a supercar and instantly totaled it 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn is driving a stolen blue and orange #26 supercar on the highway when he clips traffic, flips end-over-end and lands with the car destroyed. He reacts that the car is done and he cannot even drive it.",
-      "start": 5.22,
-      "end": 21.52,
-      "judged_by": "video:meta/muse-ember"
-    }
+    "rerun": true,
+    "reason": "too close to an existing clip from this VOD (<45s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -152,8 +147,8 @@
     "funny": 8.0,
     "quote": "He does donuts in the stolen white Lamborghini right in front of police, gets stopped at gunpoint, surrenders, and gets the red wasted screen.",
     "why": "Heist going wrong payoff: showing off in a stolen Lambo instantly gets him busted, which is the whole joke of the steal.",
-    "found_at": "2026-12-29T17:45:18+00:00",
-    "status": "rendered",
+    "found_at": "2026-12-30T05:31:53+00:00",
+    "status": "rejected",
     "vscan": true,
     "heard": "Oh, yeah. Oh, yeah. This is how you drive a lambo. This is how you do it. Okay Officer watch out. I'm trying to do donuts. I know you know a lot about that, right? Oh Oh, all right officer. It's okay. You're just mad because I got a lambo and you don't what's up You're You're just mad. Wait, i'm on my brother's account. I don't want to headshot anybody. I don't want to mess up his account All right, fine arrest me arrest me fine. Just do it. Ow. Hey, i'm not gonna i'm not even mad we stole our first Lamborghini, but guys, I want to steal even crazier cars. Okay, so far, we've stolen the first supercar, which is the Lamborghini. So now, it's time to steal the next supercar. And luckily, we ju",
     "seen": {
@@ -178,13 +173,8 @@
       "title": "Foltyn taunted a cop in a stolen Lamborghini 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn does donuts in a stolen white Lamborghini in front of police, taunts the officer, then surrenders and gets the wasted screen. He reacts that he's not even mad because they stole their first Lamborghini.",
-      "start": 10.6,
-      "end": 29.73,
-      "judged_by": "video:meta/muse-ember"
-    }
+    "rerun": true,
+    "reason": "too close to an existing clip from this VOD (<45s)"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -1178,7 +1168,35 @@
     "quote": "After climbing the tower he finds a giant egg in a nest, throws it off, it falls hundreds of feet and smashes a car's windshield below, and a girl NPC is standing on the tower top.",
     "why": "Absurd physics + weird NPC reveal: a thrown egg causing chaos below and a random girl at the top of a tower is exactly the kind of clip people rewatch.",
     "found_at": "2026-12-30T05:15:46+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rendered",
+    "vscan": true,
+    "heard": "It's here. Oh, Easter egg. Look. We found it. Oh, my gosh. So, this is real. Wait. So, if I hold triangle, what happens? Oh, my gosh. Are we going to crack this egg? Just kidding. We should be cracking Mandy. But But whatever. throw this bad boy. Oh, here we go. We do it like a football. Oh. Whoa. This This is cool. To disclose a history of flooding, it's Leonida. of flooding is assumed. Oh, my gosh. Oh, my gosh. What's that? Yo. What the? See look there's a girl right there look there is a girl up here. I told you right there. Hey get down. That's illegal All right, uh miss confirmed guys while we're up here. This is actually perfect for the next miss if you jump",
+    "seen": {
+      "summary": "Streamer reacts to a gameplay clip featuring a car and a green 'TRUE' logo.",
+      "events": [
+        "Streamer reacts to gameplay",
+        "Green 'TRUE' logo appears on screen"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "The egg drop smashing a windshield plus a random girl NPC standing on the tower is a real 'no way' beat with a funny 'that's illegal' button, but the opening frames are a dark night aerial and the falling egg reads as a tiny speck, so the hook leans on the text.",
+      "hook": "Foltyn threw an egg, saw a girl",
+      "title": "Foltyn threw an egg off a tower and found a girl up there 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn finds an Easter egg in a nest on a tower and throws it like a football. It falls and smashes a car's windshield below, and he then spots a girl NPC standing up on the tower with him.",
+      "start": 15.0,
+      "end": 35.66,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]
