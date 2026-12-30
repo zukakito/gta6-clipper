@@ -106,7 +106,10 @@ Decide:
    description clearly confirm (if none of them shows a tank, a heist
    or the police, don't put them in the hook or title). Name a weapon, vehicle or
    result only if the transcript, the on-screen text (HUD) or the frames state it - never guess ("shotgun" when
-   the HUD says assault rifle), and never claim what happens after the cut ends ("he gets back up"). If the transcript only promises something ("we're going to
+   the HUD says assault rifle), and never claim what happens after the cut ends ("he gets back up").
+   Same for what happened BEFORE the cut starts (owner, 30 Dec): the main action in the hook and title must happen
+   INSIDE the cut. If the clip opens after a crash, don't say "crashed his Ferrari and got jumped"; say what viewers
+   see ("They came for his Ferrari"). If the transcript only promises something ("we're going to
    get six stars") and the window ends before it happens, the hook must not say it happened - or set keep: false
    when the payoff is missing. A short paraphrase of the streamer's reaction is ideal. If the transcript is too thin
    to tell what happens (a few scattered words, mostly silence), set keep: false rather than guessing.
@@ -483,7 +486,8 @@ Reviewer's reason: {reason}
 What the editor saw happen: {what}
 Evidence quotes: {evidence}
 Transcript of the cut: {transcript}
-Rules: state only what the transcript quotes or the reviewer confirm; drop the unsupported claim entirely. Hook max 7
+Rules: state only what the transcript quotes or the reviewer confirm; drop the unsupported claim entirely; the main
+action must happen inside the cut, not before it starts. Hook max 7
 words, tease the situation, never give away the payoff; title under 60 chars, includes "{streamer}", conversational,
 at most one 😭 or 💀 at the end. No hype words (epic, hilarious, insane, crazy, wild, shock, mystery, surprise,
 revealed, chaos), no consent jokes. setup_line / end_line: max 7 words each or "".
