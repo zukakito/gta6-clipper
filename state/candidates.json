@@ -1,380 +1,6 @@
 [
   {
     "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:5ozFuQ5T8HA",
-    "vod_url": "https://www.youtube.com/watch?v=5ozFuQ5T8HA",
-    "vod_title": "Foltyn video 5ozFuQ5T8HA",
-    "t": 249.0,
-    "score": 10.0,
-    "win_start": 216.0,
-    "win_end": 274.0,
-    "src": "video",
-    "funny": 10.0,
-    "quote": "Steals a private jet at the airport, takes off down the runway, and flies it straight into an industrial silo/factory, exploding in a fireball with 'WASTED' and the bone counter jumping to 200",
-    "why": "The ultimate payoff of the break-every-bone challenge - a huge plane crash that finally kills Lucia after 200 broken bones",
-    "found_at": "2026-12-18T03:56:28+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "right here. Nice. Bro, there's any cops right there. There's any cops right there. Go! Please get get in. Please get in. Don't get shot. Don't get shot. Yes! Oh my gosh, we're doing good. We're doing good. We're doing good. We're doing good. Drive. This plane is so slow! Okay, we're out of here. Oh, perfect. Perfect. Perfect. All right, guys, where do we crash into to break the most amount of bones? Where do we crash? Where do we crash? I don't know. Where should I go? Where should I go? You know what? We're gonna crash into there right there. You see that tall building right there? We're gonna crash into this. Oh my gosh, we're gonna break every bone right here. three two one here we go oh ",
-    "seen": {
-      "summary": "The player walks near an airfield, pilots a plane that crashes into a structure, and then walks along a rural road.",
-      "events": [
-        "Player walks near parked vans",
-        "Player flies a white airplane",
-        "Airplane crashes into a building",
-        "Player walks along a dirt path"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 7.0,
-      "stop_scroll": 7,
-      "payoff": 8,
-      "clarity": 8,
-      "reason": "He points at the GOLIATH silo and says he's crashing into it, so the first seconds set up a promise the viewer waits for; the payoff is a real on-screen jet-into-building fireball with WASTED and the bone counter hitting 200. Short, visual and self-explanatory, though the 4 s of talk before impact keeps it just under the top tier.",
-      "hook": "Foltyn crashed a jet for 200 bones",
-      "title": "Foltyn flew a jet into a silo to break 200 bones 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 9,
-      "what_happens": "Foltyn decides to crash his plane into a tall industrial building to break the most bones, then flies the jet straight into it. The crash triggers WASTED and the bone counter jumps to 200, and he reacts that they broke 200 bones and died.",
-      "start": 24.1,
-      "end": 43.21,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:5ozFuQ5T8HA",
-    "vod_url": "https://www.youtube.com/watch?v=5ozFuQ5T8HA",
-    "vod_title": "Foltyn video 5ozFuQ5T8HA",
-    "t": 134.0,
-    "score": 9.0,
-    "win_start": 119.0,
-    "win_end": 159.0,
-    "src": "video",
-    "funny": 9.0,
-    "quote": "Drives the blue car full-speed head-on into a semi truck on the highway, the car crumples and spins wrecked and the counter jumps to 82 bones broken",
-    "why": "Insane head-on crash with instant 82-bone payoff and Lucia somehow still walking on one hit of health",
-    "found_at": "2026-12-18T03:56:28+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "as bones, guys. And we probably broke a cheekbone. I don't know. But I'm not gonna lie. I'm not satisfied with that car crash. We need to go again. Here we go. Oh, look at that semi-truck. We need to go right in front of that semi-truck. That's gonna break a lot of bones. Here we go. Here Here we go. Last second. Last second. Right here! Oh my gosh! Okay. Okay. All right. We just broke 82 bones. Look at our health. We're one shot. Someone could fart on us and we die. How am I walking, Lucia? How are you doing this? We just broke 82 bones right there. Come on! Break a bone! Oh my gosh! How am I still alive? What? We just broke 90 90 bones right there. How am I walking? Lucia! Did I actually",
-    "seen": {
-      "summary": "A player character is seen running and standing on a busy highway while traffic passes by.",
-      "events": [
-        "Player character runs along the highway lanes",
-        "Player character stands on the median barrier",
-        "Cars and a semi-truck drive past the player"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 8.0,
-      "stop_scroll": 8,
-      "payoff": 9,
-      "clarity": 9,
-      "reason": "Clear setup with a deliberate semi-truck target, then a visible head-on crash, 82-bone counter, and one-shot health reaction. Strong payoff and easy to understand without context.",
-      "hook": "He aimed for the semi on purpose",
-      "title": "Foltyn broke 82 bones and Lucia just kept walking 😭",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 9,
-      "what_happens": "Foltyn aims his blue car at a semi-truck to break more bones, crashes head-on, and the counter jumps to 82. He reacts in disbelief that Lucia is still walking with only one shot of health left.",
-      "start": 6.5,
-      "end": 25.67,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:5ozFuQ5T8HA",
-    "vod_url": "https://www.youtube.com/watch?v=5ozFuQ5T8HA",
-    "vod_title": "Foltyn video 5ozFuQ5T8HA",
-    "t": 441.0,
-    "score": 9.0,
-    "win_start": 424.0,
-    "win_end": 466.0,
-    "src": "video",
-    "funny": 9.0,
-    "quote": "A second crocodile on the roadside latches onto Lucia and mauls her on the asphalt, the bone counter rapidly climbing to 20 and breaking her skull before she is wasted.",
-    "why": "A crocodile attack is absurd and visual, the escalating bone counter is a built-in payoff strangers can follow without context, and his shocked reaction sells it.",
-    "found_at": "2026-12-18T03:56:28+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "This is good. Here, I need you to bite me. Oh, my gosh. This crocodile is so annoying. All right. He only broke one bone. We need to find a different crocodile. One that's more aggressive. Okay. Crocodile Crocodile right here. right here. Perfect. Perfect. Perfect. How many bones is he going to break? How many bones do you break? Come on. Take a bite. Take a bite. Take a bite. Take a bite. Yes. Okay. Okay. broken three bones. Oh, five. Oh, six. Oh, my gosh. 15 15 now. And he broke our skull. He just broke 20 bones. Oh, my gosh. All right. Let's Let's go. That was the success kind of. Alright guys, I'm not glad. We're doing pretty good. But there's gotta be a way to break more bones. Here, br",
-    "seen": {
-      "summary": "The player character encounters an alligator on a street, attacks it, and then walks near a gas station.",
-      "events": [
-        "Player character approaches an alligator on the road",
-        "Player character attacks the alligator",
-        "Player character walks past a red pickup truck"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 7.0,
-      "stop_scroll": 7,
-      "payoff": 8,
-      "clarity": 8,
-      "reason": "First 3 s set up a crocodile and a bone-count question without spoiling the 20-bone skull break, and the HUD counter climbing to 20 is a self-explanatory payoff with a genuine shocked reaction. It's the same absurd-animal beat that did 1.8K for Boeshi, but with a stronger built-in counter, so it should clear 2K without being a blowout.",
-      "hook": "He asked a crocodile to bite Lucia",
-      "title": "Foltyn asked a crocodile to bite Lucia and it broke 20 bones 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 9,
-      "what_happens": "Foltyn finds a second crocodile and asks it to bite Lucia to break bones. The counter climbs to 20, her skull breaks, and he yells.",
-      "start": 11.2,
-      "end": 26.26,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:5ozFuQ5T8HA",
-    "vod_url": "https://www.youtube.com/watch?v=5ozFuQ5T8HA",
-    "vod_title": "Foltyn video 5ozFuQ5T8HA",
-    "t": 726.0,
-    "score": 9.0,
-    "win_start": 698.0,
-    "win_end": 751.0,
-    "src": "video",
-    "funny": 9.0,
-    "quote": "On a highway, his scooter gets clipped by a white SUV, he gets up, and the SUV driver gets out and punches/kicks him repeatedly on the road until the bones counter hits 40 and he is wasted.",
-    "why": "A random NPC murdering him in broad daylight after a scooter crash is absurd, unexpected, and his screaming reaction sells it.",
-    "found_at": "2026-12-18T03:56:28+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "super fast. Oh, this car right here is going fast. This Porsche. Oh, wait, no, he didn't even hit me. Come on, come on, come on. Right now. Three, two, one, and oh, we broke three bones. Still not that good, bro. Why are you getting out of your car? Are you going to hit me? Are you going to punch me? Break my bones. Break my bones. Do it. Do it. Oh, you pushed me. Oh, oh, oh my gosh. Ow. Oh, Oh, my gosh. He's breaking my bones. Oh, he's breaking them. Ow, we broke at 15. Oh, 25, 30, 35, 40. Oh, Oh, my gosh. murdered me in broad daylight. Dang, he did not care. You know what, guys? I I want to try this one more time. going to go back to the military station. And this time, we're either going ",
-    "seen": {
-      "summary": "The streamer plays GTA 6, engaging in a fight on a scooter and driving a green sports car.",
-      "events": [
-        "Player on electric scooter fights a pedestrian",
-        "Player drives a green sports car on a highway",
-        "Map of Mariana County is displayed"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 8.0,
-      "stop_scroll": 8,
-      "payoff": 9,
-      "clarity": 8,
-      "reason": "The weird 'break my bones' request plus the scooter/driver confrontation creates immediate curiosity, and the NPC beating him to 40/wasted is a clear absurd payoff. Short, visual, and his 'murdered in broad daylight' reaction sells it.",
-      "hook": "Told a stranger: break my bones",
-      "title": "Foltyn asked a stranger to break his bones. Bad idea 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 9,
-      "what_happens": "Foltyn tells the driver who got out of his car to break his bones, and the driver punches and kicks him repeatedly until the bones counter reaches 40 and he is wasted. Foltyn reacts that he was murdered in broad daylight.",
-      "start": 17.1,
-      "end": 37.1,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:5ozFuQ5T8HA",
-    "vod_url": "https://www.youtube.com/watch?v=5ozFuQ5T8HA",
-    "vod_title": "Foltyn video 5ozFuQ5T8HA",
-    "t": 608.0,
-    "score": 9.0,
-    "win_start": 574.0,
-    "win_end": 633.0,
-    "src": "video",
-    "funny": 9.0,
-    "quote": "He sneaks onto a giant parked plane at the military airbase, climbs the stairs, and soldiers shoot the plane to pieces while the bones counter climbs to 85 and he is wasted.",
-    "why": "Watching a plane get shredded and a bones counter explode to 85 is a crazy payoff strangers will rewatch.",
-    "found_at": "2026-12-18T03:56:28+00:00",
-    "status": "rejected",
-    "vscan": true,
-    "heard": "we broke 10 bones right there oh my gosh oh my gosh come on come on let me in let me in let me in in let me in oh we broke 20 bones oh we're in we're in we're in no way i've never driven this plane before guys come on come on come on come on oh no oh my gosh i broke a bone okay we've broken 30 bones so oh my gosh 45 50 bones oh my gosh we're dying we're dying oh my gosh 52 bones they keep shooting me engine damage oh my gosh 65 bones 67 bones just kidding all right uh oh my guys keep going keep going okay this is terrible this okay we broke 80 bones they keep shooting us and we're about to die in three two one all right we broke 85 bones from getting shot all right that was kind of lame we n",
-    "seen": {
-      "summary": "The player boards a plane, views a hangar, uses a gas pump, and aims a weapon at a barrel.",
-      "events": [
-        "Character walks up stairs to board a plane",
-        "View shifts to a hangar with parked aircraft",
-        "Character stands at a Xero gas pump",
-        "Character aims a weapon at a red barrel"
-      ],
-      "action": 1,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 5.0,
-      "stop_scroll": 6,
-      "payoff": 6,
-      "clarity": 7,
-      "reason": "Real visual payoff (plane shredded, bones counter to 85, wasted) and the hook text can carry the first seconds, but the opening is just bone-counting and Foltyn himself calls it 'kind of lame', so it's a mid-tier cut rather than a bet-beater.",
-      "hook": "Hid in a plane. They shot it.",
-      "title": "Foltyn hid in a parked plane and they shot it to pieces 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn gets into a parked plane and is shot repeatedly as the bones counter climbs to 85, ending wasted.",
-      "start": 22.8,
-      "end": 43.0,
-      "judged_by": "video:meta/muse-ember"
-    },
-    "reason": "vision review: Parked plane sits mostly static with no visible shooters, shooting damage or plane being shot to pieces - only captions claiming bones and a Wasted screen. Streamer calls it lame and clip ends teasing a blow-up that never happens, so the promised payoff is not shown and a stranger gets little visual"
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:5ozFuQ5T8HA",
-    "vod_url": "https://www.youtube.com/watch?v=5ozFuQ5T8HA",
-    "vod_title": "Foltyn video 5ozFuQ5T8HA",
-    "t": 861.0,
-    "score": 9.0,
-    "win_start": 824.0,
-    "win_end": 886.0,
-    "src": "video",
-    "funny": 9.0,
-    "quote": "He gets into a black military helicopter for the 'Helicopter Crash' challenge, takes off while being shot at and smoking, loses control over the base, clips a hangar roof and wrecks hard on the tarmac",
-    "why": "Stated challenge with a huge physics crash payoff - the helicopter is destroyed but he survives with the bone counter jumping to 100, so viewers stay to see if he lives.",
-    "found_at": "2026-12-18T03:56:28+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "we could break some bones oh my gosh please please please please please please please oh oh my gosh we broke a bone they've been shooting us go go go get in oh we broke eight bones no no oh my gosh come on turn on the counter run fly fly fly why is that flying oh my gosh we're flying we're out of here we're out of here oh my gosh perfect perfect perfect come on okay ow okay they're breaking my bones we've broken eight bones so far oh my gosh this thing's so hard to fly while it's shot down. Where should I fly into to break bones? Okay, we're finally picking up speed. We're finally picking up speed. Bro, this thing is barely flying. It's over. All right, come on. Right Right here, right here.",
-    "seen": {
-      "summary": "The player drives a white SUV through a military base with helicopters and jets, then jumps from a high point.",
-      "events": [
-        "Player drives a white SUV across the tarmac",
-        "Military helicopters and jets are visible",
-        "Player jumps from a high vantage point",
-        "Player is seen inside a vehicle"
-      ],
-      "action": 2,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 7.0,
-      "stop_scroll": 7,
-      "payoff": 8,
-      "clarity": 8,
-      "reason": "The stated 'break bones' challenge plus 'this thing is barely flying' sets up the crash in the first seconds, and the wrecked heli with the bone counter at 100 and 'How are we still alive?' is a real no-way beat. Crash is on screen and the cut is short, though the payoff lands mid-clip rather than as the first thing you see.",
-      "hook": "He asked where to crash. 100 bones",
-      "title": "Foltyn asked where to crash, then broke 100 bones 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn asks where to fly to break bones, says the helicopter is barely flying, then crashes hard. The bone counter jumps to 100 and he asks how he's still alive.",
-      "start": 27.2,
-      "end": 46.0,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:5ozFuQ5T8HA",
-    "vod_url": "https://www.youtube.com/watch?v=5ozFuQ5T8HA",
-    "vod_title": "Foltyn video 5ozFuQ5T8HA",
-    "t": 526.0,
-    "score": 8.0,
-    "win_start": 508.0,
-    "win_end": 551.0,
-    "src": "video",
-    "funny": 8.0,
-    "quote": "After crashing a blue Audi on a bridge and getting punched by an angry NPC who breaks two ribs, Lucia climbs the barrier and ragdolls off the bridge, breaking 35 bones on landing.",
-    "why": "A bridge ragdoll fall is a classic absurd GTA payoff, the punch-then-jump sequence keeps escalating, and 35 bones is a strong final number.",
-    "found_at": "2026-12-18T03:56:28+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "10 bones from that. Oh, this guy's angry. Yes. Punch me. Punch me. I want to break more bones. Punch me. Punch me. He's not going to punch. He's just pushing me. No, punch me. Punch me. Punch me. Oh Oh my god. hurt. He broke two ribs. He just broke two ribs. Ow. Oh yes, I'm jumping. Break some bones. Oh my gosh. Okay, we broke 35 bones right there. Okay. Dang it. We didn't get to the military base, but Hey, we did break some bones. All right, guys. We We made it to the military base. go time. Oh, my gosh. We didn't even break a bone right there. That's perfect. Okay, here we go. Here Here we Here we go. go. we go. We got to sneak in. We got to sneak in. Hey, guys. Just a Lamborghini driving ",
-    "seen": {
-      "summary": "The player is attacked and falls from a bridge, resulting in a wasted screen, before respawning in a yellow car.",
-      "events": [
-        "Player exits a blue car",
-        "Player is attacked by another character",
-        "Player falls from a bridge",
-        "Wasted screen appears",
-        "Player drives a yellow car"
-      ],
-      "action": 3,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 8.0,
-      "stop_scroll": 8,
-      "payoff": 9,
-      "clarity": 9,
-      "reason": "First 3 s are a genuine curiosity hook (begging an NPC to punch him) that holds back the bridge jump, and the payoff is fully on screen: two ribs, then a ragdoll fall with a 35-bone counter. Clear with zero context and matches the kind of absurd bridge moment that travels.",
-      "hook": "He begged an NPC to punch him",
-      "title": "Foltyn asked an NPC to punch him, then jumped 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn begs an angry NPC on a bridge to punch him so he can break more bones. After the NPC finally punches him and breaks two ribs, he jumps off the bridge and lands with 35 broken bones.",
-      "start": 7.7,
-      "end": 24.52,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
-    "vod_id": "youtube:5ozFuQ5T8HA",
-    "vod_url": "https://www.youtube.com/watch?v=5ozFuQ5T8HA",
-    "vod_title": "Foltyn video 5ozFuQ5T8HA",
-    "t": 67.0,
-    "score": 7.0,
-    "win_start": 40.0,
-    "win_end": 92.0,
-    "src": "video",
-    "funny": 7.0,
-    "quote": "Drives the blue car full-speed for a crazy car crash, smashes head-on, the car is wrecked with the hood torn off and 35 bones broken",
-    "why": "First big car-crash attempt with a wrecked car payoff and his reaction that the car got hurt more than he did",
-    "found_at": "2026-12-18T03:56:28+00:00",
-    "status": "rendered",
-    "vscan": true,
-    "heard": "bone and the first one on the list is a car crash so let's get in the car and let's get in like a crazy crazy car crash all right here we go we're driving full speed i want to get in the craziest car crash ever like i said guys we want to break every single bone oh yeah we're going the opposite way oh okay that wasn't that bad i don't even think we broke a bone oh my gosh okay it's getting worse it's getting worse all right we only broke one bone as you can see right there we gotta go head we gotta go head on right here right here right here ah ah okay we only broke 35 bones right there Dang it! Bro, the car Got Got more hurt than me look at that girl, what is she trying to do? Is she trying",
-    "seen": {
-      "summary": "Streamer drives a blue car on a highway, crashes into a tree and another vehicle, then is seen on foot.",
-      "events": [
-        "Blue car crashes into a palm tree",
-        "Blue car crashes into a silver car",
-        "Player character on foot on highway"
-      ],
-      "action": 3,
-      "gameplay": true,
-      "model": "qwen/qwen3.8-27b"
-    },
-    "final": {
-      "overall": 7.0,
-      "stop_scroll": 7,
-      "payoff": 8,
-      "clarity": 7,
-      "reason": "Setup ('we only broke one bone' → 'we gotta go head on') builds real tension and the head-on wreck plus the 35-bone counter and 'the car got got' reaction land on screen. Crash is visible and the payoff is his own line, though the first 3 s are talk over driving rather than the impact itself.",
-      "hook": "Foltyn broke 35 bones, car broke worse",
-      "title": "Foltyn broke 35 bones and the car still lost 💀",
-      "model": "deepseek/deepseek-v4.1-flash"
-    },
-    "judge": {
-      "score": 8,
-      "what_happens": "Foltyn, trying to break every bone, goes head-on for a car crash after only breaking one bone before. He breaks 35 bones, but the wrecked car looks worse than him, which he points out in his reaction.",
-      "start": 18.4,
-      "end": 31.78,
-      "judged_by": "video:meta/muse-ember"
-    }
-  },
-  {
-    "campaign_id": "foltyn-gta6",
     "vod_id": "youtube:Qfk_ykmzShs",
     "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
     "vod_title": "Foltyn video Qfk_ykmzShs",
@@ -1128,8 +754,40 @@
     "quote": "While looting a mansion for $30 jewelry pieces, a police pursuit timer counts down from 1.95 miles to 0.1 miles. He sprints out, hides behind a wall, swaps his hat for a mask, steals a white car outsi",
     "why": "Tense countdown plus smooth getaway: cops closing in the whole time, then they enter the empty house as he escapes in a stolen car right outside - a satisfying close call with a genuine shocked reacti",
     "found_at": "2026-12-29T23:33:56+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Plus $187? Nice. Plus $83? Okay, those are golf clubs. Don't need that. Is there, like, a safe in this house or anywhere? We actually need to hurry up. We're actually taking too long. The cops are on the way. Oh, no. Hurry up. Hurry up. What do I do? What do I do? Get in the car and go. Get in the car and go. I hear the cops. I hear the cops. They're right there. They're They're right there. They're right there. right there. They're right there. They're right there. There's another cop right there. Okay. All right, we're gonna put we're gonna put on our mask take the hat off put that on put that on and go go go go go Go Go go go go go No way No way look at them. They're going in the house. O",
+    "seen": {
+      "summary": "The player character runs from a house to a silver SUV, drives away, and then opens the map.",
+      "events": [
+        "Player character runs through a house interior",
+        "Player character runs outside past parked cars",
+        "Player character enters a silver SUV",
+        "Player drives the SUV away",
+        "Map screen is displayed"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The cop line plus the mask swap sets up a real close call, and the payoff lands: cops walk into the empty house while he pulls off in a stolen car with confetti popping. First frame is an inventory menu, which is a soft visual hook, and Foltyn has no proven view history on this channel (his last clip did 69 views), so I'd expect a solid but not top-of-week result.",
+      "hook": "Cops went in. He stole a car.",
+      "title": "Foltyn stole a car while the cops searched the house 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "With cops right there, Foltyn puts on a mask, steals a parked car outside the house, and drives away as the cops go inside. He reacts: 'What a smooth getaway.'",
+      "start": 27.5,
+      "end": 46.33,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: The clip fails the gameplay check because the first frame (3s) displays the game's inventory/weapon wheel menu rather than active gameplay. Additionally, the hook is misleading; the title and hook claim the character 'stole a car,' but the visual evidence in frame 4 shows the character simply gettin"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -1145,7 +803,37 @@
     "quote": "He holds up a couple in the supposedly rich Capri neighborhood at gunpoint, the NPC says people who threaten him get their pockets turned out, and he only gets +$10.",
     "why": "Absurd funny situation a stranger gets instantly: rich neighborhood, rich-looking NPCs, and they are completely broke - the joke the whole video is built around.",
     "found_at": "2026-12-29T23:33:56+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "completely suck. What are they even talking about? Hey, guys, come on. Give me money. There's more NPCs right there. Oh, they saw that. They saw that. Alright, I'm just gonna rob them. Give me money. Give me money. Give me money. Come on. Don't call the cops. Just give me your money and everything will be fine. Give me money. Give me money. Give me money! Okay, thank you. 10 bucks. Hey, where's the other people? Hey! Hey, where are you guys going? Come here! Give me money. Give me money. I just want money. Give me money. How much money you got? Zombics. Where's the other guy at? Buddy. No, don't. Listen, come here. I just want money. Get over here. Come here. I just need money. I just need m",
+    "seen": {
+      "summary": "The player aims a gun at NPCs on a porch, then is seen lying on the ground and walking away.",
+      "events": [
+        "Player aims a pistol at two NPCs on a porch",
+        "Player character is seen lying on the ground",
+        "Player character is seen walking away from a tree with lights"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "Gunpoint robbery of a well-dressed couple in a nice neighborhood, then the HUD shows +$10 and he deadpans '10 bucks' - the absurd payoff is fully on screen and instantly readable. First 3 s is a robbery setup with tension but no visual gag yet, so it's a solid, not elite, hook.",
+      "hook": "He robbed a couple. They had $10",
+      "title": "Foltyn robbed a couple in GTA 6 and got $10 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn decides to rob a couple at gunpoint, repeatedly saying 'Give me money.' After the NPC warns him, Foltyn only gets $10 and reacts, '10 bucks.'",
+      "start": 10.1,
+      "end": 28.76,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Gameplay clearly shows Foltyn holding a couple at gunpoint repeatedly demanding money, with the $10 payoff captioned and reacted to at 14s. Picture is clear, no map/menu/phone screens, and no nudity, gore, drugs, or consent-joking wording. [HUD/weapon wheel in the first 2 s] [failed: hud]"
   }
 ]
