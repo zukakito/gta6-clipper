@@ -433,5 +433,35 @@
     "url": null,
     "privacy": "dry_run",
     "superseded_at": "2026-12-07T16:49:53+00:00"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-qfk-ykmzshs_664.mp4",
+    "title": "@FoltynGaming3 Foltyn stole a supercar and instantly totaled it 💀",
+    "posted_at": "2026-12-29T17:52:18+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_offset": 654.22,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1kSmjzJHD-lnUEJNoMQSAm-iEJoIvxtVk",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run",
+    "superseded_at": "2026-12-30T05:37:48+00:00"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-qfk-ykmzshs_125.mp4",
+    "title": "@FoltynGaming3 Foltyn taunted a cop in a stolen Lamborghini 💀",
+    "posted_at": "2026-12-29T17:54:34+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Qfk_ykmzShs",
+    "vod_offset": 111.6,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1F8fdSqus3pdgllSLmiQxSsxxQijgngq7",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run",
+    "superseded_at": "2026-12-30T05:37:48+00:00"
   }
 ]

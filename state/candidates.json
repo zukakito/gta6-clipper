@@ -105,8 +105,8 @@
     "funny": 9.0,
     "quote": "Driving the stolen blue/orange #26 supercar at full speed on the highway, he clips traffic, launches into the air, flips end-over-end and lands destroyed on the exit ramp.",
     "why": "A pristine supercar he just stole is instantly totaled in a huge flip - the classic steal-it-then-wreck-it payoff strangers will rewatch.",
-    "found_at": "2026-12-30T05:31:53+00:00",
-    "status": "rejected",
+    "found_at": "2026-12-30T05:37:48+00:00",
+    "status": "rendered",
     "vscan": true,
     "heard": "of here come on we gotta make it to the next rich neighborhood dang it oh my gosh our car's done i can't can't even drive it no look at this no all right i'm calling an uber whatever come pick me up take me to where i want to go i'm ready to steal the next supercar no drivers nearby what do you mean driving nearby! Come pick me up! What? What are you talking about? Come pick me up, please! Oh my gosh. Alright, time's to a car. Hey. Hey. I need this. Come here. I'm sorry, I don't want to do this. It's It's moving. shit!",
     "seen": {
@@ -126,13 +126,19 @@
       "stop_scroll": 8,
       "payoff": 7,
       "clarity": 8,
-      "reason": "The flip is the first thing on screen (the format the owner says works) and the 'car's done / calling an uber' reaction gives a second beat; it's a solid crash clip but a fairly standard GTA wreck with no proven hit on this channel yet.",
-      "hook": "He stole a supercar and totaled it",
-      "title": "Foltyn stole a supercar and instantly totaled it 💀",
+      "reason": "Opens on a flipping supercar with the streamer already saying the car is done, so the wreck reads instantly with zero context and the 'calling an uber' button lands. The flip is fast and blurry and the steal setup is missing, so it's a solid bet rather than a top-tier clip.",
+      "hook": "Foltyn stole a supercar and totaled it",
+      "title": "Foltyn stole a supercar and totaled it instantly 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
-    "reason": "too close to an existing clip from this VOD (<45s)"
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn drives a stolen supercar on the highway, clips traffic and flips it, leaving the car destroyed on the road. He reacts that the car is done and he can't drive it.",
+      "start": 6.0,
+      "end": 21.0,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -147,34 +153,40 @@
     "funny": 8.0,
     "quote": "He does donuts in the stolen white Lamborghini right in front of police, gets stopped at gunpoint, surrenders, and gets the red wasted screen.",
     "why": "Heist going wrong payoff: showing off in a stolen Lambo instantly gets him busted, which is the whole joke of the steal.",
-    "found_at": "2026-12-30T05:31:53+00:00",
-    "status": "rejected",
+    "found_at": "2026-12-30T05:37:48+00:00",
+    "status": "rendered",
     "vscan": true,
     "heard": "Oh, yeah. Oh, yeah. This is how you drive a lambo. This is how you do it. Okay Officer watch out. I'm trying to do donuts. I know you know a lot about that, right? Oh Oh, all right officer. It's okay. You're just mad because I got a lambo and you don't what's up You're You're just mad. Wait, i'm on my brother's account. I don't want to headshot anybody. I don't want to mess up his account All right, fine arrest me arrest me fine. Just do it. Ow. Hey, i'm not gonna i'm not even mad we stole our first Lamborghini, but guys, I want to steal even crazier cars. Okay, so far, we've stolen the first supercar, which is the Lamborghini. So now, it's time to steal the next supercar. And luckily, we ju",
     "seen": {
-      "summary": "Streamer plays GTA 6, driving a white car before a 'Wasted' screen appears, followed by the character walking on a sidewalk.",
+      "summary": "The streamer drives a white car, then a red sports car, before the character dies and a wasted screen appears.",
       "events": [
-        "White car drifting on street",
+        "White car drifting on the road",
         "Player character walking on sidewalk",
-        "Red sports car parked",
-        "Wasted screen appears"
+        "Red sports car parked with player standing next to it",
+        "Wasted screen appearing"
       ],
       "action": 2,
       "gameplay": true,
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 7.0,
+      "overall": 6.0,
       "stop_scroll": 7,
       "payoff": 7,
       "clarity": 8,
-      "reason": "Cop draws on him at gunpoint over a stolen Lambo and he surrenders mid-taunt, then the wasted screen lands with a real punchline ('not even mad we stole our first Lamborghini'). Visual is unmistakable with zero context needed; only the first 3 s of dialogue ('all right officer') is soft, carried by the skid-mark Lambo and cop on screen.",
-      "hook": "Stole a Lambo, taunted a cop, wasted",
-      "title": "Foltyn taunted a cop in a stolen Lamborghini 💀",
+      "reason": "Cop taunt in a stolen Lambo with the wasted screen actually on camera is a clean, self-explanatory payoff; the first seconds are mild talk but the Lambo, donut marks and police lights carry the hook. Solid, not a top-tier banger.",
+      "hook": "He taunted a cop, then got wasted",
+      "title": "Foltyn taunts a cop in a stolen Lambo, then gets wasted 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
-    "reason": "too close to an existing clip from this VOD (<45s)"
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn does donuts in a white Lamborghini in front of police, taunts an officer, then surrenders and gets the wasted screen.",
+      "start": 10.6,
+      "end": 29.73,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
