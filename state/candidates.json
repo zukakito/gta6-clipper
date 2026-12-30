@@ -105,17 +105,17 @@
     "funny": 9.0,
     "quote": "Driving the stolen blue/orange #26 supercar at full speed on the highway, he clips traffic, launches into the air, flips end-over-end and lands destroyed on the exit ramp.",
     "why": "A pristine supercar he just stole is instantly totaled in a huge flip - the classic steal-it-then-wreck-it payoff strangers will rewatch.",
-    "found_at": "2026-12-30T05:37:48+00:00",
+    "found_at": "2026-12-30T07:27:20+00:00",
     "status": "rendered",
     "vscan": true,
-    "heard": "of here come on we gotta make it to the next rich neighborhood dang it oh my gosh our car's done i can't can't even drive it no look at this no all right i'm calling an uber whatever come pick me up take me to where i want to go i'm ready to steal the next supercar no drivers nearby what do you mean driving nearby! Come pick me up! What? What are you talking about? Come pick me up, please! Oh my gosh. Alright, time's to a car. Hey. Hey. I need this. Come here. I'm sorry, I don't want to do this. It's It's moving. shit!",
+    "heard": "Come on, we gotta make it to the next rich neighborhood Dang it. Oh my god, but our cars done. I can't even drive it. No Look at this. No All All right, I'm going to uber whatever come pick me up take me to where I want to go ready to steal the next supercar. No drivers nearby. What do you mean no driving nearby? Come pick me up! What? What are you talking about? Come pick me up, please. Oh my gosh. All right, tungstail car. Hey. Hey. I need this. Come here. I'm sorry. I I don't want to do this. shit!",
     "seen": {
-      "summary": "Player drives a race car that crashes, then uses an in-game phone to book a ride and runs to a sedan.",
+      "summary": "Player drives a sports car on a highway, crashes it, uses the in-game phone to book a replacement ride, and runs to the new vehicle.",
       "events": [
-        "Player drives a race car on a highway",
-        "Car crashes and becomes wrecked",
+        "Player drives a sports car on the highway",
+        "Car crashes and is destroyed",
         "Player uses in-game phone to book a ride",
-        "Player character runs to a parked sedan"
+        "Player character runs to a new car"
       ],
       "action": 2,
       "gameplay": true,
@@ -123,20 +123,20 @@
     },
     "final": {
       "overall": 7.0,
-      "stop_scroll": 8,
-      "payoff": 7,
-      "clarity": 8,
-      "reason": "Opens on a flipping supercar with the streamer already saying the car is done, so the wreck reads instantly with zero context and the 'calling an uber' button lands. The flip is fast and blurry and the steal setup is missing, so it's a solid bet rather than a top-tier clip.",
-      "hook": "Foltyn stole a supercar and totaled it",
-      "title": "Foltyn stole a supercar and totaled it instantly 💀",
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "The flip and the wrecked-on-the-ramp shot are clearly on screen and his laugh sells it, so the payoff lands hard; but the first 3 s are just highway driving with a flat line, so the hook text has to carry the wait.",
+      "hook": "Foltyn totaled the supercar he just stole",
+      "title": "Foltyn stole a supercar and immediately wrecked it 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn drives a stolen supercar on the highway, clips traffic and flips it, leaving the car destroyed on the road. He reacts that the car is done and he can't drive it.",
-      "start": 6.0,
-      "end": 21.0,
+      "what_happens": "Foltyn is driving the blue/orange #26 supercar on the highway when it clips traffic, flips end-over-end and lands wrecked on the exit ramp. He laughs and says the car is done and he can't even drive it.",
+      "start": 0.0,
+      "end": 16.59,
       "judged_by": "video:meta/muse-ember"
     }
   },
@@ -153,38 +153,37 @@
     "funny": 8.0,
     "quote": "He does donuts in the stolen white Lamborghini right in front of police, gets stopped at gunpoint, surrenders, and gets the red wasted screen.",
     "why": "Heist going wrong payoff: showing off in a stolen Lambo instantly gets him busted, which is the whole joke of the steal.",
-    "found_at": "2026-12-30T05:37:48+00:00",
+    "found_at": "2026-12-30T07:27:20+00:00",
     "status": "rendered",
     "vscan": true,
-    "heard": "Oh, yeah. Oh, yeah. This is how you drive a lambo. This is how you do it. Okay Officer watch out. I'm trying to do donuts. I know you know a lot about that, right? Oh Oh, all right officer. It's okay. You're just mad because I got a lambo and you don't what's up You're You're just mad. Wait, i'm on my brother's account. I don't want to headshot anybody. I don't want to mess up his account All right, fine arrest me arrest me fine. Just do it. Ow. Hey, i'm not gonna i'm not even mad we stole our first Lamborghini, but guys, I want to steal even crazier cars. Okay, so far, we've stolen the first supercar, which is the Lamborghini. So now, it's time to steal the next supercar. And luckily, we ju",
+    "heard": "this oh yeah oh yeah this is how you drive a lambo this is how you do it okay officer watch out i'm trying to do donuts i know you know a lot about that right oh ow all right officer it's okay you're just mad because i got a lambo and you don't what's up you're you're just mad wait i'm on my brother's account i don't want to headshot anybody i don't want to mess up his account all right fine arrest me arrest me fine just do it ow hey i'm not gonna I'm not even mad. we stole our first Lamborghini, but guys, I want to steal even crazier cars. Okay, so far, we've stolen the first supercar, which is the Lamborghini. So now, it's time to steal the next supercar. And luckily, it literally just dro",
     "seen": {
-      "summary": "The streamer drives a white car, then a red sports car, before the character dies and a wasted screen appears.",
+      "summary": "The player drifts a white car on a city street before dying, followed by a respawn near a red sports car.",
       "events": [
-        "White car drifting on the road",
-        "Player character walking on sidewalk",
-        "Red sports car parked with player standing next to it",
-        "Wasted screen appearing"
+        "white car drifting on street",
+        "player character killed and 'wasted' screen appears",
+        "player character standing next to red sports car"
       ],
-      "action": 2,
+      "action": 3,
       "gameplay": true,
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
       "overall": 6.0,
-      "stop_scroll": 7,
+      "stop_scroll": 6,
       "payoff": 7,
-      "clarity": 8,
-      "reason": "Cop taunt in a stolen Lambo with the wasted screen actually on camera is a clean, self-explanatory payoff; the first seconds are mild talk but the Lambo, donut marks and police lights carry the hook. Solid, not a top-tier banger.",
-      "hook": "He taunted a cop, then got wasted",
-      "title": "Foltyn taunts a cop in a stolen Lambo, then gets wasted 💀",
+      "clarity": 7,
+      "reason": "The stolen Lambo drifting in front of a cruiser with stars up is a strong visual hook, and the taunt-then-wasted-then-'I'm not even mad' beat is a real payoff a stranger gets instantly. The first 3 s of dialogue is mumbly filler and Foltyn's clips have underperformed, so it's a solid but not certain 2K+ bet.",
+      "hook": "Flexed a stolen Lambo, then got wasted",
+      "title": "Foltyn taunts a cop about his Lambo, then gets wasted 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn does donuts in a white Lamborghini in front of police, taunts an officer, then surrenders and gets the wasted screen.",
-      "start": 10.6,
-      "end": 29.73,
+      "what_happens": "Foltyn does donuts in a white Lamborghini in front of police, taunts the officer about having a Lambo, then surrenders saying arrest me and gets the wasted screen. He reacts that he's not even mad.",
+      "start": 9.5,
+      "end": 28.01,
       "judged_by": "video:meta/muse-ember"
     }
   },
@@ -380,38 +379,41 @@
     "funny": 9.0,
     "quote": "He puts on glasses as a disguise thinking cops won't recognize him, walks calmly, then cops immediately tackle and arrest him - busted screen shows -$46 and -$25, losing all the money he robbed",
     "why": "The disguise plan fails instantly in the most absurd way, and his 'I'm not resisting, I'm just a girl!' reaction is the shareable payoff",
-    "found_at": "2026-12-29T23:33:56+00:00",
-    "status": "rendered",
+    "found_at": "2026-12-30T07:27:20+00:00",
+    "status": "rejected",
     "vscan": true,
-    "heard": "We're chilling. We're walking. Do the cops notice me? Okay, fine. Dang it, we're already getting arrested. We lost all our money we robbed. Dang it. I'm not resisting. I'm just a girl. All right, well, we got arrested. Guys, look at us. We lost $46. Dang it. But you know what? This time, I have a different plan. Okay, we need to find a store to rob. Because, guys, like I said, this town has luxury stores that that we might be able to get a lot of money from. So let's check out the map and let's rob fashion retailer. Oh my gosh, they probably have designer clothes there. We're gonna rob that store. All right, here we go. The store's right here. It is Nola and look at this. That's some nice cl",
+    "heard": "me we're chilling we're walking do the cops notice me okay fine dang it we're already getting arrested we we lost all our money we robbed dang it i'm not resisting i'm just a girl all right well we got arrested guys look at us we lost 46 dollars dang it but you know what this time i have a different plan okay we need to find a store to rob because guys like i said this town has luxury stores that we might be able to get a lot of money from so let's check out the map and let's rob fashion retailer. Oh my gosh. They probably have designer clothes there. We're going to rob that store. All right, here we go. The store's right here. It is called Nola. And look at this. That's some nice clothes ri",
     "seen": {
-      "summary": "The player character is detained by a police officer on a street before walking past a fashion store.",
+      "summary": "The player character is tackled by a police officer on the street, then seen walking and looking at a store window.",
       "events": [
-        "Police officer holds player character at gunpoint",
-        "Player character walks past a shop window",
-        "Map interface displays store information"
+        "Player character is tackled by a police officer",
+        "Player character is seen walking on the sidewalk",
+        "Player character looks at a store window display",
+        "Map screen shows location details"
       ],
       "action": 2,
       "gameplay": true,
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 7.0,
+      "overall": 8.0,
       "stop_scroll": 7,
       "payoff": 8,
-      "clarity": 9,
-      "reason": "The cut opens with a cop drawing on him and the question 'Do the cops notice me?', then the tackle and the 'I'm not resisting, I'm just a girl!' line land cleanly — funny and instantly readable with no context. The glasses disguise that makes it truly absurd isn't called out in the transcript and isn't clearly visible, but the busted screen and -$46 still deliver.",
-      "hook": "Asked if cops noticed, got tackled instantly",
-      "title": "Foltyn asked if cops noticed... then got tackled 😭",
+      "clarity": 8,
+      "reason": "Setup line 'do the cops notice me' plus a cop closing in on screen builds tension in the first seconds, and the tackle into 'I'm not resisting, I'm just a girl!' with the busted -$46 screen is an instant, self-explanatory laugh. Short, visual, no context needed.",
+      "hook": "He robbed $46. Cops tackled him",
+      "title": "Foltyn robbed $46 and the cops tackled him 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn walks calmly and asks if cops noticed him, then police tackle and arrest him. He loses the $46 he robbed and reacts, 'I'm not resisting, I'm just a girl!'",
-      "start": 0.8,
-      "end": 20.5,
+      "what_happens": "Foltyn is walking and wonders if cops notice him, then cops tackle and arrest him. He loses the $46 he robbed and reacts: 'I'm not resisting, I'm just a girl!'",
+      "start": 0.0,
+      "end": 20.25,
       "judged_by": "video:meta/muse-ember"
-    }
+    },
+    "rerun": true,
+    "reason": "vision review: Tackle/arrest is shown at ~10s, but 'robbed $46' is never shown - the robbery happened before the Short starts and is only talked about ('lost forty six dollars'); walking and dialogue do not show robbing. [HUD/weapon wheel covers the payoff] [failed: hook_matches, hud]"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -521,16 +523,17 @@
     "funny": 9.0,
     "quote": "He steals the Vivi's van with $740 of restaurant loot, police cars ram and chase him down the street, the van crashes and flips and he gets WASTED again.",
     "why": "Biggest payoff in the video: he finally gets rich, escapes in a getaway van, then immediately loses everything in a police crash - perfect broke-to-rich-to-broke Short arc with a shocked reaction.",
-    "found_at": "2026-12-29T23:33:56+00:00",
+    "found_at": "2026-12-30T07:27:20+00:00",
     "status": "rendered",
     "vscan": true,
-    "heard": "oh my gosh headshot headshot okay we have four stars already oh my gosh okay i need to figure out out a way we got 740 i'm not gonna lie that's good we need to figure out a way to get to an atm and put this money in there go go go go we gotta get that out of here oh my gosh now we have to escape the cops guys all right but hey i'm not gonna we did good we got 740 stolen oh no oh no my gosh oh my gosh that's a nice car right there hey sir i'm gonna need that Get back in the car, Bolton. Never mind, never mind, never mind. Drive! Drive! Alright. Bro, we went to rob rich NPCs. They're not rich, okay? We got 10, 20 bucks from them. Alright, yeah, that's gonna be it today. We failed terribly, and",
+    "heard": "oh my gosh headshot headshot okay we have four stars already oh my gosh okay i need to figure out out a way we got 740 i'm not gonna lie that's good we need to figure out a way to get to an atm and put this money in there go go go go we gotta get that out of here oh my gosh now we have to escape the cops guys all right but hey i'm not glad we did good we got 740 stolen oh no oh no oh my gosh oh my gosh that's a nice car right there hey sir i'm gonna need that get back in the car mind never mind never mind never mind drive drive drive bro we went to rob rich NPCs they're they're not rich okay we got 10 20 bucks from them alright yeah that's gonna be it today we failed terribly and we lost all",
     "seen": {
       "summary": "Streamer plays GTA 6 at night, driving a red van while being chased by police, leading to a crash.",
       "events": [
-        "Player drives a red van",
-        "Police car chases the van",
-        "Van crashes into a motorcycle"
+        "Player drives a red van through city streets",
+        "Police car chases the player",
+        "Player crashes into a motorcycle and another vehicle",
+        "Streamer reacts with thumbs up"
       ],
       "action": 3,
       "gameplay": true,
@@ -539,20 +542,21 @@
     "final": {
       "overall": 6.0,
       "stop_scroll": 6,
-      "payoff": 8,
+      "payoff": 7,
       "clarity": 7,
-      "reason": "The crash-and-flip with his shocked face is a real visual payoff and the frames confirm it's on screen, but the first 3 s are a muddled line over a police car tailing a van, and the crash only lands ~15 s in, so the setup runs long for a 20 s Short.",
-      "hook": "Foltyn's getaway van lasted 20 seconds",
-      "title": "Foltyn stole $740 and a van, then the cops flipped it 💀",
+      "reason": "Night police chase with $740 on the line and a real van-flip crash on screen at the end - clear and watchable, but the first 3 s is a panicked voice over a rear-view of a cop car rather than a strong tease, and the crash is a generic GTA beat rather than a character/comedy moment like the channel's 8K+ hits.",
+      "hook": "He stole $740, then the van flipped",
+      "title": "Foltyn stole $740 and the cops flipped his van 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn steals the Vivi's van with $740 from the restaurant and tries to escape the cops. Police cars ram the van down the street, it crashes and flips, and he gets wasted with a shocked reaction.",
+      "what_happens": "Foltyn tries to escape police with $740 stolen in a van, but police ram the van, it crashes and flips, and he gets wasted.",
       "start": 19.2,
-      "end": 39.36,
+      "end": 39.0,
       "judged_by": "video:meta/muse-ember"
-    }
+    },
+    "rerun": true
   },
   {
     "campaign_id": "foltyn-gta6",
