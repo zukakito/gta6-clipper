@@ -105,17 +105,17 @@
     "funny": 9.0,
     "quote": "Driving the stolen blue/orange #26 supercar at full speed on the highway, he clips traffic, launches into the air, flips end-over-end and lands destroyed on the exit ramp.",
     "why": "A pristine supercar he just stole is instantly totaled in a huge flip - the classic steal-it-then-wreck-it payoff strangers will rewatch.",
-    "found_at": "2026-12-30T07:27:20+00:00",
+    "found_at": "2026-12-30T07:46:55+00:00",
     "status": "rendered",
     "vscan": true,
     "heard": "Come on, we gotta make it to the next rich neighborhood Dang it. Oh my god, but our cars done. I can't even drive it. No Look at this. No All All right, I'm going to uber whatever come pick me up take me to where I want to go ready to steal the next supercar. No drivers nearby. What do you mean no driving nearby? Come pick me up! What? What are you talking about? Come pick me up, please. Oh my gosh. All right, tungstail car. Hey. Hey. I need this. Come here. I'm sorry. I I don't want to do this. shit!",
     "seen": {
-      "summary": "Player drives a sports car on a highway, crashes it, uses the in-game phone to book a replacement ride, and runs to the new vehicle.",
+      "summary": "Player drives a race car on a highway, crashes, uses the in-game phone to book a ride, and runs to a parked sedan.",
       "events": [
-        "Player drives a sports car on the highway",
+        "Player drives a race car on the highway",
         "Car crashes and is destroyed",
         "Player uses in-game phone to book a ride",
-        "Player character runs to a new car"
+        "Player character runs to a parked sedan"
       ],
       "action": 2,
       "gameplay": true,
@@ -123,20 +123,20 @@
     },
     "final": {
       "overall": 7.0,
-      "stop_scroll": 6,
-      "payoff": 8,
-      "clarity": 9,
-      "reason": "The flip and the wrecked-on-the-ramp shot are clearly on screen and his laugh sells it, so the payoff lands hard; but the first 3 s are just highway driving with a flat line, so the hook text has to carry the wait.",
-      "hook": "Foltyn totaled the supercar he just stole",
-      "title": "Foltyn stole a supercar and immediately wrecked it 💀",
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The flip is the first thing on screen (car airborne over the highway, then wrecked on the ramp) and his 'our car's done / I can't even drive it' sells the steal-it-then-total-it payoff, so it avoids the mistake that killed the earlier crash cut. It's a solid, clear moment but the reaction is thin and the wreck is already over by the time he talks, so it's a good-not-great bet.",
+      "hook": "Foltyn flipped the supercar he just stole",
+      "title": "Foltyn stole a supercar and totaled it instantly 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
     "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn is driving the blue/orange #26 supercar on the highway when it clips traffic, flips end-over-end and lands wrecked on the exit ramp. He laughs and says the car is done and he can't even drive it.",
-      "start": 0.0,
-      "end": 16.59,
+      "what_happens": "Foltyn is driving the stolen blue and orange #26 supercar on the highway when it clips traffic, flips end-over-end and lands wrecked on the exit ramp. He reacts that the car is done and he can't even drive it.",
+      "start": 5.4,
+      "end": 21.4,
       "judged_by": "video:meta/muse-ember"
     }
   },
@@ -379,41 +379,40 @@
     "funny": 9.0,
     "quote": "He puts on glasses as a disguise thinking cops won't recognize him, walks calmly, then cops immediately tackle and arrest him - busted screen shows -$46 and -$25, losing all the money he robbed",
     "why": "The disguise plan fails instantly in the most absurd way, and his 'I'm not resisting, I'm just a girl!' reaction is the shareable payoff",
-    "found_at": "2026-12-30T07:27:20+00:00",
+    "found_at": "2026-12-30T07:46:55+00:00",
     "status": "rejected",
     "vscan": true,
     "heard": "me we're chilling we're walking do the cops notice me okay fine dang it we're already getting arrested we we lost all our money we robbed dang it i'm not resisting i'm just a girl all right well we got arrested guys look at us we lost 46 dollars dang it but you know what this time i have a different plan okay we need to find a store to rob because guys like i said this town has luxury stores that we might be able to get a lot of money from so let's check out the map and let's rob fashion retailer. Oh my gosh. They probably have designer clothes there. We're going to rob that store. All right, here we go. The store's right here. It is called Nola. And look at this. That's some nice clothes ri",
     "seen": {
-      "summary": "The player character is tackled by a police officer on the street, then seen walking and looking at a store window.",
+      "summary": "The player character is tackled by a police officer on the street before walking past a clothing store.",
       "events": [
-        "Player character is tackled by a police officer",
-        "Player character is seen walking on the sidewalk",
-        "Player character looks at a store window display",
-        "Map screen shows location details"
+        "Player character is tackled to the ground by a police officer",
+        "Player character walks past a clothing store window",
+        "Map interface displays store information"
       ],
       "action": 2,
       "gameplay": true,
       "model": "qwen/qwen3.8-27b"
     },
     "final": {
-      "overall": 8.0,
+      "overall": 7.0,
       "stop_scroll": 7,
       "payoff": 8,
       "clarity": 8,
-      "reason": "Setup line 'do the cops notice me' plus a cop closing in on screen builds tension in the first seconds, and the tackle into 'I'm not resisting, I'm just a girl!' with the busted -$46 screen is an instant, self-explanatory laugh. Short, visual, no context needed.",
-      "hook": "He robbed $46. Cops tackled him",
-      "title": "Foltyn robbed $46 and the cops tackled him 💀",
+      "reason": "Opens on the tackle with the money already gone, and 'I'm not resisting, I'm just a girl!' is a genuinely quotable payoff with the -$46/-$25 HUD confirming the loss. Clear and short, though the disguise gag lands late in the cut.",
+      "hook": "He wore a disguise, cops tackled him",
+      "title": "Foltyn's disguise fooled nobody, then he lost it all 💀",
       "model": "deepseek/deepseek-v4.1-flash"
     },
+    "rerun": true,
     "judge": {
       "score": 8,
-      "what_happens": "Foltyn is walking and wonders if cops notice him, then cops tackle and arrest him. He loses the $46 he robbed and reacts: 'I'm not resisting, I'm just a girl!'",
-      "start": 0.0,
-      "end": 20.25,
+      "what_happens": "Foltyn walks in GTA 6 hoping cops don't notice him, but they arrest him and he loses the $46 he robbed. He protests 'I'm not resisting, I'm just a girl!' as the busted screen shows the money gone.",
+      "start": 6.6,
+      "end": 25.6,
       "judged_by": "video:meta/muse-ember"
     },
-    "rerun": true,
-    "reason": "vision review: Tackle/arrest is shown at ~10s, but 'robbed $46' is never shown - the robbery happened before the Short starts and is only talked about ('lost forty six dollars'); walking and dialogue do not show robbing. [HUD/weapon wheel covers the payoff] [failed: hook_matches, hud]"
+    "reason": "vision review: Tackle/arrest is seen at 3s and busted at 9s, but 'disguise' is not shown - character is just in normal hoodie/beanie/sunglasses with no disguise item or context, and 'lost it all'/$46 loss is not visibly shown on the busted screen, only talked about. Second half is just walking after respawn, so a "
   },
   {
     "campaign_id": "foltyn-gta6",
