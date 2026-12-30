@@ -2538,5 +2538,33 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-vp4a1l7kata_589.mp4",
+    "title": "@FoltynGaming3 Foltyn begged a GTA 6 whale to eat him and it ignored him 💀",
+    "posted_at": "2026-12-30T19:36:20+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Vp4a1L7KatA",
+    "vod_offset": 581.08,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1prkUfolHo4E1aUT4FNCjd5zbVISjQdtr",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-vp4a1l7kata_665.mp4",
+    "title": "@FoltynGaming3 Foltyn begged wolves to eat him, then shot one 😭",
+    "posted_at": "2026-12-30T19:43:29+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=Vp4a1L7KatA",
+    "vod_offset": 653.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1bLkttLz25FXhn2_ZSRd2_QYudLlnc9sH",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

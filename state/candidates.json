@@ -1959,5 +1959,268 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "vision review: Hook/title promise 'cops came' / 'cops on the way' but no police, wanted stars or escape are ever shown - cops are only talked about at 16s ('now you gotta escape the cops'). The clerk shot is also not clearly shown as a hit, with 'MISSED' captioned at 11s, so the main promised action is not seen. ["
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Vp4a1L7KatA",
+    "vod_url": "https://www.youtube.com/watch?v=Vp4a1L7KatA",
+    "vod_title": "Foltyn video Vp4a1L7KatA",
+    "t": 24.0,
+    "score": 9.0,
+    "win_start": 9.0,
+    "win_end": 49.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Character climbs down a dock ladder into swamp water, an alligator lunges, bites him and drags him under thrashing by the ladder with blood in the water until the wasted screen",
+    "why": "Instant brutal alligator mauling in GTA with Foltyn screaming - fast, graphic and shocking for a stranger",
+    "found_at": "2026-12-30T19:24:52+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "don't know which one it is not gonna lie but anyways let's jump on in and have a nice swim with with bob all right hey bob how's it going all right let's climb down and all right we're in he's coming he wants to take a bite of this caramel just kidding sorry oh my gosh bob can you do it nicely oh my gosh get off me get off me i ain't going down without a fight at least oh man always barreling me oh my gosh and uh all right nice we got eaten by an alligator okay so next animal we're gonna get eaten by is a shark, alright? And as you can see, we're already on the beach, and to get eaten by a shark, I'm pretty sure we just have to go all the way deep in in the ocean. So luckily, there's some je",
+    "seen": {
+      "summary": "Player walks on a dock, gets attacked by an alligator, dies, and then is seen walking on a beach.",
+      "events": [
+        "Player walks on a wooden dock",
+        "Player is attacked by an alligator in the water",
+        "Wasted screen appears",
+        "Player walks on a beach"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Reject despite strong setup and reaction because the payoff is a graphic alligator mauling with blood in the water, thrashing by the ladder and a red wasted screen, which violates the no graphic gore rule and campaign reviewers would reject it.",
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn climbs down a dock ladder into swamp water for a swim with Bob, an alligator attacks and drags him under, and he screams to get off before confirming he was eaten and wasted.",
+      "start": 5.6,
+      "end": 25.5,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Vp4a1L7KatA",
+    "vod_url": "https://www.youtube.com/watch?v=Vp4a1L7KatA",
+    "vod_title": "Foltyn video Vp4a1L7KatA",
+    "t": 143.0,
+    "score": 9.0,
+    "win_start": 105.0,
+    "win_end": 168.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "After stealing a boat to the deep ocean, character jumps in, a shark circles him underwater, then bites, shakes and drags him as blood fills the screen until wasted",
+    "why": "Tense underwater shark chase that finally pays off with a graphic bite - viewers stay to see if the shark gets him",
+    "found_at": "2026-12-30T19:24:52+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "At least this is the last thing we're looking at before we get eaten by a shark. You know, at least we're going to die in a beautiful spot. All right. So this should be good. Try this again. Come on. Where are sharks at? Oh, there's a shark right there. There's actually a shark right there. Oh, my gosh. Oh, my gosh. Oh, my gosh. Hey, buddy. You want a piece of this butt? Sorry. All right. Let's go. Let's go to him. Let's go to him. Oh, my gosh. Oh, my gosh. He just hit me. He just hit me. Okay. This This is actually scary. is actually scary. Come here. Come here. Come Come here. eat me. Bro, what's taking so long? Oh, wait, there's blood coming out. There's There's blood coming out. smells m",
+    "seen": {
+      "summary": "The player is attacked by a shark while swimming underwater, resulting in a 'Wasted' screen before respawning on a dock.",
+      "events": [
+        "Player swims underwater",
+        "Shark attacks and bites the player",
+        "Red 'Wasted' screen appears",
+        "Player respawns standing on a wooden dock"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Graphic gore: the shark bite shakes and drags the character while blood fills the screen until wasted, which breaks the campaign's no graphic gore rule. Rejecting is the safe choice despite the strong reaction.",
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn swims underwater begging a shark to eat him, the shark bites and drags him as blood fills the screen until he is wasted, and he reacts by calling it mission success.",
+      "start": 28.9,
+      "end": 48.4,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Vp4a1L7KatA",
+    "vod_url": "https://www.youtube.com/watch?v=Vp4a1L7KatA",
+    "vod_title": "Foltyn video Vp4a1L7KatA",
+    "t": 402.0,
+    "score": 9.0,
+    "win_start": 362.0,
+    "win_end": 427.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Foltyn finds a bear while trying to get eaten in GTA 6, but the bear turns and runs away from him. He chases it down a dirt road and through the woods, outrunning the bear, punches it repeatedly while",
+    "why": "Absurd reversal strangers share: a bear fleeing a human desperate to be eaten, and bears apparently won't eat you in GTA 6.",
+    "found_at": "2026-12-30T19:24:52+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "looking for you for hours. Guys, I'm not even kidding. I've I've been looking for the bear forever. It's 3 a.m. the morning. Eat me. Nah, I'm not letting you go. Punching you. What's up? He's just letting me beat him. him. Eat me! Do bears eat humans at GJ6? Come here! Nah, nah. You know what? If you don't want to eat me, I'm gonna eat you. Where you at? Where you at? What's up? What's up? This is my force now. You are not going going nowhere until you take a bite of this Yes, get angry. Get angry. He hit me down. Get angry, buddy. Come here. Eat me. Are you serious? Okay, well, I guess bears don't eat humans in GTA 6. Okay, so the next animal we're going to be getting eaten by is those bear",
+    "seen": {
+      "summary": "The player character runs through a forest, falls down with a pain graphic, and continues to a dry riverbed.",
+      "events": [
+        "Player character falls to the ground",
+        "Foot pain graphic overlay appears",
+        "Character runs along a dirt path",
+        "Character approaches a dry riverbed with animals"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 7,
+      "payoff": 6,
+      "clarity": 8,
+      "reason": "A man chasing a bear begging it to eat him, with the bear fleeing, is a genuinely absurd reversal and the on-screen action matches 'Come here. Eat me.' early, so the hook works. But the back half is a fresh setup (another group of bears at 10-19s) that cuts off before any payoff and bloats the cut to 20s, which drains watch time.",
+      "hook": "Foltyn wanted eaten. The bear ran.",
+      "title": "Foltyn asked a bear to eat him. It ran away 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn chases a bear through the woods in GTA 6, punching it and repeatedly telling it to eat him. The bear won't bite him, and he concludes bears don't eat humans in GTA 6.",
+      "start": 29.92,
+      "end": 49.48,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: He is heard saying 'eat me', but 'ran' is not shown: no bear is clearly visible running away, only dark blurry foliage in the woods and tiny distant animals in the field, so the hook/title payoff is not seen and the clip ends before the next bears are reached. [failed: hook_matches] [score 4 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Vp4a1L7KatA",
+    "vod_url": "https://www.youtube.com/watch?v=Vp4a1L7KatA",
+    "vod_title": "Foltyn video Vp4a1L7KatA",
+    "t": 589.0,
+    "score": 9.0,
+    "win_start": 574.0,
+    "win_end": 614.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Underwater in GTA 6 a massive whale swims right alongside Jason's tiny character while Foltyn begs it to take a bite, and the whale just ignores him and swims off",
+    "why": "Absurd scale mismatch and a funny failed challenge - he wants to be eaten by a whale and it won't do it",
+    "found_at": "2026-12-30T19:24:52+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "get eaten so I don't fail. Oh, am I spitting? Oh, whale right there. Whale right there. Whale right right there. Come here. Come here. Take a bite. Take a bite. I know you want a bite. Come on. Don't be shy. Okay. I guess. Okay. Whales don't eat humans. All right. Failed. But luckily since we're down here, let's get eaten by jellyfish. There's a bunch of jellyfish right here. So I know they want to eat me, right? Wait, do jellyfish eat humans or do they just sting them? I don't know. Look, the jellyfish are hurting me. The jellyfish are hurting me. This is perfect. This perfect keep thinking me yes they're basically eating me yeah okay we died all right all right guys so this next animal tha",
+    "seen": {
+      "summary": "The player character is swimming underwater, passing close to a large whale and a school of small fish.",
+      "events": [
+        "Player character swims underwater",
+        "Player swims past a large whale",
+        "Player swims through a school of small fish"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 6,
+      "clarity": 9,
+      "reason": "The massive whale next to Jason's tiny character stops the scroll immediately in a tight 13-second cut, though the whale simply swimming away makes the payoff more mildly funny than explosive.",
+      "hook": "Foltyn begged a whale, it ignored him",
+      "title": "Foltyn begged a GTA 6 whale to eat him and it ignored him 💀",
+      "model": "google/gemini-4-hydrogen"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Underwater in GTA 6, Foltyn spots a whale beside his character and begs it to take a bite. The whale swims off without biting, and he realizes whales don't eat humans, so the attempt fails.",
+      "start": 7.08,
+      "end": 20.28,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Vp4a1L7KatA",
+    "vod_url": "https://www.youtube.com/watch?v=Vp4a1L7KatA",
+    "vod_title": "Foltyn video Vp4a1L7KatA",
+    "t": 210.0,
+    "score": 8.0,
+    "win_start": 188.0,
+    "win_end": 235.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Character logs onto a computer inside a house, stands up and a giant crab lunges out of nowhere, knocks him to the floor and mauls him",
+    "why": "Absurd giant crab jumpscare in a normal house - completely unexpected monster attack",
+    "found_at": "2026-12-30T19:24:52+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "four? Dang it. Okay, that didn't work. Okay, I don't know why it's not letting me log onto the computer. Look, Look, I'm pressing triangle. I'm pressing it, but it's not working. So let me show you a video on what's supposed to happen. Okay, as you can see, you're supposed to be able to log onto the computer, right? And then you type in a code, and then once you leave the computer, the crab just starts eating you. See, look, he's on the computer, he leaves computer, and then watch this. Look at this. If this happened to me in real life, though, I'm punching him, I'm I'm crushing him, and I'm turning him a crab cake, alright? But, uh, Yeah. Alright, guys. So the next animal I want to try and ",
+    "seen": {
+      "summary": "The player character moves from an indoor office setting to walking through a forest.",
+      "events": [
+        "Character interacts with a computer terminal",
+        "Character walks through a room with a desk",
+        "Character walks through a wooded area"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The crab icon on the login screen plus 'once you leave the computer, the crab just starts eating you' sets up a promise, and the giant crab lunging out of a normal house at ~12 s is a genuine 'no way' visual that needs zero context. It's a strong absurd-monster clip, though the first seconds are mostly talk over a menu screen, so it's a solid bet rather than a guaranteed blowup.",
+      "hook": "He logged off. A giant crab attacked",
+      "title": "Foltyn logged off the computer and a giant crab attacked him 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn can't log onto the computer, so he shows a video of logging on and typing a code. Once the character leaves the computer, a crab attacks and knocks him down, and Foltyn jokes he would turn it into a crab cake.",
+      "start": 9.6,
+      "end": 27.3,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Crab attack/eating payoff is seen at the end, but 3-10s is a full computer login/menu screen (login, grocery list, spreadsheet) instead of gameplay, so gta_gameplay fails and the long exposition lowers enjoyment. [HUD/weapon wheel in the first 2 s] [failed: gta_gameplay, hud] [score 4 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:Vp4a1L7KatA",
+    "vod_url": "https://www.youtube.com/watch?v=Vp4a1L7KatA",
+    "vod_title": "Foltyn video Vp4a1L7KatA",
+    "t": 665.0,
+    "score": 8.0,
+    "win_start": 625.0,
+    "win_end": 690.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "A pack of wolves ignores and runs from him as he chases them to a river, he gives up and shoots one, then immediately feels guilty in black-and-white",
+    "why": "Funny fail turned dark - the animals won't eat him so he shoots one and instantly regrets it with a genuine guilt reaction",
+    "found_at": "2026-12-30T19:24:52+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Okay, but yeah, we're gonna try and get them to eat us. So come on, let's just walk towards them. Hopefully they're aggressive. Like I said, guys, I want the animals to eat us. No, don't run away. Bro, we're trying to get eaten by every animal. Why do these wolves not want to eat me? What the? Did they just disappear? Oh my gosh, Jason, what is wrong with you? Animals are running away from you. Okay, the wolves are still right here. Hold on, let's try and chase them a little bit. They're in the water. Come here, eat me. Right there, right there, right there. Eat me, please eat me. I'm literally right behind him. Okay, look. I'm right on him. Buddy. Okay. I'm sorry. I'm I'm sorry. sorry. You ",
+    "seen": {
+      "summary": "A character in a floral shirt walks through a rocky river area, briefly aiming a weapon before moving along a path.",
+      "events": [
+        "Character walks across large rocks",
+        "Character aims a weapon at the water",
+        "Character walks along a dirt path"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The 'eat me, please eat me' chase is a genuinely odd, curiosity-building open and the shoot-then-instantly-regret beat lands on screen inside the cut. It's a real moment with a dark twist, though the payoff is guilt rather than a big laugh, so it's a solid bet rather than a guaranteed banger.",
+      "hook": "Wolves wouldn't eat him, so he shot",
+      "title": "Foltyn begged wolves to eat him, then shot one 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn chases wolves to the river begging them to eat him, but they keep running away. He shoots one, then immediately apologizes and says he regrets doing it.",
+      "start": 28.0,
+      "end": 46.12,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]
