@@ -2482,5 +2482,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-yennyutw3v8_898.mp4",
+    "title": "@FoltynGaming3 Cop walks past a beating, so Foltyn beats him up instead 😭",
+    "posted_at": "2026-12-30T12:04:08+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_offset": 890.8,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1h4caMQq5wg7eD_pu6BfJL2F9cDTBGyGJ",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

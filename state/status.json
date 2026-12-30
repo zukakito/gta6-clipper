@@ -1,8 +1,8 @@
 {
   "scout": {
-    "checked_at": "2026-12-30T05:11:43+00:00",
-    "new": 0,
-    "known": 511,
+    "checked_at": "2026-12-30T11:47:59+00:00",
+    "new": 2,
+    "known": 513,
     "youtube_open": 221,
     "needs_review": [
       "Jack [GTA LOGO]",
@@ -121,10 +121,10 @@
       "DiamondzCartel"
     ]
   },
-  "last_scout": "2026-12-30T05:11:43+00:00",
-  "last_run": "2026-12-30T05:30:07+00:00",
-  "run_seconds": 1106,
-  "made_this_run": 6,
+  "last_scout": "2026-12-30T11:47:59+00:00",
+  "last_run": "2026-12-30T12:19:51+00:00",
+  "run_seconds": 1987,
+  "made_this_run": 1,
   "publisher": "dry_run",
   "enabled_campaigns": [
     "foltyn-gta6"
@@ -141,6 +141,6 @@
   "rerun_made": 1,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
   "rescan_audio_fail_v1": "2026-12-01T11:37:28+00:00",
-  "last_inbox": "2026-12-30T05:30:07+00:00",
-  "inbox_made": 6
+  "last_inbox": "2026-12-30T12:19:51+00:00",
+  "inbox_made": 1
 }

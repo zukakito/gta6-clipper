@@ -1213,5 +1213,421 @@
       "end": 35.66,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "Foltyn video YeNnYuTw3v8",
+    "t": 66.0,
+    "score": 9.0,
+    "win_start": 51.0,
+    "win_end": 91.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "While Foltyn watches on foot, police in the street suddenly shoot a suspect dead in front of him",
+    "why": "Strangers expect cops to follow traffic rules, not execute a suspect on camera - the sudden shot and his shocked reaction is the hook",
+    "found_at": "2026-12-30T11:55:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Maybe they won't recognize me. All right. Oh my gosh. What are they doing over here? Oh, what are they doing? Oh my gosh. What is happening over here? What the heck? What? Oh, is he going to fly? Oh, they shot him. Oh my gosh. All right. Wait, why is this guy looking at me? Why Why is this girl looking at me? Okay, I'll walk away. walk away. I'm sorry. I'm sorry. But guys, we're not actually going to walk away. We're going to keep watching. Okay, we're going to keep watching. I want to see where these cops go. What What do they do? going to watch from right here. Dispatch, suspect is in custody Okay, so they're getting in their cars right now Where are they going? Hey, that's the suspect? Yo",
+    "seen": {
+      "summary": "A player character in military-style clothing walks through a suburban street at dusk while a police car is parked nearby.",
+      "events": [
+        "Police car with flashing lights is present",
+        "Player character walks near a white SUV",
+        "NPCs standing in the street"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "First 3s open on an armed police standoff with Foltyn asking what's happening, then the shots land on screen and the cops turn toward him - a real on-camera event with a genuine reaction, no context needed. Slightly held back by the grab itself sitting at the very end of the 20s cut.",
+      "hook": "Police shot a suspect, then grabbed Foltyn",
+      "title": "Foltyn watched a suspect get shot, then the cops came for him 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn decides to keep watching after the police stop, hears dispatch say the suspect is in custody, then officers ask if he's the suspect and grab him while he protests it's not him.",
+      "start": 3.42,
+      "end": 22.93,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook promises 'grabbed Foltyn' but that is never shown. An officer only walks up and looks at Foltyn at 12-16s and the Short cuts off mid-sentence at 17s before any grab, question, or protest. The shooting is only implied by a white flash/suspect falling and the streamer shouting, and the promised p"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "Foltyn video YeNnYuTw3v8",
+    "t": 335.0,
+    "score": 9.0,
+    "win_start": 320.0,
+    "win_end": 360.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "The police car Foltyn is following in the hood runs straight over a dog in the street and keeps driving without stopping.",
+    "why": "A cop killing a dog and not stopping is shocking, absurd and instantly shareable, with Foltyn's horrified L cop reaction.",
+    "found_at": "2026-12-30T11:55:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "W officer. Okay. Hopefully we get into some real action with this cop right here. Oh, we're in the hood hood right now. Look, we are in the hood right now. When you see people post it up like that, in the hood. Like look at everybody at that corner store right there. This is the hood. So this cop is definitely going to some action right now. Oh yes. I'm ready. I'm ready. Oh, he just ran over a dog. He ran over a dog. Oh my gosh. Officer, bro. Oh my gosh. L cop. He didn't even stop to help the dog. Oh my gosh. All right. We're going to keep following this guy. Nah, he needs to go to jail, bro. He needs to go to prison, actually. Oh, wait, where are we going? Where are we going? Why are we tak",
+    "seen": {
+      "summary": "The player drives a white sedan through a sunny urban neighborhood, passing a police car and other traffic at an intersection.",
+      "events": [
+        "Player drives white sedan through an intersection",
+        "Player passes a police car and other traffic",
+        "Player continues driving down a residential street"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "The dog hit is confirmed by his own reaction ('Oh, he just ran over a dog') and the cop car staying on screen, and a cop mowing down a dog and driving off is a genuine 'no way' moment; the first 3 s are just 'we're in the hood' talk, so the hook text has to carry the scroll-stop.",
+      "hook": "Cop ran over a dog, kept driving",
+      "title": "Foltyn watched a cop run over a dog and keep driving 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn follows a cop expecting action, then the cop runs over a dog and keeps driving without stopping. Foltyn reacts in horror, calls him an L cop and says he needs to go to prison.",
+      "start": 4.2,
+      "end": 22.87,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: The dog being run over is never seen - only cars driving and the streamer saying 'he just ran over a dog'. No dog is visible being hit in the gameplay, so the main action in the hook/title is only talked about, not shown. [failed: hook_matches] [score 3 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "Foltyn video YeNnYuTw3v8",
+    "t": 898.0,
+    "score": 9.0,
+    "win_start": 874.0,
+    "win_end": 923.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Behind a chain-link fence two NPCs are beating up a third man on the ground while a police officer walks straight past them and keeps walking, doing nothing",
+    "why": "The cop ignoring a violent beating right in front of him is absurd and infuriating - Foltyn screaming 'officer he's getting jumped' makes it a perfect shareable worst-cop clip",
+    "found_at": "2026-12-30T11:55:22+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "fighting officer go do something officer officer he's getting jumped right there officer he's getting getting jumped right there oh my gosh finally finally finally officer officer he's getting jumped right there oh my gosh there's a guy literally getting jumped right here guys look they beat him up and the the cop just walked past that's it that's it nah nah you deserve this you deserve this. I'm not gonna lie. Come on. Yeah. Yeah. You deserve it. You did nothing. You just walked around all day. You didn't do your job. Don't worry. I'll save him. If you don't want to be a cop, I will. Hey, guys. That was not good. That was not good at all. Hey. Yeah, that was not Bop. Bop. Bop. Bop. Bop. The",
+    "seen": {
+      "summary": "The player character engages in a shootout, shooting at a red car and holding a hostage at gunpoint on a city street.",
+      "events": [
+        "Player character shoots at a red car",
+        "Player character holds a hostage at gunpoint",
+        "Player character walks on a sidewalk"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The fence beating and the cop strolling past are on screen in the first seconds while Foltyn calls it out, then he does the worst-cop thing himself and beats the officer down (frames confirm the cop on the ground with 'It's all over'). Clear setup, real 'no way' twist, and it matches the shareable worst-cop flavor that pulls views.",
+      "hook": "Cop ignores beating, Foltyn beats the cop",
+      "title": "Cop walks past a beating, so Foltyn beats him up instead 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn watches a cop walk past a man getting jumped behind a fence and calls him out for not doing his job. He then attacks the officer himself and says if the officer doesn't want to be a cop, he will.",
+      "start": 16.8,
+      "end": 35.9,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "Foltyn video YeNnYuTw3v8",
+    "t": 234.0,
+    "score": 8.0,
+    "win_start": 216.0,
+    "win_end": 263.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "The cop he is following drives crazy, crashes and gets out in the road, then arrests Foltyn for being in the car accident",
+    "why": "He gets busted for an accident he did not cause and rants that it is apparently illegal to crash - unfair, absurd payoff",
+    "found_at": "2026-12-30T11:55:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "watch out for that tractor trailer let's keep on following him so far we haven't gotten any real action action the only action we got is him driving a little bit crazy oh what are those cars doing oh my gosh oh wait the cop got out wait why do we have a star before i put you on the ground and then make you leave okay i'm sorry look what look at how he's walking up to me bro he's walking like he's a gangster that's it i'm bringing you in what what did i do my gosh. Okay, fine. Arrest me, bro. Arrest me. Surrender. I surrender. Arrest me, bro. Oh my gosh. These stupid cops. I got in a car accident and they arrest me? Like, what? I didn't know it was illegal to get in a car accident. Alright, g",
+    "seen": {
+      "summary": "The player drives a yellow pickup truck through city traffic while streamers react in their webcams.",
+      "events": [
+        "Player drives a yellow pickup truck",
+        "A pedestrian is visible walking in the road",
+        "A 'doge' meme overlay appears",
+        "Streamers' webcam feeds are shown"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 6,
+      "clarity": 7,
+      "reason": "The cop walking up in the road and the 'what did I do' arrest rant is a real absurd beat and the webcam face sells it, but the crash itself is only half-visible (a van cutting lanes) so the setup leans on the text; solid mid-tier, not a lock for 2K+.",
+      "hook": "Cop crashes, then arrests Foltyn for it",
+      "title": "Foltyn got arrested for an accident he didn't cause 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is brought in by a cop after a car accident and surrenders while ranting that he did not know getting in an accident was illegal.",
+      "start": 6.0,
+      "end": 26.15,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: No crash or arrest is shown - only driving in traffic and a cop NPC walking toward the truck. The words 'crashes' and 'arrests' are never seen on screen, so the hook/title payoff is missing. [failed: hook_matches] [score 3 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "Foltyn video YeNnYuTw3v8",
+    "t": 526.0,
+    "score": 8.0,
+    "win_start": 511.0,
+    "win_end": 551.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "While stalking the cops on foot at an intersection, Foltyn spots two dead bodies on the sidewalk and realizes there was a shootout.",
+    "why": "After minutes of the cop doing nothing, a sudden dead-body shootout reveal is a crazy payoff strangers will rewatch.",
+    "found_at": "2026-12-30T11:55:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "I can't believe we found our first crime. Oh my gosh. Look, there's two people dead right there. There was a shootout Oh, wait, where are they going? Where are they going? Oh, they're running to the cars. Okay, me too. Me too. Me too Let's Let's get my car and follow one of them. Okay, my car's parked over here Wait, should I follow this cop? I'm actually gonna follow this cop. We're gonna follow this cop. See where he goes Oh my gosh, finally. Okay, we don't have to follow a cop on a car. We can follow a cop on our foot W where you going officer? He's probably gonna go get some donuts. He is big. I'm not gonna lie See, if you don't know where dunkin donuts is at we can follow this guy. All ",
+    "seen": {
+      "summary": "A player character in military-style clothing runs and walks through an urban environment while a streamer reacts in a webcam overlay.",
+      "events": [
+        "Player character runs across a street",
+        "Player character walks along a sidewalk",
+        "Player character crouches near a storefront",
+        "Meme image of a man appears in the corner",
+        "Subtitle text 'you're messing with!' appears"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Scout timing does not match transcript/video: dead bodies are mentioned at 2.6s, not around 15s where he is just walking behind the cop. The clip is mostly idle walking following a cop who does nothing, with no clear setup-payoff within 20s and bodies not clearly shown, so stranger interest is below threshold.",
+    "judge": {
+      "score": 6,
+      "what_happens": "Foltyn says he found his first crime with two dead people after a shootout, then decides to follow a cop on foot. The rest of the window is him walking behind the cop who does nothing, with no clear payoff.",
+      "start": 0.5,
+      "end": 18.1,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "Foltyn video YeNnYuTw3v8",
+    "t": 978.0,
+    "score": 8.0,
+    "win_start": 961.0,
+    "win_end": 1003.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "A police officer NPC Foltyn is following walks straight through a car as if it isn't there",
+    "why": "Pure physics glitch - cop ghosting through a vehicle is the kind of absurd GTA moment strangers rewatch and share",
+    "found_at": "2026-12-30T11:55:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "here. So let's drive over here. Oh no. Hopefully this cop is coming after me. What if I follow the cop cop going after me? Let me follow him actually. Hey officer, you're looking for me. Where's he at? he at? Where's he at? Yeah. I want to see where he goes. What's he doing? Officer. Oh my gosh. That cop literally just went through that car. Okay. Let's keep following this cop. Oh my gosh. Look, do they know I'm here? Okay. I'll keep it moving. I'll keep it moving. I'll keep keep it moving. All right. I'm going to drive away, but not really. Oh, I'm going to get out here. I'm gonna watch from back here. What do they do? Those Those are the people I shot! Those are the people I shot. Alright,",
+    "seen": {
+      "summary": "The player drives a sedan through a sunny suburban neighborhood, passing a pedestrian standing near a wall.",
+      "events": [
+        "Player drives a beige sedan down a residential street",
+        "A pedestrian NPC stands near a graffiti-covered wall",
+        "Subtitle text 'Hey! Get your asses out here!' appears"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "Real physics glitch with an honest live reaction (\"that cop literally just went through that car\"), the same family of moment as the 2.4K bridge clip. Risk: the ghosting happens at distance in a wide shot, so the visual is small and the payoff leans on his line to land it.",
+      "hook": "The cop walked straight through the car",
+      "title": "Foltyn followed a cop who walked through a car 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn decides to follow the cop who was coming after him to see where he goes. The cop walks straight through a car, and Foltyn reacts in disbelief.",
+      "start": 7.28,
+      "end": 23.57,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: The hook's main action - a cop walking straight through a car - is never clearly seen. Only a distant police car driving in an alley is visible and the streamer talks about a cop going through a car, but no cop on foot clipping through a car is shown, so a stranger cannot see the promised glitch and"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "Foltyn video YeNnYuTw3v8",
+    "t": 436.0,
+    "score": 7.0,
+    "win_start": 421.0,
+    "win_end": 461.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "After Foltyn praises the cop for stopping at a yellow light, the cop runs a red light and Foltyn yells he cannot drive.",
+    "why": "The ironic reversal from W officer to running a red light is a short, funny, self-contained clip.",
+    "found_at": "2026-12-30T11:55:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Oh, wait. No, he's gonna take a left, actually. Okay. Okay, we gotta check. Does he still have his gun out? Let's see. No, he doesn't. He looks so paranoid. Like, he looks like he's looking for something, but he hasn't found it yet. Okay, Okay, what if I honk at this cop? he gonna get mad? We're gonna test it out. He's running the red light! What? What? my gosh! Oh, my gosh! He cannot drive. Okay, the next red light, we're gonna honk at him and see what he does. Oh! Oh, finally some action! Finally some action! Yes! Never mind! We're We're not honking at him! my gosh. Oh my gosh. Let's go. We're on a police chase. We're on a police chase. What's he doing? What's he doing? Wait, where are you",
+    "seen": {
+      "summary": "The player drives a white sedan through a city street, encounters a police car, and opens the photo studio menu.",
+      "events": [
+        "Player drives a white sedan",
+        "Police car appears on the street",
+        "Photo Studio menu is opened",
+        "Laughing dog meme overlay appears"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The honk-at-a-cop setup plus the cop immediately running the red light is a clean, self-contained ironic beat a stranger gets instantly. It's held back by a flat, blurry pause-menu first frame and a payoff that's mostly carried by his reaction rather than a big on-screen visual.",
+      "hook": "Cop runs red light after Foltyn honks",
+      "title": "Foltyn honked at a cop and the cop ran the red light 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn says he wants to honk at a cop to see if he gets mad, then the cop runs a red light and Foltyn says he cannot drive.",
+      "start": 5.9,
+      "end": 22.8,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Cop running the red light is seen at ~8s, but 'honks/honked' is never shown or heard - Foltyn only talks about honking ('what if I honk... we're gonna test it out' and later 'the next red light, we're gonna honk'), so the hook/title causal claim is not supported. [failed: hook_matches] [score 5 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "Foltyn video YeNnYuTw3v8",
+    "t": 669.0,
+    "score": 7.0,
+    "win_start": 654.0,
+    "win_end": 694.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He finds a dead bird on the sidewalk, picks it up, considers throwing it at the two cops he's following, then drops it because he's scared they'll arrest him for it",
+    "why": "Absurd GTA 6 interaction - picking up a dead bird is weird and visual, and his paranoid 'what if I threw it at the cops?' reaction is instantly funny and shareable",
+    "found_at": "2026-12-30T11:55:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "to pick up a dead bird, right? What if I threw it at the cops? Okay, I'm not gonna do that. Okay, we're we're just gonna, we're just gonna drop it. I don't want to mess this up, okay? Okay, yeah, it right there because I don't want these cops to arrest me for throwing an animal. These cops are pouring! Do something! Oh, wait, why'd they stop? Why'd they stop? Where's it going? Where's Where's it going? Where's it going? What? Hey, what are you guys doing? I'm not gonna lie, I thought they're gonna arrest me right there. I got scared. Bro, if they don't do something soon, I'm just gonna shoot them. I'm not gonna lie. I'm gonna bring the action to myself. So, wait, if i walk next to them will ",
+    "seen": {
+      "summary": "A player character in a green shirt and camo pants walks along a city sidewalk and approaches a group of police officers.",
+      "events": [
+        "Player character walks down a sidewalk",
+        "Player approaches two police officers",
+        "Meme images of a laughing man appear as overlays"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 8,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "Absurd, visual GTA premise with a paranoid rant and a quick cop reaction, but the dead bird may not be obvious in the opening frames and Foltyn's clip history is weak; good, not a lock for 2K.",
+      "hook": "Almost threw a dead bird at cops",
+      "title": "Foltyn almost threw a dead bird at cops 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn picks up a dead bird in GTA 6 and jokes about throwing it at two cops he's following. He drops it instead because he's scared they'll arrest him for throwing an animal.",
+      "start": 8.4,
+      "end": 20.79,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: No dead bird is ever seen, picked up or thrown in the Short; Foltyn only walks behind two cops while talking about not wanting to be arrested for throwing an animal, so the hook's main action is talked about but not shown. [failed: hook_matches] [score 3 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:YeNnYuTw3v8",
+    "vod_url": "https://www.youtube.com/watch?v=YeNnYuTw3v8",
+    "vod_title": "Foltyn video YeNnYuTw3v8",
+    "t": 1078.0,
+    "score": 7.0,
+    "win_start": 1054.0,
+    "win_end": 1103.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "After following cops who do nothing for minutes, Foltyn snaps and shoots and beats down multiple cops and bystanders in the street, leaving bodies by a police car",
+    "why": "Frustration payoff to the whole worst-cops premise - the rampage is the crazy on-screen explosion viewers wait for",
+    "found_at": "2026-12-30T11:55:22+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Okay, let's watch from up here. What are the cops doing from up here? Where are the cops at? I see the paramedics. I don't even see any more cops. Oh, there's a cop right there. A cop right there. Oh, he's looking at me. He's looking at me. Get out of here. Wipe it out. Diffuse. Okay, let's walk away. Let's walk away. Let's walk away. If I stay right here, I think it's fine. He's still staring at me. He's still staring at me. Bop. That's right. Respect the badge. Now leave me alone. Leave me alone. I'm not even doing nothing to you. Bro, I'm done with this. I'm done with this. I'm done with this yeah, hey, hey, hey sorry you guys are done too the cops just made me mad sorry I'm going crazy n",
+    "seen": {
+      "summary": "The player character is involved in a street confrontation, aiming a weapon at civilians while police are present.",
+      "events": [
+        "Player character aims a pistol at a prone civilian",
+        "Police officer stands over a body on the ground",
+        "Player character moves through a street with a police car"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "The hook text states the turn, the on-screen rampage pays it off, but the first seconds are just walking away and the payoff comes late.",
+      "hook": "Cops ignored him, so Foltyn started shooting",
+      "title": "Cops ignored Foltyn, so he started shooting 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tells a cop to leave him alone, says he's done with this, then shoots people in the street. He apologizes, saying the cops made him mad and he followed them to see what they do, but they do nothing.",
+      "start": 12.18,
+      "end": 31.88,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook says 'ignored' but the cop is staring at him throughout ('He's still staring at me', 'Respect the badge, leave me alone') - the opposite of ignored - and he shoots civilians, not cops. Shooting is not clearly shown, only brief aiming in the final 2 seconds before the clip cuts off mid-apology ("
   }
 ]
