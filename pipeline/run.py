@@ -518,7 +518,7 @@ def produce(cfg: dict, candidates: list[dict], posted: list[dict], deadline: flo
                                           setup=meta.get("setup_line") or "", ending=meta.get("end_line") or "",
                                           blur_subs=bool(clip_cfg.get("blur_game_subs", True)),
                                           headline=bool(ccfg.get("headline_bar")), streamer=curate.streamer_name(c),
-                                          drop_spans=meta.get("drop_spans"))
+                                          drop_spans=meta.get("drop_spans"), clean=bool(ccfg.get("clean_layout")))
                 rv = review.review_clip(out, meta, words, curate.streamer_name(c), cfg.get("review", {}))
                 fix = None
                 wording_only = (rv.get("verdict") == "reject" and rv.get("hook_matches") is False

@@ -50,7 +50,8 @@ clipping:
   # 7 Dec test plan (doc "GTA 6 Clipping: Test Plan & Golden-Period Publish Rules"): draft rules on by default,
   # and one A/B test at a time. Each finished clip takes the variant with fewer clips so far (state/abtest.json);
   # the variant's keys override the clipping settings above for that clip.
-  headline_bar: true               # draft rule 4: the hook stays in a black band above the facecam (split layout)
+  headline_bar: false              # 30 Dec (owner "yes"): replaced by the white label on the seam (clean_layout)
+  clean_layout: true               # 30 Dec: tight webcam crop, no blue border, 60 fps, brighter picture, short opening zoom + flash
   cold_open: false                 # owner, 12 Dec: the 1.6 s payoff teaser spoiled the clip in its first second
   title_tag_first: true            # draft rule 5: "@FoltynFamily Foltyn did X in GTA 6" - campaign tag leads the title
   # Length A/B (8-12 s vs 18-25 s) ended 12 Dec (owner "yes"): A 1 post / 1 view, B 2 posts / 263 + 1.1K; competitors'

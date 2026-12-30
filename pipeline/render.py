@@ -189,7 +189,7 @@ def detect_facecam(src: Path, start: float, end: float) -> tuple[int, int, int, 
     return bx, by, bw, bh
 
 
-def detect_border_cam(src, start, end, color="cyan"):
+def detect_border_cam(src, start, end, color="cyan", raw=False):
     """Find a webcam drawn inside a coloured frame (Foltyn: bright cyan border, top-left). Returns the crop box for
     the top panel (same shape rules as detect_facecam) or None. 5 Dec: his cam is small (~23% of the width), so the
     face detector called it "too small to split" and those clips lost the webcam."""
@@ -238,11 +238,84 @@ def detect_border_cam(src, start, end, color="cyan"):
     if looked < 4 or len(boxes) < 0.5 * looked:
         return None
     x, y, w, h = (int(np.median([b[k] for b in boxes])) for k in range(4))
+    if raw:      # the frame itself, border included, plus the widest area it covers (he resizes the cam mid-clip)
+        L = min(b[0] for b in boxes)
+        T = min(b[1] for b in boxes)
+        return x, y, w, h, L, T, max(b[0] + b[2] for b in boxes) - L, max(b[1] + b[3] for b in boxes) - T
     bw = min(W0, max(w, int(W0 * 0.30)))          # same look as the clips the owner approved (min 30% of the width)
     bh = min(H0, int(bw * 640 / 1080))
     bx = max(0, min(W0 - bw, int(x + w / 2 - bw / 2)))
     by = max(0, min(H0 - bh, int(y + h / 2 - bh / 2)))
     return bx, by, bw, bh
+
+
+# 30 Dec "clean" layout (owner "yes" to the mock-up, docs/editing-study-2026-12-30.md in the workspace): the webcam is
+# cropped inside its coloured frame so the face fills the top panel, the gameplay crop starts beside the webcam and ends
+# above the game's subtitle strip, the headline is a white label on the seam, captions sit just under it.
+CAM_H = 720
+LABEL_SIZE = 56
+CLEAN_CAP_Y = 910
+
+
+def _even(v: float) -> int:
+    return int(v) // 2 * 2
+
+
+def clean_boxes(size: tuple[int, int], cam: tuple) -> tuple[tuple, tuple]:
+    """(webcam crop, gameplay crop) in source pixels for a webcam frame `cam` (border included) in a corner."""
+    W0, H0 = size
+    x, y, w, h = cam[:4]
+    kx, ky, kw, kh = cam[4:8] if len(cam) >= 8 else cam[:4]
+    ix, iy = int(0.018 * W0), int(0.026 * H0)      # his ragged border: ~17-24 px of 1600 wide
+    ax, ay, aw, ah = x + ix, y + iy, w - 2 * ix, h - 2 * iy
+    cw = min(aw, ah * W / CAM_H)
+    ch = cw * CAM_H / W
+    cam_crop = (_even(ax + (aw - cw) / 2), _even(ay + (ah - ch) * 0.15), _even(cw), _even(ch))
+    gh = (SUBS_BOX[1] - 0.06) * H0                 # stop above the subtitles (his own coloured ones sit a bit higher), so nothing needs blurring
+    gw = gh * W / (H - CAM_H)
+    gx = (W0 - gw) / 2
+    if y < H0 / 2:                                 # webcam at the top: keep it out of the gameplay panel
+        gx = max(gx, kx + kw + 0.006 * W0) if x < W0 / 2 else min(gx, kx - gw - 0.006 * W0)
+    gx = max(0, min(W0 - gw, gx))
+    return cam_crop, (_even(gx), 0, _even(gw), _even(gh))
+
+
+def label_text(text: str, streamer: str = "") -> str:
+    """Seam label: sentence case, its strongest word in red capitals."""
+    t = _clean(text)
+    pick = ""
+    weak = {"tried", "trying", "asked", "instantly", "noticed", "getting", "gets", "went", "then", "just", "seconds"}
+    for w in sorted(re.findall(r"[A-Za-z][A-Za-z']{3,}", t), key=len, reverse=True):
+        if w.lower() not in _STOP | weak and w.lower() != streamer.lower():
+            pick = w
+            break
+    if pick:
+        t = re.sub(rf"\b{re.escape(pick)}\b", lambda m: "{\\c&H002A20E0&}" + m.group(0).upper() + "{\\c&H00111111&}", t, count=1)
+    return t
+
+
+def _filter_clean(cam: tuple, game: tuple, ass_path: Path, trim: str, fps: int) -> str:
+    fontsdir = f":fontsdir={FONTS}" if FONTS.exists() else ""
+    c, g = (f"crop={b[2]}:{b[3]}:{b[0]}:{b[1]}" for b in (cam, game))
+    look = "eq=gamma=1.10:saturation=1.15:contrast=1.04"
+    # opening: a quick zoom-out with a short flash of light over the first 0.35 s (8 of the 10 top Foltyn Shorts open with one)
+    z = "(1+0.10*max(0\\,1-t/0.35))"
+    return (f"[0:v]{trim}fps={fps},split=2[a][b];"
+            f"[a]{c},scale={W}:{CAM_H}:flags=lanczos,setsar=1,unsharp=5:5:0.5[top];"
+            f"[b]{g},scale={W}:{H - CAM_H}:flags=lanczos,setsar=1[bot];"
+            f"[top][bot]vstack=inputs=2,{look},"
+            f"scale=w='trunc({W}*{z}/2)*2':h='trunc({H}*{z}/2)*2':eval=frame,crop={W}:{H},"
+            f"eq=brightness='0.30*max(0\\,1-t/0.25)':eval=frame,ass={ass_path}{fontsdir}[v]")
+
+
+def _probe_fps(src: Path) -> int:
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=avg_frame_rate",
+                        "-of", "csv=p=0", str(src)], capture_output=True, text=True, timeout=60)
+    try:
+        a, b = r.stdout.strip().split("\n")[0].strip(",").split("/")
+        return 60 if float(a) / float(b) > 45 else 30
+    except (ValueError, ZeroDivisionError):
+        return 30
 
 
 def _probe_size(src: Path) -> tuple[int, int]:
@@ -351,7 +424,7 @@ def headline_text(text: str, streamer: str = "") -> str:
 
 def build_ass(words: list[dict], clip_start: float, clip_end: float, hook: str, tag: str,
               disclosure: bool, vertical: bool = True, split: bool = False, setup: str = "", ending: str = "",
-              quiet: tuple[float, float] | None = None, headline: str = "", band: int = 0) -> str:
+              quiet: tuple[float, float] | None = None, headline: str = "", band: int = 0, label: str = "") -> str:
     """quiet: a stretch of the clip reused as the cold-open teaser; the setup/end lines skip it, because the teaser
     draws the hook in the same place and the two texts would overlap (30 Nov Boeshi clip).
     headline + band (split layout only): the hook stays on screen the whole clip in a black band of `band` px at the
@@ -361,6 +434,8 @@ def build_ass(words: list[dict], clip_start: float, clip_end: float, hook: str, 
     seam = 640 + band
     cap_size = 84 if split else (78 if vertical else 64)
     cap_y = (1180 + band) if split else (int(ph * 0.70) if vertical else int(ph * 0.88))
+    if label:   # clean layout: label on the seam, captions right under it, no streamer tag and no story lines
+        cap_size, cap_y, tag, setup, ending, hook = 88, CLEAN_CAP_Y, "", "", "", ""
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {pw}
@@ -374,6 +449,7 @@ Style: Cap,{FONT},{cap_size},&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,0
 Style: Hook,{FONT},{66 if vertical else 56},&H00FFFFFF,&H000000FF,&H00000000,&HC0000000,1,0,0,0,100,100,0,0,3,18,0,8,70,70,{150 if vertical else 40},1
 Style: Tag,{FONT},{54 if vertical else 44},&H0000E1FF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,1,0,1,5,2,2,60,60,{230 if vertical else 30},1
 Style: Disc,{FONT},34,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,3,8,0,7,30,30,{30 + band},1
+Style: Label,{FONT},{LABEL_SIZE},&H00111111,&H000000FF,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,16,0,5,150,150,0,1
 Style: Head,{FONT},66,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,5,50,50,0,1
 
 [Events]
@@ -381,7 +457,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     dur = clip_end - clip_start
     ev = []
-    if headline and band:   # permanent headline in the top band, the whole clip
+    if label:
+        ev.append(f"Dialogue: 3,{_ts(0)},{_ts(dur)},Label,,0,0,0,,{{\\an5\\pos({pw // 2},{CAM_H})}}{label}")
+    elif headline and band:   # permanent headline in the top band, the whole clip
         ev.append(f"Dialogue: 3,{_ts(0)},{_ts(dur)},Head,,0,0,0,,{{\\an5\\pos({pw // 2},{band // 2})}}{headline}")
     elif hook and split:   # split layout: hook sits on the seam between facecam and gameplay for the first 4 s
         ev.append(f"Dialogue: 1,{_ts(0)},{_ts(min(4.0, dur))},Hook,,0,0,0,,{{\\an5\\pos({pw // 2},{seam})}}{_clean(hook).upper()}")
@@ -499,7 +577,7 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
                  trim_silence: bool = True, min_len: float = 0.0, teaser_at: float | None = None,
                  setup: str = "", ending: str = "", facecam_box=None, blur_subs: bool = False,
                  facecam_border: str | None = None, headline: bool = False, streamer: str = "",
-                 drop_spans: list | None = None) -> Path:
+                 drop_spans: list | None = None, clean: bool = False) -> Path:
     """teaser_at: moment (seconds in the source window) shown as a 1.6 s cold open before the clip, with the hook.
     setup / ending: short storytelling lines shown at the start / end of the clip."""
     out = OUT / f"{name}.mp4"
@@ -511,6 +589,12 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
         face = ((fixed_facecam(src, facecam_box) if facecam_box else None)
                 or (detect_border_cam(src, rel_start, rel_end, facecam_border) if facecam_border else None)
                 or detect_facecam(src, rel_start, rel_end))
+    boxes = None
+    if clean and layout in ("auto", "split") and facecam_border:
+        raw = detect_border_cam(src, rel_start, rel_end, facecam_border, raw=True)
+        if raw:
+            boxes = clean_boxes(_probe_size(src), raw)
+            face, teaser_at = boxes[0], None
     segs = speech_segments(words, rel_start, rel_end) if trim_silence else [(0.0, rel_end - rel_start)]
     if drop_spans:   # 16 Dec: jump-cut map/menu/HUD stretches out of the middle instead of losing the whole clip
         for da, db in drop_spans:
@@ -563,23 +647,26 @@ def render_short(src: Path, rel_start: float, rel_end: float, words: list[dict],
     if teaser_t is not None:   # same window _add_cold_open will cut: keep the story lines out of it
         qa = min(max(0.0, teaser_t - 0.4), max(0.0, total - 1.6))
         quiet = (qa - 0.1, qa + 1.7)
-    band = HEADLINE_BAND if (headline and face and hook) else 0
+    band = HEADLINE_BAND if (headline and face and hook and not boxes) else 0
     ass_path.write_text(build_ass(cap_words, 0.0, total, main_hook, tag, disclosure, split=bool(face),
                                   setup=setup if teaser_t is not None or not face else "", ending=ending, quiet=quiet,
-                                  headline=headline_text(hook, streamer) if band else "", band=band),
+                                  headline=headline_text(hook, streamer) if band else "", band=band,
+                                  label=label_text(hook, streamer) if boxes and hook else ""),
                         encoding="utf-8")
-    if face:
+    if boxes:
+        fc = _filter_clean(boxes[0], boxes[1], ass_path, vtrim, _probe_fps(src))
+    elif face:
         fc = _filter_split(face, ass_path, vtrim, overlay_img, blur_subs, band=band)
     else:
         lay = "zoom_blur" if layout == "auto" else layout
         fc = _filter_vertical(lay, ass_path, overlay_img).replace("[0:v]", f"[0:v]{vtrim}", 1)
     log.info("render: %s layout=%s facecam=%s headline=%s segments=%d (%.1fs -> %.1fs)", name,
-             "split" if face else layout, face, bool(band), len(segs), orig_len, total)
+             "clean" if boxes else "split" if face else layout, face, bool(band), len(segs), orig_len, total)
     subprocess.run([
         "ffmpeg", "-y", "-v", "error", "-ss", f"{rel_start:.2f}", "-to", f"{rel_end:.2f}", "-i", str(src), *extra,
         "-filter_complex", fc, "-map", "[v]", "-map", "0:a?",
         "-af", f"{atrim}loudnorm=I=-14:TP=-1.5:LRA=11",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+        "-c:v", "libx264", "-preset", "fast" if boxes else "veryfast", "-crf", "18" if boxes else "20", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out),
     ], check=True, timeout=1800)
     if teaser_t is not None:
