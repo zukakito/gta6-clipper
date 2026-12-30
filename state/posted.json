@@ -2566,5 +2566,33 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-bc4-2o4az-0_520.mp4",
+    "title": "@FoltynGaming3 Foltyn asked an alligator named Rexy to eat him 💀",
+    "posted_at": "2026-12-30T20:02:16+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=bc4-2o4AZ-0",
+    "vod_offset": 513.3,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1w1C4fj9oiIKg1Or58qoBBsgX6nZrRFWW",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-bc4-2o4az-0_182.mp4",
+    "title": "@FoltynGaming3 Foltyn shot an alligator and found out it wasn't bulletproof 💀",
+    "posted_at": "2026-12-30T20:07:22+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=bc4-2o4AZ-0",
+    "vod_offset": 170.3,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1DUR9bECzS3FY1ruimMF7VuzNLMR5uhhs",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

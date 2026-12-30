@@ -2222,5 +2222,240 @@
       "end": 46.12,
       "judged_by": "video:meta/muse-ember"
     }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bc4-2o4AZ-0",
+    "vod_url": "https://www.youtube.com/watch?v=bc4-2o4AZ-0",
+    "vod_title": "Foltyn video bc4-2o4AZ-0",
+    "t": 375.0,
+    "score": 9.0,
+    "win_start": 351.0,
+    "win_end": 400.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "Hunting in the swamp woods, he spots and zooms in on a motionless tree-like creature with a mossy bark face and glowing red eyes - GTA 6's Bigfoot/Skunk Ape camouflaged as a tree, then shoots it point",
+    "why": "Absurd GTA 6 cryptid reveal strangers have never seen - it looks like a normal tree until the red-eyed face close-up, and it's unkillable.",
+    "found_at": "2026-12-30T19:53:14+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Where are you at? I'm not afraid of you. Okay, maybe I am a little bit. Wait. Oh my god, I see him, I see him, I see him, I see him. Hold on, without the binoculars, without the binoculars. Look at him, look at him. Oh my gosh, okay, okay, this is our shot, this is our shot, this is our shot. Die! Die! Oh my gosh, what? You actually can't kill him. You actually can't kill him. Die! I'm literally wasting all my ammo. Guys, remember I said I had a few tricks up my sleeve? I I kind of lied. only have a gun and a knife. Okay. This force ain't big enough for the both of us. All right, buddy. I'm going to stab you where the sun don't shine. Okay. Bro, I just...",
+    "seen": {
+      "summary": "A player character in a floral shirt aims a handgun in a forest while a weapon menu and face overlay are visible.",
+      "events": [
+        "Player aims a handgun at a target",
+        "Weapon selection menu appears showing 'Girardi ES9'",
+        "A black and white face image overlay appears on the right"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 5,
+      "clarity": 5,
+      "reason": "Strong audio hook (\"I see him\" x3) and a genuinely novel GTA 6 cryptid beat, but in the frames the creature is a small distant shape with faint red dots, so the 'tree with a face' reveal is hard to read and the payoff rests mostly on his line rather than the picture.",
+      "hook": "Foltyn found Bigfoot. He can't kill it.",
+      "title": "Foltyn shot Bigfoot in GTA 6 and it just stood there 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn spots a motionless tree-like creature in the woods, zooms in and shoots it, but it does not die. He realizes he cannot kill it.",
+      "start": 14.0,
+      "end": 32.86,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Bigfoot is never clearly seen - only a tree trunk in the woods is visible and shot. No identifiable Bigfoot creature is shown standing there, so the hook/title claim 'found/shot Bigfoot' is not supported; shooting a tree and saying 'can't kill him' does not show the promised creature. [HUD/weapon wh"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bc4-2o4AZ-0",
+    "vod_url": "https://www.youtube.com/watch?v=bc4-2o4AZ-0",
+    "vod_title": "Foltyn video bc4-2o4AZ-0",
+    "t": 520.0,
+    "score": 9.0,
+    "win_start": 491.0,
+    "win_end": 545.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "After respawning, he wades into the murky river calling the alligator Rexy to get eaten, the alligator lunges, grabs and thrashes him until the screen turns red with WASTED.",
+    "why": "Intentional alligator attack payoff with screaming reaction - he tries to get eaten and gets barrel-rolled, classic shareable animal kill.",
+    "found_at": "2026-12-30T19:53:14+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "oh my gosh i literally just spawned back in the car what oh my gosh all right well i guess you really can't kill bigfoot dang it that was my one and only shot and what did he do to me what did he do to me look even the deer's gone even the deer's gone oh my gosh what okay okay i want to get eaten by an alligator now look there's an alligator right here i want to get eaten it hey rexy oh my gosh oh my gosh that's his name rexy oh we're friends oh my gosh oh my gosh oh my gosh wait wait what oh my gosh wait i kind of want to die by uh by an alligator get off me oh my gosh i'm fighting am i dead all right so uh bigfoot had his way with me and i got barrel rolled by an alligator yeah guys that's",
+    "seen": {
+      "summary": "The player walks by a car, enters the water, and is subsequently killed, turning the screen red before showing a boat.",
+      "events": [
+        "Player walks along a dirt path next to a silver car",
+        "Player enters the water and swims",
+        "Screen turns red indicating damage or death",
+        "View shifts to a boat docked at a wooden pier"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "First 3 s set up a guy befriending an alligator by name without showing the grab, and the payoff is a real animal kill with a screaming reaction and a WASTED screen — the strongest version of the alligator moment that already pulled 1.8K for another clipper.",
+      "hook": "He called the alligator over. It came.",
+      "title": "Foltyn asked an alligator named Rexy to eat him 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn calls an alligator named Rexy over in the river, says he wants to die by an alligator, and Rexy grabs and thrashes him until he is wasted.",
+      "start": 22.3,
+      "end": 39.28,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bc4-2o4AZ-0",
+    "vod_url": "https://www.youtube.com/watch?v=bc4-2o4AZ-0",
+    "vod_title": "Foltyn video bc4-2o4AZ-0",
+    "t": 182.0,
+    "score": 8.0,
+    "win_start": 154.0,
+    "win_end": 207.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He hears a noise in the swamp, scans with binoculars, and realizes it's a huge alligator in the bushes - not the skunk monster. He screams and runs, then shoots it point-blank; it takes multiple pisto",
+    "why": "Absurd animal encounter mistaken for the mythical monster, with genuine panic and a bulletproof-then-dead payoff strangers will rewatch and share.",
+    "found_at": "2026-12-30T19:53:14+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Ah! Oh! Run! Run! Run! Oh, Oh, my Oh, Oh, my gosh. my gosh. gosh. Oh, my gosh. heck no, bro. Oh, heck no. Buddy, I'm looking for... Hey, listen. Wait, maybe you can help me out. Hey, buddy. Hey, buddy. Do you know where the skunk monster is? If you don't tell me, I'm shooting you. Hey, man, we can do this the easy way or we can do this the hard way. Oh, Oh, my gosh. thing's so scary. Bop! He's bulletproof! Bop! Oh, Oh, never mind. not bulletproof. See, buddy? You should have told me. You You should have told me where he's at. can I pick him up? No, I can't. All right, whatever. Let's Let's get back in the car. keep searching for the skunk monster. Can't believe we just killed an alligator, t",
+    "seen": {
+      "summary": "The player engages in a shooting session, then drives a pickup truck down a sandy road while using a sniper scope.",
+      "events": [
+        "Player aims a rifle at a target",
+        "Player walks to a parked pickup truck",
+        "Player drives the truck down the road",
+        "Player uses a sniper scope to look down the road"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "Gun drawn on something in the swamp plus 'thing's so scary' sets tension without spoiling, and the 'He's bulletproof!' → 'Oh, never mind. Not bulletproof.' beat is a genuine laugh line with a visible alligator death. Slightly held back by the hook being a mid-confrontation start rather than the binocular reveal, but it's a clear, quotable animal-encounter clip in the range of the alligator Short that did 1.8K.",
+      "hook": "Foltyn shot the alligator. It wasn't bulletproof",
+      "title": "Foltyn shot an alligator and found out it wasn't bulletproof 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is searching the swamp for the skunk monster when he confronts an alligator in the bushes, shoots it, and jokes it is bulletproof before it dies and he tries to pick it up.",
+      "start": 16.3,
+      "end": 36.62,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bc4-2o4AZ-0",
+    "vod_url": "https://www.youtube.com/watch?v=bc4-2o4AZ-0",
+    "vod_title": "Foltyn video bc4-2o4AZ-0",
+    "t": 455.0,
+    "score": 8.0,
+    "win_start": 431.0,
+    "win_end": 480.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "He sneaks up on Bigfoot with a knife for a sneak attack, the creature suddenly grabs him, screen blacks out, and he respawns back at his truck confused about what it did to him.",
+    "why": "Challenge goes wrong - he talks big about stabbing the unkillable cryptid and gets instantly taken out, genuine panic reaction.",
+    "found_at": "2026-12-30T19:53:14+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "bro does he wait does he stare at me if i move guys we're investigating and we're investigating if i move over this way does he follow me his head moves wait no it doesn't oh wait oh look his head doesn't move oh what if i sneak attack him with a knife this sneak attack was a knife look he's not gonna see it coming he's not gonna see it coming trust me me trust me trust me come here bigfoot come here bigfoot oh no oh no he got me he got me run run run run i'm so scared right now where's your son hey buddy talk now oh oh no he's got me he's got me run run no no no no no no no get up get up get up get up get up no hey mr bigfoot you better not touch me wait why am",
+    "seen": {
+      "summary": "A player character in a camouflage shirt walks through a dense forest and aims a handgun at a tree.",
+      "events": [
+        "Player character aims a handgun at a tree",
+        "Player character walks through the woods",
+        "Streamer's facecam expression changes"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "Clear setup (knife sneak attack on Bigfoot) into a genuine panic reaction and blackout/respawn - the payoff is on screen and his fear sounds real. Not a novel format, but it's the kind of moment that clips well.",
+      "hook": "He tried to stab Bigfoot. Bad idea",
+      "title": "Foltyn tried to sneak-attack Bigfoot and instantly regretted it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn investigates a Bigfoot in the woods and plans a knife sneak attack, saying it won't see it coming. Bigfoot gets him, and he panics and runs while saying he's scared.",
+      "start": 12.7,
+      "end": 29.56,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Stab / sneak-attack is not shown - only talked about in captions/transcript. No knife is visible, no stabbing motion occurs, and Bigfoot is not clearly visible attacking; he just walks in woods then runs scared. The main action in the hook/title is not seen. [failed: hook_matches] [score 4 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:bc4-2o4AZ-0",
+    "vod_url": "https://www.youtube.com/watch?v=bc4-2o4AZ-0",
+    "vod_title": "Foltyn video bc4-2o4AZ-0",
+    "t": 264.0,
+    "score": 7.0,
+    "win_start": 240.0,
+    "win_end": 289.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Investigating the noises where the monster ran, he zooms binoculars on a pixelated deer carcass on the sand and realizes the skunk monster was eating its stomach - 'Rest in peace Bambi.'",
+    "why": "Creepy gore reveal that proves what the monster was eating, the weird shareable payoff of the hunt.",
+    "found_at": "2026-12-30T19:53:14+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "here where's the binoculars at where's he at where's he at where's he at wait is that him wait i hear him i hear him i hear him wait look what was he eating what is that that's a deer i hear noises in here though but i don't see him this is weird this is weird this is weird i don't like this oh bro are you okay oh he was eating the stomach rest in peace bambi man it's not It's not gonna be a good Christmas now. Okay, so wait, he ran over here! I I hear him, I hear him, I hear him right over here, I hear him. Bigfoot, where you at, buddy? I'm not calling him the skunk monster, I'm I'm calling him Bigfoot. right, I think it's time to whip out the gun.",
+    "seen": {
+      "summary": "The player runs through a grassy area and uses a sniper scope to aim at a wild boar.",
+      "events": [
+        "Player character runs through tall grass",
+        "Player aims a sniper rifle at a wild boar",
+        "Wild boar is shown in thermal scope view"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "The zoom onto the pixelated deer carcass with its stomach eaten is a genuine creepy 'no way' reveal, and 'rest in peace Bambi' is a quotable line; the first seconds are just him muttering about noises, so the hook text has to carry the tension. Comparable to the creepiest-character and alligator clips that did 1.8K-7.3K.",
+      "hook": "The monster was eating the deer's stomach",
+      "title": "Foltyn found the deer, only its stomach was gone 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn follows noises he can't place, zooms his binoculars on a pixelated deer carcass on the sand, and realizes the monster was eating its stomach. He reacts with 'Rest in peace Bambi' and jokes it won't be a good Christmas now.",
+      "start": 14.1,
+      "end": 32.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Monster and eating are never shown - only a heavily pixelated deer carcass after the fact and the streamer talking about the stomach. The pixelated/black-and-white close-up obscures the stomach, and a blood pool is visible on the sand at the end. A stranger cannot see the promised monster eating. [f"
   }
 ]

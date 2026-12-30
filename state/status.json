@@ -1,7 +1,7 @@
 {
   "scout": {
-    "checked_at": "2026-12-30T18:45:30+00:00",
-    "new": 2,
+    "checked_at": "2026-12-30T19:48:38+00:00",
+    "new": 0,
     "known": 515,
     "youtube_open": 224,
     "needs_review": [
@@ -123,9 +123,9 @@
       "GTA 6 Music Campaign (Rebel District Records)"
     ]
   },
-  "last_scout": "2026-12-30T18:45:30+00:00",
-  "last_run": "2026-12-30T19:43:29+00:00",
-  "run_seconds": 1415,
+  "last_scout": "2026-12-30T19:48:38+00:00",
+  "last_run": "2026-12-30T20:16:11+00:00",
+  "run_seconds": 1656,
   "made_this_run": 2,
   "publisher": "dry_run",
   "enabled_campaigns": [
@@ -143,6 +143,6 @@
   "rerun_made": 1,
   "requeued_dark_v1": "2026-11-29T07:07:11+00:00",
   "rescan_audio_fail_v1": "2026-12-01T11:37:28+00:00",
-  "last_inbox": "2026-12-30T19:43:29+00:00",
+  "last_inbox": "2026-12-30T20:16:11+00:00",
   "inbox_made": 2
 }
