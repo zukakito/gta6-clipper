@@ -51,6 +51,10 @@ Transcript of the cut: {transcript}
 Check:
 1. Does what you see support the hook and title? (e.g. a hook about a tank, a heist, an explosion or a win needs
    that to be visible or clearly happening; walking or driving around does not support it.)
+   The main action named in the hook and in the title must be SEEN inside this Short. If it only happened before the
+   Short starts (e.g. "crashed his Ferrari" when the car is already crashed in the first frame), or is only talked
+   about, set hook_matches false and say which word is not shown. Background facts are fine when they are not the
+   main action (e.g. "his stolen Lambo").
 2. Is it gameplay (not a map, menu, phone screen, loading or black screen)? If 2 or more
    frames show such a screen, gta_gameplay is false; if 1 does, lower the score by 2. The weapon wheel, inventory
    wheel and other game HUD overlays on top of gameplay are NOT such screens: do not fail or mark down the clip for
