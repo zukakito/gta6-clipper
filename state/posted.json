@@ -2496,5 +2496,47 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-ylb3axpzktg_574.mp4",
+    "title": "@FoltynGaming3 Foltyn dared her to punch an alligator. It killed her 💀",
+    "posted_at": "2026-12-30T18:55:58+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_offset": 564.4,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1JEf1m6lxJAvFxik17wjzOnO2Ed_oGcpE",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-ylb3axpzktg_176.mp4",
+    "title": "@FoltynGaming3 Foltyn's Lexi stomped a cyclist over a Snickers 💀",
+    "posted_at": "2026-12-30T18:59:24+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_offset": 168.6,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1CQdvoE2_uZJz9IUFPM3eh0kReU6r6jy2",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-ylb3axpzktg_69.mp4",
+    "title": "@FoltynGaming3 Foltyn told Lexi to steal a truck, so she fell off it 💀",
+    "posted_at": "2026-12-30T19:02:31+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_offset": 57.1,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1NIkbQNWqxLuR06VqfwatopUXRfAtqwml",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

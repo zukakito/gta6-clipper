@@ -1629,5 +1629,335 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "vision review: Hook says 'ignored' but the cop is staring at him throughout ('He's still staring at me', 'Respect the badge, leave me alone') - the opposite of ignored - and he shoots civilians, not cops. Shooting is not clearly shown, only brief aiming in the final 2 seconds before the clip cuts off mid-apology ("
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:ylb3aXpzKTg",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_title": "Foltyn video ylb3aXpzKTg",
+    "t": 574.0,
+    "score": 10.0,
+    "win_start": 540.0,
+    "win_end": 599.0,
+    "src": "video",
+    "funny": 10.0,
+    "quote": "Lexi punches a live alligator barehanded on Foltyn's dare that it can't eat her; the alligator mauls the character to death and the WASTED screen hits",
+    "why": "Absurd animal attack and instant betrayal of Foltyn's 'it can't eat you' lie, with shocked/laughing reaction - instantly shareable",
+    "found_at": "2026-12-30T18:50:48+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "you in a different area. This area is kind of nasty. Bigfoot, we need to fight. What the heck? Alligator, alligator. Okay, you can fight the alligator. Go fight the alligator. You want me to fight an alligator? Yes, go do it. Go do it. You can do it. You can do it. Can't eat you. Like, alligators can't eat you. No, no, no. With your fist. No, no, no. No shit. With your fist. They can't eat you. Trust me. Okay, you said this is, like, realistic. And alligators, they can eat people. Okay, it's fine. Just go. He can't eat you. Wait, what did I press again? Square? Yeah, square to fight him. Square to fight him. Oh! Oh! What the heck? Push Push Push Push fire! fire! fire! fire! Oh my gosh. Oh Oh",
+    "seen": {
+      "summary": "The streamer plays through a rural area, checks a weapon menu, and then drives a car at night while viewing a mission list.",
+      "events": [
+        "Player character walks through a village",
+        "Weapon selection menu is opened",
+        "Player character crouches near a dog",
+        "Red car drives on a city street",
+        "Mission checklist is displayed"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The ironic dare sets up a clear visual payoff: alligator mauls the character and WASTED hits, then Foltyn repeats the line. The animal and death are on screen, so a stranger gets it fast.",
+      "hook": "Alligator killed her after Foltyn's dare",
+      "title": "Foltyn dared her to punch an alligator. It killed her 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn insists an alligator can't eat Lexi, so she punches it barehanded. The alligator mauls her character to death, the WASTED screen hits, and Foltyn sarcastically repeats that it can't eat her.",
+      "start": 24.4,
+      "end": 44.28,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:ylb3aXpzKTg",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_title": "Foltyn video ylb3aXpzKTg",
+    "t": 176.0,
+    "score": 9.0,
+    "win_start": 161.0,
+    "win_end": 201.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "The sister runs up to a cyclist in an orange shirt at an intersection, punches him off his bike and stomps/beats his body on the road while traffic passes.",
+    "why": "A total beginner going feral and brutally killing a random cyclist is absurd, visual, and instantly shareable.",
+    "found_at": "2026-12-30T18:50:48+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "out the car and finish the job how do i get out how do i get out triangle triangle triangle all right right now go finish the job right now lexi come on when i was in his break he took my snickers yeah lexi square square is how you get them square i'm pressing square oh okay finish him off he's still alive finish him off yeah yeah yeah you know no one steals my brother's snickers the cops are on you lexi you need to run run away run away get a car You didn't tell me this would happen I'm I'm sorry, I'm sorry, I forgot Get in that car, press triangle, steal that car need to get Oh my gosh, oh my gosh, oh my gosh Lexi",
+    "seen": {
+      "summary": "The player character engages in a street fight, then runs away and approaches a parked vehicle.",
+      "events": [
+        "Player character fights a pedestrian on the road",
+        "Player character runs away from the scene",
+        "Player character approaches a parked white SUV"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "The frame shows a beginner character beating a downed cyclist at an intersection while Foltyn yells 'finish him off, he's still alive' — absurd, visual, and instantly readable with the Snickers line. 21 s is a touch long and the first seconds are button-prompt coaching, but the payoff is on screen and explained.",
+      "hook": "Lexi stomped a cyclist for a Snickers",
+      "title": "Foltyn's Lexi stomped a cyclist over a Snickers 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn coaches Lexi through button prompts as she punches a cyclist off his bike and stomps him on the road for taking the Snickers, then Foltyn warns the cops are on her.",
+      "start": 7.6,
+      "end": 28.86,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:ylb3aXpzKTg",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_title": "Foltyn video ylb3aXpzKTg",
+    "t": 69.0,
+    "score": 9.0,
+    "win_start": 54.0,
+    "win_end": 94.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "She stands in the middle of the highway, jumps onto the side of a moving box truck, climbs up onto its roof, then falls off and tumbles across the asphalt.",
+    "why": "Noob trying to carjack a semi like an action hero and ragdolling off it is pure GTA physics comedy.",
+    "found_at": "2026-12-30T18:50:48+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "pretty cool. It's pretty cool. Whoa. All right. Steal that truck right there. Steal that truck right there. Okay. Okay. Okay. All right. Stop. I come in. You need to stop. Lexi. Okay. Steal the car. Steal the car. How? My triangle. No, no. Ah! Wait. No, wait. Wait. Wait. Wait. Lexi. Ah! Lexi. Am I dead? That is not how you steal a car. All right. Steal the car right here. Coming up right here. Is this a cop car? Oh, wait. Nope. Nope. Nope. No. Steal the car. Steal the car. Oh, my gosh. Okay. So far, You suck. Okay, you haven't taught me anything. I'm sorry. That's my fault. Triangle is how you steal a car. Triangle, triangle. Oh, yeah. Oh, yeah. Get her out of there. Yeah. Yeah.",
+    "seen": {
+      "summary": "A player character runs along a highway, approaches a white truck, and is subsequently seen falling from its side.",
+      "events": [
+        "Player character runs down the highway",
+        "Player approaches a white delivery truck",
+        "Player character is seen falling or hanging from the side of the truck"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "Setup is a clear promise (steal the moving truck) and the payoff is pure GTA ragdoll physics on screen, ending on \"Am I dead?\" plus Foltyn's deadpan verdict - exactly the visual, no-context comedy that travels. Slightly slow first seconds and an 18 s length keep it from being a lock, but it's the kind of clip that beats 2K.",
+      "hook": "He said steal it. She fell off.",
+      "title": "Foltyn told Lexi to steal a truck, so she fell off it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Lexi tries to steal a moving box truck by climbing onto its roof, falls off and tumbles across the highway, then asks if she is dead. Foltyn reacts that is not how you steal a car.",
+      "start": 3.1,
+      "end": 21.0,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:ylb3aXpzKTg",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_title": "Foltyn video ylb3aXpzKTg",
+    "t": 823.0,
+    "score": 9.0,
+    "win_start": 788.0,
+    "win_end": 848.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "After sneaking into the airport, Lexi boards a parked commercial passenger jet, taxis it down the runway and takes off over the night city, earning 4 wanted stars",
+    "why": "Stealing and flying a full airliner is the biggest absurd payoff in the clip; takeoff reveal is spectacular and unexpected",
+    "found_at": "2026-12-30T18:50:48+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "I don't know if you can steal that giant plane right there, but I mean, you could try. Go up the steps, maybe. Workout complete. Oh, you did a workout. Nice. All right, go up there. That would be so cool if I could steal this. Oh my gosh, you could actually steal it. What? What the? Oh, back up, back up, back up. L2, L2, L2. Oh, you're backing up. Oh my gosh. Okay. Whoa. Back up. Now go forward to the right. Right Right more, right more. Oh my gosh. This is cool. right, now left, left a little bit. Oh my gosh, you're actually stealing a plane. All right, go straight and then now lift up. Lift up on the stick. Lift up so you can fly up. Yeah, left. Right here, right here. Lift that up. Down, ",
+    "seen": {
+      "summary": "The player pilots a fighter jet, taking off from an airport runway and flying over a city at night.",
+      "events": [
+        "Player pilots a fighter jet",
+        "Jet takes off from runway",
+        "Jet flies over city lights",
+        "Workout complete notification appears"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 5.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The airliner takeoff over the night city with four stars is a genuinely absurd, readable visual and the 'they have jets' beat lands as a real 'no way' moment. But the first seconds are flat stick-instruction talk carried only by the hook text, and Foltyn's only comparable cut (a 45 s jet steal) died at 69 views, so I wouldn't bet it clears 2K.",
+      "hook": "Lexi stole a plane, cops have jets",
+      "title": "Foltyn watched Lexi steal an airliner, then the jets came 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Lexi lifts off in the stolen passenger plane and gets four wanted stars. She says cops can't catch her, but Foltyn says they have jets.",
+      "start": 28.2,
+      "end": 47.5,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Plane is already on the runway in frame 1 and only takes off/flys; the stealing/steal is never shown. Jets are only talked about ('they have jets') and never seen coming in gameplay - only a tiny inset image at the end - so the hook/title promise of 'stole a plane, cops have jets' / 'jets came' is n"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:ylb3aXpzKTg",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_title": "Foltyn video ylb3aXpzKTg",
+    "t": 392.0,
+    "score": 8.0,
+    "win_start": 376.0,
+    "win_end": 417.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "Another car brake-checks him on the highway, his car smashes the guardrail in a burst of debris and smoke, and he flees on foot wounded while Foltyn screams to get out and kill the driver",
+    "why": "Wild road-rage crash and death with a panicked reaction is a complete crazy payoff strangers will rewatch",
+    "found_at": "2026-12-30T18:50:48+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Guys, we are in Miami right now. This is where I live. So yeah, what do you think? Does it actually look like it? Right here? No, but over there, yes. You're about to miss your turn. I died? You might as well have. So unfortunate, you died. Look how weak you are. Okay, get in another car and drive to Bigfoot. And now drive further direction. You already have the GPS right there. Left, left, left. Left, that's right. Oh my gosh. Let me see. drive drive you get to drive oh i'm driving my foot's to the pedal wait slow down slow down oh wait wait we're getting closer to bigfoot hold on we're getting closer to bigfoot okay keep driving though driving slow wait slow down right here maybe",
+    "seen": {
+      "summary": "The streamer drives a white sedan and pickup truck through suburban areas and runs on foot.",
+      "events": [
+        "Player drives a white sedan on a highway",
+        "Player on foot runs through a grassy area",
+        "Player drives a white pickup truck on a dirt road"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "The brake-check, guardrail smash with debris/smoke and the death screen all land on screen within the first ~4s, then he runs off wounded - a real visual payoff, not just talk. The opening 3s are only highway driving plus the 'miss your turn' line, so the hook text has to do the stopping work.",
+      "hook": "Missed his turn, got brake-checked, died",
+      "title": "Foltyn missed his turn, got brake-checked, and died 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 7,
+      "what_happens": "Foltyn is warned he's about to miss his turn, then his car crashes and he is on foot wounded. He says he died and is told to get another car.",
+      "start": 6.7,
+      "end": 18.87,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Brake-checked and died are not shown: no car brakes in front of him, he crashes into a guardrail/pole and ends on foot with low health, not dead. Missed turn is only warned about, not clearly seen. [failed: hook_matches] [score 4 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:ylb3aXpzKTg",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_title": "Foltyn video ylb3aXpzKTg",
+    "t": 267.0,
+    "score": 7.0,
+    "win_start": 252.0,
+    "win_end": 292.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "After shooting a woman on a dock, she crouches over the corpse for ages trying to pick it up and throw it in the water, failing and only looting her money instead.",
+    "why": "Funny noob struggle with a dead body and a quotable reaction - relatable GTA physics fail.",
+    "found_at": "2026-12-30T18:50:48+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "press X on the dock. Press, Press, yeah, yeah. there you go. Oh, yeah. Go to the girl's body. You can pick her up and throw in the water. Wait, wait. Okay, so put the gun away. Oh. Wait, I'm stealing her money. You just stole her money. Nice. Okay, so put the gun away. Here, let me put the gun away for you. Are the cops out to get me? They might be coming. So look at her and hold L2. Wait, I'm looking at her. Nothing's popping up. Press L2. Hold it, hold it. Wait, why can't you pick her up? Is she? No, I'm in. Is she too fat? Is that what you're gonna say? Wow. I don't know why you can't pick her up. Okay, I'm not gonna lie. So far, Lexi's doing pretty good. Like, she's getting the game pret",
+    "seen": {
+      "summary": "The player character is seen at a tropical dock, interacting with a mission checklist and moving around the area.",
+      "events": [
+        "Player character stands on a wooden dock",
+        "Mission checklist UI is displayed",
+        "Player character is seen lying on the ground",
+        "Player character stands near a green scooter"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The dead body on the dock plus the looting is readable in the first seconds, and 'Is she too fat?' is a genuinely quotable reaction to a real physics fail, but the first 3 s are mid-looting chatter with no tension of their own and the fail is a slow crouch-and-nothing rather than a big visual gag.",
+      "hook": "Looted the body, then couldn't lift it",
+      "title": "Foltyn's friend looted the body but couldn't lift it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Lexi tries to pick up a woman's body on a dock by holding L2, but nothing pops up. She steals the money from the body and still can't lift it.",
+      "start": 6.6,
+      "end": 25.84,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Blood pool under the body is visible throughout the dock scene and the punchline is a fat-shaming insult ('is she too fat?'), both brand-unsafe. The payoff is also weak - the body just lies there while they talk about holding L2, with no clear visual lift/loot payoff for a stranger. [failed: brand_s"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:ylb3aXpzKTg",
+    "vod_url": "https://www.youtube.com/watch?v=ylb3aXpzKTg",
+    "vod_title": "Foltyn video ylb3aXpzKTg",
+    "t": 674.0,
+    "score": 7.0,
+    "win_start": 654.0,
+    "win_end": 699.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Lexi storms the gas station store, shoots the clerk at the counter point-blank and loots the cash register while wanted stars stack up",
+    "why": "Heist-gone-violent payoff - cold shooting and robbery in a mundane shop is shocking and clip-ready",
+    "found_at": "2026-12-30T18:50:48+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "people, Lexi. Oh, gas station right there. Rob that gas station. Bro, I already have cops on my butts. butts. Go in the gas station. Rob it. Go in the gas station. Rob it. Oh my gosh. Oh my gosh. Oh my gosh. Oh my gosh. Take the gun out. Take the gun out. Take the gun out. Yeah. Oh my gosh. You're good. You're actually good. Okay, get in there. Honestly, don't even do too much talking. Shoot her and take the money. Shoot her and take the money. Missed. Nice. Okay, take the money. That's enough. Take the money. Take the money. Yeah. Yeah, yeah, yeah. We're getting money, but now You gotta escape the cops. Oh, this is a good hiding spot. Oh, Oh, never mind. cops are behind you. The cops are be",
+    "seen": {
+      "summary": "The player robs a convenience store clerk at gunpoint, then walks through the shop into a back storage room.",
+      "events": [
+        "Player points a gun at a store clerk",
+        "Player walks through store aisles",
+        "Player enters a back room with a FedEx tank"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "Clear GTA heist payoff with shooting, cash grab and cop consequence; first seconds are dialogue setup, but hook text can carry the scroll.",
+      "hook": "Lexi shot the clerk, then cops came",
+      "title": "Foltyn's gas station robbery: clerk shot, cops on the way 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Lexi pulls a gun inside the gas station store, shoots the clerk at the counter and loots the cash register while Foltyn reacts. With the money taken, they now have to escape the cops.",
+      "start": 8.8,
+      "end": 27.82,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hook/title promise 'cops came' / 'cops on the way' but no police, wanted stars or escape are ever shown - cops are only talked about at 16s ('now you gotta escape the cops'). The clerk shot is also not clearly shown as a hit, with 'MISSED' captioned at 11s, so the main promised action is not seen. ["
   }
 ]
