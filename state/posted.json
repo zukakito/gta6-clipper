@@ -2594,5 +2594,47 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-nzou0b2avvy_373.mp4",
+    "title": "@FoltynGaming3 Foltyn accidentally knifed a man, then apologized and looted him 😭",
+    "posted_at": "2026-12-30T20:37:41+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_offset": 363.4,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1WFoBdWr2KxsC9QmSdSnP39bjKxqM3NNM",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-nzou0b2avvy_648.mp4",
+    "title": "@FoltynGaming3 Foltyn flipped his car on the bridge, then got wasted 💀",
+    "posted_at": "2026-12-30T20:55:16+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_offset": 633.7,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1BHkx8ZerWhbmGZ32sCM6AJNDNdNPwb4_",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-nzou0b2avvy_471.mp4",
+    "title": "@FoltynGaming3 Foltyn's police car got rammed by another police car 💀",
+    "posted_at": "2026-12-30T21:01:56+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_offset": 462.8,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1XQBfc7ANUTOssrfMlXcaFVqVQRdq8Gaj",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]

@@ -2457,5 +2457,448 @@
       "judged_by": "video:meta/muse-ember"
     },
     "reason": "vision review: Monster and eating are never shown - only a heavily pixelated deer carcass after the fact and the streamer talking about the stomach. The pixelated/black-and-white close-up obscures the stomach, and a blood pool is visible on the sand at the end. A stranger cannot see the promised monster eating. [f"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 70.0,
+    "score": 9.0,
+    "win_start": 36.0,
+    "win_end": 95.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He tries to talk to a couple on a path, punches the man in green down, chases the woman in purple onto a porch, beats her, picks up her body and throws her into the bushes, getting 2 wanted stars",
+    "why": "Absurd GTA violence after a friendly hello, with his shocked 'oh my gosh I'm sorry' reaction - the body throw is instantly shareable",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "up? You know, she's looking good. Not going to lie. How you doing? How you doing? Oh, she's laughing at at me. Wait a second. Wait, why did I just say that? I don't know. Whatever. Give me a star. What's up? What's up? What's up, granny? Oh my gosh. I'm sorry, granny. Oh my gosh. Yeah. By the way, guys, the GTA 6, the fighting is just so aggressive and like, look at her. She's crawling away. Sorry. You're not running from me, lady. I'm trying to get six stars. I'm trying to get six stars. Oh my. Come on. I need stars. How do I have zero stars? Okay. Wait, let's actually get some money. I need money because we need to buy ammo. What do you got? What do you got? How much money you got? No, I d",
+    "seen": {
+      "summary": "The player character attacks two pedestrians on a sidewalk before turning to shoot at a police car.",
+      "events": [
+        "Player punches a man in a green shirt",
+        "Player tackles a woman in a purple dress",
+        "Player kicks the woman into a bush",
+        "Player shoots at a police car"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "First 3 s set up a chase with a weird goal ('You're not running from me, lady' / 'I'm trying to get six stars') and hold the throw back, and the payoff is a real no-way moment: he picks up the body and dumps it in the bushes, then calls two stars 'perfect'. Absurd GTA violence with a clear, self-contained story, though the throw lands late at ~14-17 s.",
+      "hook": "Foltyn said sorry, then threw her",
+      "title": "Foltyn said sorry, then threw her in the bushes 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn chases a woman crawling away, picks up her body and throws her into the bushes, getting two wanted stars and saying it's perfect.",
+      "start": 19.2,
+      "end": 37.1,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Title/hook claim 'threw her in the bushes' is not clearly shown: he picks her up and throws her down on pavement/grass and she ends on the ground by the road, bushes are only background. The punchline is chasing/throwing a crawling woman NPC to get stars, i.e. hitting someone as the punchline, which"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 373.0,
+    "score": 9.0,
+    "win_start": 358.0,
+    "win_end": 398.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He pulls out a hunting knife and throws/stabs a random pedestrian in the arm on the roadside, the NPC ragdolls to the ground, and Foltyn loots $9 and pistol ammo off him while apologizing.",
+    "why": "Absurd accidental knife throw into a stranger's arm with his shocked 'I'm so sorry sir' reaction is instantly memeable and shareable.",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "wait, what if we stab somebody? Oh my gosh. Like this guy right here. What's up? I'm so sorry. Did I just throw the knife at him in his arm? Oh my gosh. I'm so sorry, sir. Okay. We got $9 in pistol ammo. That's good. That's good. That's good. Oh my gosh. All right. Let's steal this truck with a boat on it. Let's steal this. Oh, wait. I don't think I can steal this car. Wait, is there a helicopter in the sky? Maybe I could shoot that. Bop, bop, bop. Okay. I don't want to waste my ammo. I only have, uh, like 36 bullets. Oh, cop there! Sorry, cop. I need your car. Oh, you know what we should do? You know where we need to to go? We need to head to the gun store. Where's the gun store at? I could",
+    "seen": {
+      "summary": "The player character knocks down a pedestrian, then aims a weapon at a helicopter and a car before opening the map.",
+      "events": [
+        "Player character approaches a pedestrian",
+        "Pedestrian is knocked to the ground",
+        "Player aims a weapon at a helicopter in the sky",
+        "Player aims a weapon at a car on the road",
+        "Map screen is displayed"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "Opens on a WTF line about throwing the knife into a man's arm, with the man already down and Foltyn's shocked face, then the apology-then-loot beat lands. The tail drifts to a truck, but the core moment is clear and memeable.",
+      "hook": "He accidentally knifed a man, then apologized",
+      "title": "Foltyn accidentally knifed a man, then apologized and looted him 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn jokes about stabbing somebody, then throws his knife at a pedestrian on the roadside. He apologizes to the man and loots $9 and pistol ammo off him.",
+      "start": 5.4,
+      "end": 21.4,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 790.0,
+    "score": 9.0,
+    "win_start": 774.0,
+    "win_end": 815.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He steals a sports car and drives onto a drawbridge as it starts to rise, launching airborne over the gap and landing on the other side.",
+    "why": "A car flying a raised bridge is pure absurd GTA physics, with his genuine 'Woo! Whoa this is sick!' reaction.",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "car. Yes. Appreciate it. Now we're driving. Now we just got to run people over again and try and get to four star. Oh my gosh. Oh, the bridge is going up. We're jumping this bridge. Whoa. Wow. Wow. This is sick. Whoa. That was cool. That was actually so cool. Okay. Let's run these people over. Nice. Run them over. Perfect. Oh, there's cops right here. There's cops right here. This perfect. This is perfect. This is perfect. Wait, what the, is that girl escaping a cop car? What the? Did he just tase the officer? What am I watching? Okay, you guys are just idiots, bro. Shut up. Shut up. Bop. Alright, we need a- No, I don't want to steal the car. Well, this car's sick, dude. I do",
+    "seen": {
+      "summary": "The streamer drives a car at night, pauses to check the weapon menu, and is then seen on the ground next to a vehicle.",
+      "events": [
+        "Player drives a car through city streets",
+        "Player opens the weapon inventory menu",
+        "Player character is seen on the ground next to a parked car"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "The first seconds set up a clear promise ('the bridge is going up' / 'we're jumping this bridge') and the airborne car over the gap is on screen with his genuine 'This is sick' reaction. Much stronger visual than the other bridge clips in the list, so it should clear 2K.",
+      "hook": "Foltyn jumped the drawbridge and made it",
+      "title": "Foltyn jumped a rising drawbridge and actually made it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn drives onto a bridge as it starts to rise, jumps the gap in his car and lands on the other side, reacting with surprise and excitement.",
+      "start": 7.84,
+      "end": 21.44,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: The rising drawbridge jump and landing are clearly shown, and gameplay is clear, but the clip ends by deliberately running over pedestrians and celebrating it as 'Perfect', which is hitting someone as the punchline and is advertiser-unsafe. [failed: brand_safe]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 1088.0,
+    "score": 9.0,
+    "win_start": 1062.0,
+    "win_end": 1113.0,
+    "src": "video",
+    "funny": 9.0,
+    "quote": "He breaks into Vice City Airport, steals a parked private jet, takes off, immediately barrel-rolls and crashes it into the tarmac and gets wasted.",
+    "why": "Stealing a jet in GTA 6 is the ultimate absurd setup, and he destroys it seconds after takeoff for an instant fail payoff.",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Oh my gosh, okay. We're in we're in we're in wait. Can I steal a jet? No way I can steal a jet Oh Oh my gosh, this is being crazy if this doesn't give me five stars. I don't know what will We're stealing a jet. Oh my gosh. I'm not a fly jet. Oh my gosh, let's go go. We out we out we out we out we out. How am I stealing a jet and nobody's coming after me? Yeah Yeah This is sick Barrel roll. Oh my gosh. Oh my gosh. I'm an idiot. I'm an idiot. I'm an idiot. I'm an idiot an idiot. We gotta go back in. I'm such a dummy, though. Wait, can I go in the airport? Sorry, bro. Oh, who's shooting me? What? Buddy, stop trying to be a hero. All right, we have three stars. We have three stars. Wait, so the ",
+    "seen": {
+      "summary": "The player runs to a private jet, takes off, and is later seen walking near a hangar with a wanted level.",
+      "events": [
+        "Player runs across grass toward a private jet",
+        "Player enters the jet cockpit",
+        "Jet takes off from the runway",
+        "Player is seen walking near a hangar with a wanted level"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The jet on the tarmac plus 'we're stealing a jet' is a clear setup and the barrel roll into a crash with him chanting 'I'm an idiot' is a real fail payoff, but the frames never show the actual impact and the same moment already flopped as a 45 s cut (69 views), so it's a mid-tier bet, not a 2K+ one.",
+      "hook": "Foltyn stole a jet, then crashed it",
+      "title": "Foltyn stole a jet and barrel-rolled it into the ground 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 9,
+      "what_happens": "Foltyn steals a parked jet at the airport, takes off and barrel-rolls before crashing into the tarmac, repeating that he's an idiot.",
+      "start": 8.3,
+      "end": 28.6,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Stealing the jet, takeoff and barrel roll are seen, but 'crashed / into the ground' is not shown - final frames show the jet still airborne descending toward the tarmac with no impact, explosion or wreckage. [failed: hook_matches] [score 5 < 6]"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 266.0,
+    "score": 8.0,
+    "win_start": 226.0,
+    "win_end": 291.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "In a stolen black car he runs over a cop who flies over the roof, keeps driving until the engine is destroyed and the car is a smoking wreck",
+    "why": "Wild ragdoll crash and car destruction is exactly the crazy GTA moment Shorts thrive on",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "car anymore. I'm taking it. It's mine. All right. Call it the Fultimobile. Okay. We can still shoot and and we have three stars. We're back to three stars. This is perfect. But where are the cops at? Where are the cops at? Oh, I see cops right there. I see cops right there. Perfect. Perfect. Perfect. Perfect. Perfect. Run them over. Bop. Oh my gosh. Okay. Three stars is good. Three stars is good. We need six though. We need six. Whoa. There's a lot of cops here now. There's a lot of cops here now. This is good. This is good. This is exactly what I want. So what we want. Move out the way. Shoot this cop car. Yes. Yes. Okay. It's go time. We need the cops chase us right now, Wait! Oh, we got a",
+    "seen": {
+      "summary": "The player drives a black sports car through a sunny town, exits to walk on foot, and observes a police car crash into a pickup truck.",
+      "events": [
+        "Player drives a black sports car",
+        "Player exits the car and walks on foot",
+        "A white police car crashes into a white pickup truck"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The cop ragdoll flying over the roof plus the 'engine destroyed' HUD and his 'too realistic' line is a real visual payoff a stranger gets instantly, but the first seconds are just driving and 'how do I get to four stars', and the crash only lands around 9-10 s into a 15 s cut.",
+      "hook": "Cop flew over the roof, engine died",
+      "title": "Foltyn ran over a cop and his own engine died 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn runs over a cop in his car, then the engine is destroyed. He jokes the game is too realistic, flees on foot and hotwires another car to escape.",
+      "start": 31.12,
+      "end": 45.92,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Engine destroyed is only spoken/captioned - car keeps driving at 12-13s with no stall, stop, fleeing on foot or hotwire shown, and cop run-over is not clearly seen (car passes cop position between frames). Running over girl, two people and cop is played as the punchline, which is brand unsafe. [fail"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 648.0,
+    "score": 8.0,
+    "win_start": 633.0,
+    "win_end": 673.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "In police car 907 on a bridge at sunset he crashes into the railing, the car flips onto its side, police swarm him on foot and he gets wasted trying to reach 5 stars.",
+    "why": "Wild flip/crash off the bridge and a desperate failed escape - the payoff is the flip and his 'let me just get in the car' reaction.",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "Oh my gosh, oh my gosh, my car's flipping My car's flipping Okay, we gotta get out, we gotta get out We gotta fight, we gotta fight, we gotta fight, we gotta fight No! Bro, please, let me just get in the car Let me just get in the car and go Let me just leave I'm innocent, I'm innocent Bro, Bro, we got up to four stars We got up to four stars my gosh, bro, we were so close Alright guys, let's try this again Oh my gosh Okay, so we got up to three stars, we died We got up to four stars, we died So now let's try to get up to five stars What's up, how's it going? Hope you're having a beautiful night. Psych. Just kidding. Bop. Bop. Bop. You too. Sorry, girl. Sorry. I treat everyone equally. See? ",
+    "seen": {
+      "summary": "A police car crashes into a canal, leading to a 'wasted' screen, followed by the player character attacking a pedestrian on the street.",
+      "events": [
+        "Police car crashes into canal",
+        "Wasted screen appears",
+        "Player character walks on sidewalk",
+        "Player character attacks a pedestrian"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "The panic over the flip hits in the first seconds and his 'let me just get in the car, I'm innocent' plea before the wasted screen is a real moment; but the flip itself is mostly heard, not clearly shown, and the 20 s cut spends its middle on talk before the payoff.",
+      "hook": "Foltyn flipped his car, then got wasted",
+      "title": "Foltyn flipped his car on the bridge, then got wasted 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn's car flips against the bridge railing at sunset, police close in, and he pleads to get back in the car before getting wasted after reaching four stars.",
+      "start": 0.7,
+      "end": 20.28,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 1230.0,
+    "score": 8.0,
+    "win_start": 1215.0,
+    "win_end": 1255.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "After carjacking a police car on the tarmac, he runs to a small private jet, shoots at its door, and is killed by its engine intake in a burst of sparks.",
+    "why": "His plane-stealing heist ends in a ridiculous engine death instead of a getaway - perfect fail payoff.",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "find one where's the jets at boy that's a big boy plant right there oh i see a jet i see a jet can we we make this can we make this i don't know i don't know i don't know i don't know i don't know get out get out get out fulton we're running we're running we're running we're running go go go go go cops get off me open the jet are we dead no no no no no no all right i'm not gonna lie guys i think i think getting six stars is like impossible i don't know yeah that's gonna be it for today if you enjoyed me so like and subscribe button and also comment down below if there's any way I can get six stars in an easy way, let me know. But, um, yeah, guys, that's GTA 6. I'm super excited to make so mu",
+    "seen": {
+      "summary": "The streamer plays GTA 6, driving a police car at an airport, entering a jet, and standing outside a diner.",
+      "events": [
+        "Police car driving on tarmac",
+        "Character entering private jet",
+        "Character standing outside diner"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 6,
+      "reason": "He's in a stolen cop car on the tarmac yelling about a jet, then the heist ends in the engine - a real fail payoff, and at 18 s it's far tighter than the 45 s 'Foltyn Steals a Jet' flop. The engine kill is quick and the last transcript line ('all right i'm not') muddies whether he actually died, so it's a solid but not certain banger.",
+      "hook": "Foltyn's jet heist ended in the engine",
+      "title": "Foltyn tried to steal a jet and the engine got him first 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn spots a jet on the tarmac, gets out and runs to it while cops are after him, tries to open it, and is killed by its engine intake instead of escaping.",
+      "start": 3.8,
+      "end": 21.49,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Jet steal attempt is shown (runs to jet and opens door) but 'ended in the engine' / 'engine got him' is not shown - no clear engine intake death, only an abrupt red screen after opening the door, so the promised payoff is missing/misleading. [HUD/weapon wheel on screen 3.0 s (> 1.5 s)] [failed: hook"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 471.0,
+    "score": 7.0,
+    "win_start": 456.0,
+    "win_end": 496.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "In a stolen police SUV on the highway at sunset, another police SUV rams him side-on, sparks explode across both cars and one lifts/spins before he drives off.",
+    "why": "Wild police-on-police crash with sparks is pure visual chaos with no context needed.",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "need six stars. What is this? How do I not have six stars, bro? I've killed like three people. Oh my gosh, I have another roadblock right here. Honestly, we're going through it. Oh Oh my gosh. Let's go. Let's go. Let's go. We're still alive. We're still alive. This is good. This is good. This is good. The car is a little messed up, but it's okay. Keep going, Fulton. not stopping. Oh wait, I took a wrong turn. No, that's fine. If we see people on the street, like this guy, he made a mistake. You shouldn't have been sitting on this bench, bro. Hey buddy, made the biggest mistake of your life i'm crazy let's go let's go let's go okay i hope you got like like money or ammo oh you got glasses tha",
+    "seen": {
+      "summary": "The player drives a police vehicle through city traffic before stopping on a sidewalk to inspect a body.",
+      "events": [
+        "Player drives a police SUV on a highway",
+        "Police cars chase on the road",
+        "Player character stands over a body on a sidewalk"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "The first 3 s are a clean setup (roadblock, 'we're going through it') that promises the hit without showing it, and the police-on-police ram with sparks and a lifting car is a no-context visual. But the crash lands at ~4 s rather than the first thing on screen, and Foltyn's only prior clip here did 69 views, so it's a solid mid-tier cut, not a bet-beater.",
+      "hook": "The cops rammed Foltyn's police car",
+      "title": "Foltyn's police car got rammed by another police car 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is driving a police SUV on a highway at sunset when another police SUV rams him side-on, sparks flying as one vehicle lifts and spins. He reacts with surprise, says they are still alive and the car is messed up but okay, then keeps driving.",
+      "start": 6.8,
+      "end": 18.71,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 571.0,
+    "score": 7.0,
+    "win_start": 556.0,
+    "win_end": 596.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "He rams police cars in the stolen cruiser, two cop cars collide with sparks and one flips, leaving his cruiser driving with its front tire gone.",
+    "why": "Chaotic police collision with sparks and a missing tire is absurd physics strangers will rewatch.",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Okay, we're doing good. We're doing good. We're doing good. You did not nail it. What? Bro, look at my area, bro. This is so crazy. Oh, cops right here. Pop. Oh, my gosh. Yep. Run them over. Let's go. Let's go. Let's go. Oh, wait. My tire in the front is gone. Okay, the gun store's right here. We have four stores. We have four stores. We have four stores. This is perfect. This is perfect. This is perfect. Sorry, you can't drive that way. It's illegal. I make the laws. Oh, yes. There's more people here. Yes. Yes. Oh, my gosh. so sorry. I'm so sorry. Just not really. Oh Oh my gosh, these cops want me I don't know why. Like, what did I do? I did nothing wrong, officer. I'm in",
+    "seen": {
+      "summary": "The streamer drives a sports car and then a police car through city streets, causing a crash between two police vehicles.",
+      "events": [
+        "Player drives a white sports car",
+        "Player switches to a police car",
+        "Police cars crash into each other",
+        "Player character stands on a sidewalk"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 8,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "First seconds are the ram itself - sparks, cop cars colliding, 'run them over' - so the crash is on screen immediately, and the missing front tire at 3.8s is a solid 'no way' visual. The last five seconds are just 'we have four stores' repeated, which bleeds retention and keeps it out of the top tier.",
+      "hook": "Foltyn rammed cops, then lost a tire",
+      "title": "Foltyn rammed the cops in their own cruiser, then a tire fell off 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn spots cops while driving a police cruiser, rams them causing a collision with sparks, then notices his front tire is gone but keeps driving.",
+      "start": 8.7,
+      "end": 19.2,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Ramming/collision with sparks is seen at 0-1s, but 'lost a tire' is only spoken at ~4-5s. No frame shows a tire falling off or a visibly missing front tire; the cruiser drives normally in rear/side views, so the second half of the hook/title is talked about, not shown. [failed: hook_matches] [score "
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:nzOu0B2avVY",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_title": "Foltyn video nzOu0B2avVY",
+    "t": 900.0,
+    "score": 7.0,
+    "win_start": 883.0,
+    "win_end": 925.0,
+    "src": "video",
+    "funny": 7.0,
+    "quote": "Trying to earn wanted stars, he slaps two women on the sidewalk, tackles a man in a red shirt, dropkicks him and keeps beating him on the pavement while apologizing.",
+    "why": "Random pedestrians getting ragdolled with his genuine 'sorry man, I need six stars' reaction is funny and absurd.",
+    "found_at": "2026-12-30T20:28:51+00:00",
+    "status": "new",
+    "vscan": true
   }
 ]
