@@ -490,6 +490,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     inwin = [w for w in words if w["e"] > clip_start and w["s"] < clip_end]
     chunks, cur = [], []
     for w in inwin:
+        if cur and (w["s"] - cur[-1]["e"] > 0.7 or w["s"] - cur[-1]["s"] > 1.2):   # a pause: don't show words he says seconds later
+            chunks.append(cur)
+            cur = []
         cur.append(w)
         if len(cur) == 3 or w["w"].endswith((".", "?", "!", ",")):
             chunks.append(cur)
