@@ -235,7 +235,9 @@ def detect_border_cam(src, start, end, color="cyan", raw=False):
         if best:
             boxes.append(best)
     cap.release()
-    if looked < 4 or len(boxes) < 0.5 * looked:
+    # raw (clean layout): his black-and-white freeze moments hide the cyan for seconds while the cam stays put (30 Dec)
+    need = max(3, 0.3 * looked) if raw else 0.5 * looked
+    if looked < 4 or len(boxes) < need:
         return None
     x, y, w, h = (int(np.median([b[k] for b in boxes])) for k in range(4))
     if raw:      # the frame itself, border included, plus the widest area it covers (he resizes the cam mid-clip)
