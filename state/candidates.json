@@ -2898,7 +2898,37 @@
     "quote": "Trying to earn wanted stars, he slaps two women on the sidewalk, tackles a man in a red shirt, dropkicks him and keeps beating him on the pavement while apologizing.",
     "why": "Random pedestrians getting ragdolled with his genuine 'sorry man, I need six stars' reaction is funny and absurd.",
     "found_at": "2026-12-30T20:28:51+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rendered",
+    "vscan": true,
+    "heard": "the perfect spot jason what are we doing wrong man oh wait we're actually in the perfect spot let's let's let's get let's get right into it yeah get slapped oh my gosh you too you too okay okay perfect perfect perfect this is good this is good what's up what's up what's up what's up boop bop hit him with the skippity bop bop oh tackled him tackled him sorry man so sorry so sorry i'm trying to get six stars and I really just have to do this. sorry. Drop kick. Oh my gosh. Oh, finally, we got a star. Finally. Alright, come on. Sorry, man. I have to do this too. What's up? What's up? What's up? Wait, Wait, what does R2 do? Oh no. Oh no. on. Come on. Come on. Come on. Oh. Oh.",
+    "seen": {
+      "summary": "The player character attacks a pedestrian on a city street, causing them to fall, and then runs away as a crime is reported.",
+      "events": [
+        "Player character punches a pedestrian",
+        "Victim falls to the ground",
+        "Crime reported notification appears",
+        "Player character runs away from the scene"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 8.0,
+      "stop_scroll": 8,
+      "payoff": 8,
+      "clarity": 8,
+      "reason": "Immediate sidewalk tackle plus the absurd 'sorry, I need six stars' beatdown is visible and self-explanatory; the final star lands the joke. This is the kind of ragdoll-with-apology moment that should clear 2K.",
+      "hook": "He beat a man for one star",
+      "title": "Foltyn beat a man for one star and apologized the whole time 😭",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn tackles a man in a red shirt on the sidewalk and keeps hitting him while apologizing that he's trying to get six stars. After a dropkick, he finally gets a wanted star.",
+      "start": 14.1,
+      "end": 32.16,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]

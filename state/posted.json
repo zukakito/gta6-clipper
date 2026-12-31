@@ -2636,5 +2636,19 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-nzou0b2avvy_900.mp4",
+    "title": "@FoltynGaming3 Foltyn beat a man for one star and apologized the whole time 😭",
+    "posted_at": "2026-12-31T00:44:20+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=nzOu0B2avVY",
+    "vod_offset": 897.1,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1Cj2zme32joIv4QlyfN0lAEijdLvhdcMc",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
