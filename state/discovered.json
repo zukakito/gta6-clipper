@@ -2474,7 +2474,7 @@
     "first_seen": "2026-11-23T23:30:24+00:00",
     "source_board": "https://clipcpm.com/gta-6",
     "needs_review": false,
-    "last_seen": "2026-12-31T04:52:58+00:00"
+    "last_seen": "2026-12-31T07:54:33+00:00"
   },
   "bounty-gta-vi-lucia-vs-fanvue-ai-lucia": {
     "name": "Bounty - GTA VI Lucia vs Fanvue AI Lucia",
@@ -3415,13 +3415,14 @@
     "last_seen": "2026-11-26T01:59:31+00:00"
   },
   "clipping-hall-of-fame-gta-6-x-foltyn": {
-    "name": "Clipping Hall of Fame - GTA 6 x Foltyn",
-    "host": "Foltyn",
+    "name": "Clipping Hall of Fame – GTA 6 x Foltyn",
+    "host": "Clipping Hall of Fame",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.5,
-    "budget_left_usd": 2469,
+    "budget_left_usd": 2500,
     "platforms": [
+      "tiktok",
       "youtube"
     ],
     "apply_first": false,
@@ -3431,7 +3432,7 @@
     "first_seen": "2026-11-26T01:59:41+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-30T18:44:50+00:00"
+    "last_seen": "2026-12-31T07:54:33+00:00"
   },
   "reach-gta-6-clipping-campaign-lauren-hamden-gta-6": {
     "name": "Reach GTA 6 Clipping Campaign - Lauren Hamden GTA 6",
@@ -8984,13 +8985,16 @@
     "last_seen": "2026-12-30T11:47:21+00:00"
   },
   "rebel-district-records-gta-6-music-campaign": {
-    "name": "Rebel District Records - GTA 6 Music Campaign",
-    "host": null,
+    "name": "Rebel District Records – GTA 6 Music Campaign",
+    "host": "Rebel District Records",
     "board": "content_rewards",
     "type": "cpm",
     "cpm": 1.0,
-    "budget_left_usd": 805,
-    "platforms": [],
+    "budget_left_usd": 805.28,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
     "apply_first": false,
     "streamer": null,
     "url": null,
@@ -8998,7 +9002,7 @@
     "first_seen": "2026-12-29T17:40:21+00:00",
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
-    "last_seen": "2026-12-30T11:47:21+00:00"
+    "last_seen": "2026-12-31T07:54:33+00:00"
   },
   "caylus-gta-6": {
     "name": "CAYLUS GTA 6",
@@ -9463,5 +9467,186 @@
     "source_board": "https://gtaclipper.com/campaigns",
     "needs_review": false,
     "last_seen": "2026-12-31T04:58:24+00:00"
+  },
+  "the-clip-ship-gta-6-movie-edits": {
+    "name": "The Clip Ship – GTA 6 & Movie Edits",
+    "host": "The Clip Ship",
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 1400,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-31T07:54:33+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": true,
+    "last_seen": "2026-12-31T07:54:33+00:00"
+  },
+  "castle-gta": {
+    "name": "Castle – GTA",
+    "host": "Castle",
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 0.4,
+    "budget_left_usd": 1000,
+    "platforms": [
+      "tiktok",
+      "youtube",
+      "instagram"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-31T07:54:33+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": true,
+    "last_seen": "2026-12-31T07:54:33+00:00"
+  },
+  "diamondzcartel-game-over-gta-vi-rollout": {
+    "name": "DiamondzCartel – 'Game Over' GTA VI Rollout",
+    "host": "DiamondzCartel",
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 0.5,
+    "budget_left_usd": 1000,
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-31T07:54:33+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": true,
+    "last_seen": "2026-12-31T07:54:33+00:00"
+  },
+  "rexxliferaj-gta-6": {
+    "name": "RexxLifeRaj – GTA 6",
+    "host": "RexxLifeRaj",
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 1.5,
+    "budget_left_usd": 995,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-31T07:54:33+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-31T07:54:33+00:00"
+  },
+  "verge-records-gta-vi": {
+    "name": "Verge Records – GTA VI",
+    "host": "Verge Records",
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 992,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-31T07:54:33+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-31T07:54:33+00:00"
+  },
+  "heavyspin-gta-6-edits": {
+    "name": "Heavyspin – GTA 6 Edits",
+    "host": "Heavyspin",
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 985,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-31T07:54:33+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-31T07:54:33+00:00"
+  },
+  "artist-influence-gta-vi": {
+    "name": "Artist Influence – GTA VI",
+    "host": "Artist Influence",
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 868.59,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-31T07:54:33+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-31T07:54:33+00:00"
+  },
+  "howtin-v2-gta-vi-edits": {
+    "name": "Howtin V2 – GTA VI Edits",
+    "host": "Howtin V2",
+    "board": "clipster",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 698.05,
+    "platforms": [
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-31T07:54:33+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-31T07:54:33+00:00"
+  },
+  "dance-advisor-gta-6-clip": {
+    "name": "Dance Advisor – GTA 6 Clip",
+    "host": "Dance Advisor",
+    "board": "content_rewards",
+    "type": "cpm",
+    "cpm": 1.0,
+    "budget_left_usd": 564.24,
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "apply_first": false,
+    "streamer": null,
+    "url": null,
+    "status": "open",
+    "first_seen": "2026-12-31T07:54:33+00:00",
+    "source_board": "https://clipcpm.com/gta-6",
+    "needs_review": false,
+    "last_seen": "2026-12-31T07:54:33+00:00"
   }
 }
