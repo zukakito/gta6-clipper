@@ -3528,8 +3528,39 @@
     "quote": "Lucia holds up the Payday Advance teller with a gun and grabs the cash, then a man grabs her from behind and she throws him to the floor and fights off a second attacker in the store.",
     "why": "The heist goes wrong instantly - Lucia ragdoll-fighting two people while Foltyn yells 'get off me' is the first crazy GTA 6 combat payoff in the clip.",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Okay. Oh, wait. She's She's trying to rob a... up. Some f***ing stick up. Dang. Why Why would she... Lucia. Come on. Got it. You can't be doing that, Lucia. Oh, wait. I'm about to rob. I'm about to rob. Hands up. This is a stick up. This is a stick up. This is a stick up. Threaten the teller. Okay. Threaten the teller. Give me the money. I just need the money quick. Can I shoot or not? Should Should I Okay. shoot? the cash. Dang. Oh. Bro, you got to be trolling. You got to be trolling. Get off me. Get Get off Get off me. me. Get off me. your dirty hands off me. Oh. Lucia. Lucia. Dang. Lucia knows how to fight. All right. Oh, there's cops right there. Oh, nah. X to jump.",
+    "seen": {
+      "summary": "A female character robs a gas station clerk at gunpoint, then stands on a balcony.",
+      "events": [
+        "Female character approaches gas station counter",
+        "Character pulls out a gun",
+        "Robbery scene with NPC on ground",
+        "Character stands on balcony"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 8,
+      "clarity": 7,
+      "reason": "The ragdoll fight is a real on-screen 'no way' moment and the frames confirm it (gun on the floor, Lucia grappling, second attacker drawing), but the first seconds are just a mumbled 'should I shoot?' over a floor shot, and Foltyn's own clips have flopped hard (69 views) so I wouldn't bet it clears 2K.",
+      "hook": "Lucia robbed the store, then got grabbed",
+      "title": "Foltyn told Lucia to shoot, then she got jumped 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Lucia holds up the teller and grabs the cash, then a man grabs her from behind and she throws him to the floor and fights off a second attacker while Foltyn yells at them to get off her.",
+      "start": 22.7,
+      "end": 42.89,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Lucia is seen grabbing cash at the teller at 0-1s, then a man grabs/tackles her from behind at 2-3s, throws him to the floor at 8-9s and fights a second attacker at 11-13s while Foltyn reacts, supporting both hook and title. Gameplay is clear and followable, with no map/menu/phone/loading screens, n"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -3545,8 +3576,39 @@
     "quote": "A cop tries to cuff Jason just for talking to him, Foltyn pulls a pistol and headshots the cop, then steals his police car",
     "why": "Cop tries to arrest him for nothing, he instantly headshots him and steals the cruiser - classic GTA chaos payoff",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Okay, let's greet him. Let's say what's up. Hello? Shut up, cop. What's up? Yeah, yeah. Okay, I'm sorry. I'm sorry. I'm sorry. Wait, why is he walking up on me? Hey, Hey, you can't arrest me. did nothing illegal. What? What? Are you trolling? did nothing wrong. I did nothing wrong. I did nothing wrong. I did nothing wrong. I did nothing wrong. You guys made me do this. What do you got? What do you got? Give me that. Yeah, give me your money. This is my hard working tax dollars, by the way. What are you talking about to not move? How about I? Oh my gosh, head shotted. I don't know who you are, but head shotted. What's up? Oh my gosh, I'm missing my shots. Oh my gosh. I made a mistake. Oh, we'",
+    "seen": {
+      "summary": "The player character shoots a police officer, triggering a police chase involving multiple patrol cars.",
+      "events": [
+        "Player character stands near a police officer",
+        "Player raises a gun and shoots at the officer",
+        "Police cars arrive and chase the player",
+        "Player character runs away from the scene"
+      ],
+      "action": 3,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 7,
+      "reason": "A cop walking up to cuff him is a tense, instantly readable setup and the repeated 'I did nothing wrong' sells the irony before the kill; the frames confirm a body on the ground with a search prompt, but they never clearly show the headshot or the cruiser being taken, so the payoff lands softer than the summary promises.",
+      "hook": "Nothing wrong, so he shot the cop",
+      "title": "Foltyn did nothing wrong, so he shot the cop 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn protests that he did nothing wrong as a cop tries to arrest him, then shoots the cop, says he headshotted him, and steals the police car to drive away.",
+      "start": 20.06,
+      "end": 39.96,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: The hook/title main action 'shot the cop' is never seen. The cop is shown standing, Foltyn runs away protesting, then the cop is already on the ground being looted. No shooting, headshot, or police car theft is visible in the Short, only the aftermath. [failed: hook_matches] [score 4 < 6]"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -3562,8 +3624,38 @@
     "quote": "With 3 stars on him he bails from the stolen cop car, jumps in the ocean, swims and dives, climbs onto a police boat and gets wasted",
     "why": "Desperate water escape that goes wrong - he thinks the boat will save him and dies on it instead",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rendered",
+    "vscan": true,
+    "heard": "idea great idea actually jason get up get up get up get up go go go go go go go go go go ah run dodge a weave dodge a weave jump in the water jump in the water go go fulton whoa oh my gosh bro swim swim you idiot oh i can dive like this whoa hey hey buddy hey pick me up pick pick me up pick me up pick me up i'm not getting busted no i'm not getting busted dive dive dive dive, dive. Oh, my gosh. Oh, my gosh. Oh, Oh, my gosh. I might be cooked. I might be cooked. might be cooked. Oh, Oh, my gosh, bro. I'm so dead. so dead. Wait, Wait, I actually need to get on this dang boat. up? Oh, Oh, dang it. died. Wasted. Dang. My body just fell in the ocean. Why did I just read that? Why did I just read ",
+    "seen": {
+      "summary": "The player jumps from a bridge into the water, swims to a police boat, climbs aboard, and then walks on a nearby parking lot.",
+      "events": [
+        "Player jumps from a bridge into the water",
+        "Player swims towards a police boat",
+        "Player climbs onto the police boat",
+        "Player walks on a parking lot near a bridge"
+      ],
+      "action": 2,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "Clear ironic death: he swims from the cops straight onto a police boat and gets wasted on it — a stranger gets it instantly and the 'wasted' screen lands the joke. Hook is only 'I might be cooked' over swimming, so the first 3 s are mild; the climb-and-die beat is quick, so it's a solid mid-tier cut rather than a guaranteed 2K+.",
+      "hook": "Climbed onto the police boat, then died",
+      "title": "Foltyn swam to the police boat and died on it 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn is swimming in the ocean and says he needs to get on a boat, climbs onto a police boat and gets wasted, then reacts that his body fell in the ocean.",
+      "start": 28.0,
+      "end": 47.5,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -3579,8 +3671,37 @@
     "quote": "Driving through a toll booth at night, -$5 pops on screen and he loses money for the toll.",
     "why": "Funny new GTA 6 realism discovery - you have to pay tolls like real life - and his rant about paying tolls and taxes in-game is the payoff strangers will share.",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rendered",
+    "vscan": true,
+    "heard": "So wait, I gotta be constantly putting gas? You You know what I want, bro? What was her name? I miss Mandy. I ain't gonna lie. You guys miss her too, right? Yes, Yes, yes. know, bro. We want Mandy. I know! But sometimes in life, you can't get what you want, you know? Like, you see this dirty old pickup truck I got? Why did I get minus five? What? You actually pay for the tolls in the game? Oh Oh my gosh. Are you trolling? have to pay for tolls in real life and in GTA now? Whoa Let Let me guess gotta pay taxes in GTA 6 too? What? Oh my gosh Fuel critically low You You actually gotta be trolling Okay We're gonna steal a car gonna steal a car",
+    "seen": {
+      "summary": "The streamer drives a car at night, briefly pauses the game to open the menu, and then resumes driving on the highway.",
+      "events": [
+        "Player drives a car on a dark road",
+        "Streamer opens the pause menu",
+        "Streamer closes the menu and continues driving"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 9,
+      "reason": "The -$5 toll pop lands at ~2s with his jaw-drop face on screen, and the 'you pay tolls in GTA 6?' disbelief is a shareable realism-discovery moment in a tight 20s. Closest analogs (map-size reveal, sandwich) did 11-16K, so it should clear 2K, but the first line is mild setup rather than a hard hook.",
+      "hook": "GTA 6 made Foltyn pay a toll",
+      "title": "Foltyn didn't know GTA 6 charges tolls 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn drives a pickup truck through a toll booth at night and loses $5, then reacts in disbelief that GTA 6 charges tolls like real life and jokes about paying taxes too.",
+      "start": 13.5,
+      "end": 33.66,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -3596,8 +3717,39 @@
     "quote": "Lucia bolts from the robbery with a wanted level, sprints across rooftops and streets, dives into bushes to hide, and police find her anyway and arrest her.",
     "why": "The escape looks like it worked until the hiding spot fails and she's cuffed seconds later - a clean chase-fail payoff with Foltyn begging the officer not to arrest her.",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "easy in this game. I'm not even lying. The graphics look insane. Where do I go? Where do I go? Where do I go? Just run? Oh my gosh. Miami looks insane. Miami looks insane. Okay, run, run, run, run, run. Can I steal a car? Where do I go? Okay, I'm gonna just go this way, I guess. Can I hide, like, behind behind this car right here? Look, there's six stars. Look at the top right. Look, top right. There's six stars. Wait. Oh my gosh. The cops are on me. Go. Wait, where the heck do I go? Where the heck do I go? Oh my gosh, you're shooting me. Let's see it. Run. Run. I know it's hard to run all that, all that thing back there. Oh my gosh. You see, get up, get get up, get up, get up. We're caught,",
+    "seen": {
+      "summary": "The player character walks through a city street, enters a white van, and then stands at a convenience store counter.",
+      "events": [
+        "Character walks down a street",
+        "Character approaches a white van",
+        "Character enters the van",
+        "Character stands at a store counter"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 7,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "A clean chase-fail: sprint, bush hide, cop finds her, Foltyn begging 'No, officer, please' then 'we just got arrested' - readable with zero context and the arrest lands on screen. It's a solid mid-tier clip, not a guaranteed 2K+ breakout like the Boeshi/Dasgas hits.",
+      "hook": "Hid in a bush. Cop found her.",
+      "title": "Foltyn begged the cop, then she got arrested anyway 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Lucia runs from the cops and hides in bushes, but an officer finds her there. Foltyn begs the officer not to arrest her, then reacts as she is arrested anyway.",
+      "start": 25.4,
+      "end": 43.0,
+      "judged_by": "video:meta/muse-ember"
+    },
+    "reason": "vision review: Hiding in a bush is seen, but a cop finding her and her being arrested are not clearly seen - only very dark bush frames and the streamer saying 'we're caught'/'we just got arrested'. The payoff is too dark to follow, so the hook/title action is only talked about, not shown. [failed: hook_matches, c"
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -3613,8 +3765,29 @@
     "quote": "He shoots at a cage of dogs in the RV park camp and a white dog lunges straight into the camera filling the screen during the shootout while Foltyn yells get off me",
     "why": "Absurd dog attack jump-scare in GTA 6 - a dog taking out the player mid-gunfight is instantly shareable and rewatchable",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Oh my gosh, wait, bro. The graphics are so fired. Where Where am I supposed to go? am I supposed to go? I'm coming. Don't worry, man. Don't worry, partner. I'm coming in. What they got you doing here? Dancing on the pole? Get off me. I'm in the back. Come on. Get off me. What's What's What's What's up? What's up? up? up? What's Bop. up? Bop. Bop. I'm whooping his booty. I got you, bro. Come on, partner. Zombix, what is this? You give me pills? Hold L1 and press square to heal. Oh. Did I just take fentanyl? All right, come on. Why do you want me to go first? L, partner. Hurry up, hurry up, break it. Let's go, let's go, let's go, let's go, let's go.",
+    "seen": {
+      "summary": "The player character moves through an outdoor camp, is briefly shown restrained, then enters a building and approaches a gate.",
+      "events": [
+        "Player character walks through a camp",
+        "Character is restrained on the ground",
+        "Player character enters a room",
+        "Player character approaches a metal gate"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Flagged visual event around 18s is not visible in the frames; actual footage is a dark, hard-to-follow fist fight with muted reaction and incoherent repeated lines, so it scores below 7 and is too weak for campaign approval.",
+    "judge": {
+      "score": 5,
+      "what_happens": "Inside a dark building, Foltyn's character is grappled by an NPC, yells get off me, breaks free and punches him, then says he's whooping his booty.",
+      "start": 14.6,
+      "end": 26.2,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -3630,8 +3803,28 @@
     "quote": "He takes off in a seaplane at sunset, flies over the water, then lands it on dark water near the docks while the passenger yells 'Easy! I said fuckin' easy!' and it splashes down successfully",
     "why": "First seaplane flight and landing in GTA 6 - viewers stay to see if he crashes it, payoff is a clean water landing",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "Put her down. Now we gotta go over here. Okay. know just remember who he looks like a mess bro he looks like a crackhead you know we're coming back back with our dick can't get paid by nobody bud what in your what hands what uh what the hell happened to my plane it just got shot up a little bit bro don't worry about it what happened to you man i can't get ironed out what you do donny you know",
+    "seen": {
+      "summary": "A cinematic sequence shows a seaplane landing, followed by characters walking through a hangar and standing near a private jet.",
+      "events": [
+        "Seaplane lands in water",
+        "Characters walk through a hangar",
+        "Group of men stand near a private jet"
+      ],
+      "action": 1,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Mainly a story cutscene with NPC dialogue and dock walking; streamer is mostly silent, his reaction is brief and incoherent in transcript, and there is no clear setup-payoff a stranger can follow without context. The flagged flight event does not match the frames around 30 seconds, which show night dock walking, so it cannot be used.",
+    "judge": {
+      "score": 4,
+      "what_happens": "At night on the dock, Foltyn reacts to a messy-looking character walking beside another man, calling him a mess and a crackhead with a shocked expression.",
+      "start": 30,
+      "end": 40,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -3647,8 +3840,38 @@
     "quote": "He ditches the stolen pickup, runs to a black supercar on the road, drags the driver out onto the pavement and steals the car, leaving the driver lying on the road as he drives off.",
     "why": "Fast visual carjacking payoff - yelling 'get out' while yanking the driver out and taking a supercar to hit the club is instant, shareable GTA chaos.",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rendered",
+    "vscan": true,
+    "heard": "club man all right let's just take this car i don't know whose car this is okay let's wire it that's that's so cool you have to like uh heat wire it all right we're in the club we are hitting the club guys get ready oh my gosh no we gotta hit the club with this we gotta hit the club with this car now you ain't going nowhere you ain't going nowhere it's mine it's mine we're in the club with this get out get out get out get out get the heck out my car bro thank you thank you guys what do we do what's the first thing guys what's the first thing i do in the club bro i hope it's I'm not gonna lie, I hope it's nothing too crazy, I hope it's nothing too insane, but at the same time, I'm hoping it's",
+    "seen": {
+      "summary": "The streamer drives a black sports car through suburban streets, stops near a character, and continues onto a highway.",
+      "events": [
+        "Player drives a black sports car",
+        "Player approaches a parked pickup truck",
+        "Player car stops next to a character standing by the road",
+        "Player drives on a highway bridge"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 6.0,
+      "stop_scroll": 6,
+      "payoff": 7,
+      "clarity": 8,
+      "reason": "Fast, fully on-screen carjacking: he sprints at the supercar, yanks the driver onto the pavement and drives off in 12 s with no context needed. Hook is a bit generic and Foltyn's clips have flopped before, so it's a solid mid-tier bet rather than a breakout.",
+      "hook": "He ditched his truck for a supercar",
+      "title": "Foltyn ditched his truck to steal a supercar 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn ditches his pickup, runs to a black supercar, drags the driver out yelling 'get out' and steals it to hit the club, leaving the driver lying on the road while he drives off thanking chat.",
+      "start": 12.3,
+      "end": 24.63,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -3664,8 +3887,28 @@
     "quote": "Mid serious hot-tub treasure talk at the pool party, a brown dog named Dip sprints across the deck and leaps into the pool/hot tub, splashing everyone and crashing into the pink flamingo float while a",
     "why": "Totally unexpected dog chaos interrupting a calm cutscene - absurd, visual, and instantly shareable even without context.",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "That's what I would do. You're too late for me to do that, Cal. But you're right, huh? In these moments, you just gotta get very innovative. In these moments, you've got to get very innovative, you know? I'm a Jamaican, man. You Jamaican may hungry. Bro, why would you name a dog Dip? Cal, you know he'll eat anything? Mushrooms good for him. Jason, need to die, okay? You guys like my Jamaican accent? Treasure hunting is way more exciting than a little swim with the fish, my friend. Okay, okay. When you find something that's hundreds of years old, way out in the middle of the ocean,",
+    "seen": {
+      "summary": "A cinematic cutscene shows characters relaxing and conversing by a pool at a tropical mansion.",
+      "events": [
+        "Characters sitting and talking by a pool",
+        "A dog wearing sunglasses is visible",
+        "A purple flamingo float is in the pool"
+      ],
+      "action": 0,
+      "gameplay": false,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Mainly a story cutscene with hot tub swimwear content, not Foltyn's own gameplay; streamer reaction is brief and the dog leap into the hot tub is not clearly shown in the frames, so the payoff is unclear and campaign rules reject cutscene and sexual content.",
+    "judge": {
+      "score": 6,
+      "what_happens": "During a hot tub cutscene conversation about treasure hunting, a dog named Dip appears on the pool deck and characters react, and Foltyn asks why anyone would name a dog Dip.",
+      "start": 6,
+      "end": 20,
+      "judged_by": "video:meta/muse-ember"
+    }
   },
   {
     "campaign_id": "foltyn-gta6",
@@ -3681,7 +3924,75 @@
     "quote": "His character strips naked and gets in the shower, camera lingering on his naked back/butt and a close-up of the faucet while Foltyn screams then laughs.",
     "why": "Unexpected GTA 6 nudity gag - a surprising visual strangers will share for Foltyn's scream.",
     "found_at": "2026-12-31T05:17:00+00:00",
-    "status": "new",
-    "vscan": true
+    "status": "rejected",
+    "vscan": true,
+    "heard": "I know, I know, I know, I know, I know. You guys are all saying go to the club. I want to. Oh, Oh, we're working out. When can we get Lucia, bro? can we get our baby? I'm not gonna lie. Oh my gosh, bro. We We just got done working out, bro. need to, um, we need to shower. Do we shower or what? Whoa! Whoa! Sorry. Okay, Okay, so what should we do now, guys? should we do now? Club, club, club. Bro, I don't know how to go to the club. You weirdos. You guys just want me to go to two places, the club or Mandy's house. Wait, finish the workout to lock in your gains. Oh, my gosh. I got to finish the workout. Let's go work out, guys. We got to work out. Wait, can I play basketball? Oh.",
+    "seen": {
+      "summary": "Streamer plays through a sequence involving a gym workout, walking through a house, and moving outside to a motorcycle.",
+      "events": [
+        "Character lifts a barbell in a gym",
+        "Character walks shirtless through a house",
+        "Character walks outside in a floral shirt",
+        "Character stands next to a motorcycle"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "reason": "Nudity/sexual content disqualifies this clip. Around second 15 the character strips naked and gets in the shower, with the camera lingering on his naked back/butt and a close-up of the faucet while Foltyn screams then laughs. The rules explicitly require keep: false for sexual content, nudity or strip-club scenes, even if covered, regardless of the reaction or shareability. Campaign rules also ban sexual content.",
+    "judge": {
+      "score": 8,
+      "what_happens": "After finishing a workout, Foltyn sends his character to shower; the character strips naked in the shower while Foltyn screams 'Whoa!' then laughs and apologises.",
+      "start": 8.4,
+      "end": 23.3,
+      "judged_by": "video:meta/muse-ember"
+    }
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "vod_id": "youtube:aJMoKGmLos0",
+    "vod_url": "https://www.youtube.com/watch?v=aJMoKGmLos0",
+    "vod_title": "Foltyn video aJMoKGmLos0",
+    "t": 236.0,
+    "score": 8.0,
+    "win_start": 221.0,
+    "win_end": 261.0,
+    "src": "video",
+    "funny": 8.0,
+    "quote": "A street performer on the brick sidewalk by the Kaseya Center grabs a green pole and flips around it, then kicks into a one-handed handstand next to traffic, holds it, then collapses to the ground in ",
+    "why": "No context needed: a random guy attempts a risky one-hand handstand in public and eats it, and Foltyn's shocked 'oh my god' reaction sells the payoff.",
+    "found_at": "2026-12-31T05:50:37+00:00",
+    "status": "rendered",
+    "vscan": true,
+    "heard": "they can do a trick for me for my video come on let's see it oh okay nice we got an audience dang one hand one hand oh my god wait oh my gosh dang w thank you don't see guys like i said we're actually playing gta six real life you don't know what's gonna happen people doing handstands all Oh, wait. I I didn't even see this area. at this. They have a GTA 6 sign right here. This is cool. Yo, what's up? You watch me? Yeah. Hey, thank you, bro. What's up?",
+    "seen": {
+      "summary": "Streamer walks through a city plaza where an NPC performs a handstand and falls, followed by an interaction with a fan.",
+      "events": [
+        "NPC performs a handstand",
+        "NPC falls onto the pavement",
+        "Streamer appears in webcam overlay",
+        "NPC approaches with subtitle 'I'm a big fan!'"
+      ],
+      "action": 1,
+      "gameplay": true,
+      "model": "qwen/qwen3.8-27b"
+    },
+    "final": {
+      "overall": 7.0,
+      "stop_scroll": 8,
+      "payoff": 8,
+      "clarity": 9,
+      "reason": "Strong visual hook with handstand already on screen, clear payoff with collapse and genuine shock reaction; setup is a bit long but the moment is easy to understand and likely to stop scroll.",
+      "hook": "He tried a one-hand handstand and collapsed",
+      "title": "Foltyn asked for a trick... he collapsed 💀",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "judge": {
+      "score": 8,
+      "what_happens": "Foltyn asks a street performer to do a trick for his video. The performer does a one-hand handstand on the sidewalk and then collapses to the ground while Foltyn reacts with shock.",
+      "start": 0.0,
+      "end": 20.05,
+      "judged_by": "video:meta/muse-ember"
+    }
   }
 ]

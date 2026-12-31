@@ -2720,5 +2720,61 @@
     "video_id": null,
     "url": null,
     "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-vedcfvjgcci_1880.mp4",
+    "title": "@FoltynGaming3 Foltyn swam to the police boat and died on it 💀",
+    "posted_at": "2026-12-31T06:03:29+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=VEDCfVjGcCI",
+    "vod_offset": 1868.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1jiQbKWyB6DPFEjiH2vLMGtfGMAIsBOss",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-vedcfvjgcci_2892.mp4",
+    "title": "@FoltynGaming3 Foltyn didn't know GTA 6 charges tolls 💀",
+    "posted_at": "2026-12-31T06:06:06+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=VEDCfVjGcCI",
+    "vod_offset": 2890.5,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/135sVa-9cYn253tnXajU0DERSJ1cfQ_RF",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-ajmokgmlos0_236.mp4",
+    "title": "@FoltynGaming3 Foltyn asked for a trick... he collapsed 💀",
+    "posted_at": "2026-12-31T06:10:39+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=aJMoKGmLos0",
+    "vod_offset": 221.0,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1mukfuHArXDqlYpeePx4L_1UqvLhoYIoo",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
+  },
+  {
+    "campaign_id": "foltyn-gta6",
+    "file": "foltyn-gta6_youtube-vedcfvjgcci_2244.mp4",
+    "title": "@FoltynGaming3 Foltyn ditched his truck to steal a supercar 💀",
+    "posted_at": "2026-12-31T06:19:10+00:00",
+    "vod_url": "https://www.youtube.com/watch?v=VEDCfVjGcCI",
+    "vod_offset": 2241.3,
+    "submission": "skipped",
+    "drive": "https://drive.google.com/drive/folders/1zAY4zru9NXneOMgSVjd90ZmkuJRw6YZB",
+    "ab_test": "",
+    "video_id": null,
+    "url": null,
+    "privacy": "dry_run"
   }
 ]
